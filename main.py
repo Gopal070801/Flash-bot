@@ -102,31 +102,35 @@ def fetch_source(src):
                 break
     out = [o for o in out if o["title"] and o["link"]]
     if not out:
-        raise RuntimeError("0 items mile (feed/selector check karo)")
+        extra = ""
+        if src["type"] != "rss":
+            all_a = soup.find_all("a") if hasattr(soup, "find_all") else []
+            extra = f" | HTTP {r.status_code}, page {len(r.text)} chars, <a> tags {len(all_a)}, .pdf links {sum('.pdf' in (a.get('href') or '').lower() for a in all_a)}"
+        raise RuntimeError("0 items mile (feed/selector check karo)" + extra)
     for o in out:
         o["src"] = src
     return out
 
 
 def collect(ch):
-    items = []
+    items, diag = [], {}
     for src in ch["sources"]:
         name = src.get("name", src["url"])
         try:
             its = fetch_source(src)
             log["src_fail"][src["url"]] = 0
             items += its
-            if DRY:
-                notify(f"📡 {name}: {len(its)} items\n1) {its[0]['title'][:90]}\n2) {its[min(1, len(its)-1)]['title'][:90]}")
+            diag[name] = its
         except Exception as e:
             n = log["src_fail"][src["url"]] = log["src_fail"].get(src["url"], 0) + 1
-            if n == 3 or DRY:
-                notify(f"⚠️ {ch['id']} source fail ({n}x) {name}: {str(e)[:200]}")
-    return items
+            diag[name] = f"❌ {str(e)[:250]}"
+            if n == 3 and not DRY:
+                notify(f"⚠️ {ch['id']} source 3 baar fail: {name}: {str(e)[:200]}")
+    return items, diag
 
 
 def has_kw(text, kws):
-    return any(re.search(r"(?<!\w)" + re.escape(k) + r"(?!\w)", text, re.I) for k in kws)
+    return any((k.lower() in text.lower()) if not k.isascii() else re.search(r"(?<!\w)" + re.escape(k) + r"(?!\w)", text, re.I) for k in kws)
 
 
 def sid(it):
@@ -337,8 +341,10 @@ def run_channel(ch):
     if not DRY and "APNA" in str(ch["chat_id"]):
         notify(f"❌ {cid}: channels.json mein chat_id abhi placeholder hai")
         return
-    items = collect(ch)
+    items, diag = collect(ch)
     if not items:
+        if DRY:
+            notify("📡 " + "\n".join(f"{k}: {v if isinstance(v, str) else len(v)}" for k, v in diag.items()))
         return
     if not DRY and not seen["seeded"].get(cid):
         for it in items:
@@ -355,7 +361,14 @@ def run_channel(ch):
     cands.sort(key=lambda i: (i["src"].get("tier", 3), -(i["pub"] or now).timestamp()))
     posted, limit = 0, (3 if DRY else 2)
     if DRY:
-        notify(f"🔎 {cid}: {len(items)} items mile, filter ke baad {len(cands)} candidates")
+        lines = [f"🔎 {cid}: {len(items)} items, filter ke baad {len(cands)} candidates"]
+        for k, v in diag.items():
+            if isinstance(v, str):
+                lines.append(f"\n{k}: {v}")
+            else:
+                kept = sum(1 for c in cands if c["src"].get("name") == k)
+                lines.append(f"\n{k}: {len(v)} items → {kept} pass\nlatest: {v[0]['title'][:140]}")
+        notify("\n".join(lines))
     for it in cands[:8]:
         if posted >= limit:
             break

@@ -7,18 +7,96 @@
       "niche": "SSC and central govt exams official updates (MTS, CGL, CHSL, GD, CPO, JE, Steno): notices, admit card, city slip, result, answer key, vacancy, exam dates",
       "language": "hinglish",
       "sources": [
-        {"name": "SSC Official", "type": "html", "url": "https://ssc.gov.in/home/notice-board", "item_selector": "a[href*='.pdf']", "tier": 1, "trust": "official"},
-        {"name": "PIB", "type": "rss", "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3", "tier": 1, "trust": "official",
-         "include_keywords": ["Staff Selection Commission", "SSC", "DoPT", "Department of Personnel", "Rozgar Mela", "recruitment"]},
-        {"name": "The Hindu Education", "type": "rss", "url": "https://www.thehindu.com/education/feeder/default.rss", "tier": 2, "trust": "media",
-         "include_keywords": ["SSC", "Staff Selection Commission", "CGL", "CHSL", "MTS", "Multi-Tasking", "recruitment exam"]}
+        {
+          "name": "SSC Official",
+          "type": "html",
+          "url": "https://ssc.gov.in/home/notice-board",
+          "item_selector": "a[href*='.pdf']",
+          "tier": 1,
+          "trust": "official"
+        },
+        {
+          "name": "PIB",
+          "type": "rss",
+          "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+          "tier": 1,
+          "trust": "official",
+          "include_keywords": [
+            "Staff Selection Commission",
+            "SSC",
+            "DoPT",
+            "Department of Personnel",
+            "Rozgar Mela",
+            "recruitment",
+            "कर्मचारी चयन आयोग",
+            "एसएससी",
+            "भर्ती",
+            "रोजगार मेला",
+            "कार्मिक"
+          ]
+        },
+        {
+          "name": "The Hindu Education",
+          "type": "rss",
+          "url": "https://www.thehindu.com/education/feeder/default.rss",
+          "tier": 2,
+          "trust": "media",
+          "include_keywords": [
+            "SSC",
+            "Staff Selection Commission",
+            "CGL",
+            "CHSL",
+            "MTS",
+            "Multi-Tasking",
+            "recruitment exam"
+          ]
+        }
       ],
-      "include_keywords": ["SSC", "Staff Selection Commission", "MTS", "CGL", "CHSL", "GD Constable", "CPO", "Junior Engineer", "Stenographer", "admit card", "city slip", "result", "answer key", "vacancy", "exam date", "corrigendum", "notice"],
-      "exclude_keywords": ["leak", "paper leak", "answer key leaked", "guaranteed", "100% common", "rumour", "expected", "likely to"],
-      "schedule": {"posts_per_day": 6, "active_hours_ist": [7, 23], "min_gap_minutes": 45, "max_age_hours": 48},
+      "include_keywords": [
+        "SSC",
+        "Staff Selection Commission",
+        "MTS",
+        "CGL",
+        "CHSL",
+        "GD Constable",
+        "CPO",
+        "Junior Engineer",
+        "Stenographer",
+        "admit card",
+        "city slip",
+        "result",
+        "answer key",
+        "vacancy",
+        "exam date",
+        "corrigendum",
+        "notice"
+      ],
+      "exclude_keywords": [
+        "leak",
+        "paper leak",
+        "answer key leaked",
+        "guaranteed",
+        "100% common",
+        "rumour",
+        "expected",
+        "likely to"
+      ],
+      "schedule": {
+        "posts_per_day": 6,
+        "active_hours_ist": [
+          7,
+          23
+        ],
+        "min_gap_minutes": 45,
+        "max_age_hours": 48
+      },
       "urgent_override": true,
       "image_mode": "none",
-      "hashtags": ["#SSC", "#SSCMTS", "#GovtJobs"],
+      "hashtags": [
+        "#SSC",
+        "#SSCMTS",
+        "#GovtJobs"
+      ],
       "footer": "ℹ️ Apply karne se pehle official notice zaroor check karein"
     }
   ]
