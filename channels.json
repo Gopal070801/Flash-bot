@@ -1,7 +1,7 @@
 {
   "channels": [
     {
-      "id": "ssc-flash-updates",
+      "id": "sscflash",
       "enabled": true,
       "chat_id": "@sscflash",
       "niche": "SSC and central govt exams official updates (MTS, CGL, CHSL, GD, CPO, JE, Steno): notices, admit card, city slip, result, answer key, vacancy, exam dates",
@@ -9,9 +9,12 @@
       "sources": [
         {
           "name": "SSC Official",
-          "type": "html",
-          "url": "https://ssc.gov.in/home/notice-board",
-          "item_selector": "a[href*='.pdf']",
+          "type": "json",
+          "url": "https://ssc.gov.in/api/general-website/portal/notice-boards?page=1&limit=30&contentType=notice-boards&key=createdAt&order=DESC&isAttachment=true&language=english&attributes=id%2Cheadline%2CexamId%2CcontentType%2CredirectUrl%2CstartDate%2CendDate%2Clanguage%2CcreatedAt",
+          "title_key": "headline",
+          "link_key": "redirectUrl",
+          "link_prefix": "https://ssc.gov.in/api/attachment/",
+          "date_key": "createdAt",
           "tier": 1,
           "trust": "official"
         },

@@ -78,6 +78,22 @@ def notify(text, parse_html=False):
 
 
 # ---------- sources ----------
+def find_rows(j, key):
+    if isinstance(j, list):
+        if j and isinstance(j[0], dict) and key in j[0]:
+            return j
+        for x in j:
+            r = find_rows(x, key)
+            if r:
+                return r
+    elif isinstance(j, dict):
+        for v in j.values():
+            r = find_rows(v, key)
+            if r:
+                return r
+    return []
+
+
 def fetch_source(src):
     r = requests.get(src["url"], headers=H, timeout=30)
     r.raise_for_status()
@@ -87,6 +103,24 @@ def fetch_source(src):
             pub = datetime(*e.published_parsed[:6], tzinfo=timezone.utc) if e.get("published_parsed") else None
             summ = BeautifulSoup(e.get("summary", ""), "html.parser").get_text(" ", strip=True)
             out.append({"title": e.get("title", "").strip(), "link": e.get("link", "").strip(), "summary": summ, "pub": pub})
+    elif src["type"] == "json":
+        j = r.json()
+        tk, lk, dk = src.get("title_key", "headline"), src.get("link_key", "redirectUrl"), src.get("date_key", "createdAt")
+        for row in find_rows(j, tk)[:40]:
+            t, link = str(row.get(tk) or "").strip(), str(row.get(lk) or "").strip()
+            if not t or not link:
+                continue
+            if not link.startswith("http"):
+                link = src.get("link_prefix", "") + link.lstrip("/")
+            pub = None
+            try:
+                pub = datetime.fromisoformat(str(row.get(dk)).replace("Z", "+00:00"))
+                pub = pub if pub.tzinfo else pub.replace(tzinfo=timezone.utc)
+            except Exception:
+                pub = None
+            out.append({"title": t, "link": link, "summary": "", "pub": pub})
+        if not out:
+            raise RuntimeError(f"0 items mile | HTTP {r.status_code}, JSON top: {str(j)[:300]}")
     else:
         soup, got = BeautifulSoup(r.text, "html.parser"), set()
         for a in soup.select(src.get("item_selector", "a")):
@@ -285,7 +319,7 @@ def fmt(head, summ, pts, dates, cat, depth, it, ch):
     if ch.get("hashtags"):
         parts.append(esc(" ".join(ch["hashtags"])))
     if ch.get("footer") and (depth == "detailed" or cat == "notification"):
-        parts.append(f"<i>{esc(ch['footer'])}</i>")
+        parts.append(esc(ch["footer"]))
     return "\n".join(parts)[:4096]
 
 
@@ -367,7 +401,7 @@ def run_channel(ch):
                 lines.append(f"\n{k}: {v}")
             else:
                 kept = sum(1 for c in cands if c["src"].get("name") == k)
-                lines.append(f"\n{k}: {len(v)} items → {kept} pass\nlatest: {v[0]['title'][:140]}")
+                lines.append(f"\n{k}: {len(v)} items → {kept} pass\nlatest: {v[0]['title'][:140]}\n{v[0]['link'][:160]}")
         notify("\n".join(lines))
     for it in cands[:8]:
         if posted >= limit:
