@@ -1,0 +1,42 @@
+name: post
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (channel pe post nahi, preview admin chat mein)"
+        type: choice
+        default: "true"
+        options: ["true", "false"]
+permissions:
+  contents: write
+concurrency:
+  group: tg-autoposter
+  cancel-in-progress: false
+jobs:
+  run:
+    if: github.event_name == 'workflow_dispatch' || vars.LIVE == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python main.py
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          OWNER_ID: ${{ secrets.OWNER_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          MODEL_NAME: ${{ vars.MODEL_NAME }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run == 'true' }}
+      - name: state commit
+        run: |
+          git config user.name "tg-bot"
+          git config user.email "tg-bot@users.noreply.github.com"
+          git add state
+          git diff --cached --quiet || (git commit -m "state" && git pull --rebase --autostash && git push)
