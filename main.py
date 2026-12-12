@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""TG-AutoPoster P1: sources -> dedupe -> filter -> LLM JSON -> verify -> Telegram. Free tier only."""
+"""TG-AutoPoster v2: sources -> dedupe -> filter -> LLM JSON -> verify -> Telegram (text/photo/preview). Free tier only."""
 import os, re, io, json, time, html, hashlib, traceback
 from datetime import datetime, timezone, timedelta
 from difflib import SequenceMatcher
@@ -14,30 +14,50 @@ GEMINI_KEY, GROQ_KEY = E("GEMINI_API_KEY", ""), E("GROQ_API_KEY", "")
 DRY = E("DRY_RUN", "false").lower() == "true"
 MODELS = [m for m in dict.fromkeys([E("MODEL_NAME", "").strip(), "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]) if m]
 GROQ_MODEL = E("GROQ_MODEL") or "llama-3.3-70b-versatile"
-LLM_RUN_CAP, LLM_DAY_CAP = 10, int(E("LLM_DAILY_CAP") or 60)
-H = {"User-Agent": "Mozilla/5.0 (compatible; TGAutoPoster/1.0)"}
+LLM_RUN_CAP, LLM_DAY_CAP = int(E("LLM_RUN_CAP") or 16), int(E("LLM_DAILY_CAP") or 90)
+H = {"User-Agent": "Mozilla/5.0 (compatible; TGAutoPoster/2.0)"}
 LIM = {"flash": 280, "standard": 600, "detailed": 1000}
-ICON = {"notification": "📢", "result": "🏆", "admit_card": "🎫", "answer_key": "📝", "date_change": "🗓️", "news": "📰", "explainer": "💡"}
+ICON = {"notification": "📢", "result": "🏆", "admit_card": "🎫", "answer_key": "📝", "date_change": "🗓️", "news": "📰",
+        "explainer": "💡", "launch": "📱", "update": "🔄", "release_update": "🗓️", "ott": "📺", "box_office": "💰", "casting": "🎭"}
+DEFAULT_ICON = {"news": "📢", "filmy": "🎬", "tech": "📱"}
+FACT_ICON = [(r"display|screen", "🖥"), (r"processor|chip|soc", "⚙️"), (r"ram|storage|memory", "🧠"), (r"camera", "📸"),
+             (r"battery|charging", "🔋"), (r"\bos\b|software|android|ios", "🧩"), (r"price|cost|mrp", "💰"),
+             (r"ott|stream|platform", "📺"), (r"release|theatre|theater", "🎞"), (r"availab|sale|launch|date", "📅"),
+             (r"cast|star", "🎭"), (r"director", "🎬"), (r"collection|box|gross|net", "💰"), (r"budget", "💵"), (r"rating|imdb", "⭐")]
 URGENT_RE = re.compile(r"admit card|city slip|answer key|result|revised|re-?schedul|postpone|corrigendum|extend|cancel", re.I)
 OFFICIAL_ONLY = {"notification", "result", "admit_card", "answer_key", "date_change"}
+MON = re.compile(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b", re.I)
 LANG = {"hinglish": "Hinglish (Hindi in Roman script mixed with simple English, like WhatsApp)",
         "hindi": "Hindi in Devanagari script", "english": "simple English"}
+STYLE = {
+    "news": ("notification|result|admit_card|answer_key|date_change|news|explainer", ""),
+    "filmy": ("news|release_update|ott|box_office|casting|explainer", """CHANNEL STYLE (film/OTT news, Indian audience):
+- facts: up to 5 {label,value} pairs ONLY if present in the article (labels like Release, OTT, Cast, Director, Collection, Budget, Rating). Keep dates exactly as written in the article.
+- box_office posts ONLY for major films (big star/franchise/Hollywood tentpole or clearly huge collection). Otherwise skip=true. Use exact figures from the article and keep words like 'estimate' if the article says so.
+- Gossip, dating/breakup/divorce talk, personal-life drama, 'sources say' rumours, reviews of already-released small films: skip=true.
+- depth: flash or standard only. Tone: lively but factual."""),
+    "tech": ("launch|news|update|explainer", """CHANNEL STYLE (gadget/tech news, Indian audience):
+- facts: for phone/tablet/laptop/wearable launches give up to 9 {label,value} in this order when present: Display, Processor, RAM/Storage, Camera, Battery, OS, Price (India), Availability. Values short (<=70 chars), copied faithfully from the article.
+- Rumours/leaks/'tipped'/'expected' items: skip=true unless it is an official company announcement.
+- Deal lists, discount/sale roundups, buying guides, promotional content: skip=true.
+- depth: flash for small news, standard for news, detailed for launches with specs."""),
+}
 SYSTEM = """You write posts for a Telegram channel about: {niche}.
 Return ONLY one JSON object, no markdown, no extra text.
 STRICT RULES:
-- Use ONLY facts written in the article. Never add or guess dates, vacancies, fees, eligibility, links.
+- Use ONLY facts written in the article. Never add or guess dates, prices, vacancies, fees, eligibility, specs, links.
 - Never copy more than 10 consecutive words from the article. Rewrite in your own words.
-- Write every date ONLY inside important_dates (label + date exactly as in the article). Do NOT put dates in headline/summary/key_points.
+- Write dates ONLY inside important_dates (or facts, if the style asks for facts). Do NOT put dates in headline/summary/key_points.
 - Language: {lang}.
 - skip=true if the item is rumour/speculation, off-topic, vague, clickbait or promotional.
-- depth: "flash" = tiny update/reminder/extension (summary <=250 chars, no key_points);
-  "standard" = normal news (summary <=500 chars); "detailed" = official notification/result (summary <=300 chars + up to 6 short key_points
-  covering only fields present in article: post name, vacancies, eligibility, fee, how to apply).
-- category: notification|result|admit_card|answer_key|date_change|news|explainer
+- depth: "flash" = tiny update (summary <=250 chars, no key_points); "standard" = normal news (summary <=500 chars);
+  "detailed" = full notification/launch (summary <=300 chars + up to 6 short key_points with only facts present in the article).
+- category: one of {cats}
 - confidence: 0 to 1, how sure you are that everything is supported by the article.
-JSON schema: {{"skip":false,"skip_reason":"","category":"","depth":"","headline":"","summary":"","key_points":[],"important_dates":[{{"label":"","date":""}}],"confidence":0.0}}"""
+{style}
+JSON schema: {{"skip":false,"skip_reason":"","category":"","depth":"","headline":"","summary":"","key_points":[],"important_dates":[{{"label":"","date":""}}],"facts":[{{"label":"","value":""}}],"confidence":0.0}}"""
 
-seen, log = {}, {}
+seen, log, CH = {}, {}, ""
 llm_calls = 0
 
 
@@ -77,6 +97,41 @@ def notify(text, parse_html=False):
             print("notify fail:", e)
 
 
+def send_post(chat, text, image=None, preview=None):
+    """photo (caption<=1024) -> long text with image preview -> plain text. preview = url for large link preview."""
+    if image:
+        try:
+            if len(text) <= 1024:
+                return tg("sendPhoto", chat_id=chat, photo=image, caption=text, parse_mode="HTML")
+            return tg("sendMessage", chat_id=chat, text=text, parse_mode="HTML",
+                      link_preview_options={"url": image, "show_above_text": True, "prefer_large_media": True})
+        except Exception as e:
+            print("image send fail, text-only fallback:", e)
+    opts = {"url": preview, "show_above_text": True, "prefer_large_media": True} if preview else {"is_disabled": True}
+    return tg("sendMessage", chat_id=chat, text=text, parse_mode="HTML", link_preview_options=opts)
+
+
+# ---------- per-channel seen ----------
+def bucket():
+    return seen["by"].setdefault(CH, {"ids": [], "titles": []})
+
+
+def sid(it):
+    return hashlib.sha1(it["link"].encode()).hexdigest()[:16]
+
+
+def mark_seen(it):
+    b = bucket()
+    b["ids"].append(sid(it))
+    b["titles"].append(it["title"])
+    b["ids"], b["titles"] = b["ids"][-3000:], b["titles"][-400:]
+
+
+def dup_title(it):
+    t = it["title"].lower()
+    return any(SequenceMatcher(None, t, x.lower()).ratio() >= 0.85 for x in bucket()["titles"][-300:])
+
+
 # ---------- sources ----------
 def find_rows(j, key):
     if isinstance(j, list):
@@ -104,15 +159,41 @@ def find_link(v):
     return ""
 
 
+def yt_feed(src):
+    h = src["handle"].lstrip("@")
+    cache = log.setdefault("yt", {})
+    if h not in cache:
+        r = requests.get(f"https://www.youtube.com/@{h}", headers={**H, "Accept-Language": "en", "Cookie": "CONSENT=YES+1; SOCS=CAI"}, timeout=30)
+        m = (re.search(r'"externalId":"(UC[\w-]{22})"', r.text) or re.search(r'youtube\.com/channel/(UC[\w-]{22})', r.text)
+             or re.search(r'"channelId":"(UC[\w-]{22})"', r.text))
+        if not m:
+            raise RuntimeError(f"YouTube handle @{h} resolve nahi hua (HTTP {r.status_code})")
+        cache[h] = m.group(1)
+    return f"https://www.youtube.com/feeds/videos.xml?channel_id={cache[h]}"
+
+
+def feed_image(e):
+    for k in ("media_content", "media_thumbnail"):
+        v = e.get(k)
+        if isinstance(v, list) and v and isinstance(v[0], dict) and v[0].get("url"):
+            return v[0]["url"]
+    for l in list(e.get("links", [])) + list(e.get("enclosures", [])):
+        if str(l.get("type", "")).startswith("image") and l.get("href"):
+            return l["href"]
+    return ""
+
+
 def fetch_source(src):
-    r = requests.get(src["url"], headers=H, timeout=30)
+    url = yt_feed(src) if src["type"] == "youtube" else src["url"]
+    r = requests.get(url, headers=H, timeout=30)
     r.raise_for_status()
     out = []
-    if src["type"] == "rss":
+    if src["type"] in ("rss", "youtube"):
         for e in feedparser.parse(r.content).entries[:40]:
             pub = datetime(*e.published_parsed[:6], tzinfo=timezone.utc) if e.get("published_parsed") else None
             summ = BeautifulSoup(e.get("summary", ""), "html.parser").get_text(" ", strip=True)
-            out.append({"title": e.get("title", "").strip(), "link": e.get("link", "").strip(), "summary": summ, "pub": pub})
+            out.append({"title": e.get("title", "").strip(), "link": e.get("link", "").strip(), "summary": summ, "pub": pub,
+                        "image": feed_image(e), "author": e.get("author", "")})
     elif src["type"] == "json":
         j = r.json()
         tk, lk, dk = src.get("title_key", "headline"), src.get("link_key", "redirectUrl"), src.get("date_key", "createdAt")
@@ -131,12 +212,10 @@ def fetch_source(src):
                         link = pth
                         break
             link = (link or find_link(row)).strip().replace("\\", "/")
-            if not link.startswith("http"):
-                link = re.sub(r"/+", "/", link)
-            if not link:  # PDF path nahi mila: notice-board page + id (unique)
+            if not link:
                 link = src.get("page_url", src["url"]).split("#")[0] + "#" + str(row.get("id") or hashlib.sha1(t.encode()).hexdigest()[:10])
             elif not link.startswith("http"):
-                link = src.get("link_prefix", "") + link.lstrip("/")
+                link = src.get("link_prefix", "") + re.sub(r"/+", "/", link).lstrip("/")
             pub = None
             for k in (dk, "startDate", "createdAt"):
                 try:
@@ -145,11 +224,12 @@ def fetch_source(src):
                     break
                 except Exception:
                     pub = None
-            out.append({"title": t, "link": requests.utils.requote_uri(link), "summary": "", "pub": pub})
+            out.append({"title": t, "link": requests.utils.requote_uri(link), "summary": "", "pub": pub, "image": "", "author": ""})
         if not out:
             raise RuntimeError(f"0 items mile | HTTP {r.status_code}, JSON top: {str(j)[:300]}")
     else:
         soup, got = BeautifulSoup(r.text, "html.parser"), set()
+        all_a = soup.find_all("a")
         for a in soup.select(src.get("item_selector", "a")):
             href, t = a.get("href"), a.get_text(" ", strip=True)
             if not href or len(t) < 15:
@@ -158,16 +238,15 @@ def fetch_source(src):
             if link in got:
                 continue
             got.add(link)
-            out.append({"title": t, "link": link, "summary": "", "pub": None})
+            out.append({"title": t, "link": requests.utils.requote_uri(link), "summary": "", "pub": None, "image": "", "author": ""})
             if len(out) >= 40:
                 break
+        if not out:
+            raise RuntimeError(f"0 items mile (selector check karo) | HTTP {r.status_code}, page {len(r.text)} chars, <a> tags {len(all_a)}, "
+                               f".pdf links {sum('.pdf' in (a.get('href') or '').lower() for a in all_a)}")
     out = [o for o in out if o["title"] and o["link"]]
     if not out:
-        extra = ""
-        if src["type"] != "rss":
-            all_a = soup.find_all("a") if hasattr(soup, "find_all") else []
-            extra = f" | HTTP {r.status_code}, page {len(r.text)} chars, <a> tags {len(all_a)}, .pdf links {sum('.pdf' in (a.get('href') or '').lower() for a in all_a)}"
-        raise RuntimeError("0 items mile (feed/selector check karo)" + extra)
+        raise RuntimeError("0 items mile (feed check karo)")
     for o in out:
         o["src"] = src
     return out
@@ -176,37 +255,30 @@ def fetch_source(src):
 def collect(ch):
     items, diag = [], {}
     for src in ch["sources"]:
-        name = src.get("name", src["url"])
-        try:
-            its = fetch_source(src)
-            log["src_fail"][src["url"]] = 0
-            items += its
-            diag[name] = its
-        except Exception as e:
-            n = log["src_fail"][src["url"]] = log["src_fail"].get(src["url"], 0) + 1
-            diag[name] = f"❌ {str(e)[:250]}"
+        name = src.get("name", src.get("url", "?"))
+        key = src.get("url") or src.get("handle")
+        err = None
+        for attempt in range(2):
+            try:
+                its = fetch_source(src)
+                log["src_fail"][key] = 0
+                items += its
+                diag[name] = its
+                err = None
+                break
+            except Exception as e:
+                err = e
+                time.sleep(2)
+        if err:
+            n = log["src_fail"][key] = log["src_fail"].get(key, 0) + 1
+            diag[name] = f"❌ {str(err)[:250]}"
             if n == 3 and not DRY:
-                notify(f"⚠️ {ch['id']} source 3 baar fail: {name}: {str(e)[:200]}")
+                notify(f"⚠️ {ch['id']} source 3 baar fail: {name}: {str(err)[:200]}")
     return items, diag
 
 
 def has_kw(text, kws):
     return any((k.lower() in text.lower()) if not k.isascii() else re.search(r"(?<!\w)" + re.escape(k) + r"(?!\w)", text, re.I) for k in kws)
-
-
-def sid(it):
-    return hashlib.sha1(it["link"].encode()).hexdigest()[:16]
-
-
-def mark_seen(it):
-    seen["ids"].append(sid(it))
-    seen["titles"].append(it["title"])
-    seen["ids"], seen["titles"] = seen["ids"][-3000:], seen["titles"][-400:]
-
-
-def dup_title(it):
-    t = it["title"].lower()
-    return any(SequenceMatcher(None, t, b.lower()).ratio() >= 0.85 for b in seen["titles"][-300:])
 
 
 def keep(it, ch, now):
@@ -219,6 +291,10 @@ def keep(it, ch, now):
     if it["pub"] and now - it["pub"] > timedelta(hours=24 * 14 if DRY else ch["schedule"].get("max_age_hours", 48)):
         return False
     return True
+
+
+def ok_img(u):
+    return bool(u) and u.startswith("http") and not re.search(r"logo|favicon|placeholder|default|sprite|\.svg|\.gif", u, re.I)
 
 
 # ---------- article text ----------
@@ -234,6 +310,11 @@ def article_text(it):
             import trafilatura
             r = requests.get(url, headers=H, timeout=30)
             text = trafilatura.extract(r.text, include_comments=False, include_tables=True) or ""
+            if not it.get("image"):
+                soup = BeautifulSoup(r.text, "html.parser")
+                m = soup.find("meta", attrs={"property": "og:image"}) or soup.find("meta", attrs={"name": "twitter:image"})
+                if m and m.get("content"):
+                    it["image"] = urljoin(url, m["content"])
     except Exception as e:
         print("text fail:", url, e)
     if len(text) < 300:
@@ -257,9 +338,14 @@ def llm(system, user):
     d = log["llm"]
     today = datetime.now(IST).strftime("%Y-%m-%d")
     if d.get("day") != today:
-        d.update(day=today, count=0)
-    if llm_calls >= LLM_RUN_CAP or d["count"] >= LLM_DAY_CAP:
-        return None, "LLM cap (run/day) puri"
+        d.update(day=today, count=0, warned=False)
+    if d["count"] >= LLM_DAY_CAP:
+        if not d.get("warned"):
+            d["warned"] = True
+            notify(f"⚠️ LLM daily cap ({LLM_DAY_CAP}) puri. Kal tak naye LLM posts band.")
+        return None, "LLM cap"
+    if llm_calls >= LLM_RUN_CAP:
+        return None, "LLM cap"
     llm_calls += 1
     d["count"] += 1
     time.sleep(4)
@@ -305,20 +391,32 @@ def num_set(t):
     return {int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", t) if x.replace(",", "").isdigit()}
 
 
+def bad_nums(s, tnorm):
+    out = []
+    for t in (x.replace(",", "") for x in re.findall(r"\d[\d,]*(?:\.\d+)?", s)):
+        if ("." in t or int(t) >= 100) and t not in tnorm:
+            out.append(t)
+    return out
+
+
 def date_ok(val, text_l, tnums):
     nums = [int(x) for x in re.findall(r"\d+", val)]
     mon = ("jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec")
     if not nums:
         return False
     for n in nums:
-        # month number (1-12) bhi chalega agar text mein us mahine ka naam likha ho
         if n not in tnums and not (1 <= n <= 12 and re.search(r"\b" + mon[n - 1], text_l)):
             return False
     for w in re.findall(r"[a-z]{3,}", val.lower()):
-        if w[:3] in ("jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec") \
-                and not re.search(r"\b" + w[:3], text_l):
+        if w[:3] in mon and not re.search(r"\b" + w[:3], text_l):
             return False
     return True
+
+
+def fact_ok(v, tl, tn, tnorm):
+    if (MON.search(v) or re.search(r"\d{1,2}[./-]\d{1,2}[./-]\d{2,4}", v)) and not date_ok(v, tl, tn):
+        return False
+    return not bad_nums(v, tnorm)
 
 
 def copied(out, src, n=15):
@@ -329,89 +427,130 @@ def copied(out, src, n=15):
     return any(" ".join(ow[i:i + n]) in grams for i in range(len(ow) - n + 1))
 
 
-def fmt(head, summ, pts, dates, cat, depth, it, ch):
-    esc, lim = html.escape, LIM[depth]
+# ---------- formatting ----------
+def hashtags(ch, blob):
+    tags = list(ch.get("hashtags", []))
+    for rx, tag in (ch.get("tag_rules") or {}).items():
+        if re.search(rx, blob, re.I) and tag not in tags:
+            tags.append(tag)
+    return html.escape(" ".join(tags[:6])) if tags else ""
+
+
+def fact_icon(label):
+    for rx, ic in FACT_ICON:
+        if re.search(rx, label, re.I):
+            return ic
+    return "▪️"
+
+
+def fmt(head, summ, pts, dates, facts, cat, depth, it, ch):
+    esc, lim, style = html.escape, LIM[depth], ch.get("style", "news")
     if depth == "flash":
         pts = []
     while pts and len(summ) + sum(len(p) + 3 for p in pts) > lim:
         pts.pop()
     if len(summ) > lim:
         summ = summ[:lim - 1].rsplit(" ", 1)[0] + "…"
-    parts = [f"{ICON.get(cat, '📢')} <b>{esc(head)}</b>", "", esc(summ)]
+    parts = [f"{ICON.get(cat, DEFAULT_ICON.get(style, '📢'))} <b>{esc(head)}</b>", "", esc(summ)]
     if pts:
         parts += [""] + ["• " + esc(p) for p in pts]
+    if facts:
+        parts += [""] + (["<b>Key specs</b>"] if style == "tech" and len(facts) >= 3 else [])
+        parts += [f"{fact_icon(l)} <b>{esc(l)}:</b> {esc(v)}" for l, v in facts[:9]]
     if dates:
         parts += [""] + [f"📅 {esc(str(d['label']))}: {esc(str(d['date']))}" for d in dates[:5]]
     parts += ["", f'🔗 <a href="{esc(it["link"], quote=True)}">Source</a>']
-    tags = list(ch.get("hashtags", []))
-    for rx, tag in (ch.get("tag_rules") or {}).items():
-        if re.search(rx, it["title"] + " " + head, re.I) and tag not in tags:
-            tags.append(tag)
+    tags = hashtags(ch, it["title"] + " " + head)
     if tags:
-        parts.append(esc(" ".join(tags[:6])))
+        parts.append(tags)
     if ch.get("footer") and (depth == "detailed" or cat == "notification"):
         parts.append(esc(ch["footer"]))
     return "\n".join(parts)[:4096]
 
 
+def build_trailer(it, ch):
+    title = re.sub(r"\s*#\w+", "", it["title"]).strip()[:180]
+    parts = [f"🎬 <b>{html.escape(title)}</b>", "", f'▶️ <a href="{html.escape(it["link"], quote=True)}">Watch official trailer</a>']
+    if it.get("author"):
+        parts.append(f"📺 {html.escape(it['author'])}")
+    tags = hashtags(ch, title)
+    if tags:
+        parts.append(tags)
+    return "ok", "\n".join(parts), {"preview": it["link"]}
+
+
 def build_post(it, ch):
+    if it["src"].get("kind") == "trailer":
+        return build_trailer(it, ch)
     text = article_text(it)
     titleonly = len(text) < 80
     if titleonly:
         if it["src"].get("trust") != "official" or len(it["title"]) < 40:
-            return "skip", "article text bahut kam"
+            return "skip", "article text bahut kam", {}
         text = it["title"]
+    style = ch.get("style", "news")
+    cats, srule = STYLE.get(style, STYLE["news"])
     pub = it["pub"].astimezone(IST).strftime("%d-%m-%Y") if it["pub"] else "unknown"
     user = f"Source: {it['src'].get('name', '')}\nPublished: {pub}\nTitle: {it['title']}\n\nArticle:\n{text}"
     if titleonly:
-        user += "\n\nNOTE: PDF text unavailable, only the title is known. Use depth=flash, no important_dates, no extra facts."
-    j, info = llm(SYSTEM.format(niche=ch["niche"], lang=LANG.get(ch.get("language", "hinglish"), LANG["hinglish"])), user)
+        user += "\n\nNOTE: PDF text unavailable, only the title is known. Use depth=flash, no important_dates, no facts, no extra facts."
+    system = SYSTEM.format(niche=ch["niche"], lang=LANG.get(ch.get("language", "hinglish"), LANG["hinglish"]), cats=cats, style=srule)
+    j, info = llm(system, user)
     if j is None:
-        return "llmfail", info
+        return "llmfail", info, {}
     try:
         conf = float(j.get("confidence") or 0)
     except Exception:
         conf = 0
     if j.get("skip") or conf < 0.6:
-        return "skip", j.get("skip_reason") or f"confidence {conf}"
+        return "skip", j.get("skip_reason") or f"confidence {conf}", {}
     cat, depth = j.get("category", "news"), j.get("depth", "standard")
     depth = depth if depth in LIM else "standard"
-    if it["src"].get("trust") != "official":
+    if ch.get("strict_official", True) and it["src"].get("trust") != "official":
         if cat in OFFICIAL_ONLY:
-            return "skip", "media source: official notice ka wait"
-        j["important_dates"] = []
+            return "skip", "media source: official notice ka wait", {}
+        j["important_dates"], j["facts"] = [], []
         depth = "standard" if depth == "detailed" else depth
     if titleonly:
-        j["important_dates"], depth = [], "flash"
+        j["important_dates"], j["facts"], depth = [], [], "flash"
     tl, tn = text.lower(), num_set(text + " " + it["title"])
+    tnorm = (text + " " + it["title"]).replace(",", "")
     raw = [d for d in (j.get("important_dates") or []) if isinstance(d, dict) and d.get("label") and d.get("date")]
     dates = [d for d in raw if date_ok(str(d["date"]), tl, tn)]
     if len(raw) - len(dates) >= 2:
-        return "skip", "dates article se match nahi hui"
+        return "skip", "dates article se match nahi hui", {}
+    facts = []
+    for f in (j.get("facts") or []):
+        if isinstance(f, dict) and f.get("label") and f.get("value"):
+            lab, val = str(f["label"]).strip()[:30], str(f["value"]).strip()[:90]
+            if fact_ok(val, tl, tn, tnorm):
+                facts.append((lab, val))
     head, summ = str(j.get("headline", "")).strip(), str(j.get("summary", "")).strip()
     pts = [str(p).strip() for p in (j.get("key_points") or []) if str(p).strip()]
-    bad = lambda s: [n for n in num_set(s) if n >= 100 and n not in tn]
-    if not head or not summ or bad(head) or bad(summ):
-        return "skip", "number mismatch / empty"
-    pts = [p for p in pts if not bad(p)]
+    if not head or not summ or bad_nums(head, tnorm) or bad_nums(summ, tnorm):
+        return "skip", "number mismatch / empty", {}
+    pts = [p for p in pts if not bad_nums(p, tnorm)]
     blob = " ".join([head, summ] + pts)
     if has_kw(blob, ch.get("exclude_keywords", [])):
-        return "skip", "exclude keyword output mein"
+        return "skip", "exclude keyword output mein", {}
     if copied(blob, text):
-        return "skip", "article se copy"
-    return "ok", fmt(head, summ, pts, dates, cat, depth, it, ch)
+        return "skip", "article se copy", {}
+    img = it.get("image") if ch.get("image_mode") == "og" and ok_img(it.get("image", "")) else None
+    return "ok", fmt(head, summ, pts, dates, facts, cat, depth, it, ch), {"image": img}
 
 
 # ---------- channel runner ----------
 def run_channel(ch):
+    global CH
+    CH = cid = ch["id"]
     now = datetime.now(timezone.utc)
     nist = now.astimezone(IST)
-    sch, cid = ch["schedule"], ch["id"]
+    sch = ch["schedule"]
     cl = log["channels"].setdefault(cid, {})
     if cl.get("day") != nist.strftime("%Y-%m-%d"):
         cl.update(day=nist.strftime("%Y-%m-%d"), count=0, urgent=0)
     if not DRY and "APNA" in str(ch["chat_id"]):
-        notify(f"❌ {cid}: channels.json mein chat_id abhi placeholder hai")
+        print(f"{cid}: chat_id abhi placeholder hai, skip (channels.json mein @username daalo)")
         return
     items, diag = collect(ch)
     if not items:
@@ -428,7 +567,7 @@ def run_channel(ch):
     if not DRY and not (lo <= nist.hour < hi):
         print(cid, "active hours ke bahar")
         return
-    ids = set(seen["ids"])
+    ids = set(bucket()["ids"])
     cands = [it for it in items if sid(it) not in ids and not dup_title(it) and keep(it, ch, now)]
     cands.sort(key=lambda i: (i["src"].get("tier", 3), -(i["pub"] or now).timestamp()))
     posted, limit = 0, (3 if DRY else 2)
@@ -439,9 +578,11 @@ def run_channel(ch):
                 lines.append(f"\n{k}: {v}")
             else:
                 kept = sum(1 for c in cands if c["src"].get("name") == k)
-                lines.append(f"\n{k}: {len(v)} items → {kept} pass\nlatest: {v[0]['title'][:140]}\n{v[0]['link'][:160]}" + (f"\nrow: {v[0]['src']['_sample']}" if v[0]["src"].get("_sample") else ""))
+                lines.append(f"\n{k}: {len(v)} items → {kept} pass\nlatest: {v[0]['title'][:110]}")
+                if v[0]["src"].get("_sample"):
+                    lines.append(f"row: {v[0]['src']['_sample']}")
         notify("\n".join(lines))
-    for it in cands[:8]:
+    for it in cands[:10]:
         if posted >= limit:
             break
         urgent = bool(ch.get("urgent_override") and URGENT_RE.search(it["title"]))
@@ -450,9 +591,10 @@ def run_channel(ch):
             over = not (time.time() - cl.get("last", 0) >= sch["min_gap_minutes"] * 60 and cl["count"] < sch["posts_per_day"])
             if over and not (urgent and cl["urgent"] < 3):
                 continue
-        status, res = build_post(it, ch)
+        status, res, extra = build_post(it, ch)
         if status == "llmfail":
-            notify(f"⚠️ {cid}: LLM fail: {res}")
+            if res != "LLM cap":
+                notify(f"⚠️ {cid}: LLM fail: {res}")
             break
         if status == "skip":
             if DRY:
@@ -461,9 +603,10 @@ def run_channel(ch):
                 mark_seen(it)
             continue
         if DRY:
-            notify(f"🧪 DRY RUN · {cid} · {it['src'].get('name', '')}\n\n{res}", parse_html=True)
+            tag = f"🧪 <i>DRY RUN · {html.escape(cid)} · {html.escape(it['src'].get('name', ''))}</i>\n\n"
+            send_post(OWNER, tag + res, extra.get("image"), extra.get("preview"))
         else:
-            tg("sendMessage", chat_id=ch["chat_id"], text=res, parse_mode="HTML", link_preview_options={"is_disabled": True})
+            send_post(ch["chat_id"], res, extra.get("image"), extra.get("preview"))
             cl["count"] += 1
             cl["urgent"] += 1 if over else 0
             cl["last"] = time.time()
@@ -475,10 +618,12 @@ def main():
     global seen, log
     cfg = load("channels.json", {"channels": []})
     seen = load("state/seen.json", {})
-    for k, v in (("ids", []), ("titles", []), ("seeded", {})):
-        seen.setdefault(k, v)
+    seen.setdefault("by", {})
+    seen.setdefault("seeded", {})
+    if "ids" in seen:  # purana single-bucket state -> sscflash
+        seen["by"].setdefault("sscflash", {"ids": seen.pop("ids"), "titles": seen.pop("titles", [])})
     log = load("state/log.json", {})
-    for k in ("channels", "llm", "src_fail"):
+    for k in ("channels", "llm", "src_fail", "yt"):
         log.setdefault(k, {})
     try:
         for ch in cfg["channels"]:

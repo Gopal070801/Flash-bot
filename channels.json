@@ -112,7 +112,503 @@
         "admit card": "#AdmitCard",
         "answer key": "#AnswerKey",
         "\\bresult\\b": "#Result"
-      }
+      },
+      "style": "news",
+      "strict_official": true
+    },
+    {
+      "id": "filmyflash",
+      "enabled": true,
+      "chat_id": "@FilmyFlashUpdates",
+      "style": "filmy",
+      "niche": "Film and OTT news for Indian audience: Hindi cinema, South/Indian films, Hollywood; release dates (theatre and OTT), official updates, major box office numbers",
+      "language": "hinglish",
+      "sources": [
+        {
+          "name": "YRF",
+          "type": "youtube",
+          "handle": "@yrf",
+          "url": "https://www.youtube.com/@yrf",
+          "kind": "trailer",
+          "tier": 1,
+          "trust": "official",
+          "include_keywords": [
+            "trailer",
+            "teaser"
+          ],
+          "exclude_keywords": [
+            "reaction",
+            "review",
+            "breakdown",
+            "explained",
+            "song",
+            "lyrical",
+            "jukebox",
+            "#shorts",
+            "making of"
+          ]
+        },
+        {
+          "name": "T-Series",
+          "type": "youtube",
+          "handle": "@tseries",
+          "url": "https://www.youtube.com/@tseries",
+          "kind": "trailer",
+          "tier": 1,
+          "trust": "official",
+          "include_keywords": [
+            "trailer",
+            "teaser"
+          ],
+          "exclude_keywords": [
+            "reaction",
+            "review",
+            "breakdown",
+            "explained",
+            "song",
+            "lyrical",
+            "jukebox",
+            "#shorts",
+            "making of"
+          ]
+        },
+        {
+          "name": "Netflix India",
+          "type": "youtube",
+          "handle": "@NetflixIndiaOfficial",
+          "url": "https://www.youtube.com/@NetflixIndiaOfficial",
+          "kind": "trailer",
+          "tier": 1,
+          "trust": "official",
+          "include_keywords": [
+            "trailer",
+            "teaser"
+          ],
+          "exclude_keywords": [
+            "reaction",
+            "review",
+            "breakdown",
+            "explained",
+            "song",
+            "lyrical",
+            "jukebox",
+            "#shorts",
+            "making of"
+          ]
+        },
+        {
+          "name": "Prime Video IN",
+          "type": "youtube",
+          "handle": "@primevideoin",
+          "url": "https://www.youtube.com/@primevideoin",
+          "kind": "trailer",
+          "tier": 1,
+          "trust": "official",
+          "include_keywords": [
+            "trailer",
+            "teaser"
+          ],
+          "exclude_keywords": [
+            "reaction",
+            "review",
+            "breakdown",
+            "explained",
+            "song",
+            "lyrical",
+            "jukebox",
+            "#shorts",
+            "making of"
+          ]
+        },
+        {
+          "name": "Dharma",
+          "type": "youtube",
+          "handle": "@DharmaProductions",
+          "url": "https://www.youtube.com/@DharmaProductions",
+          "kind": "trailer",
+          "tier": 1,
+          "trust": "official",
+          "include_keywords": [
+            "trailer",
+            "teaser"
+          ],
+          "exclude_keywords": [
+            "reaction",
+            "review",
+            "breakdown",
+            "explained",
+            "song",
+            "lyrical",
+            "jukebox",
+            "#shorts",
+            "making of"
+          ]
+        },
+        {
+          "name": "Marvel",
+          "type": "youtube",
+          "handle": "@marvel",
+          "url": "https://www.youtube.com/@marvel",
+          "kind": "trailer",
+          "tier": 1,
+          "trust": "official",
+          "include_keywords": [
+            "trailer",
+            "teaser"
+          ],
+          "exclude_keywords": [
+            "reaction",
+            "review",
+            "breakdown",
+            "explained",
+            "song",
+            "lyrical",
+            "jukebox",
+            "#shorts",
+            "making of"
+          ]
+        },
+        {
+          "name": "Warner Bros",
+          "type": "youtube",
+          "handle": "@WarnerBrosPictures",
+          "url": "https://www.youtube.com/@WarnerBrosPictures",
+          "kind": "trailer",
+          "tier": 1,
+          "trust": "official",
+          "include_keywords": [
+            "trailer",
+            "teaser"
+          ],
+          "exclude_keywords": [
+            "reaction",
+            "review",
+            "breakdown",
+            "explained",
+            "song",
+            "lyrical",
+            "jukebox",
+            "#shorts",
+            "making of"
+          ]
+        },
+        {
+          "name": "Bollywood Hungama",
+          "type": "rss",
+          "url": "https://www.bollywoodhungama.com/rss/news.xml",
+          "tier": 2,
+          "trust": "media"
+        },
+        {
+          "name": "TOI Entertainment",
+          "type": "rss",
+          "url": "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms",
+          "tier": 2,
+          "trust": "media"
+        },
+        {
+          "name": "Filmfare",
+          "type": "rss",
+          "url": "https://www.filmfare.com/feeds/feeds.xml",
+          "tier": 2,
+          "trust": "media"
+        },
+        {
+          "name": "Koimoi Box Office",
+          "type": "rss",
+          "url": "https://www.koimoi.com/feed/",
+          "tier": 2,
+          "trust": "media",
+          "include_keywords": [
+            "box office",
+            "collection",
+            "crore"
+          ]
+        },
+        {
+          "name": "Variety Film",
+          "type": "rss",
+          "url": "https://variety.com/v/film/feed/",
+          "tier": 2,
+          "trust": "media"
+        },
+        {
+          "name": "Deadline Film",
+          "type": "rss",
+          "url": "https://deadline.com/v/film/feed/",
+          "tier": 2,
+          "trust": "media"
+        },
+        {
+          "name": "Deadline Box Office",
+          "type": "rss",
+          "url": "https://deadline.com/v/box-office/feed/",
+          "tier": 2,
+          "trust": "media"
+        }
+      ],
+      "include_keywords": [],
+      "exclude_keywords": [
+        "dating",
+        "affair",
+        "breakup",
+        "break-up",
+        "divorce",
+        "wardrobe malfunction",
+        "airport look",
+        "spotted",
+        "horoscope",
+        "trolled",
+        "pregnancy",
+        "baby bump",
+        "net worth"
+      ],
+      "schedule": {
+        "posts_per_day": 14,
+        "active_hours_ist": [
+          8,
+          23
+        ],
+        "min_gap_minutes": 25,
+        "max_age_hours": 36
+      },
+      "urgent_override": false,
+      "image_mode": "og",
+      "strict_official": false,
+      "hashtags": [
+        "#FilmyFlash"
+      ],
+      "tag_rules": {
+        "trailer|teaser": "#Trailer",
+        "box office|collection": "#BoxOffice",
+        "\\bOTT\\b|Netflix|Prime Video|JioHotstar|Hotstar|ZEE5|SonyLIV": "#OTT",
+        "Netflix": "#Netflix",
+        "Prime Video": "#PrimeVideo",
+        "Bollywood|Hindi film": "#Bollywood",
+        "Hollywood|Marvel|Warner|Disney": "#Hollywood",
+        "Tollywood|Telugu|Kollywood|Tamil|Malayalam|Kannada|South": "#SouthCinema"
+      },
+      "footer": ""
+    },
+    {
+      "id": "techflash",
+      "enabled": true,
+      "chat_id": "@TechFlashUpdates",
+      "style": "tech",
+      "niche": "Gadget and tech news for Indian audience: smartphone, tablet, laptop and wearable launches in India with specs and official prices, plus important India-focused tech news",
+      "language": "hinglish",
+      "sources": [
+        {
+          "name": "Samsung India Newsroom",
+          "type": "rss",
+          "url": "https://news.samsung.com/in/feed",
+          "tier": 1,
+          "trust": "official",
+          "include_keywords": [
+            "Galaxy",
+            "launch",
+            "unveil",
+            "introduc",
+            "price",
+            "available",
+            "Neo QLED",
+            "Bespoke",
+            "Odyssey"
+          ]
+        },
+        {
+          "name": "Gadgets360",
+          "type": "rss",
+          "url": "https://www.gadgets360.com/rss/feeds",
+          "tier": 2,
+          "trust": "media"
+        },
+        {
+          "name": "91mobiles",
+          "type": "rss",
+          "url": "https://www.91mobiles.com/hub/rss-hub.xml",
+          "tier": 2,
+          "trust": "media"
+        },
+        {
+          "name": "Indian Express Tech",
+          "type": "rss",
+          "url": "https://indianexpress.com/section/technology/feed/",
+          "tier": 2,
+          "trust": "media"
+        },
+        {
+          "name": "The Hindu Tech",
+          "type": "rss",
+          "url": "https://www.thehindu.com/sci-tech/technology/feeder/default.rss",
+          "tier": 2,
+          "trust": "media"
+        },
+        {
+          "name": "HT Tech",
+          "type": "rss",
+          "url": "https://www.hindustantimes.com/feeds/rss/technology/rssfeed.xml",
+          "tier": 2,
+          "trust": "media"
+        }
+      ],
+      "include_keywords": [],
+      "exclude_keywords": [
+        "leak",
+        "leaked",
+        "tipped",
+        "rumour",
+        "rumor",
+        "spotted",
+        "expected to",
+        "best phones",
+        "top 5",
+        "top 10",
+        "buying guide",
+        "% off",
+        "coupon",
+        "deal",
+        "discount",
+        "Great Indian",
+        "Big Billion"
+      ],
+      "schedule": {
+        "posts_per_day": 10,
+        "active_hours_ist": [
+          8,
+          23
+        ],
+        "min_gap_minutes": 25,
+        "max_age_hours": 36
+      },
+      "urgent_override": false,
+      "image_mode": "og",
+      "strict_official": false,
+      "hashtags": [
+        "#TechFlash"
+      ],
+      "tag_rules": {
+        "Samsung|Galaxy": "#Samsung",
+        "Apple|iPhone|iPad|MacBook": "#Apple",
+        "OnePlus": "#OnePlus",
+        "Xiaomi|Redmi|POCO": "#Xiaomi",
+        "Realme": "#Realme",
+        "Vivo|iQOO": "#Vivo",
+        "Oppo": "#Oppo",
+        "Motorola|Moto ": "#Motorola",
+        "Nothing|CMF": "#Nothing",
+        "Google|Pixel": "#Google",
+        "\\bphone\\b|smartphone|5G": "#Smartphone",
+        "laptop|MacBook|notebook": "#Laptop",
+        "tablet|iPad": "#Tablet",
+        "smartwatch|earbuds|wearable": "#Wearables",
+        "\\bAI\\b": "#AI"
+      },
+      "footer": ""
+    },
+    {
+      "id": "jobsflash",
+      "enabled": true,
+      "chat_id": "@JobsFlash",
+      "style": "news",
+      "strict_official": true,
+      "niche": "Central government job and exam updates in India: Railways (RRB), Banking (IBPS, SBI, RBI, NABARD), Defence, PSU and other central recruitments. No UPSC, no state-specific recruitments",
+      "language": "hinglish",
+      "sources": [
+        {
+          "name": "RRB Chandigarh",
+          "type": "html",
+          "url": "https://www.rrbcdg.gov.in/",
+          "item_selector": "a[href*='.pdf' i]",
+          "tier": 1,
+          "trust": "official"
+        },
+        {
+          "name": "IBPS",
+          "type": "html",
+          "url": "https://www.ibps.in/",
+          "item_selector": "a[href*='.pdf' i]",
+          "tier": 1,
+          "trust": "official"
+        },
+        {
+          "name": "SBI Careers",
+          "type": "html",
+          "url": "https://sbi.bank.in/web/careers/current-openings",
+          "item_selector": "a[href*='.pdf' i]",
+          "tier": 1,
+          "trust": "official"
+        },
+        {
+          "name": "RBI Opportunities",
+          "type": "html",
+          "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+          "item_selector": "a[href*='.pdf' i]",
+          "tier": 1,
+          "trust": "official"
+        },
+        {
+          "name": "PIB Recruitment",
+          "type": "rss",
+          "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+          "tier": 1,
+          "trust": "official",
+          "include_keywords": [
+            "recruitment",
+            "vacancy",
+            "vacancies",
+            "Rozgar Mela",
+            "Agniveer",
+            "भर्ती",
+            "रोजगार मेला",
+            "अग्निवीर"
+          ]
+        }
+      ],
+      "include_keywords": [],
+      "exclude_keywords": [
+        "leak",
+        "paper leak",
+        "answer key leaked",
+        "guaranteed",
+        "100% common",
+        "rumour",
+        "expected",
+        "likely to",
+        "UPSC",
+        "संघ लोक सेवा"
+      ],
+      "schedule": {
+        "posts_per_day": 8,
+        "active_hours_ist": [
+          7,
+          23
+        ],
+        "min_gap_minutes": 25,
+        "max_age_hours": 72
+      },
+      "urgent_override": true,
+      "image_mode": "none",
+      "hashtags": [
+        "#GovtJobs"
+      ],
+      "tag_rules": {
+        "RRB|Railway": "#Railway",
+        "Group D": "#RRBGroupD",
+        "NTPC": "#RRBNTPC",
+        "\\bALP\\b|Loco Pilot": "#RRBALP",
+        "IBPS": "#IBPS",
+        "SBI": "#SBI",
+        "\\bRBI\\b": "#RBI",
+        "NABARD": "#NABARD",
+        "Clerk": "#Clerk",
+        "\\bPO\\b|Probationary": "#PO",
+        "Agniveer": "#Agniveer",
+        "admit card|call letter": "#AdmitCard",
+        "answer key": "#AnswerKey",
+        "\\bresult\\b": "#Result"
+      },
+      "footer": "ℹ️ Apply karne se pehle official notice zaroor check karein"
     }
   ]
 }
