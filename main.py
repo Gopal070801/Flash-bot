@@ -124,7 +124,15 @@ def fetch_source(src):
             if not t:
                 continue
             link = row.get(lk) if isinstance(row.get(lk), str) else ""
-            link = (link or find_link(row)).strip()
+            if not link:
+                for att in (row.get("attachments") or []):
+                    pth = str(att.get("path") or att.get("fileName") or "") if isinstance(att, dict) else ""
+                    if pth.lower().endswith(".pdf"):
+                        link = pth
+                        break
+            link = (link or find_link(row)).strip().replace("\\", "/")
+            if not link.startswith("http"):
+                link = re.sub(r"/+", "/", link)
             if not link:  # PDF path nahi mila: notice-board page + id (unique)
                 link = src.get("page_url", src["url"]).split("#")[0] + "#" + str(row.get("id") or hashlib.sha1(t.encode()).hexdigest()[:10])
             elif not link.startswith("http"):
@@ -344,10 +352,15 @@ def fmt(head, summ, pts, dates, cat, depth, it, ch):
 
 def build_post(it, ch):
     text = article_text(it)
-    if len(text) < 80:
-        return "skip", "article text bahut kam"
+    titleonly = len(text) < 80
+    if titleonly:
+        if it["src"].get("trust") != "official" or len(it["title"]) < 40:
+            return "skip", "article text bahut kam"
+        text = it["title"]
     pub = it["pub"].astimezone(IST).strftime("%d-%m-%Y") if it["pub"] else "unknown"
     user = f"Source: {it['src'].get('name', '')}\nPublished: {pub}\nTitle: {it['title']}\n\nArticle:\n{text}"
+    if titleonly:
+        user += "\n\nNOTE: PDF text unavailable, only the title is known. Use depth=flash, no important_dates, no extra facts."
     j, info = llm(SYSTEM.format(niche=ch["niche"], lang=LANG.get(ch.get("language", "hinglish"), LANG["hinglish"])), user)
     if j is None:
         return "llmfail", info
@@ -364,6 +377,8 @@ def build_post(it, ch):
             return "skip", "media source: official notice ka wait"
         j["important_dates"] = []
         depth = "standard" if depth == "detailed" else depth
+    if titleonly:
+        j["important_dates"], depth = [], "flash"
     tl, tn = text.lower(), num_set(text + " " + it["title"])
     raw = [d for d in (j.get("important_dates") or []) if isinstance(d, dict) and d.get("label") and d.get("date")]
     dates = [d for d in raw if date_ok(str(d["date"]), tl, tn)]
