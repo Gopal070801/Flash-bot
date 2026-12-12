@@ -36,6 +36,7 @@ jobs:
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run == 'true' }}
       - name: state commit
         run: |
+          if [ ! -d state ]; then echo "no state dir (dry run), skip"; exit 0; fi
           git config user.name "tg-bot"
           git config user.email "tg-bot@users.noreply.github.com"
           git add state
