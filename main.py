@@ -343,8 +343,12 @@ def fmt(head, summ, pts, dates, cat, depth, it, ch):
     if dates:
         parts += [""] + [f"📅 {esc(str(d['label']))}: {esc(str(d['date']))}" for d in dates[:5]]
     parts += ["", f'🔗 <a href="{esc(it["link"], quote=True)}">Source</a>']
-    if ch.get("hashtags"):
-        parts.append(esc(" ".join(ch["hashtags"])))
+    tags = list(ch.get("hashtags", []))
+    for rx, tag in (ch.get("tag_rules") or {}).items():
+        if re.search(rx, it["title"] + " " + head, re.I) and tag not in tags:
+            tags.append(tag)
+    if tags:
+        parts.append(esc(" ".join(tags[:6])))
     if ch.get("footer") and (depth == "detailed" or cat == "notification"):
         parts.append(esc(ch["footer"]))
     return "\n".join(parts)[:4096]

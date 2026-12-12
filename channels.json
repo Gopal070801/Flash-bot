@@ -98,10 +98,21 @@
       "image_mode": "none",
       "hashtags": [
         "#SSC",
-        "#SSCMTS",
         "#GovtJobs"
       ],
-      "footer": "ℹ️ Apply karne se pehle official notice zaroor check karein"
+      "footer": "ℹ️ Apply karne se pehle official notice zaroor check karein",
+      "tag_rules": {
+        "\\bMTS\\b|Multi.?Tasking": "#SSCMTS",
+        "\\bCGL\\b|Combined Graduate": "#SSCCGL",
+        "\\bCHSL\\b|Higher Secondary": "#SSCCHSL",
+        "\\bGD\\b|Constable": "#SSCGD",
+        "\\bJE\\b|Junior Engineer": "#SSCJE",
+        "Stenograph": "#SSCSteno",
+        "Sub.?Inspector|\\bCPO\\b|CAPF": "#SSCCPO",
+        "admit card": "#AdmitCard",
+        "answer key": "#AnswerKey",
+        "\\bresult\\b": "#Result"
+      }
     }
   ]
 }
