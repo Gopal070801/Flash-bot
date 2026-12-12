@@ -118,7 +118,7 @@ def fetch_source(src):
         tk, lk, dk = src.get("title_key", "headline"), src.get("link_key", "redirectUrl"), src.get("date_key", "createdAt")
         rows = find_rows(j, tk)[:40]
         if rows:
-            src["_sample"] = json.dumps(rows[0], ensure_ascii=False)[:450]
+            src["_sample"] = json.dumps(rows[0], ensure_ascii=False)[:900]
         for row in rows:
             t = str(row.get(tk) or "").strip()
             if not t:
@@ -137,7 +137,7 @@ def fetch_source(src):
                     break
                 except Exception:
                     pub = None
-            out.append({"title": t, "link": link, "summary": "", "pub": pub})
+            out.append({"title": t, "link": requests.utils.requote_uri(link), "summary": "", "pub": pub})
         if not out:
             raise RuntimeError(f"0 items mile | HTTP {r.status_code}, JSON top: {str(j)[:300]}")
     else:
@@ -208,7 +208,7 @@ def keep(it, ch, now):
         return False
     if has_kw(blob, ch.get("exclude_keywords", []) + src.get("exclude_keywords", [])):
         return False
-    if it["pub"] and now - it["pub"] > timedelta(hours=ch["schedule"].get("max_age_hours", 48)):
+    if it["pub"] and now - it["pub"] > timedelta(hours=24 * 14 if DRY else ch["schedule"].get("max_age_hours", 48)):
         return False
     return True
 
