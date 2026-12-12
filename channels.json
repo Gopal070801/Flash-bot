@@ -121,7 +121,7 @@
       "enabled": true,
       "chat_id": "@FilmyFlashUpdates",
       "style": "filmy",
-      "niche": "Film and OTT news for Indian audience: Hindi cinema, South/Indian films, Hollywood; release dates (theatre and OTT), official updates, major box office numbers",
+      "niche": "Movies, web series, games and OTT news for Indian audience: Hindi cinema, South/Indian films, Hollywood; trailers, cast and casting, shooting updates, release dates (theatre and OTT), box office, upcoming-film discussion and labelled rumours",
       "language": "hinglish",
       "sources": [
         {
@@ -130,7 +130,7 @@
           "handle": "@yrf",
           "url": "https://www.youtube.com/@yrf",
           "kind": "trailer",
-          "tier": 1,
+          "tier": 2,
           "trust": "official",
           "include_keywords": [
             "trailer",
@@ -141,7 +141,6 @@
             "review",
             "breakdown",
             "explained",
-            "song",
             "lyrical",
             "jukebox",
             "#shorts",
@@ -154,7 +153,7 @@
           "handle": "@tseries",
           "url": "https://www.youtube.com/@tseries",
           "kind": "trailer",
-          "tier": 1,
+          "tier": 2,
           "trust": "official",
           "include_keywords": [
             "trailer",
@@ -165,7 +164,6 @@
             "review",
             "breakdown",
             "explained",
-            "song",
             "lyrical",
             "jukebox",
             "#shorts",
@@ -178,7 +176,7 @@
           "handle": "@NetflixIndiaOfficial",
           "url": "https://www.youtube.com/@NetflixIndiaOfficial",
           "kind": "trailer",
-          "tier": 1,
+          "tier": 2,
           "trust": "official",
           "include_keywords": [
             "trailer",
@@ -189,7 +187,6 @@
             "review",
             "breakdown",
             "explained",
-            "song",
             "lyrical",
             "jukebox",
             "#shorts",
@@ -202,7 +199,7 @@
           "handle": "@primevideoin",
           "url": "https://www.youtube.com/@primevideoin",
           "kind": "trailer",
-          "tier": 1,
+          "tier": 2,
           "trust": "official",
           "include_keywords": [
             "trailer",
@@ -213,7 +210,6 @@
             "review",
             "breakdown",
             "explained",
-            "song",
             "lyrical",
             "jukebox",
             "#shorts",
@@ -226,7 +222,7 @@
           "handle": "@DharmaProductions",
           "url": "https://www.youtube.com/@DharmaProductions",
           "kind": "trailer",
-          "tier": 1,
+          "tier": 2,
           "trust": "official",
           "include_keywords": [
             "trailer",
@@ -237,7 +233,6 @@
             "review",
             "breakdown",
             "explained",
-            "song",
             "lyrical",
             "jukebox",
             "#shorts",
@@ -250,7 +245,7 @@
           "handle": "@marvel",
           "url": "https://www.youtube.com/@marvel",
           "kind": "trailer",
-          "tier": 1,
+          "tier": 2,
           "trust": "official",
           "include_keywords": [
             "trailer",
@@ -261,7 +256,6 @@
             "review",
             "breakdown",
             "explained",
-            "song",
             "lyrical",
             "jukebox",
             "#shorts",
@@ -274,7 +268,7 @@
           "handle": "@WarnerBrosPictures",
           "url": "https://www.youtube.com/@WarnerBrosPictures",
           "kind": "trailer",
-          "tier": 1,
+          "tier": 2,
           "trust": "official",
           "include_keywords": [
             "trailer",
@@ -285,7 +279,6 @@
             "review",
             "breakdown",
             "explained",
-            "song",
             "lyrical",
             "jukebox",
             "#shorts",
@@ -356,7 +349,6 @@
         "divorce",
         "wardrobe malfunction",
         "airport look",
-        "spotted",
         "horoscope",
         "trolled",
         "pregnancy",
@@ -417,23 +409,9 @@
           ]
         },
         {
-          "name": "Gadgets360",
-          "type": "rss",
-          "url": "https://www.gadgets360.com/rss/feeds",
-          "tier": 2,
-          "trust": "media"
-        },
-        {
           "name": "91mobiles",
           "type": "rss",
           "url": "https://www.91mobiles.com/hub/rss-hub.xml",
-          "tier": 2,
-          "trust": "media"
-        },
-        {
-          "name": "Indian Express Tech",
-          "type": "rss",
-          "url": "https://indianexpress.com/section/technology/feed/",
           "tier": 2,
           "trust": "media"
         },
@@ -445,9 +423,16 @@
           "trust": "media"
         },
         {
-          "name": "HT Tech",
+          "name": "Mint Tech",
           "type": "rss",
-          "url": "https://www.hindustantimes.com/feeds/rss/technology/rssfeed.xml",
+          "url": "https://www.livemint.com/rss/technology",
+          "tier": 2,
+          "trust": "media"
+        },
+        {
+          "name": "ET Tech",
+          "type": "rss",
+          "url": "https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms",
           "tier": 2,
           "trust": "media"
         }
@@ -470,7 +455,13 @@
         "deal",
         "discount",
         "Great Indian",
-        "Big Billion"
+        "Big Billion",
+        "review",
+        "vs",
+        "Looking for",
+        "should you",
+        "worth buying",
+        "which one"
       ],
       "schedule": {
         "posts_per_day": 10,
@@ -516,9 +507,9 @@
       "language": "hinglish",
       "sources": [
         {
-          "name": "RRB Chandigarh",
+          "name": "RRB (Railways)",
           "type": "html",
-          "url": "https://www.rrbcdg.gov.in/",
+          "url": "https://rrb.indianrailways.gov.in/",
           "item_selector": "a[href*='.pdf' i]",
           "tier": 1,
           "trust": "official"
@@ -527,9 +518,22 @@
           "name": "IBPS",
           "type": "html",
           "url": "https://www.ibps.in/",
-          "item_selector": "a[href*='.pdf' i]",
+          "item_selector": "a",
           "tier": 1,
-          "trust": "official"
+          "trust": "official",
+          "include_keywords": [
+            "notification",
+            "recruitment",
+            "CRP",
+            "admit",
+            "call letter",
+            "result",
+            "score",
+            "exam",
+            "schedule",
+            "advertisement",
+            "vacanc"
+          ]
         },
         {
           "name": "SBI Careers",
@@ -537,15 +541,14 @@
           "url": "https://sbi.bank.in/web/careers/current-openings",
           "item_selector": "a[href*='.pdf' i]",
           "tier": 1,
-          "trust": "official"
-        },
-        {
-          "name": "RBI Opportunities",
-          "type": "html",
-          "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
-          "item_selector": "a[href*='.pdf' i]",
-          "tier": 1,
-          "trust": "official"
+          "trust": "official",
+          "exclude_keywords": [
+            "KB)",
+            "MB)",
+            "form",
+            "Hindi",
+            "English"
+          ]
         },
         {
           "name": "PIB Recruitment",

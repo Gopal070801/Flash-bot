@@ -30,16 +30,21 @@ MON = re.compile(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b",
 LANG = {"hinglish": "Hinglish (Hindi in Roman script mixed with simple English, like WhatsApp)",
         "hindi": "Hindi in Devanagari script", "english": "simple English"}
 STYLE = {
-    "news": ("notification|result|admit_card|answer_key|date_change|news|explainer", ""),
-    "filmy": ("news|release_update|ott|box_office|casting|explainer", """CHANNEL STYLE (film/OTT news, Indian audience):
+    "news": ("notification|result|admit_card|answer_key|date_change|news|explainer", """- key_points: max 4, only NEW information. Never repeat what is already in summary or important_dates; leave empty if nothing new.
+- facts: leave empty."""),
+    "filmy": ("news|release_update|ott|box_office|casting|explainer", """CHANNEL STYLE (film/series/game/OTT news, Indian audience):
+- Cover movies, web series, games, cast/casting, shooting/production updates, release dates (theatre and OTT), box office and upcoming-film discussion.
 - facts: up to 5 {label,value} pairs ONLY if present in the article (labels like Release, OTT, Cast, Director, Collection, Budget, Rating). Keep dates exactly as written in the article.
-- box_office posts ONLY for major films (big star/franchise/Hollywood tentpole or clearly huge collection). Otherwise skip=true. Use exact figures from the article and keep words like 'estimate' if the article says so.
-- Gossip, dating/breakup/divorce talk, personal-life drama, 'sources say' rumours, reviews of already-released small films: skip=true.
+- RUMOURS about films/series/casting/sequels are ALLOWED: set unconfirmed=true and word the summary as 'reports ke mutabiq' / 'unconfirmed'. Never present a rumour as a fact. Official announcements: unconfirmed=false.
+- box_office: use exact figures from the article, keep words like 'estimate' if the article says so. Skip tiny releases nobody follows.
+- Personal-life gossip (dating, breakup, divorce, family drama) and clickbait: skip=true.
 - depth: flash or standard only. Tone: lively but factual."""),
     "tech": ("launch|news|update|explainer", """CHANNEL STYLE (gadget/tech news, Indian audience):
 - facts: for phone/tablet/laptop/wearable launches give up to 9 {label,value} in this order when present: Display, Processor, RAM/Storage, Camera, Battery, OS, Price (India), Availability. Values short (<=70 chars), copied faithfully from the article.
 - Rumours/leaks/'tipped'/'expected' items: skip=true unless it is an official company announcement.
-- Deal lists, discount/sale roundups, buying guides, promotional content: skip=true.
+- Deal lists, discount/sale roundups, buying guides, reviews, comparisons, promotional content: skip=true.
+- Company PR about CSR, events, invitations, user stories, camera/feature promotions: skip=true unless it announces a product launch, India price or India availability.
+- key_points: max 3, only features NOT already listed in facts; never repeat facts.
 - depth: flash for small news, standard for news, detailed for launches with specs."""),
 }
 SYSTEM = """You write posts for a Telegram channel about: {niche}.
@@ -55,7 +60,7 @@ STRICT RULES:
 - category: one of {cats}
 - confidence: 0 to 1, how sure you are that everything is supported by the article.
 {style}
-JSON schema: {{"skip":false,"skip_reason":"","category":"","depth":"","headline":"","summary":"","key_points":[],"important_dates":[{{"label":"","date":""}}],"facts":[{{"label":"","value":""}}],"confidence":0.0}}"""
+JSON schema: {{"skip":false,"skip_reason":"","category":"","depth":"","headline":"","summary":"","key_points":[],"important_dates":[{{"label":"","date":""}}],"facts":[{{"label":"","value":""}}],"unconfirmed":false,"confidence":0.0}}"""
 
 seen, log, CH = {}, {}, ""
 llm_calls = 0
@@ -242,8 +247,10 @@ def fetch_source(src):
             if len(out) >= 40:
                 break
         if not out:
+            smp = " ; ".join(f"{a.get_text(' ', strip=True)[:40]} -> {(a.get('href') or '')[:50]}" for a in all_a
+                             if len(a.get_text(' ', strip=True)) >= 15)[:700]
             raise RuntimeError(f"0 items mile (selector check karo) | HTTP {r.status_code}, page {len(r.text)} chars, <a> tags {len(all_a)}, "
-                               f".pdf links {sum('.pdf' in (a.get('href') or '').lower() for a in all_a)}")
+                               f".pdf links {sum('.pdf' in (a.get('href') or '').lower() for a in all_a)} | anchors: {smp}")
     out = [o for o in out if o["title"] and o["link"]]
     if not out:
         raise RuntimeError("0 items mile (feed check karo)")
@@ -443,7 +450,7 @@ def fact_icon(label):
     return "▪️"
 
 
-def fmt(head, summ, pts, dates, facts, cat, depth, it, ch):
+def fmt(head, summ, pts, dates, facts, cat, depth, it, ch, unc=False):
     esc, lim, style = html.escape, LIM[depth], ch.get("style", "news")
     if depth == "flash":
         pts = []
@@ -451,7 +458,10 @@ def fmt(head, summ, pts, dates, facts, cat, depth, it, ch):
         pts.pop()
     if len(summ) > lim:
         summ = summ[:lim - 1].rsplit(" ", 1)[0] + "…"
-    parts = [f"{ICON.get(cat, DEFAULT_ICON.get(style, '📢'))} <b>{esc(head)}</b>", "", esc(summ)]
+    parts = [f"{ICON.get(cat, DEFAULT_ICON.get(style, '📢'))} <b>{esc(head)}</b>"]
+    if unc:
+        parts.append("⚠️ <i>Unconfirmed / Rumour</i>")
+    parts += ["", esc(summ)]
     if pts:
         parts += [""] + ["• " + esc(p) for p in pts]
     if facts:
@@ -536,7 +546,7 @@ def build_post(it, ch):
     if copied(blob, text):
         return "skip", "article se copy", {}
     img = it.get("image") if ch.get("image_mode") == "og" and ok_img(it.get("image", "")) else None
-    return "ok", fmt(head, summ, pts, dates, facts, cat, depth, it, ch), {"image": img}
+    return "ok", fmt(head, summ, pts, dates, facts, cat, depth, it, ch, bool(j.get("unconfirmed")) and ch.get("style") == "filmy"), {"image": img}
 
 
 # ---------- channel runner ----------
@@ -570,7 +580,7 @@ def run_channel(ch):
     ids = set(bucket()["ids"])
     cands = [it for it in items if sid(it) not in ids and not dup_title(it) and keep(it, ch, now)]
     cands.sort(key=lambda i: (i["src"].get("tier", 3), -(i["pub"] or now).timestamp()))
-    posted, limit = 0, (3 if DRY else 2)
+    posted, limit, run_titles = 0, (4 if DRY else 2), []
     if DRY:
         lines = [f"🔎 {cid}: {len(items)} items, filter ke baad {len(cands)} candidates"]
         for k, v in diag.items():
@@ -585,6 +595,10 @@ def run_channel(ch):
     for it in cands[:10]:
         if posted >= limit:
             break
+        if any(SequenceMatcher(None, it["title"].lower(), t.lower()).ratio() >= 0.85 for t in run_titles):
+            if not DRY:
+                mark_seen(it)
+            continue
         urgent = bool(ch.get("urgent_override") and URGENT_RE.search(it["title"]))
         over = False
         if not DRY:
@@ -592,6 +606,8 @@ def run_channel(ch):
             if over and not (urgent and cl["urgent"] < 3):
                 continue
         status, res, extra = build_post(it, ch)
+        if status != "llmfail":
+            run_titles.append(it["title"])
         if status == "llmfail":
             if res != "LLM cap":
                 notify(f"⚠️ {cid}: LLM fail: {res}")
