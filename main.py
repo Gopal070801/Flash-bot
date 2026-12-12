@@ -14,16 +14,18 @@ GEMINI_KEY, GROQ_KEY = E("GEMINI_API_KEY", ""), E("GROQ_API_KEY", "")
 DRY = E("DRY_RUN", "false").lower() == "true"
 MODELS = [m for m in dict.fromkeys([E("MODEL_NAME", "").strip(), "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]) if m]
 GROQ_MODEL = E("GROQ_MODEL") or "llama-3.3-70b-versatile"
-LLM_RUN_CAP, LLM_DAY_CAP = int(E("LLM_RUN_CAP") or 16), int(E("LLM_DAILY_CAP") or 90)
+LLM_RUN_CAP, LLM_DAY_CAP = int(E("LLM_RUN_CAP") or 16), int(E("LLM_DAILY_CAP") or 120)
 H = {"User-Agent": "Mozilla/5.0 (compatible; TGAutoPoster/2.0)"}
 LIM = {"flash": 280, "standard": 600, "detailed": 1000}
 ICON = {"notification": "📢", "result": "🏆", "admit_card": "🎫", "answer_key": "📝", "date_change": "🗓️", "news": "📰",
         "explainer": "💡", "launch": "📱", "update": "🔄", "release_update": "🗓️", "ott": "📺", "box_office": "💰", "casting": "🎭"}
 DEFAULT_ICON = {"news": "📢", "filmy": "🎬", "tech": "📱"}
-FACT_ICON = [(r"display|screen", "🖥"), (r"processor|chip|soc", "⚙️"), (r"ram|storage|memory", "🧠"), (r"camera", "📸"),
-             (r"battery|charging", "🔋"), (r"\bos\b|software|android|ios", "🧩"), (r"price|cost|mrp", "💰"),
+FACT_ICON = [(r"display|screen", "🖥"), (r"processor|chip|soc", "⚙️"), (r"\bram\b|storage|memory", "🧠"), (r"camera", "📸"),
+             (r"battery|charging", "🔋"), (r"\bos\b|software|android|\bios\b", "🧩"), (r"\bprice\b|\bcost\b|\bmrp\b", "💰"),
              (r"ott|stream|platform", "📺"), (r"release|theatre|theater", "🎞"), (r"availab|sale|launch|date", "📅"),
-             (r"cast|star", "🎭"), (r"director", "🎬"), (r"collection|box|gross|net", "💰"), (r"budget", "💵"), (r"rating|imdb", "⭐")]
+             (r"cast|star|actor|actress|lead", "🎭"), (r"director", "🎬"), (r"producer", "🎥"), (r"music|composer|singer|song", "🎵"),
+             (r"writer|story", "✍️"), (r"choreograph", "💃"), (r"costume|designer", "👗"),
+             (r"collection|box|gross|\bnet\b", "💰"), (r"budget", "💵"), (r"rating|imdb", "⭐")]
 URGENT_RE = re.compile(r"admit card|city slip|answer key|result|revised|re-?schedul|postpone|corrigendum|extend|cancel", re.I)
 OFFICIAL_ONLY = {"notification", "result", "admit_card", "answer_key", "date_change"}
 MON = re.compile(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b", re.I)
@@ -34,7 +36,7 @@ STYLE = {
 - facts: leave empty."""),
     "filmy": ("news|release_update|ott|box_office|casting|explainer", """CHANNEL STYLE (film/series/game/OTT news, Indian audience):
 - Cover movies, web series, games, cast/casting, shooting/production updates, release dates (theatre and OTT), box office and upcoming-film discussion.
-- facts: up to 5 {label,value} pairs ONLY if present in the article (labels like Release, OTT, Cast, Director, Collection, Budget, Rating). Keep dates exactly as written in the article.
+- facts: up to 5 {label,value} pairs ONLY if present in the article (labels like Release, OTT, Cast, Director, Collection, Budget, Rating). Keep dates exactly as written in the article. Never make facts for things already in the headline (person's name, profession, age).
 - RUMOURS about films/series/casting/sequels are ALLOWED: set unconfirmed=true and word the summary as 'reports ke mutabiq' / 'unconfirmed'. Never present a rumour as a fact. Official announcements: unconfirmed=false.
 - box_office: use exact figures from the article, keep words like 'estimate' if the article says so. Skip tiny releases nobody follows.
 - Personal-life gossip (dating, breakup, divorce, family drama) and clickbait: skip=true.
@@ -64,6 +66,7 @@ JSON schema: {{"skip":false,"skip_reason":"","category":"","depth":"","headline"
 
 seen, log, CH = {}, {}, ""
 llm_calls = 0
+ch_calls, CH_RUN_CAP, CH_DAY_CAP = 0, 5, 30
 
 
 def load(path, default):
@@ -341,7 +344,7 @@ def parse_json(txt):
 
 
 def llm(system, user):
-    global llm_calls
+    global llm_calls, ch_calls
     d = log["llm"]
     today = datetime.now(IST).strftime("%Y-%m-%d")
     if d.get("day") != today:
@@ -353,7 +356,14 @@ def llm(system, user):
         return None, "LLM cap"
     if llm_calls >= LLM_RUN_CAP:
         return None, "LLM cap"
+    by = d.setdefault("by", {}).setdefault(CH, {"day": today, "count": 0})
+    if by.get("day") != today:
+        by.update(day=today, count=0)
+    if not DRY and (ch_calls >= CH_RUN_CAP or by["count"] >= CH_DAY_CAP):
+        return None, "LLM cap"
     llm_calls += 1
+    ch_calls += 1
+    by["count"] += 1
     d["count"] += 1
     time.sleep(4)
     errs = []
@@ -447,7 +457,7 @@ def fact_icon(label):
     for rx, ic in FACT_ICON:
         if re.search(rx, label, re.I):
             return ic
-    return "▪️"
+    return "🔹"
 
 
 def fmt(head, summ, pts, dates, facts, cat, depth, it, ch, unc=False):
@@ -551,8 +561,9 @@ def build_post(it, ch):
 
 # ---------- channel runner ----------
 def run_channel(ch):
-    global CH
+    global CH, ch_calls, CH_RUN_CAP, CH_DAY_CAP
     CH = cid = ch["id"]
+    ch_calls, CH_RUN_CAP, CH_DAY_CAP = 0, int(ch.get("llm_run_cap", 5)), int(ch.get("llm_day_cap", 30))
     now = datetime.now(timezone.utc)
     nist = now.astimezone(IST)
     sch = ch["schedule"]
