@@ -16,7 +16,8 @@
           "link_prefix": "https://ssc.gov.in/api/attachment/",
           "date_key": "createdAt",
           "tier": 1,
-          "trust": "official"
+          "trust": "official",
+          "page_url": "https://ssc.gov.in/home/notice-board"
         },
         {
           "name": "PIB",

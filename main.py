@@ -94,6 +94,16 @@ def find_rows(j, key):
     return []
 
 
+def find_link(v):
+    if isinstance(v, str):
+        return v if re.search(r"\.pdf|uploads/", v, re.I) else ""
+    for x in (v.values() if isinstance(v, dict) else v if isinstance(v, list) else []):
+        r = find_link(x)
+        if r:
+            return r
+    return ""
+
+
 def fetch_source(src):
     r = requests.get(src["url"], headers=H, timeout=30)
     r.raise_for_status()
@@ -106,18 +116,27 @@ def fetch_source(src):
     elif src["type"] == "json":
         j = r.json()
         tk, lk, dk = src.get("title_key", "headline"), src.get("link_key", "redirectUrl"), src.get("date_key", "createdAt")
-        for row in find_rows(j, tk)[:40]:
-            t, link = str(row.get(tk) or "").strip(), str(row.get(lk) or "").strip()
-            if not t or not link:
+        rows = find_rows(j, tk)[:40]
+        if rows:
+            src["_sample"] = json.dumps(rows[0], ensure_ascii=False)[:450]
+        for row in rows:
+            t = str(row.get(tk) or "").strip()
+            if not t:
                 continue
-            if not link.startswith("http"):
+            link = row.get(lk) if isinstance(row.get(lk), str) else ""
+            link = (link or find_link(row)).strip()
+            if not link:  # PDF path nahi mila: notice-board page + id (unique)
+                link = src.get("page_url", src["url"]).split("#")[0] + "#" + str(row.get("id") or hashlib.sha1(t.encode()).hexdigest()[:10])
+            elif not link.startswith("http"):
                 link = src.get("link_prefix", "") + link.lstrip("/")
             pub = None
-            try:
-                pub = datetime.fromisoformat(str(row.get(dk)).replace("Z", "+00:00"))
-                pub = pub if pub.tzinfo else pub.replace(tzinfo=timezone.utc)
-            except Exception:
-                pub = None
+            for k in (dk, "startDate", "createdAt"):
+                try:
+                    pub = datetime.fromisoformat(str(row.get(k)).replace("Z", "+00:00"))
+                    pub = pub if pub.tzinfo else pub.replace(tzinfo=timezone.utc)
+                    break
+                except Exception:
+                    pub = None
             out.append({"title": t, "link": link, "summary": "", "pub": pub})
         if not out:
             raise RuntimeError(f"0 items mile | HTTP {r.status_code}, JSON top: {str(j)[:300]}")
@@ -401,7 +420,7 @@ def run_channel(ch):
                 lines.append(f"\n{k}: {v}")
             else:
                 kept = sum(1 for c in cands if c["src"].get("name") == k)
-                lines.append(f"\n{k}: {len(v)} items → {kept} pass\nlatest: {v[0]['title'][:140]}\n{v[0]['link'][:160]}")
+                lines.append(f"\n{k}: {len(v)} items → {kept} pass\nlatest: {v[0]['title'][:140]}\n{v[0]['link'][:160]}" + (f"\nrow: {v[0]['src']['_sample']}" if v[0]["src"].get("_sample") else ""))
         notify("\n".join(lines))
     for it in cands[:8]:
         if posted >= limit:
