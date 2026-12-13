@@ -18,8 +18,9 @@ LLM_RUN_CAP, LLM_DAY_CAP = int(E("LLM_RUN_CAP") or 16), int(E("LLM_DAILY_CAP") o
 H = {"User-Agent": "Mozilla/5.0 (compatible; TGAutoPoster/2.0)"}
 LIM = {"flash": 280, "standard": 600, "detailed": 1000}
 ICON = {"notification": "📢", "result": "🏆", "admit_card": "🎫", "answer_key": "📝", "date_change": "🗓️", "news": "📰",
-        "explainer": "💡", "launch": "📱", "update": "🔄", "release_update": "🗓️", "ott": "📺", "box_office": "💰", "casting": "🎭"}
-DEFAULT_ICON = {"news": "📢", "filmy": "🎬", "tech": "📱"}
+        "explainer": "💡", "launch": "📱", "update": "🔄", "release_update": "🗓️", "ott": "📺", "box_office": "💰", "casting": "🎭",
+        "match": "🏏", "ipl": "🏆", "auction": "🔨", "squad": "📋", "injury": "🩹", "record": "📈"}
+DEFAULT_ICON = {"news": "📢", "filmy": "🎬", "tech": "📱", "cricket": "🏏"}
 FACT_ICON = [(r"display|screen", "🖥"), (r"processor|chip|soc", "⚙️"), (r"\bram\b|storage|memory", "🧠"), (r"camera", "📸"),
              (r"battery|charging", "🔋"), (r"\bos\b|software|android|\bios\b", "🧩"), (r"\bprice\b|\bcost\b|\bmrp\b", "💰"),
              (r"ott|stream|platform", "📺"), (r"release|theatre|theater", "🎞"), (r"availab|sale|launch|date", "📅"),
@@ -45,12 +46,18 @@ STYLE = {
     "news": ("notification|result|admit_card|answer_key|date_change|news|explainer", """- key_points: max 4, only NEW information. Never repeat what is already in summary or important_dates; leave empty if nothing new.
 - facts: leave empty."""),
     "filmy": ("news|release_update|ott|box_office|casting|explainer", """CHANNEL STYLE (film/series/game/OTT news, Indian audience):
-- Cover movies, web series, games, cast/casting, shooting/production updates, release dates (theatre and OTT), box office and upcoming-film discussion.
+- Cover movies, web series, cast/casting, shooting/production updates, release dates (theatre and OTT), box office and upcoming-film discussion.
 - facts: up to 5 {label,value} pairs ONLY if present in the article (labels like Release, OTT, Cast, Director, Collection, Budget, Rating). Keep dates exactly as written in the article. Never make facts for things already in the headline (person's name, profession, age).
 - RUMOURS about films/series/casting/sequels are ALLOWED: set unconfirmed=true. Do NOT write the words 'rumour' or 'unconfirmed' in the post (a hashtag is added automatically); just attribute it naturally ('reportedly' / 'reports ke mutabiq') and never state it as a confirmed fact. Official announcements: unconfirmed=false.
 - box_office: use exact figures from the article, keep words like 'estimate' if the article says so. Skip tiny releases nobody follows.
 - Personal-life gossip (dating, breakup, divorce, family drama) and clickbait: skip=true.
+- Video games: skip=true unless the item is directly about a movie/series adaptation or a movie tie-in game.
 - depth: flash or standard only. Tone: lively but factual."""),
+    "cricket": ("match|ipl|auction|squad|injury|record|news|explainer", """CHANNEL STYLE (IPL and Indian cricket news, Indian audience):
+- Scope: IPL (all franchises, auction, retention, trades, squads, matches) and the Indian national teams (men, women, U19) incl. their players, BCCI decisions, series and results.
+- skip=true for: domestic cricket (Ranji Trophy, Syed Mushtaq Ali, Vijay Hazare, Duleep, state teams), international cricket that does not involve India or the IPL, fantasy/Dream11 tips, match predictions, betting, personal-life gossip, rumours and speculation.
+- facts: up to 6 {label,value} pairs ONLY if present in the article (labels like Match, Result, Score, Venue, Series, Player, Price, Team). Keep scores exactly as written.
+- Match reports: result and key performers only. depth: flash or standard."""),
     "tech": ("launch|news|update|explainer", """CHANNEL STYLE (gadget/tech news, Indian audience):
 - facts: for phone/tablet/laptop/wearable launches give up to 9 {label,value} in this order when present: Display, Processor, RAM/Storage, Camera, Battery, OS, Price (India), Availability. Values short (<=70 chars), copied faithfully from the article.
 - Rumours/leaks/'tipped'/'expected' items: skip=true unless it is an official company announcement.
@@ -308,7 +315,10 @@ def keep(it, ch, now):
         return False
     if has_kw(blob, ch.get("exclude_keywords", []) + src.get("exclude_keywords", [])):
         return False
-    if it["pub"] and now - it["pub"] > timedelta(hours=24 * 14 if DRY else ch["schedule"].get("max_age_hours", 48)):
+    must = src.get("must_keywords")
+    if must and not has_kw(blob, must):
+        return False
+    if it["pub"] and now - it["pub"] > timedelta(hours=24 * 14 if DRY else src.get("max_age_hours") or ch["schedule"].get("max_age_hours", 48)):
         return False
     return True
 
@@ -471,7 +481,7 @@ def fact_icon(label):
     return "🔹"
 
 
-def fmt(head, summ, pts, dates, facts, cat, depth, it, ch, unc=False):
+def fmt(head, summ, pts, dates, facts, cat, depth, it, ch, unc=False, lang="english"):
     esc, lim, style = html.escape, LIM[depth], ch.get("style", "news")
     if depth == "flash":
         pts = []
@@ -492,14 +502,23 @@ def fmt(head, summ, pts, dates, facts, cat, depth, it, ch, unc=False):
     tags = hashtags(ch, it["title"] + " " + head, ["#Rumour"] if unc else None)
     if tags:
         parts.append(tags)
-    if ch.get("footer") and (depth == "detailed" or cat == "notification"):
-        parts.append(esc(ch["footer"]))
+    ft = ch.get("footer")
+    if isinstance(ft, dict):
+        ft = ft.get(lang) or ft.get("english") or ""
+    if ft and (depth == "detailed" or cat == "notification"):
+        parts.append(esc(ft))
     return "\n".join(parts)[:4096]
 
 
 def build_trailer(it, ch):
     title = re.sub(r"\s*#\w+", "", it["title"]).strip()[:180]
-    parts = [f"🎬 <b>{html.escape(title)}</b>", "", f'▶️ <a href="{html.escape(it["link"], quote=True)}">Watch official trailer</a>']
+    if it["src"].get("kind") == "song":
+        icon, label = "🎵", "Watch song"
+    else:
+        icon = "🎬"
+        label = ("Watch official trailer" if re.search(r"trailer", title, re.I) else
+                 "Watch official teaser" if re.search(r"teaser", title, re.I) else "Watch promo")
+    parts = [f"{icon} <b>{html.escape(title)}</b>", "", f'▶️ <a href="{html.escape(it["link"], quote=True)}">{label}</a>']
     if it.get("author"):
         parts.append(f"📺 {html.escape(it['author'])}")
     tags = hashtags(ch, title)
@@ -509,7 +528,7 @@ def build_trailer(it, ch):
 
 
 def build_post(it, ch):
-    if it["src"].get("kind") == "trailer":
+    if it["src"].get("kind") in ("trailer", "song"):
         return build_trailer(it, ch)
     text = article_text(it)
     titleonly = len(text) < 80
@@ -523,7 +542,8 @@ def build_post(it, ch):
     user = f"Source: {it['src'].get('name', '')}\nPublished: {pub}\nTitle: {it['title']}\n\nArticle:\n{text}"
     if titleonly:
         user += "\n\nNOTE: PDF text unavailable, only the title is known. Use depth=flash, no important_dates, no facts, no extra facts."
-    system = SYSTEM.format(niche=ch["niche"], lang=LANG[pick_lang(ch, it, text)], cats=cats, style=srule)
+    lang = pick_lang(ch, it, text)
+    system = SYSTEM.format(niche=ch["niche"], lang=LANG[lang], cats=cats, style=srule)
     j, info = llm(system, user)
     if j is None:
         return "llmfail", info, {}
@@ -565,7 +585,7 @@ def build_post(it, ch):
     if copied(blob, text):
         return "skip", "article se copy", {}
     img = it.get("image") if ch.get("image_mode") == "og" and ok_img(it.get("image", "")) else None
-    return "ok", fmt(head, summ, pts, dates, facts, cat, depth, it, ch, bool(j.get("unconfirmed")) and ch.get("style") == "filmy"), {"image": img}
+    return "ok", fmt(head, summ, pts, dates, facts, cat, depth, it, ch, bool(j.get("unconfirmed")) and ch.get("style") == "filmy", lang), {"image": img}
 
 
 # ---------- channel runner ----------
@@ -578,7 +598,7 @@ def run_channel(ch):
     sch = ch["schedule"]
     cl = log["channels"].setdefault(cid, {})
     if cl.get("day") != nist.strftime("%Y-%m-%d"):
-        cl.update(day=nist.strftime("%Y-%m-%d"), count=0, urgent=0)
+        cl.update(day=nist.strftime("%Y-%m-%d"), count=0, urgent=0, kinds={})
     if not DRY and "APNA" in str(ch["chat_id"]):
         print(f"{cid}: chat_id abhi placeholder hai, skip (channels.json mein @username daalo)")
         return
@@ -598,7 +618,13 @@ def run_channel(ch):
         print(cid, "active hours ke bahar")
         return
     ids = set(bucket()["ids"])
-    cands = [it for it in items if sid(it) not in ids and not dup_title(it) and keep(it, ch, now)]
+    kcaps, kdone = ch.get("kind_day_cap") or {}, cl.setdefault("kinds", {})
+
+    def capped(it):
+        k = it["src"].get("kind")
+        return bool(not DRY and k in kcaps and kdone.get(k, 0) >= kcaps[k])
+
+    cands = [it for it in items if sid(it) not in ids and not dup_title(it) and keep(it, ch, now) and not capped(it)]
     cands.sort(key=lambda i: (i["src"].get("tier", 3), -(i["pub"] or now).timestamp()))
     posted, limit, run_titles = 0, (4 if DRY else 2), []
     if DRY:
@@ -618,6 +644,8 @@ def run_channel(ch):
         if any(SequenceMatcher(None, it["title"].lower(), t.lower()).ratio() >= 0.85 for t in run_titles):
             if not DRY:
                 mark_seen(it)
+            continue
+        if capped(it):
             continue
         urgent = bool(ch.get("urgent_override") and URGENT_RE.search(it["title"]))
         over = False
@@ -646,6 +674,8 @@ def run_channel(ch):
             cl["count"] += 1
             cl["urgent"] += 1 if over else 0
             cl["last"] = time.time()
+            if it["src"].get("kind"):
+                kdone[it["src"]["kind"]] = kdone.get(it["src"]["kind"], 0) + 1
             mark_seen(it)
         posted += 1
 

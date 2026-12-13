@@ -100,7 +100,10 @@
         "#SSC",
         "#GovtJobs"
       ],
-      "footer": "ℹ️ Apply karne se pehle official notice zaroor check karein",
+      "footer": {
+        "english": "ℹ️ Check the official notice before applying",
+        "hinglish": "ℹ️ Apply karne se pehle official notice zaroor check karein"
+      },
       "tag_rules": {
         "\\bMTS\\b|Multi.?Tasking": "#SSCMTS",
         "\\bCGL\\b|Combined Graduate": "#SSCCGL",
@@ -123,7 +126,7 @@
       "enabled": true,
       "chat_id": "@FilmyFlashUpdates",
       "style": "filmy",
-      "niche": "Movies, web series, games and OTT news for Indian audience: Hindi cinema, South/Indian films, Hollywood; trailers, cast and casting, shooting updates, release dates (theatre and OTT), box office, upcoming-film discussion and rumours (tagged #Rumour)",
+      "niche": "Movies, web series and OTT news for Indian audience: Hindi cinema, South/Indian films, Hollywood; trailers, teasers, movie promos/clips, latest songs from movies, cast and casting, shooting updates, release dates (theatre and OTT), box office, upcoming-film discussion and rumours (tagged #Rumour). Video games only if tied to a movie/series",
       "language": "auto",
       "sources": [
         {
@@ -136,7 +139,14 @@
           "trust": "official",
           "include_keywords": [
             "trailer",
-            "teaser"
+            "teaser",
+            "promo",
+            "clip",
+            "sneak peek",
+            "glimpse",
+            "first look",
+            "tv spot",
+            "scene"
           ],
           "exclude_keywords": [
             "reaction",
@@ -146,7 +156,17 @@
             "lyrical",
             "jukebox",
             "#shorts",
-            "making of"
+            "making of",
+            "bts",
+            "behind the scenes",
+            "interview",
+            "podcast",
+            "episode",
+            "highlights",
+            "full movie",
+            "recap",
+            "livestream",
+            "live stream"
           ]
         },
         {
@@ -159,7 +179,14 @@
           "trust": "official",
           "include_keywords": [
             "trailer",
-            "teaser"
+            "teaser",
+            "promo",
+            "clip",
+            "sneak peek",
+            "glimpse",
+            "first look",
+            "tv spot",
+            "scene"
           ],
           "exclude_keywords": [
             "reaction",
@@ -169,7 +196,17 @@
             "lyrical",
             "jukebox",
             "#shorts",
-            "making of"
+            "making of",
+            "bts",
+            "behind the scenes",
+            "interview",
+            "podcast",
+            "episode",
+            "highlights",
+            "full movie",
+            "recap",
+            "livestream",
+            "live stream"
           ]
         },
         {
@@ -182,7 +219,14 @@
           "trust": "official",
           "include_keywords": [
             "trailer",
-            "teaser"
+            "teaser",
+            "promo",
+            "clip",
+            "sneak peek",
+            "glimpse",
+            "first look",
+            "tv spot",
+            "scene"
           ],
           "exclude_keywords": [
             "reaction",
@@ -192,7 +236,17 @@
             "lyrical",
             "jukebox",
             "#shorts",
-            "making of"
+            "making of",
+            "bts",
+            "behind the scenes",
+            "interview",
+            "podcast",
+            "episode",
+            "highlights",
+            "full movie",
+            "recap",
+            "livestream",
+            "live stream"
           ]
         },
         {
@@ -205,7 +259,14 @@
           "trust": "official",
           "include_keywords": [
             "trailer",
-            "teaser"
+            "teaser",
+            "promo",
+            "clip",
+            "sneak peek",
+            "glimpse",
+            "first look",
+            "tv spot",
+            "scene"
           ],
           "exclude_keywords": [
             "reaction",
@@ -215,7 +276,17 @@
             "lyrical",
             "jukebox",
             "#shorts",
-            "making of"
+            "making of",
+            "bts",
+            "behind the scenes",
+            "interview",
+            "podcast",
+            "episode",
+            "highlights",
+            "full movie",
+            "recap",
+            "livestream",
+            "live stream"
           ]
         },
         {
@@ -228,7 +299,14 @@
           "trust": "official",
           "include_keywords": [
             "trailer",
-            "teaser"
+            "teaser",
+            "promo",
+            "clip",
+            "sneak peek",
+            "glimpse",
+            "first look",
+            "tv spot",
+            "scene"
           ],
           "exclude_keywords": [
             "reaction",
@@ -238,7 +316,17 @@
             "lyrical",
             "jukebox",
             "#shorts",
-            "making of"
+            "making of",
+            "bts",
+            "behind the scenes",
+            "interview",
+            "podcast",
+            "episode",
+            "highlights",
+            "full movie",
+            "recap",
+            "livestream",
+            "live stream"
           ]
         },
         {
@@ -251,7 +339,14 @@
           "trust": "official",
           "include_keywords": [
             "trailer",
-            "teaser"
+            "teaser",
+            "promo",
+            "clip",
+            "sneak peek",
+            "glimpse",
+            "first look",
+            "tv spot",
+            "scene"
           ],
           "exclude_keywords": [
             "reaction",
@@ -261,7 +356,17 @@
             "lyrical",
             "jukebox",
             "#shorts",
-            "making of"
+            "making of",
+            "bts",
+            "behind the scenes",
+            "interview",
+            "podcast",
+            "episode",
+            "highlights",
+            "full movie",
+            "recap",
+            "livestream",
+            "live stream"
           ]
         },
         {
@@ -274,7 +379,14 @@
           "trust": "official",
           "include_keywords": [
             "trailer",
-            "teaser"
+            "teaser",
+            "promo",
+            "clip",
+            "sneak peek",
+            "glimpse",
+            "first look",
+            "tv spot",
+            "scene"
           ],
           "exclude_keywords": [
             "reaction",
@@ -284,7 +396,17 @@
             "lyrical",
             "jukebox",
             "#shorts",
-            "making of"
+            "making of",
+            "bts",
+            "behind the scenes",
+            "interview",
+            "podcast",
+            "episode",
+            "highlights",
+            "full movie",
+            "recap",
+            "livestream",
+            "live stream"
           ]
         },
         {
@@ -297,7 +419,14 @@
           "trust": "official",
           "include_keywords": [
             "trailer",
-            "teaser"
+            "teaser",
+            "promo",
+            "clip",
+            "sneak peek",
+            "glimpse",
+            "first look",
+            "tv spot",
+            "scene"
           ],
           "exclude_keywords": [
             "reaction",
@@ -307,7 +436,17 @@
             "lyrical",
             "jukebox",
             "#shorts",
-            "making of"
+            "making of",
+            "bts",
+            "behind the scenes",
+            "interview",
+            "podcast",
+            "episode",
+            "highlights",
+            "full movie",
+            "recap",
+            "livestream",
+            "live stream"
           ]
         },
         {
@@ -320,7 +459,14 @@
           "trust": "official",
           "include_keywords": [
             "trailer",
-            "teaser"
+            "teaser",
+            "promo",
+            "clip",
+            "sneak peek",
+            "glimpse",
+            "first look",
+            "tv spot",
+            "scene"
           ],
           "exclude_keywords": [
             "reaction",
@@ -330,7 +476,17 @@
             "lyrical",
             "jukebox",
             "#shorts",
-            "making of"
+            "making of",
+            "bts",
+            "behind the scenes",
+            "interview",
+            "podcast",
+            "episode",
+            "highlights",
+            "full movie",
+            "recap",
+            "livestream",
+            "live stream"
           ]
         },
         {
@@ -343,7 +499,14 @@
           "trust": "official",
           "include_keywords": [
             "trailer",
-            "teaser"
+            "teaser",
+            "promo",
+            "clip",
+            "sneak peek",
+            "glimpse",
+            "first look",
+            "tv spot",
+            "scene"
           ],
           "exclude_keywords": [
             "reaction",
@@ -353,7 +516,17 @@
             "lyrical",
             "jukebox",
             "#shorts",
-            "making of"
+            "making of",
+            "bts",
+            "behind the scenes",
+            "interview",
+            "podcast",
+            "episode",
+            "highlights",
+            "full movie",
+            "recap",
+            "livestream",
+            "live stream"
           ]
         },
         {
@@ -366,7 +539,14 @@
           "trust": "official",
           "include_keywords": [
             "trailer",
-            "teaser"
+            "teaser",
+            "promo",
+            "clip",
+            "sneak peek",
+            "glimpse",
+            "first look",
+            "tv spot",
+            "scene"
           ],
           "exclude_keywords": [
             "reaction",
@@ -376,7 +556,17 @@
             "lyrical",
             "jukebox",
             "#shorts",
-            "making of"
+            "making of",
+            "bts",
+            "behind the scenes",
+            "interview",
+            "podcast",
+            "episode",
+            "highlights",
+            "full movie",
+            "recap",
+            "livestream",
+            "live stream"
           ]
         },
         {
@@ -389,7 +579,14 @@
           "trust": "official",
           "include_keywords": [
             "trailer",
-            "teaser"
+            "teaser",
+            "promo",
+            "clip",
+            "sneak peek",
+            "glimpse",
+            "first look",
+            "tv spot",
+            "scene"
           ],
           "exclude_keywords": [
             "reaction",
@@ -399,7 +596,17 @@
             "lyrical",
             "jukebox",
             "#shorts",
-            "making of"
+            "making of",
+            "bts",
+            "behind the scenes",
+            "interview",
+            "podcast",
+            "episode",
+            "highlights",
+            "full movie",
+            "recap",
+            "livestream",
+            "live stream"
           ]
         },
         {
@@ -412,7 +619,14 @@
           "trust": "official",
           "include_keywords": [
             "trailer",
-            "teaser"
+            "teaser",
+            "promo",
+            "clip",
+            "sneak peek",
+            "glimpse",
+            "first look",
+            "tv spot",
+            "scene"
           ],
           "exclude_keywords": [
             "reaction",
@@ -422,53 +636,252 @@
             "lyrical",
             "jukebox",
             "#shorts",
-            "making of"
+            "making of",
+            "bts",
+            "behind the scenes",
+            "interview",
+            "podcast",
+            "episode",
+            "highlights",
+            "full movie",
+            "recap",
+            "livestream",
+            "live stream"
           ]
         },
         {
-          "name": "PlayStation",
-          "handle": "@PlayStation",
-          "url": "https://www.youtube.com/@PlayStation",
+          "name": "T-Series Songs",
+          "handle": "@tseries",
+          "url": "https://www.youtube.com/@tseries",
           "type": "youtube",
-          "kind": "trailer",
+          "kind": "song",
           "tier": 2,
           "trust": "official",
+          "max_age_hours": 24,
           "include_keywords": [
-            "trailer",
-            "teaser"
+            "song",
+            "video song",
+            "lyrical",
+            "lyric video"
+          ],
+          "must_keywords": [
+            "movie",
+            "film",
+            "web series"
           ],
           "exclude_keywords": [
-            "reaction",
-            "review",
-            "breakdown",
-            "explained",
-            "lyrical",
             "jukebox",
+            "remix",
+            "lofi",
+            "lo-fi",
+            "mashup",
+            "cover",
+            "karaoke",
             "#shorts",
-            "making of"
+            "status",
+            "dj",
+            "unplugged",
+            "acoustic",
+            "devotional",
+            "bhajan",
+            "haryanvi",
+            "bhojpuri",
+            "rajasthani",
+            "punjabi",
+            "making of",
+            "bts",
+            "behind the scenes",
+            "interview",
+            "reaction",
+            "live"
           ]
         },
         {
-          "name": "Xbox",
-          "handle": "@Xbox",
-          "url": "https://www.youtube.com/@Xbox",
+          "name": "Zee Music Songs",
+          "handle": "@zeemusiccompany",
+          "url": "https://www.youtube.com/@zeemusiccompany",
           "type": "youtube",
-          "kind": "trailer",
+          "kind": "song",
           "tier": 2,
           "trust": "official",
+          "max_age_hours": 24,
           "include_keywords": [
-            "trailer",
-            "teaser"
+            "song",
+            "video song",
+            "lyrical",
+            "lyric video"
+          ],
+          "must_keywords": [
+            "movie",
+            "film",
+            "web series"
           ],
           "exclude_keywords": [
-            "reaction",
-            "review",
-            "breakdown",
-            "explained",
-            "lyrical",
             "jukebox",
+            "remix",
+            "lofi",
+            "lo-fi",
+            "mashup",
+            "cover",
+            "karaoke",
             "#shorts",
-            "making of"
+            "status",
+            "dj",
+            "unplugged",
+            "acoustic",
+            "devotional",
+            "bhajan",
+            "haryanvi",
+            "bhojpuri",
+            "rajasthani",
+            "punjabi",
+            "making of",
+            "bts",
+            "behind the scenes",
+            "interview",
+            "reaction",
+            "live"
+          ]
+        },
+        {
+          "name": "Tips Songs",
+          "handle": "@TipsOfficial",
+          "url": "https://www.youtube.com/@TipsOfficial",
+          "type": "youtube",
+          "kind": "song",
+          "tier": 2,
+          "trust": "official",
+          "max_age_hours": 24,
+          "include_keywords": [
+            "song",
+            "video song",
+            "lyrical",
+            "lyric video"
+          ],
+          "must_keywords": [
+            "movie",
+            "film",
+            "web series"
+          ],
+          "exclude_keywords": [
+            "jukebox",
+            "remix",
+            "lofi",
+            "lo-fi",
+            "mashup",
+            "cover",
+            "karaoke",
+            "#shorts",
+            "status",
+            "dj",
+            "unplugged",
+            "acoustic",
+            "devotional",
+            "bhajan",
+            "haryanvi",
+            "bhojpuri",
+            "rajasthani",
+            "punjabi",
+            "making of",
+            "bts",
+            "behind the scenes",
+            "interview",
+            "reaction",
+            "live"
+          ]
+        },
+        {
+          "name": "Sony Music India Songs",
+          "handle": "@SonyMusicIndia",
+          "url": "https://www.youtube.com/@SonyMusicIndia",
+          "type": "youtube",
+          "kind": "song",
+          "tier": 2,
+          "trust": "official",
+          "max_age_hours": 24,
+          "include_keywords": [
+            "song",
+            "video song",
+            "lyrical",
+            "lyric video"
+          ],
+          "must_keywords": [
+            "movie",
+            "film",
+            "web series"
+          ],
+          "exclude_keywords": [
+            "jukebox",
+            "remix",
+            "lofi",
+            "lo-fi",
+            "mashup",
+            "cover",
+            "karaoke",
+            "#shorts",
+            "status",
+            "dj",
+            "unplugged",
+            "acoustic",
+            "devotional",
+            "bhajan",
+            "haryanvi",
+            "bhojpuri",
+            "rajasthani",
+            "punjabi",
+            "making of",
+            "bts",
+            "behind the scenes",
+            "interview",
+            "reaction",
+            "live"
+          ]
+        },
+        {
+          "name": "Aditya Music Songs",
+          "handle": "@adityamusic",
+          "url": "https://www.youtube.com/@adityamusic",
+          "type": "youtube",
+          "kind": "song",
+          "tier": 2,
+          "trust": "official",
+          "max_age_hours": 24,
+          "include_keywords": [
+            "song",
+            "video song",
+            "lyrical",
+            "lyric video"
+          ],
+          "must_keywords": [
+            "movie",
+            "film",
+            "web series"
+          ],
+          "exclude_keywords": [
+            "jukebox",
+            "remix",
+            "lofi",
+            "lo-fi",
+            "mashup",
+            "cover",
+            "karaoke",
+            "#shorts",
+            "status",
+            "dj",
+            "unplugged",
+            "acoustic",
+            "devotional",
+            "bhajan",
+            "haryanvi",
+            "bhojpuri",
+            "rajasthani",
+            "punjabi",
+            "making of",
+            "bts",
+            "behind the scenes",
+            "interview",
+            "reaction",
+            "live"
           ]
         },
         {
@@ -563,12 +976,18 @@
         "Netflix": "#Netflix",
         "Prime Video": "#PrimeVideo",
         "Bollywood|Hindi film": "#Bollywood",
-        "Hollywood|Marvel|Warner|Disney": "#Hollywood",
-        "Tollywood|Telugu|Kollywood|Tamil|Malayalam|Kannada|South": "#SouthCinema"
+        "Tollywood|Telugu|Kollywood|Tamil|Malayalam|Kannada|South": "#SouthCinema",
+        "promo|clip|scene|sneak peek|glimpse|first look": "#Promo",
+        "song|lyrical": "#Song",
+        "Hollywood|Marvel|Warner|Disney|Universal|Sony Pictures|A24": "#Hollywood"
       },
       "footer": "",
       "llm_run_cap": 5,
-      "llm_day_cap": 45
+      "llm_day_cap": 45,
+      "kind_day_cap": {
+        "trailer": 6,
+        "song": 3
+      }
     },
     {
       "id": "techflash",
@@ -781,114 +1200,150 @@
       "llm_day_cap": 30
     },
     {
-      "id": "jobsflash",
-      "enabled": false,
-      "chat_id": "@JobsFlash",
-      "style": "news",
-      "strict_official": true,
-      "niche": "Central government job and exam updates in India: Railways (RRB), Banking (IBPS, SBI, RBI, NABARD), Defence, PSU and other central recruitments. No UPSC, no state-specific recruitments",
+      "id": "iplflash",
+      "enabled": true,
+      "chat_id": "@iplFlashUpdates",
+      "style": "cricket",
+      "strict_official": false,
+      "niche": "IPL and Indian cricket news: IPL matches, auction, retentions, trades, squads, injuries, records; Team India (men, women, U19) series, squads, results and BCCI decisions. No domestic cricket",
       "language": "auto",
       "sources": [
         {
-          "name": "IBPS",
-          "type": "html",
-          "url": "https://www.ibps.in/",
-          "item_selector": "a",
-          "tier": 1,
-          "trust": "official",
-          "include_keywords": [
-            "notification",
-            "recruitment",
-            "CRP",
-            "admit",
-            "call letter",
-            "result",
-            "score",
-            "exam",
-            "schedule",
-            "advertisement",
-            "vacanc"
-          ]
-        },
-        {
-          "name": "SBI Careers",
-          "type": "html",
-          "url": "https://sbi.bank.in/web/careers/current-openings",
-          "item_selector": "a[href*='.pdf' i]",
-          "tier": 1,
-          "trust": "official",
-          "exclude_keywords": [
-            "KB)",
-            "MB)",
-            "form",
-            "Hindi",
-            "English"
-          ]
-        },
-        {
-          "name": "PIB Recruitment",
+          "name": "ESPNcricinfo",
           "type": "rss",
-          "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
-          "tier": 1,
-          "trust": "official",
-          "include_keywords": [
-            "recruitment",
-            "vacancy",
-            "vacancies",
-            "Rozgar Mela",
-            "Agniveer",
-            "भर्ती",
-            "रोजगार मेला",
-            "अग्निवीर"
-          ]
+          "url": "https://www.espncricinfo.com/rss/content/story/feeds/0.xml",
+          "tier": 2,
+          "trust": "media"
+        },
+        {
+          "name": "Sportstar IPL",
+          "type": "rss",
+          "url": "https://sportstar.thehindu.com/cricket/ipl/feeder/default.rss",
+          "tier": 2,
+          "trust": "media"
+        },
+        {
+          "name": "Sportstar Cricket",
+          "type": "rss",
+          "url": "https://sportstar.thehindu.com/cricket/feeder/default.rss",
+          "tier": 2,
+          "trust": "media"
+        },
+        {
+          "name": "NDTV Sports Cricket",
+          "type": "rss",
+          "url": "https://sports.ndtv.com/rss/cricket",
+          "tier": 2,
+          "trust": "media"
+        },
+        {
+          "name": "Hindustan Times Cricket",
+          "type": "rss",
+          "url": "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml",
+          "tier": 2,
+          "trust": "media"
+        },
+        {
+          "name": "The Hindu Cricket",
+          "type": "rss",
+          "url": "https://www.thehindu.com/sport/cricket/feeder/default.rss",
+          "tier": 2,
+          "trust": "media"
         }
       ],
-      "include_keywords": [],
+      "include_keywords": [
+        "IPL",
+        "Indian Premier League",
+        "India",
+        "Indian",
+        "BCCI",
+        "Team India",
+        "Men in Blue",
+        "CSK",
+        "MI",
+        "RCB",
+        "KKR",
+        "SRH",
+        "DC",
+        "PBKS",
+        "RR",
+        "GT",
+        "LSG",
+        "Chennai Super Kings",
+        "Mumbai Indians",
+        "Royal Challengers",
+        "Kolkata Knight Riders",
+        "Sunrisers",
+        "Delhi Capitals",
+        "Punjab Kings",
+        "Rajasthan Royals",
+        "Gujarat Titans",
+        "Lucknow Super Giants",
+        "Kohli",
+        "Rohit Sharma",
+        "Bumrah",
+        "Shubman Gill",
+        "Dhoni",
+        "Hardik Pandya",
+        "Jadeja",
+        "Pant",
+        "Smriti Mandhana",
+        "Harmanpreet"
+      ],
       "exclude_keywords": [
-        "leak",
-        "paper leak",
-        "answer key leaked",
-        "guaranteed",
-        "100% common",
-        "rumour",
-        "expected",
-        "likely to",
-        "UPSC",
-        "संघ लोक सेवा"
+        "Ranji",
+        "Syed Mushtaq Ali",
+        "Vijay Hazare",
+        "Duleep",
+        "Irani Cup",
+        "Deodhar",
+        "domestic",
+        "Dream11",
+        "fantasy",
+        "prediction",
+        "betting",
+        "dating",
+        "affair",
+        "divorce",
+        "wife",
+        "girlfriend",
+        "net worth",
+        "trolled"
       ],
       "schedule": {
-        "posts_per_day": 8,
+        "posts_per_day": 12,
         "active_hours_ist": [
           7,
           23
         ],
         "min_gap_minutes": 25,
-        "max_age_hours": 72
+        "max_age_hours": 24
       },
-      "urgent_override": true,
-      "image_mode": "none",
+      "urgent_override": false,
+      "image_mode": "og",
       "hashtags": [
-        "#GovtJobs"
+        "#IPLFlash",
+        "#Cricket"
       ],
       "tag_rules": {
-        "RRB|Railway": "#Railway",
-        "Group D": "#RRBGroupD",
-        "NTPC": "#RRBNTPC",
-        "\\bALP\\b|Loco Pilot": "#RRBALP",
-        "IBPS": "#IBPS",
-        "SBI": "#SBI",
-        "\\bRBI\\b": "#RBI",
-        "NABARD": "#NABARD",
-        "Clerk": "#Clerk",
-        "\\bPO\\b|Probationary": "#PO",
-        "Agniveer": "#Agniveer",
-        "admit card|call letter": "#AdmitCard",
-        "answer key": "#AnswerKey",
-        "\\bresult\\b": "#Result"
+        "IPL|Indian Premier League": "#IPL",
+        "\\bIndia\\b|Team India|BCCI|Men in Blue": "#TeamIndia",
+        "auction|retention|retain": "#IPLAuction",
+        "Chennai Super Kings|\\bCSK\\b": "#CSK",
+        "Mumbai Indians|\\bMI\\b": "#MI",
+        "Royal Challengers|\\bRCB\\b": "#RCB",
+        "Kolkata Knight Riders|\\bKKR\\b": "#KKR",
+        "Sunrisers|\\bSRH\\b": "#SRH",
+        "Delhi Capitals": "#DC",
+        "Punjab Kings|\\bPBKS\\b": "#PBKS",
+        "Rajasthan Royals": "#RR",
+        "Gujarat Titans": "#GT",
+        "Lucknow Super Giants|\\bLSG\\b": "#LSG",
+        "Women|WPL": "#WomenCricket"
       },
-      "footer": "ℹ️ Apply karne se pehle official notice zaroor check karein",
-      "llm_run_cap": 3,
-      "llm_day_cap": 15
+      "footer": "",
+      "llm_run_cap": 5,
+      "llm_day_cap": 40
     }
   ]
 }
