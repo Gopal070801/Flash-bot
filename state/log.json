@@ -17,10 +17,10 @@
   },
   "techflash": {
    "day": "2026-12-13",
-   "count": 11,
+   "count": 13,
    "urgent": 0,
    "kinds": {},
-   "last": 1797176545.7174141
+   "last": 1797178226.6399193
   },
   "iplflash": {
    "day": "2026-12-13",
@@ -32,7 +32,7 @@
  },
  "llm": {
   "day": "2026-12-13",
-  "count": 93,
+  "count": 103,
   "warned": false,
   "by": {
    "filmyflash": {
@@ -45,13 +45,13 @@
    },
    "techflash": {
     "day": "2026-12-13",
-    "count": 29
+    "count": 39
    }
   }
  },
  "src_fail": {
   "https://ssc.gov.in/api/general-website/portal/notice-boards?page=1&limit=30&contentType=notice-boards&key=createdAt&order=DESC&isAttachment=true&language=english&attributes=id%2Cheadline%2CexamId%2CcontentType%2CredirectUrl%2CstartDate%2CendDate%2Clanguage%2CcreatedAt": 0,
-  "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3": 0,
+  "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3": 1,
   "https://www.thehindu.com/education/feeder/default.rss": 0,
   "https://www.youtube.com/@yrf": 0,
   "https://www.youtube.com/@tseries": 0,

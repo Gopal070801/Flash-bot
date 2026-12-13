@@ -1333,7 +1333,17 @@
     "e6a8f79f856f0e04",
     "c1fcc616b306738c",
     "67d8d13f67fd22e3",
-    "33d20ab1ac8dd792"
+    "33d20ab1ac8dd792",
+    "15555f8c16c7afd1",
+    "1f3dedae6cd0ee6d",
+    "0e047322ae5d15f0",
+    "627ce3036f7eb401",
+    "1dcf97432dba153c",
+    "7fb02cfe59d8e5a5",
+    "b136e6c97e01ca46",
+    "1221b6ac423178de",
+    "c48f9e64a4cf8fa1",
+    "b4ee62cb9fe61e96"
    ],
    "titles": [
     "Ambala Student Turns AI Learning into Achievement Through Samsung Innovation Campus",
@@ -1514,7 +1524,17 @@
     "How much faster is an Apple TV over your smart TV's built-in hardware?",
     "Sega wants players to vote on what franchise to bring back in 2027",
     "The common mistake that's filling your iPhone's storage (and how to fix it)",
-    "How cold is too cold for lithium-ion batteries?"
+    "How cold is too cold for lithium-ion batteries?",
+    "Here's how many security cameras you'll typically need for your home",
+    "6 unexpected ways companies and organizations are collecting your data",
+    "8 iconic '90s and '00s phones every millennial remembers",
+    "4 things you need to know before buying a drone",
+    "How to Get Wish Ticket in Fisch",
+    "How to Get Santa’s Wishkeeper Rod in Fisch",
+    "Gemini Live redesign now lets you talk and type in real time",
+    "Researchers derailed AI cyberattacks with video games",
+    "Where Is Tinsel Timberlands in Fisch?",
+    "Roll Knights to Fight Codes (December 2026)"
    ],
    "stories": [
     {
@@ -1784,6 +1804,57 @@
       "lithium",
       "temperatures",
       "your"
+     ]
+    },
+    {
+     "t": 1797178109.2877288,
+     "k": [
+      "gemini",
+      "lets",
+      "live",
+      "real",
+      "redesign",
+      "talk",
+      "time",
+      "type",
+      "you"
+     ]
+    },
+    {
+     "t": 1797178109.287739,
+     "k": [
+      "gemini",
+      "google",
+      "live",
+      "redesign",
+      "rolls",
+      "simultaneous",
+      "support",
+      "talk",
+      "type"
+     ]
+    },
+    {
+     "t": 1797178115.2401116,
+     "k": [
+      "cyberattacks",
+      "derailed",
+      "games",
+      "researchers",
+      "video"
+     ]
+    },
+    {
+     "t": 1797178115.2401195,
+     "k": [
+      "cyberattacks",
+      "distract",
+      "down",
+      "games",
+      "researchers",
+      "slow",
+      "use",
+      "video"
      ]
     }
    ]
