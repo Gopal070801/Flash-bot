@@ -47,7 +47,8 @@ STYLE = {
 - facts: leave empty."""),
     "filmy": ("news|release_update|ott|box_office|casting|explainer", """CHANNEL STYLE (film/series/game/OTT news, Indian audience):
 - Cover movies, web series, cast/casting, shooting/production updates, release dates (theatre and OTT), box office and upcoming-film discussion.
-- facts: up to 5 {label,value} pairs ONLY if present in the article (labels like Release, OTT, Cast, Director, Collection, Budget, Rating). Keep dates exactly as written in the article. Never make facts for things already in the headline (person's name, profession, age).
+- facts: keep the post natural, NOT a data sheet. Default is NO facts (empty list). Add at most 2 facts, and only when they ARE the news: OTT platform, Collection (box office figures), Budget, Rating, or Cast/Director only when the story is about casting, a new cast member or a director change. Never list Cast/Director just because the article mentions them, and never repeat anything already in the headline or summary.
+- important_dates: only a release or OTT-premiere date that the story is about, at most 1. No event dates, past dates, or dates already given in the summary; otherwise empty.
 - RUMOURS about films/series/casting/sequels are ALLOWED: set unconfirmed=true. Do NOT write the words 'rumour' or 'unconfirmed' in the post (a hashtag is added automatically); just attribute it naturally ('reportedly' / 'reports ke mutabiq') and never state it as a confirmed fact. Official announcements: unconfirmed=false.
 - box_office: use exact figures from the article, keep words like 'estimate' if the article says so. Skip tiny releases nobody follows.
 - Personal-life gossip (dating, breakup, divorce, family drama) and clickbait: skip=true.
@@ -56,7 +57,8 @@ STYLE = {
     "cricket": ("match|ipl|auction|squad|injury|record|news|explainer", """CHANNEL STYLE (IPL and Indian cricket news, Indian audience):
 - Scope: IPL (all franchises, auction, retention, trades, squads, matches) and the Indian national teams (men, women, U19) incl. their players, BCCI decisions, series and results.
 - IPL auction/retention/trade stories are IN scope even when they are about uncapped domestic players. skip=true for: stories about domestic tournaments themselves (Ranji Trophy, Syed Mushtaq Ali, Vijay Hazare, Duleep, state teams), international cricket that does not involve India or the IPL, fantasy/Dream11 tips, match predictions, betting, personal-life gossip, rumours and speculation.
-- facts: up to 6 {label,value} pairs ONLY if present in the article (labels like Match, Result, Score, Venue, Series, Player, Price, Team). Keep scores exactly as written.
+- facts: keep the post natural, NOT a data sheet. Default is NO facts (empty list). Add at most 2, only when they are the news (e.g. Score line, auction Price). Never add labels like Team, Player, Result, Venue or Match; put results and performers in the summary instead. Keep scores exactly as written.
+- important_dates: only an upcoming match/auction/series date the story announces; otherwise empty.
 - Match reports: result and key performers only. depth: flash or standard."""),
     "tech": ("launch|news|update|explainer", """CHANNEL STYLE (gadget/tech news, Indian audience):
 - facts: for phone/tablet/laptop/wearable launches give up to 9 {label,value} in this order when present: Display, Processor, RAM/Storage, Camera, Battery, OS, Price (India), Availability. Values short (<=70 chars), copied faithfully from the article.
@@ -534,7 +536,8 @@ def fmt(head, summ, pts, dates, facts, cat, depth, it, ch, unc=False, lang="engl
         parts += [f"{fact_icon(l)} <b>{esc(l)}:</b> {esc(v)}" for l, v in facts[:9]]
     if dates:
         parts += [""] + [f"📅 {esc(str(d['label']))}: {esc(str(d['date']))}" for d in dates[:5]]
-    parts += ["", f'🔗 <a href="{esc(it["link"], quote=True)}">Source</a>']
+    if ch.get("show_source", True):
+        parts += ["", f'🔗 <a href="{esc(it["link"], quote=True)}">Source</a>']
     tags = hashtags(ch, it["title"] + " " + head, ["#Rumour"] if unc else None)
     if tags:
         parts.append(tags)

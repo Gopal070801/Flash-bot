@@ -1047,7 +1047,8 @@
       "kind_day_cap": {
         "trailer": 6,
         "song": 3
-      }
+      },
+      "show_source": false
     },
     {
       "id": "techflash",
@@ -1257,7 +1258,8 @@
       },
       "footer": "",
       "llm_run_cap": 5,
-      "llm_day_cap": 30
+      "llm_day_cap": 30,
+      "show_source": false
     },
     {
       "id": "iplflash",
@@ -1403,7 +1405,8 @@
       },
       "footer": "",
       "llm_run_cap": 5,
-      "llm_day_cap": 40
+      "llm_day_cap": 40,
+      "show_source": false
     }
   ]
 }
