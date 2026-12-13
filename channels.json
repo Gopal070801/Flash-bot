@@ -1,4 +1,5 @@
 {
+  "run_report": true,
   "channels": [
     {
       "id": "sscflash",
@@ -1384,7 +1385,7 @@
       "urgent_override": false,
       "image_mode": "og",
       "hashtags": [
-        "#IPLFlash",
+        "#CrickyFlash",
         "#Cricket"
       ],
       "tag_rules": {
