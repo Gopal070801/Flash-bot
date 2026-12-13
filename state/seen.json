@@ -335,7 +335,8 @@
     "169893a6781bd52b",
     "1cc1cdea947910a6",
     "a0990c0250d4d680",
-    "ce693c655a011fa4"
+    "ce693c655a011fa4",
+    "cd2648c8e1bb6fff"
    ],
    "titles": [
     "#SaifAliKhan and #PreityZinta's banter never misses ❤️| #SalaamNamaste | #drama | #romcom",
@@ -539,7 +540,48 @@
     "Netflix’s Ted Sarandos On “Unfilled Demand” Of Cliff Booth & What Streamer Doesn’t Know About The 45-Day Window",
     "Indies Flex With ‘Josephine’, ‘Minotaur’, ‘Cameron Winter’ Concert Film — Specialty Box Office",
     "The Weekend Read: ‘Star Wars’ Cannes Plans, ‘Paper Tiger’s Family Ties, Deadline Disruptor Luke Davies, ‘Clarissa’s “Modernistic Cinema” & ‘Outposts’ On The West Bank",
-    "Shraddha Kapoor's transformation to Vithabai Narayangaonkar"
+    "Shraddha Kapoor's transformation to Vithabai Narayangaonkar",
+    "Shah Rukh Khan goes ALL OUT for King; personally meets overseas distributors in Dubai; distributors promise the best possible release for his Christmas biggie amid Avengers: Doomsday competition"
+   ],
+   "stories": [
+    {
+     "t": 1797144569.1430538,
+     "k": [
+      "amid",
+      "avengers",
+      "best",
+      "biggie",
+      "christmas",
+      "competition",
+      "distributors",
+      "doomsday",
+      "dubai",
+      "goes",
+      "khan",
+      "king",
+      "meets",
+      "overseas",
+      "personally",
+      "possible",
+      "promise",
+      "release",
+      "rukh",
+      "shah"
+     ]
+    },
+    {
+     "t": 1797144569.1430643,
+     "k": [
+      "distributors",
+      "dubai",
+      "khan",
+      "king",
+      "meets",
+      "overseas",
+      "rukh",
+      "shah"
+     ]
+    }
    ]
   },
   "techflash": {
@@ -986,7 +1028,9 @@
     "260d256d77cfeb3c",
     "39a2f0f7da29dce2",
     "68807e240d71f40e",
-    "52c8404d29f22786"
+    "52c8404d29f22786",
+    "9e1975a96460a5c6",
+    "c9889d2288fb234f"
    ],
    "titles": [
     "BBL previews: Eyes on Khawaja for Brisbane Heat, new era for Sydney Sixers",
@@ -1125,7 +1169,38 @@
     "In the eye of the Sandpaper storm",
     "Shame current players don’t play in front of big crowds: Waugh",
     "ODI World Cup is the real one for me, says Rohit Sharma",
-    "The masterstroke that fuelled Baroda’s remarkable triumph"
+    "The masterstroke that fuelled Baroda’s remarkable triumph",
+    "Mitchell Marsh retires from IPL to play PSL",
+    "Mandhana backs women’s World Test Championship, calls idea ‘fascinating’"
+   ],
+   "stories": [
+    {
+     "t": 1797144584.0975099,
+     "k": [
+      "backs",
+      "calls",
+      "championship",
+      "fascinating",
+      "idea",
+      "mandhana",
+      "test",
+      "women",
+      "world"
+     ]
+    },
+    {
+     "t": 1797144584.0975177,
+     "k": [
+      "championship",
+      "concept",
+      "mandhana",
+      "smriti",
+      "supports",
+      "test",
+      "women",
+      "world"
+     ]
+    }
    ]
   }
  }
