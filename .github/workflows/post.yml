@@ -23,7 +23,7 @@ jobs:
   run:
     if: github.event_name == 'workflow_dispatch' || vars.LIVE == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
 
