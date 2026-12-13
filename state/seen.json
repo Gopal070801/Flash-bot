@@ -1318,7 +1318,17 @@
     "139e72118527fdd8",
     "baa7fbd37bdad1b0",
     "e3897120b750fe53",
-    "dd5f1cc320e3994d"
+    "dd5f1cc320e3994d",
+    "87c00182cc98529b",
+    "31e633fbc7aa3db7",
+    "335e98045b38e24d",
+    "9ec4eeeed4737864",
+    "056942f6548d9ff0",
+    "a3e7c01ee9d7ed3d",
+    "236de0eaff3eb244",
+    "ef8e2d7c5a184034",
+    "a2cf5cd070467220",
+    "ad35c61735b9cbef"
    ],
    "titles": [
     "Ambala Student Turns AI Learning into Achievement Through Samsung Innovation Campus",
@@ -1484,7 +1494,17 @@
     "3 cool ways you can use Shortcuts for Apple CarPlay",
     "How the iPhone user experience has changed from 2007 to today",
     "Tested: How much data does Spotify really use, and 3 ways to cut it",
-    "UK unveils draft AI safety standards ahead of G20 Summit"
+    "UK unveils draft AI safety standards ahead of G20 Summit",
+    "Boox’s Picco takes the tiny e-reader crown",
+    "What the small water drop icon means on your Samsung Galaxy phone",
+    "4 limited-time perks you can get when you purchase a new Googlebook",
+    "Why iPhones sold in the US don't have a SIM card slot anymore (but European ones do)",
+    "WhatsApp's new Scam Alert feature flags investment scams: How to protect yourself from losing money",
+    "How cold is too cold for your iPhone?",
+    "Don't throw away your old Fire TV stick — use it for travel instead",
+    "When is buying a smartwatch with a data plan worth the extra cost?",
+    "The biggest issues with using OLED TVs as PC monitors",
+    "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple"
    ],
    "stories": [
     {
@@ -1650,6 +1670,63 @@
       "standards",
       "talks",
       "unveils"
+     ]
+    },
+    {
+     "t": 1797174476.0226219,
+     "k": [
+      "drop",
+      "galaxy",
+      "icon",
+      "means",
+      "phone",
+      "samsung",
+      "small",
+      "water",
+      "your"
+     ]
+    },
+    {
+     "t": 1797174476.0226297,
+     "k": [
+      "drop",
+      "fix",
+      "galaxy",
+      "means",
+      "phones",
+      "samsung",
+      "warning",
+      "water"
+     ]
+    },
+    {
+     "t": 1797174486.5930667,
+     "k": [
+      "anymore",
+      "but",
+      "card",
+      "don",
+      "european",
+      "iphones",
+      "ones",
+      "sim",
+      "slot",
+      "sold"
+     ]
+    },
+    {
+     "t": 1797174486.5930738,
+     "k": [
+      "esim",
+      "european",
+      "iphones",
+      "keep",
+      "models",
+      "only",
+      "physical",
+      "sim",
+      "slots",
+      "while"
      ]
     }
    ]
@@ -1835,7 +1912,8 @@
     "4b34b5617b2d05ed",
     "f36857e74230d603",
     "69c8356432a31c27",
-    "61993f1d6ad0cbb7"
+    "61993f1d6ad0cbb7",
+    "66a0e0969b5fae35"
    ],
    "titles": [
     "BBL previews: Eyes on Khawaja for Brisbane Heat, new era for Sydney Sixers",
@@ -2017,7 +2095,8 @@
     "IPL Governing Council weighs ‘necessary steps’ after Marsh, Jansen pullouts",
     "Virat Kohli breaks Sachin Tendulkar's record of most List-A tons, brings out iconic ‘bat will do all the talking’ celebration",
     "‘Would be fascinating to have a WTC for women’: Smriti Mandhana dares to dream after thrilling Gqeberha draw",
-    "Kusal Mendis withdraws from IPL 2027 auction after agreeing to lucrative three-year PSL deal"
+    "Kusal Mendis withdraws from IPL 2027 auction after agreeing to lucrative three-year PSL deal",
+    "Delhi Capitals' double powerplay problem: How they can use  ₹39.50 crore at IPL 2027 auction to fix three glaring flaws"
    ],
    "stories": [
     {
@@ -2524,6 +2603,40 @@
       "mendis",
       "psl",
       "pulls"
+     ]
+    },
+    {
+     "t": 1797174613.1086352,
+     "k": [
+      "2027",
+      "auction",
+      "can",
+      "capitals",
+      "crore",
+      "delhi",
+      "double",
+      "fix",
+      "flaws",
+      "glaring",
+      "ipl",
+      "powerplay",
+      "problem",
+      "they",
+      "three",
+      "use"
+     ]
+    },
+    {
+     "t": 1797174613.1086433,
+     "k": [
+      "2027",
+      "auction",
+      "capitals",
+      "crore",
+      "delhi",
+      "ipl",
+      "prepare",
+      "purse"
      ]
     }
    ]
