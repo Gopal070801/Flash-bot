@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """TG-AutoPoster v2: sources -> dedupe -> filter -> LLM JSON -> verify -> Telegram (text/photo/preview). Free tier only."""
-import os, re, io, json, time, html, hashlib, traceback
+import os, re, io, json, time, html, hashlib, traceback, random
 from datetime import datetime, timezone, timedelta
 from difflib import SequenceMatcher
 from urllib.parse import urljoin
@@ -14,7 +14,7 @@ GEMINI_KEY, GROQ_KEY = E("GEMINI_API_KEY", ""), E("GROQ_API_KEY", "")
 DRY = E("DRY_RUN", "false").lower() == "true"
 MODELS = [m for m in dict.fromkeys([E("MODEL_NAME", "").strip(), "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]) if m]
 GROQ_MODEL = E("GROQ_MODEL") or "llama-3.3-70b-versatile"
-LLM_RUN_CAP, LLM_DAY_CAP = int(E("LLM_RUN_CAP") or 16), int(E("LLM_DAILY_CAP") or 120)
+LLM_RUN_CAP, LLM_DAY_CAP = int(E("LLM_RUN_CAP") or 40), int(E("LLM_DAILY_CAP") or 300)
 H = {"User-Agent": "Mozilla/5.0 (compatible; TGAutoPoster/2.0)"}
 LIM = {"flash": 280, "standard": 600, "detailed": 1000}
 ICON = {"notification": "📢", "result": "🏆", "admit_card": "🎫", "answer_key": "📝", "date_change": "🗓️", "news": "📰",
@@ -60,7 +60,10 @@ STYLE = {
 - facts: keep the post natural, NOT a data sheet. Default is NO facts (empty list). Add at most 2, only when they are the news (e.g. Score line, auction Price). Never add labels like Team, Player, Result, Venue or Match; put results and performers in the summary instead. Keep scores exactly as written.
 - important_dates: only an upcoming match/auction/series date the story announces; otherwise empty.
 - Match reports: result and key performers only. depth: flash or standard."""),
-    "tech": ("launch|news|update|explainer", """CHANNEL STYLE (gadget/tech news, Indian audience):
+    "tech": ("launch|news|update|explainer", """CHANNEL STYLE (consumer tech news, Indian audience):
+- Scope: phones/tablets/laptops/wearables, AI tools and models, apps and software features (WhatsApp, Instagram, YouTube, Google, Android, iOS, Windows), telecom (Jio, Airtel, Vi, 5G, satellite internet, TRAI/DoT rules), cybersecurity incidents or scams that affect ordinary users, chips and gaming hardware.
+- Prefer news relevant to India or globally major. skip=true for: US-only offers/carrier plans/store openings, startup funding, valuations, stock or earnings news, layoffs, B2B/enterprise IT deals.
+- For AI/app/software/telecom news: facts = [] unless a price or date is the point; the summary explains in simple words what changed and why it matters to users.
 - facts: for phone/tablet/laptop/wearable launches give up to 9 {label,value} in this order when present: Display, Processor, RAM/Storage, Camera, Battery, OS, Price (India), Availability. Values short (<=70 chars), copied faithfully from the article.
 - Rumours/leaks/'tipped'/'expected' items: skip=true unless it is an official company announcement.
 - Deal lists, discount/sale roundups, buying guides, reviews, comparisons, promotional content: skip=true.
@@ -640,22 +643,22 @@ def run_channel(ch):
         cl.update(day=nist.strftime("%Y-%m-%d"), count=0, urgent=0, kinds={})
     if not DRY and "APNA" in str(ch["chat_id"]):
         print(f"{cid}: chat_id abhi placeholder hai, skip (channels.json mein @username daalo)")
-        return
+        return "placeholder chat_id"
     items, diag = collect(ch)
     if not items:
         if DRY:
             notify("📡 " + "\n".join(f"{k}: {v if isinstance(v, str) else len(v)}" for k, v in diag.items()))
-        return
+        return "0 items (saare sources fail) " + "; ".join(f"{k}: {v[:60]}" for k, v in diag.items() if isinstance(v, str))
     if not DRY and not seen["seeded"].get(cid):
         for it in items:
             mark_seen(it)
         seen["seeded"][cid] = True
         notify(f"🌱 {cid}: seed ho gaya ({len(items)} purane items ignore). Ab se sirf naye items post honge.")
-        return
+        return "seed hua"
     lo, hi = sch["active_hours_ist"]
     if not DRY and not (lo <= nist.hour < hi):
         print(cid, "active hours ke bahar")
-        return
+        return "active hours ke bahar"
     ids = set(bucket()["ids"])
     kcaps, kdone = ch.get("kind_day_cap") or {}, cl.setdefault("kinds", {})
 
@@ -665,7 +668,11 @@ def run_channel(ch):
 
     cands = [it for it in items if sid(it) not in ids and not dup_title(it) and keep(it, ch, now) and not capped(it)]
     cands.sort(key=lambda i: (i["src"].get("tier", 3), -(i["pub"] or now).timestamp()))
-    posted, limit, run_titles, run_stories = 0, (4 if DRY else 2), [], []
+    posted, limit, run_titles, run_stories, blocked, skips = 0, (4 if DRY else int(ch.get("max_per_run", 5))), [], [], "", 0
+    last0 = cl.get("last", 0)
+    t_start, next_ok = time.time(), 0.0
+    budget = int(ch.get("run_budget_min", 9)) * 60
+    g_lo, g_hi = ch.get("post_gap_sec", [60, 300])
     if DRY:
         lines = [f"🔎 {cid}: {len(items)} items, filter ke baad {len(cands)} candidates"]
         for k, v in diag.items():
@@ -693,9 +700,13 @@ def run_channel(ch):
         urgent = bool(ch.get("urgent_override") and URGENT_RE.search(it["title"]))
         over = False
         if not DRY:
-            over = not (time.time() - cl.get("last", 0) >= sch["min_gap_minutes"] * 60 and cl["count"] < sch["posts_per_day"])
+            over = not (time.time() - last0 >= sch["min_gap_minutes"] * 60 and cl["count"] < sch["posts_per_day"])
             if over and not (urgent and cl["urgent"] < 3):
+                blocked = "gap/daily cap"
                 continue
+        if not DRY and posted > 0 and time.time() - t_start + max(0.0, next_ok - time.time()) > budget:
+            blocked = blocked or "run time budget (baaki next run mein)"
+            break
         status, res, extra = build_post(it, ch)
         if status != "llmfail":
             run_titles.append(it["title"])
@@ -704,6 +715,7 @@ def run_channel(ch):
                 notify(f"⚠️ {cid}: LLM fail: {res}")
             break
         if status == "skip":
+            skips += 1
             if DRY:
                 notify(f"⏭️ SKIP: {it['title'][:100]}\nReason: {res}")
             else:
@@ -719,14 +731,20 @@ def run_channel(ch):
             tag = f"🧪 <i>DRY RUN · {html.escape(cid)} · {html.escape(it['src'].get('name', ''))}</i>\n\n"
             send_post(OWNER, tag + res, extra.get("image"), extra.get("preview"))
         else:
+            if next_ok > time.time():
+                time.sleep(next_ok - time.time())
             send_post(ch["chat_id"], res, extra.get("image"), extra.get("preview"))
+            next_ok = time.time() + random.uniform(g_lo, g_hi)
             cl["count"] += 1
             cl["urgent"] += 1 if over else 0
             cl["last"] = time.time()
             if it["src"].get("kind"):
                 kdone[it["src"]["kind"]] = kdone.get(it["src"]["kind"], 0) + 1
             mark_seen(it)
+            save("state/seen.json", seen)
+            save("state/log.json", log)
         posted += 1
+    return f"items {len(items)}, naye {len(cands)}, post {posted}, llm-skip {skips}" + (f", ruka: {blocked}" if blocked else "")
 
 
 def main():
@@ -740,15 +758,19 @@ def main():
     log = load("state/log.json", {})
     for k in ("channels", "llm", "src_fail", "yt"):
         log.setdefault(k, {})
+    rep_lines = []
     try:
         for ch in cfg["channels"]:
             if not ch.get("enabled"):
                 continue
             try:
-                run_channel(ch)
+                rep_lines.append(f"{ch['id']}: {run_channel(ch)}")
             except Exception as e:
                 traceback.print_exc()
                 notify(f"❌ {ch['id']}: {type(e).__name__}: {str(e)[:300]}")
+        print("\n".join(rep_lines))
+        if cfg.get("run_report") and not DRY:
+            notify("⏱ " + datetime.now(IST).strftime("%H:%M IST") + " run\n" + "\n".join(rep_lines))
     finally:
         if not DRY:
             save("state/seen.json", seen)
