@@ -3,27 +3,36 @@
   "sscflash": {
    "day": "2026-12-13",
    "count": 0,
-   "urgent": 0
+   "urgent": 0,
+   "kinds": {}
   },
   "filmyflash": {
    "day": "2026-12-13",
-   "count": 0,
+   "count": 1,
    "urgent": 0,
-   "last": 1797092412.7196012
+   "last": 1797132726.8520284,
+   "kinds": {}
   },
   "techflash": {
    "day": "2026-12-13",
    "count": 0,
-   "urgent": 0
+   "urgent": 0,
+   "kinds": {}
+  },
+  "iplflash": {
+   "day": "2026-12-13",
+   "count": 0,
+   "urgent": 0,
+   "kinds": {}
   }
  },
  "llm": {
-  "day": "2026-12-12",
+  "day": "2026-12-13",
   "count": 1,
   "warned": false,
   "by": {
    "filmyflash": {
-    "day": "2026-12-12",
+    "day": "2026-12-13",
     "count": 1
    }
   }
@@ -48,13 +57,41 @@
   "https://www.91mobiles.com/hub/rss-hub.xml": 0,
   "https://www.thehindu.com/sci-tech/technology/feeder/default.rss": 0,
   "https://www.livemint.com/rss/technology": 0,
-  "https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms": 0
+  "https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms": 0,
+  "https://www.youtube.com/@DharmaMovies": 0,
+  "https://www.youtube.com/@MaddockFilms": 0,
+  "https://www.youtube.com/@zee5": 0,
+  "https://www.youtube.com/@sonypictures": 0,
+  "https://www.youtube.com/@A24": 0,
+  "https://www.youtube.com/@SonyLIV": 0,
+  "https://www.youtube.com/@TipsOfficial": 0,
+  "https://www.youtube.com/@UniversalPictures": 0,
+  "https://www.youtube.com/@zeemusiccompany": 0,
+  "https://www.youtube.com/@SonyMusicIndia": 0,
+  "https://www.youtube.com/@adityamusic": 0,
+  "https://www.espncricinfo.com/rss/content/story/feeds/0.xml": 0,
+  "https://sportstar.thehindu.com/cricket/ipl/feeder/default.rss": 0,
+  "https://sportstar.thehindu.com/cricket/feeder/default.rss": 0,
+  "https://sports.ndtv.com/rss/cricket": 1,
+  "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": 0,
+  "https://www.thehindu.com/sport/cricket/feeder/default.rss": 0
  },
  "yt": {
   "yrf": "UCbTLwN10NoCU4WDzLf1JMOA",
   "tseries": "UCq-Fj5jknLsUf-MWSy4_brA",
   "NetflixIndiaOfficial": "UCZSNzBgFub_WWil6TOTYwAg",
   "primevideoin": "UC4zWG9LccdWGUlF77LZ8toA",
-  "marvel": "UCvC4D8onUfXzvjTOM-dBfEA"
+  "marvel": "UCvC4D8onUfXzvjTOM-dBfEA",
+  "DharmaMovies": "UCKQKIY2YlI4L5QVg7hhfjrQ",
+  "MaddockFilms": "UC-LOdiPoxninevJ0DkleCLg",
+  "zee5": "UCXOgAl4w-FQero1ERbGHpXQ",
+  "sonypictures": "UCz97F7dMxBNOfGYu3rx8aCw",
+  "A24": "UCuPivVjnfNo4mb3Oog_frZg",
+  "SonyLIV": "UCOQNJjhXwvAScuELTT_i7cQ",
+  "TipsOfficial": "UCJrDMFOdv1I2k8n9oK_V21w",
+  "UniversalPictures": "UCq0OueAsdxH6b8nyAspwViw",
+  "zeemusiccompany": "UCFFbwnve3yF62-tVXkTyHqg",
+  "SonyMusicIndia": "UC56gTxNs4f9xZ7Pa2i5xNzg",
+  "adityamusic": "UCNApqoVYJbYSrni4YsbXzyQ"
  }
 }
