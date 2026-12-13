@@ -1,8 +1,11 @@
 name: post
 
+# Sirf active hours mein chalta hai: 07:07 IST se 22:37 IST (UTC mein 01:37 se 17:07)
 on:
   schedule:
-    - cron: "7,37 * * * *"
+    - cron: "37 1 * * *"
+    - cron: "7,37 2-16 * * *"
+    - cron: "7 17 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
