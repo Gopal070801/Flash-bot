@@ -55,7 +55,7 @@ STYLE = {
 - depth: flash or standard only. Tone: lively but factual."""),
     "cricket": ("match|ipl|auction|squad|injury|record|news|explainer", """CHANNEL STYLE (IPL and Indian cricket news, Indian audience):
 - Scope: IPL (all franchises, auction, retention, trades, squads, matches) and the Indian national teams (men, women, U19) incl. their players, BCCI decisions, series and results.
-- skip=true for: domestic cricket (Ranji Trophy, Syed Mushtaq Ali, Vijay Hazare, Duleep, state teams), international cricket that does not involve India or the IPL, fantasy/Dream11 tips, match predictions, betting, personal-life gossip, rumours and speculation.
+- IPL auction/retention/trade stories are IN scope even when they are about uncapped domestic players. skip=true for: stories about domestic tournaments themselves (Ranji Trophy, Syed Mushtaq Ali, Vijay Hazare, Duleep, state teams), international cricket that does not involve India or the IPL, fantasy/Dream11 tips, match predictions, betting, personal-life gossip, rumours and speculation.
 - facts: up to 6 {label,value} pairs ONLY if present in the article (labels like Match, Result, Score, Venue, Series, Player, Price, Team). Keep scores exactly as written.
 - Match reports: result and key performers only. depth: flash or standard."""),
     "tech": ("launch|news|update|explainer", """CHANNEL STYLE (gadget/tech news, Indian audience):
@@ -155,6 +155,40 @@ def mark_seen(it):
 def dup_title(it):
     t = it["title"].lower()
     return any(SequenceMatcher(None, t, x.lower()).ratio() >= 0.85 for x in bucket()["titles"][-300:])
+
+
+STOP = set("the and for with from after over into out his her their its has have will says say said new not that this are was were been who how why what when about than more most just also all one two now vs".split())
+
+
+def toks(t):
+    return {w for w in re.findall(r"[a-z0-9]{3,}", t.lower()) if w not in STOP}
+
+
+def story_dup(k, run):
+    if len(k) < 3:
+        return False
+    refs = list(run) + [set(x["k"]) for x in bucket().get("stories", []) if time.time() - x["t"] < 36 * 3600]
+    nk = {w for w in k if re.search(r"\d", w)}
+    for r in refs:
+        inter = len(k & r)
+        if inter >= 3 and inter / min(len(k), len(r)) >= 0.6:
+            nr = {w for w in r if re.search(r"\d", w)}
+            if nk and nr and nk != nr:
+                continue
+            return True
+    return False
+
+
+def add_story(run, *texts):
+    for t in texts:
+        k = toks(t)
+        if not k:
+            continue
+        run.append(k)
+        if not DRY:
+            b = bucket()
+            b.setdefault("stories", []).append({"t": time.time(), "k": sorted(k)})
+            b["stories"] = b["stories"][-80:]
 
 
 # ---------- sources ----------
@@ -347,6 +381,8 @@ def article_text(it):
                     it["image"] = urljoin(url, m["content"])
     except Exception as e:
         print("text fail:", url, e)
+    if re.search(r"access denied|forbidden|enable javascript|captcha|are you a (robot|human)|request blocked", text[:500], re.I):
+        text = ""
     if len(text) < 300:
         text = (text + "\n" + it["summary"]).strip()
     return re.sub(r"\n{3,}", "\n\n", text)[:6000]
@@ -531,7 +567,7 @@ def build_post(it, ch):
     if it["src"].get("kind") in ("trailer", "song"):
         return build_trailer(it, ch)
     text = article_text(it)
-    titleonly = len(text) < 80
+    titleonly = len(text) < (80 if it["src"].get("trust") == "official" else 200)
     if titleonly:
         if it["src"].get("trust") != "official" or len(it["title"]) < 40:
             return "skip", "article text bahut kam", {}
@@ -585,7 +621,7 @@ def build_post(it, ch):
     if copied(blob, text):
         return "skip", "article se copy", {}
     img = it.get("image") if ch.get("image_mode") == "og" and ok_img(it.get("image", "")) else None
-    return "ok", fmt(head, summ, pts, dates, facts, cat, depth, it, ch, bool(j.get("unconfirmed")) and ch.get("style") == "filmy", lang), {"image": img}
+    return "ok", fmt(head, summ, pts, dates, facts, cat, depth, it, ch, bool(j.get("unconfirmed")) and ch.get("style") == "filmy", lang), {"image": img, "head": head}
 
 
 # ---------- channel runner ----------
@@ -626,7 +662,7 @@ def run_channel(ch):
 
     cands = [it for it in items if sid(it) not in ids and not dup_title(it) and keep(it, ch, now) and not capped(it)]
     cands.sort(key=lambda i: (i["src"].get("tier", 3), -(i["pub"] or now).timestamp()))
-    posted, limit, run_titles = 0, (4 if DRY else 2), []
+    posted, limit, run_titles, run_stories = 0, (4 if DRY else 2), [], []
     if DRY:
         lines = [f"🔎 {cid}: {len(items)} items, filter ke baad {len(cands)} candidates"]
         for k, v in diag.items():
@@ -647,6 +683,10 @@ def run_channel(ch):
             continue
         if capped(it):
             continue
+        if not it["src"].get("kind") and story_dup(toks(it["title"]), run_stories):
+            if not DRY:
+                mark_seen(it)
+            continue
         urgent = bool(ch.get("urgent_override") and URGENT_RE.search(it["title"]))
         over = False
         if not DRY:
@@ -666,6 +706,12 @@ def run_channel(ch):
             else:
                 mark_seen(it)
             continue
+        if not it["src"].get("kind"):
+            if story_dup(toks(extra.get("head", "")), run_stories):
+                if not DRY:
+                    mark_seen(it)
+                continue
+            add_story(run_stories, it["title"], extra.get("head", ""))
         if DRY:
             tag = f"🧪 <i>DRY RUN · {html.escape(cid)} · {html.escape(it['src'].get('name', ''))}</i>\n\n"
             send_post(OWNER, tag + res, extra.get("image"), extra.get("preview"))
