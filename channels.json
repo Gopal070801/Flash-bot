@@ -5,7 +5,7 @@
       "enabled": true,
       "chat_id": "@sscflash",
       "niche": "SSC and central govt exams official updates (MTS, CGL, CHSL, GD, CPO, JE, Steno): notices, admit card, city slip, result, answer key, vacancy, exam dates",
-      "language": "hinglish",
+      "language": "auto",
       "sources": [
         {
           "name": "SSC Official",
@@ -123,8 +123,8 @@
       "enabled": true,
       "chat_id": "@FilmyFlashUpdates",
       "style": "filmy",
-      "niche": "Movies, web series, games and OTT news for Indian audience: Hindi cinema, South/Indian films, Hollywood; trailers, cast and casting, shooting updates, release dates (theatre and OTT), box office, upcoming-film discussion and labelled rumours",
-      "language": "hinglish",
+      "niche": "Movies, web series, games and OTT news for Indian audience: Hindi cinema, South/Indian films, Hollywood; trailers, cast and casting, shooting updates, release dates (theatre and OTT), box office, upcoming-film discussion and rumours (tagged #Rumour)",
+      "language": "auto",
       "sources": [
         {
           "name": "YRF",
@@ -223,6 +223,236 @@
           "type": "youtube",
           "handle": "@marvel",
           "url": "https://www.youtube.com/@marvel",
+          "kind": "trailer",
+          "tier": 2,
+          "trust": "official",
+          "include_keywords": [
+            "trailer",
+            "teaser"
+          ],
+          "exclude_keywords": [
+            "reaction",
+            "review",
+            "breakdown",
+            "explained",
+            "lyrical",
+            "jukebox",
+            "#shorts",
+            "making of"
+          ]
+        },
+        {
+          "name": "Dharma Productions",
+          "handle": "@DharmaMovies",
+          "url": "https://www.youtube.com/@DharmaMovies",
+          "type": "youtube",
+          "kind": "trailer",
+          "tier": 2,
+          "trust": "official",
+          "include_keywords": [
+            "trailer",
+            "teaser"
+          ],
+          "exclude_keywords": [
+            "reaction",
+            "review",
+            "breakdown",
+            "explained",
+            "lyrical",
+            "jukebox",
+            "#shorts",
+            "making of"
+          ]
+        },
+        {
+          "name": "Maddock Films",
+          "handle": "@MaddockFilms",
+          "url": "https://www.youtube.com/@MaddockFilms",
+          "type": "youtube",
+          "kind": "trailer",
+          "tier": 2,
+          "trust": "official",
+          "include_keywords": [
+            "trailer",
+            "teaser"
+          ],
+          "exclude_keywords": [
+            "reaction",
+            "review",
+            "breakdown",
+            "explained",
+            "lyrical",
+            "jukebox",
+            "#shorts",
+            "making of"
+          ]
+        },
+        {
+          "name": "ZEE5",
+          "handle": "@zee5",
+          "url": "https://www.youtube.com/@zee5",
+          "type": "youtube",
+          "kind": "trailer",
+          "tier": 2,
+          "trust": "official",
+          "include_keywords": [
+            "trailer",
+            "teaser"
+          ],
+          "exclude_keywords": [
+            "reaction",
+            "review",
+            "breakdown",
+            "explained",
+            "lyrical",
+            "jukebox",
+            "#shorts",
+            "making of"
+          ]
+        },
+        {
+          "name": "Sony Pictures",
+          "handle": "@sonypictures",
+          "url": "https://www.youtube.com/@sonypictures",
+          "type": "youtube",
+          "kind": "trailer",
+          "tier": 2,
+          "trust": "official",
+          "include_keywords": [
+            "trailer",
+            "teaser"
+          ],
+          "exclude_keywords": [
+            "reaction",
+            "review",
+            "breakdown",
+            "explained",
+            "lyrical",
+            "jukebox",
+            "#shorts",
+            "making of"
+          ]
+        },
+        {
+          "name": "A24",
+          "handle": "@A24",
+          "url": "https://www.youtube.com/@A24",
+          "type": "youtube",
+          "kind": "trailer",
+          "tier": 2,
+          "trust": "official",
+          "include_keywords": [
+            "trailer",
+            "teaser"
+          ],
+          "exclude_keywords": [
+            "reaction",
+            "review",
+            "breakdown",
+            "explained",
+            "lyrical",
+            "jukebox",
+            "#shorts",
+            "making of"
+          ]
+        },
+        {
+          "name": "SonyLIV",
+          "handle": "@SonyLIV",
+          "url": "https://www.youtube.com/@SonyLIV",
+          "type": "youtube",
+          "kind": "trailer",
+          "tier": 2,
+          "trust": "official",
+          "include_keywords": [
+            "trailer",
+            "teaser"
+          ],
+          "exclude_keywords": [
+            "reaction",
+            "review",
+            "breakdown",
+            "explained",
+            "lyrical",
+            "jukebox",
+            "#shorts",
+            "making of"
+          ]
+        },
+        {
+          "name": "Tips Official",
+          "handle": "@TipsOfficial",
+          "url": "https://www.youtube.com/@TipsOfficial",
+          "type": "youtube",
+          "kind": "trailer",
+          "tier": 2,
+          "trust": "official",
+          "include_keywords": [
+            "trailer",
+            "teaser"
+          ],
+          "exclude_keywords": [
+            "reaction",
+            "review",
+            "breakdown",
+            "explained",
+            "lyrical",
+            "jukebox",
+            "#shorts",
+            "making of"
+          ]
+        },
+        {
+          "name": "Universal Pictures",
+          "handle": "@UniversalPictures",
+          "url": "https://www.youtube.com/@UniversalPictures",
+          "type": "youtube",
+          "kind": "trailer",
+          "tier": 2,
+          "trust": "official",
+          "include_keywords": [
+            "trailer",
+            "teaser"
+          ],
+          "exclude_keywords": [
+            "reaction",
+            "review",
+            "breakdown",
+            "explained",
+            "lyrical",
+            "jukebox",
+            "#shorts",
+            "making of"
+          ]
+        },
+        {
+          "name": "PlayStation",
+          "handle": "@PlayStation",
+          "url": "https://www.youtube.com/@PlayStation",
+          "type": "youtube",
+          "kind": "trailer",
+          "tier": 2,
+          "trust": "official",
+          "include_keywords": [
+            "trailer",
+            "teaser"
+          ],
+          "exclude_keywords": [
+            "reaction",
+            "review",
+            "breakdown",
+            "explained",
+            "lyrical",
+            "jukebox",
+            "#shorts",
+            "making of"
+          ]
+        },
+        {
+          "name": "Xbox",
+          "handle": "@Xbox",
+          "url": "https://www.youtube.com/@Xbox",
+          "type": "youtube",
           "kind": "trailer",
           "tier": 2,
           "trust": "official",
@@ -346,7 +576,7 @@
       "chat_id": "@TechFlashUpdates",
       "style": "tech",
       "niche": "Gadget and tech news for Indian audience: smartphone, tablet, laptop and wearable launches in India with specs and official prices, plus important India-focused tech news",
-      "language": "hinglish",
+      "language": "auto",
       "sources": [
         {
           "name": "Samsung India Newsroom",
@@ -557,7 +787,7 @@
       "style": "news",
       "strict_official": true,
       "niche": "Central government job and exam updates in India: Railways (RRB), Banking (IBPS, SBI, RBI, NABARD), Defence, PSU and other central recruitments. No UPSC, no state-specific recruitments",
-      "language": "hinglish",
+      "language": "auto",
       "sources": [
         {
           "name": "IBPS",

@@ -29,15 +29,25 @@ FACT_ICON = [(r"display|screen", "🖥"), (r"processor|chip|soc", "⚙️"), (r"
 URGENT_RE = re.compile(r"admit card|city slip|answer key|result|revised|re-?schedul|postpone|corrigendum|extend|cancel", re.I)
 OFFICIAL_ONLY = {"notification", "result", "admit_card", "answer_key", "date_change"}
 MON = re.compile(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b", re.I)
-LANG = {"hinglish": "Hinglish (Hindi in Roman script mixed with simple English, like WhatsApp)",
+LANG = {"hinglish": "Hinglish (Hindi written in Roman script, mixed with simple English words, like WhatsApp)",
         "hindi": "Hindi in Devanagari script", "english": "simple English"}
+
+
+def pick_lang(ch, it, text):
+    lg = (it["src"].get("lang") or ch.get("language") or "auto").lower()
+    if lg in LANG:
+        return lg
+    blob = (it["title"] + " " + text[:800])
+    letters = [c for c in blob if c.isalpha()]
+    deva = sum(1 for c in letters if "\u0900" <= c <= "\u097f")
+    return "hinglish" if letters and deva / len(letters) > 0.2 else "english"
 STYLE = {
     "news": ("notification|result|admit_card|answer_key|date_change|news|explainer", """- key_points: max 4, only NEW information. Never repeat what is already in summary or important_dates; leave empty if nothing new.
 - facts: leave empty."""),
     "filmy": ("news|release_update|ott|box_office|casting|explainer", """CHANNEL STYLE (film/series/game/OTT news, Indian audience):
 - Cover movies, web series, games, cast/casting, shooting/production updates, release dates (theatre and OTT), box office and upcoming-film discussion.
 - facts: up to 5 {label,value} pairs ONLY if present in the article (labels like Release, OTT, Cast, Director, Collection, Budget, Rating). Keep dates exactly as written in the article. Never make facts for things already in the headline (person's name, profession, age).
-- RUMOURS about films/series/casting/sequels are ALLOWED: set unconfirmed=true and word the summary as 'reports ke mutabiq' / 'unconfirmed'. Never present a rumour as a fact. Official announcements: unconfirmed=false.
+- RUMOURS about films/series/casting/sequels are ALLOWED: set unconfirmed=true. Do NOT write the words 'rumour' or 'unconfirmed' in the post (a hashtag is added automatically); just attribute it naturally ('reportedly' / 'reports ke mutabiq') and never state it as a confirmed fact. Official announcements: unconfirmed=false.
 - box_office: use exact figures from the article, keep words like 'estimate' if the article says so. Skip tiny releases nobody follows.
 - Personal-life gossip (dating, breakup, divorce, family drama) and clickbait: skip=true.
 - depth: flash or standard only. Tone: lively but factual."""),
@@ -55,7 +65,7 @@ STRICT RULES:
 - Use ONLY facts written in the article. Never add or guess dates, prices, vacancies, fees, eligibility, specs, links.
 - Never copy more than 10 consecutive words from the article. Rewrite in your own words.
 - Write dates ONLY inside important_dates (or facts, if the style asks for facts). Do NOT put dates in headline/summary/key_points.
-- Language: {lang}.
+- Language: {lang}. Write the whole post (headline, summary, key_points, labels) in this language only; keep names, titles and technical terms as they appear in the article.
 - skip=true if the item is rumour/speculation, off-topic, vague, clickbait or promotional.
 - depth: "flash" = tiny update (summary <=250 chars, no key_points); "standard" = normal news (summary <=500 chars);
   "detailed" = full notification/launch (summary <=300 chars + up to 6 short key_points with only facts present in the article).
@@ -445,12 +455,13 @@ def copied(out, src, n=15):
 
 
 # ---------- formatting ----------
-def hashtags(ch, blob):
+def hashtags(ch, blob, extra=None):
     tags = list(ch.get("hashtags", []))
     for rx, tag in (ch.get("tag_rules") or {}).items():
         if re.search(rx, blob, re.I) and tag not in tags:
             tags.append(tag)
-    return html.escape(" ".join(tags[:6])) if tags else ""
+    tags = tags[:5 if extra else 6] + [t for t in (extra or []) if t not in tags]
+    return html.escape(" ".join(tags)) if tags else ""
 
 
 def fact_icon(label):
@@ -469,8 +480,6 @@ def fmt(head, summ, pts, dates, facts, cat, depth, it, ch, unc=False):
     if len(summ) > lim:
         summ = summ[:lim - 1].rsplit(" ", 1)[0] + "…"
     parts = [f"{ICON.get(cat, DEFAULT_ICON.get(style, '📢'))} <b>{esc(head)}</b>"]
-    if unc:
-        parts.append("⚠️ <i>Unconfirmed / Rumour</i>")
     parts += ["", esc(summ)]
     if pts:
         parts += [""] + ["• " + esc(p) for p in pts]
@@ -480,7 +489,7 @@ def fmt(head, summ, pts, dates, facts, cat, depth, it, ch, unc=False):
     if dates:
         parts += [""] + [f"📅 {esc(str(d['label']))}: {esc(str(d['date']))}" for d in dates[:5]]
     parts += ["", f'🔗 <a href="{esc(it["link"], quote=True)}">Source</a>']
-    tags = hashtags(ch, it["title"] + " " + head)
+    tags = hashtags(ch, it["title"] + " " + head, ["#Rumour"] if unc else None)
     if tags:
         parts.append(tags)
     if ch.get("footer") and (depth == "detailed" or cat == "notification"):
@@ -514,7 +523,7 @@ def build_post(it, ch):
     user = f"Source: {it['src'].get('name', '')}\nPublished: {pub}\nTitle: {it['title']}\n\nArticle:\n{text}"
     if titleonly:
         user += "\n\nNOTE: PDF text unavailable, only the title is known. Use depth=flash, no important_dates, no facts, no extra facts."
-    system = SYSTEM.format(niche=ch["niche"], lang=LANG.get(ch.get("language", "hinglish"), LANG["hinglish"]), cats=cats, style=srule)
+    system = SYSTEM.format(niche=ch["niche"], lang=LANG[pick_lang(ch, it, text)], cats=cats, style=srule)
     j, info = llm(system, user)
     if j is None:
         return "llmfail", info, {}
