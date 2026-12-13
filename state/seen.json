@@ -1353,7 +1353,10 @@
     "517b5a5e5505d608",
     "b5c96060f22b697a",
     "be3cd8a1227feda5",
-    "b23c4543da30edad"
+    "b23c4543da30edad",
+    "ba2911998eb4b02c",
+    "b7a676b58a079937",
+    "0d9117653c6e55c7"
    ],
    "titles": [
     "Ambala Student Turns AI Learning into Achievement Through Samsung Innovation Campus",
@@ -1554,7 +1557,10 @@
     "Be Venom for Animals Codes (December 2026)",
     "Bed Brawl Codes (December 2026)",
     "OpenAI’s new water and power numbers are missing the big picture",
-    "Ledger tells Taproot users to move funds"
+    "Ledger tells Taproot users to move funds",
+    "How much does it cost to replace an out-of-warranty Samsung Galaxy S25 battery?",
+    "Clean The Stadium Codes (December 2026)",
+    "SIM binding mandatory for new WhatsApp, other messaging app accounts from Jan 1; existing users face phased logout"
    ],
    "stories": [
     {
@@ -1924,6 +1930,39 @@
       "shift",
       "taproot",
       "users"
+     ]
+    },
+    {
+     "t": 1797181679.1122196,
+     "k": [
+      "accounts",
+      "app",
+      "binding",
+      "existing",
+      "face",
+      "jan",
+      "logout",
+      "mandatory",
+      "messaging",
+      "other",
+      "phased",
+      "sim",
+      "users",
+      "whatsapp"
+     ]
+    },
+    {
+     "t": 1797181679.1122282,
+     "k": [
+      "apps",
+      "binding",
+      "india",
+      "january",
+      "made",
+      "mandatory",
+      "messaging",
+      "sim",
+      "starting"
      ]
     }
    ]
