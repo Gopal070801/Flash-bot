@@ -1343,7 +1343,17 @@
     "b136e6c97e01ca46",
     "1221b6ac423178de",
     "c48f9e64a4cf8fa1",
-    "b4ee62cb9fe61e96"
+    "b4ee62cb9fe61e96",
+    "3a37802387955e42",
+    "30349afc2d76157d",
+    "7d69faba67581601",
+    "f0c4673d4c60d635",
+    "5b9300184c5d14f6",
+    "c3966ceaf58a8c2c",
+    "517b5a5e5505d608",
+    "b5c96060f22b697a",
+    "be3cd8a1227feda5",
+    "b23c4543da30edad"
    ],
    "titles": [
     "Ambala Student Turns AI Learning into Achievement Through Samsung Innovation Campus",
@@ -1534,7 +1544,17 @@
     "Gemini Live redesign now lets you talk and type in real time",
     "Researchers derailed AI cyberattacks with video games",
     "Where Is Tinsel Timberlands in Fisch?",
-    "Roll Knights to Fight Codes (December 2026)"
+    "Roll Knights to Fight Codes (December 2026)",
+    "The pros and cons to consider before installing smart home gadgets",
+    "What the flashing orange light on your Ethernet port means",
+    "Carolina Leaners Codes (December 2026)",
+    "Link Start Codes (December 2026)",
+    "I tested a bunch of Switch 2 screen protectors, and these are the best",
+    "Anime Cards X Codes (December 2026)",
+    "Be Venom for Animals Codes (December 2026)",
+    "Bed Brawl Codes (December 2026)",
+    "OpenAI’s new water and power numbers are missing the big picture",
+    "Ledger tells Taproot users to move funds"
    ],
    "stories": [
     {
@@ -1855,6 +1875,55 @@
       "slow",
       "use",
       "video"
+     ]
+    },
+    {
+     "t": 1797179874.0101862,
+     "k": [
+      "ethernet",
+      "flashing",
+      "light",
+      "means",
+      "orange",
+      "port",
+      "your"
+     ]
+    },
+    {
+     "t": 1797179874.0101936,
+     "k": [
+      "blinking",
+      "ethernet",
+      "light",
+      "means",
+      "orange",
+      "port",
+      "your"
+     ]
+    },
+    {
+     "t": 1797179912.8428867,
+     "k": [
+      "funds",
+      "ledger",
+      "move",
+      "taproot",
+      "tells",
+      "users"
+     ]
+    },
+    {
+     "t": 1797179912.842893,
+     "k": [
+      "app",
+      "asks",
+      "due",
+      "flaw",
+      "funds",
+      "ledger",
+      "shift",
+      "taproot",
+      "users"
      ]
     }
    ]
