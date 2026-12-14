@@ -22,15 +22,15 @@
   },
   "iplflash": {
    "day": "2026-12-14",
-   "count": 15,
+   "count": 16,
    "urgent": 0,
    "kinds": {},
-   "last": 1797239549.497742
+   "last": 1797241081.9041102
   }
  },
  "llm": {
   "day": "2026-12-14",
-  "count": 87,
+  "count": 88,
   "warned": false,
   "by": {
    "filmyflash": {
@@ -39,7 +39,7 @@
    },
    "iplflash": {
     "day": "2026-12-14",
-    "count": 25
+    "count": 26
    },
    "techflash": {
     "day": "2026-12-14",
