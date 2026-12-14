@@ -30,7 +30,7 @@
  },
  "llm": {
   "day": "2026-12-14",
-  "count": 5,
+  "count": 6,
   "warned": false,
   "by": {
    "filmyflash": {
@@ -39,7 +39,7 @@
    },
    "iplflash": {
     "day": "2026-12-14",
-    "count": 5
+    "count": 6
    },
    "techflash": {
     "day": "2026-12-13",
