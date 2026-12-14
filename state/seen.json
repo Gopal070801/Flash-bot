@@ -2206,7 +2206,9 @@
     "cab4d981fa042c74",
     "ed015e92a50063d5",
     "8720d07f60d46511",
-    "f17b30f8743eff5c"
+    "f17b30f8743eff5c",
+    "b46b36c0f1686133",
+    "bd13bbd86df94242"
    ],
    "titles": [
     "Ambala Student Turns AI Learning into Achievement Through Samsung Innovation Campus",
@@ -2462,7 +2464,9 @@
     "Microsoft Azure outage affects hundreds of IndiGo flights in India | Explained",
     "Meta apps reportedly down in India; Microsoft Azure outage disrupts over 250 IndiGo flights",
     "Samsung Galaxy Watch 9 drops to a record-low $369.99",
-    "Shokz OpenFit Pro open-ear earbuds drop to $174.95, matching their record low"
+    "Shokz OpenFit Pro open-ear earbuds drop to $174.95, matching their record low",
+    "JBL Charge 6 in Red hits a record low, saving you $80",
+    "Microsoft Azure outage disrupts flights, payments in India, showing cloud’s perils"
    ],
    "stories": [
     {
@@ -3737,7 +3741,11 @@
     "eee25b7ca8919b47",
     "d52e266e72c08ab3",
     "16c16cff9f4ec7a4",
-    "ea1b462a92c5d3f4"
+    "ea1b462a92c5d3f4",
+    "156a74fd145e2f16",
+    "8c955258185d506e",
+    "4ec256d92a460b49",
+    "4ec256d92a460b49"
    ],
    "titles": [
     "BBL previews: Eyes on Khawaja for Brisbane Heat, new era for Sydney Sixers",
@@ -3984,39 +3992,13 @@
     "Explainer: How PSL has found a way to poach players from IPL",
     "IPL auction: A ‘Big Four’ corporate consultant clocking 140kph – Delhi’s Anshuman Hooda",
     "IPL auction: BCCI restores Jansen and Marsh’s fees to PBKS, LSG purses",
-    "India A beats England A by 221 runs, clinches 2-1 win in women’s one-day series"
+    "India A beats England A by 221 runs, clinches 2-1 win in women’s one-day series",
+    "Naqvi gets maiden ODI call-up for Zimbabwe's historic tour of India; Ngarava still unavailable",
+    "Zimbabwe squad for India ODIs — Sikandar Raza to lead; Craig Ervine misses out with injury",
+    "IPL 2027 auction: Five overseas all-rounders to watch out for",
+    "IPL 2027 auction: Five overseas all-rounders to watch out for"
    ],
    "stories": [
-    {
-     "t": 1797152865.1420035,
-     "k": [
-      "2027",
-      "auction",
-      "baker",
-      "buys",
-      "could",
-      "emerge",
-      "england",
-      "expensive",
-      "ipl",
-      "potential",
-      "price",
-      "sonny"
-     ]
-    },
-    {
-     "t": 1797152865.1420095,
-     "k": [
-      "auction",
-      "baker",
-      "england",
-      "eyed",
-      "ipl",
-      "pacer",
-      "sonny",
-      "upcoming"
-     ]
-    },
     {
      "t": 1797154684.6012383,
      "k": [
@@ -5118,6 +5100,33 @@
       "india",
       "series",
       "women"
+     ]
+    },
+    {
+     "t": 1797264530.2266855,
+     "k": [
+      "craig",
+      "ervine",
+      "india",
+      "injury",
+      "lead",
+      "misses",
+      "odis",
+      "raza",
+      "sikandar",
+      "squad",
+      "zimbabwe"
+     ]
+    },
+    {
+     "t": 1797264530.2266943,
+     "k": [
+      "announced",
+      "india",
+      "odi",
+      "squad",
+      "tour",
+      "zimbabwe"
      ]
     }
    ]
