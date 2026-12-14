@@ -14,7 +14,7 @@ GEMINI_KEY, GROQ_KEY = E("GEMINI_API_KEY", ""), E("GROQ_API_KEY", "")
 DRY = E("DRY_RUN", "false").lower() == "true"
 MODELS = [m for m in dict.fromkeys([E("MODEL_NAME", "").strip(), "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]) if m]
 GROQ_MODEL = E("GROQ_MODEL") or "llama-3.3-70b-versatile"
-LLM_RUN_CAP, LLM_DAY_CAP = int(E("LLM_RUN_CAP") or 40), int(E("LLM_DAILY_CAP") or 300)
+LLM_RUN_CAP, LLM_DAY_CAP = int(E("LLM_RUN_CAP") or 48), int(E("LLM_DAILY_CAP") or 520)
 H = {"User-Agent": "Mozilla/5.0 (compatible; TGAutoPoster/2.0)"}
 LIM = {"flash": 280, "standard": 600, "detailed": 1000}
 ICON = {"notification": "📢", "result": "🏆", "admit_card": "🎫", "answer_key": "📝", "date_change": "🗓️", "news": "📰",
@@ -26,8 +26,18 @@ FACT_ICON = [(r"display|screen", "🖥"), (r"processor|chip|soc", "⚙️"), (r"
              (r"ott|stream|platform", "📺"), (r"release|theatre|theater", "🎞"), (r"availab|sale|launch|date", "📅"),
              (r"cast|star|actor|actress|lead", "🎭"), (r"director", "🎬"), (r"producer", "🎥"), (r"music|composer|singer|song", "🎵"),
              (r"writer|story", "✍️"), (r"choreograph", "💃"), (r"costume|designer", "👗"),
-             (r"collection|box|gross|\bnet\b", "💰"), (r"budget", "💵"), (r"rating|imdb", "⭐")]
+             (r"collection|box|gross|\bnet\b", "💰"), (r"budget", "💵"), (r"rating|imdb", "⭐"),
+             (r"weight|thickness", "⚖️"), (r"build|\bip\d", "🛡"), (r"view|record|stat|sales|users|runs|wicket|average|strike", "📊")]
 URGENT_RE = re.compile(r"admit card|city slip|answer key|result|revised|re-?schedul|postpone|corrigendum|extend|cancel", re.I)
+HYPE_RE = re.compile(r"record|historic|all-time|biggest|highest|most[- ]watched|crore|million views|\bviews\b|blockbuster|viral|trending|first-ever|milestone|fastest|hat-?trick|\bcentury\b|double century|world record|sold out|billion|shatter|smash|surpass|opening day|day \d+ collection|first look|motion poster|poster|title reveal|sensation", re.I)
+POSTER_RE = re.compile(r"poster|first look|look reveal|title reveal|character reveal|release date", re.I)
+CANON = [("display", r"display|screen"), ("processor", r"processor|chip|\bsoc\b|cpu"), ("ram", r"\bram\b|storage|memory"),
+         ("camera", r"camera|selfie"), ("battery", r"battery|charging"), ("os", r"\bos\b|software|android|\bios\b"),
+         ("weight", r"weight|thickness|dimension"), ("build", r"\bip\d|build|protection|dust|water"),
+         ("price", r"price|cost|mrp"), ("avail", r"availab|sale|launch|date")]
+SPEC_LABEL = {"display": "Display", "processor": "Processor", "ram": "RAM/Storage", "camera": "Camera", "battery": "Battery",
+              "os": "OS", "weight": "Weight", "build": "Build"}
+SPEC_ORDER = ["display", "processor", "ram", "camera", "battery", "os", "weight", "build", "price", "avail"]
 OFFICIAL_ONLY = {"notification", "result", "admit_card", "answer_key", "date_change"}
 MON = re.compile(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b", re.I)
 LANG = {"hinglish": "Hinglish (Hindi written in Roman script, mixed with simple English words, like WhatsApp)",
@@ -44,10 +54,15 @@ def pick_lang(ch, it, text):
     return "hinglish" if letters and deva / len(letters) > 0.2 else "english"
 STYLE = {
     "news": ("notification|result|admit_card|answer_key|date_change|news|explainer", """- key_points: max 4, only NEW information. Never repeat what is already in summary or important_dates; leave empty if nothing new.
-- facts: leave empty."""),
+- facts: STATS only, max 4 {label,value} (e.g. Vacancies, Candidates, Cut-off, Pass %), and only numbers printed in the article; otherwise leave empty.
+- HYPE: big, widely-followed developments (record numbers, major results, large vacancy counts) are worth posting.
+- quote: only for a statement by a named official/minister; otherwise empty."""),
     "filmy": ("news|release_update|ott|box_office|casting|explainer", """CHANNEL STYLE (film/series/game/OTT news, Indian audience):
 - Cover movies, web series, cast/casting, shooting/production updates, release dates (theatre and OTT), box office and upcoming-film discussion.
-- facts: keep the post natural, NOT a data sheet. Default is NO facts (empty list). Add at most 2 facts, and only when they ARE the news: OTT platform, Collection (box office figures), Budget, Rating, or Cast/Director only when the story is about casting, a new cast member or a director change. Never list Cast/Director just because the article mentions them, and never repeat anything already in the headline or summary.
+- HYPE and STATS ARE wanted: record-breaking numbers, big opening/day-wise collections, most-viewed trailer/teaser numbers, milestones, viral/trending moments, big announcements. For these put the key numbers in facts (label like Opening day, Day 3, Total, Views, Screens, Record), max 4, exactly as printed in the article.
+- OFFICIAL POSTERS, first-look posters, motion posters, title reveals, character posters and release-date announcements ARE in scope (not promotional): depth=flash, headline names the film/series and what was revealed.
+- facts: keep the post natural, NOT a data sheet. Otherwise default is NO facts (empty list); for non-stats news at most 2 facts, only when they ARE the news: OTT platform, Collection, Budget, Rating, or Cast/Director only when the story is about casting, a new cast member or a director change. Never repeat anything already in the headline or summary.
+- quote: a star/director/producer statement that is the news -> use quote (exact words).
 - important_dates: only a release or OTT-premiere date that the story is about, at most 1. No event dates, past dates, or dates already given in the summary; otherwise empty.
 - RUMOURS about films/series/casting/sequels are ALLOWED: set unconfirmed=true. Do NOT write the words 'rumour' or 'unconfirmed' in the post (a hashtag is added automatically); just attribute it naturally ('reportedly' / 'reports ke mutabiq') and never state it as a confirmed fact. Official announcements: unconfirmed=false.
 - box_office: use exact figures from the article, keep words like 'estimate' if the article says so. Skip tiny releases nobody follows.
@@ -57,14 +72,18 @@ STYLE = {
     "cricket": ("match|ipl|auction|squad|injury|record|news|explainer", """CHANNEL STYLE (IPL and Indian cricket news, Indian audience):
 - Scope: IPL (all franchises, auction, retention, trades, squads, matches) and the Indian national teams (men, women, U19) incl. their players, BCCI decisions, series and results.
 - IPL auction/retention/trade stories are IN scope even when they are about uncapped domestic players. skip=true for: stories about domestic tournaments themselves (Ranji Trophy, Syed Mushtaq Ali, Vijay Hazare, Duleep, state teams), international cricket that does not involve India or the IPL, fantasy/Dream11 tips, match predictions, betting, personal-life gossip, rumours and speculation.
-- facts: keep the post natural, NOT a data sheet. Default is NO facts (empty list). Add at most 2, only when they are the news (e.g. Score line, auction Price). Never add labels like Team, Player, Result, Venue or Match; put results and performers in the summary instead. Keep scores exactly as written.
+- HYPE and STATS ARE wanted: records, milestones, centuries/five-wicket hauls, big chases, auction record prices, career numbers. For these put the key numbers in facts (label like Runs, Balls, Strike rate, Wickets, Economy, Average, Price, Record), max 4, exactly as printed.
+- facts: otherwise keep the post natural (empty list or max 2, only when they are the news). Never add labels like Team, Player, Result, Venue or Match; put results and performers in the summary instead. Keep scores exactly as written.
+- quote: a player/coach/captain/BCCI statement that is the news -> use quote (exact words).
 - important_dates: only an upcoming match/auction/series date the story announces; otherwise empty.
 - Match reports: result and key performers only. depth: flash or standard."""),
     "tech": ("launch|news|update|explainer", """CHANNEL STYLE (consumer tech news, Indian audience):
 - Scope: phones/tablets/laptops/wearables, AI tools and models, apps and software features (WhatsApp, Instagram, YouTube, Google, Android, iOS, Windows), telecom (Jio, Airtel, Vi, 5G, satellite internet, TRAI/DoT rules), cybersecurity incidents or scams that affect ordinary users, chips and gaming hardware.
 - Prefer news relevant to India or globally major. skip=true for: US-only offers/carrier plans/store openings, startup funding, valuations, stock or earnings news, layoffs, B2B/enterprise IT deals.
 - For AI/app/software/telecom news: facts = [] unless a price or date is the point; the summary explains in simple words what changed and why it matters to users.
-- facts: for phone/tablet/laptop/wearable launches give up to 9 {label,value} in this order when present: Display, Processor, RAM/Storage, Camera, Battery, OS, Price (India), Availability. Values short (<=70 chars), copied faithfully from the article.
+- facts: for phone/tablet/laptop/wearable launches give up to 12 {label,value} in this order: Display (size, panel, refresh rate), Processor, RAM/Storage, Camera (rear + front), Battery (capacity + charging watts), OS, Weight (and thickness), Build (IP rating), Price (India), Availability. NEVER skip a spec the article states: go through this list one by one and include every item that is present. Values short (<=90 chars), copied faithfully from the article.
+- HYPE and STATS ARE wanted: record sales, user milestones (e.g. 1 billion users), benchmark scores, market-share numbers, big viral features. Put key numbers in facts (label like Users, Sales, Score, Share), max 4, exactly as printed.
+- quote: a CEO/executive/official statement that is the news -> use quote (exact words).
 - Rumours/leaks/'tipped'/'expected' items: skip=true unless it is an official company announcement.
 - Deal lists, discount/sale roundups, buying guides, reviews, comparisons, promotional content: skip=true.
 - Company PR about CSR, events, invitations, user stories, camera/feature promotions: skip=true unless it announces a product launch, India price or India availability.
@@ -75,7 +94,8 @@ SYSTEM = """You write posts for a Telegram channel about: {niche}.
 Return ONLY one JSON object, no markdown, no extra text.
 STRICT RULES:
 - Use ONLY facts written in the article. Never add or guess dates, prices, vacancies, fees, eligibility, specs, links.
-- Never copy more than 10 consecutive words from the article. Rewrite in your own words.
+- Never copy more than 10 consecutive words from the article. Rewrite in your own words. (Only quote.text is allowed to be copied, see below.)
+- quote: if a named person (player, actor, official, CEO, minister) made a direct statement and that statement IS the news or its key part, copy its most important part EXACTLY as printed in the article: same words, same language, ONE continuous excerpt of 4-40 words, no ellipsis, no paraphrase, no merging of two quotes. Put the speaker name in quote.speaker. Do not repeat its words in summary/key_points. Otherwise quote = {{"speaker":"","text":""}}.
 - Write dates ONLY inside important_dates (or facts, if the style asks for facts). Do NOT put dates in headline/summary/key_points.
 - Language: {lang}. Write the whole post (headline, summary, key_points, labels) in this language only; keep names, titles and technical terms as they appear in the article.
 - skip=true if the item is rumour/speculation, off-topic, vague, clickbait or promotional.
@@ -84,7 +104,7 @@ STRICT RULES:
 - category: one of {cats}
 - confidence: 0 to 1, how sure you are that everything is supported by the article.
 {style}
-JSON schema: {{"skip":false,"skip_reason":"","category":"","depth":"","headline":"","summary":"","key_points":[],"important_dates":[{{"label":"","date":""}}],"facts":[{{"label":"","value":""}}],"unconfirmed":false,"confidence":0.0}}"""
+JSON schema: {{"skip":false,"skip_reason":"","category":"","depth":"","headline":"","summary":"","key_points":[],"important_dates":[{{"label":"","date":""}}],"facts":[{{"label":"","value":""}}],"quote":{{"speaker":"","text":""}},"unconfirmed":false,"confidence":0.0}}"""
 
 seen, log, CH = {}, {}, ""
 llm_calls = 0
@@ -357,6 +377,8 @@ def keep(it, ch, now):
     must = src.get("must_keywords")
     if must and not has_kw(blob, must):
         return False
+    if src.get("kind") == "song" and old_song(it, now):
+        return False
     if it["pub"] and now - it["pub"] > timedelta(hours=24 * 14 if DRY else src.get("max_age_hours") or ch["schedule"].get("max_age_hours", 48)):
         return False
     return True
@@ -367,7 +389,7 @@ def ok_img(u):
 
 
 # ---------- article text ----------
-def article_text(it):
+def article_text(it, limit=6000):
     url, text = it["link"], ""
     try:
         if url.lower().split("?")[0].endswith(".pdf"):
@@ -379,7 +401,7 @@ def article_text(it):
             import trafilatura
             r = requests.get(url, headers=H, timeout=30)
             text = trafilatura.extract(r.text, include_comments=False, include_tables=True) or ""
-            if not it.get("image"):
+            if not it.get("image") or POSTER_RE.search(it["title"]):
                 soup = BeautifulSoup(r.text, "html.parser")
                 m = soup.find("meta", attrs={"property": "og:image"}) or soup.find("meta", attrs={"name": "twitter:image"})
                 if m and m.get("content"):
@@ -390,7 +412,7 @@ def article_text(it):
         text = ""
     if len(text) < 300:
         text = (text + "\n" + it["summary"]).strip()
-    return re.sub(r"\n{3,}", "\n\n", text)[:6000]
+    return re.sub(r"\n{3,}", "\n\n", text)[:limit]
 
 
 # ---------- LLM ----------
@@ -505,6 +527,105 @@ def copied(out, src, n=15):
     return any(" ".join(ow[i:i + n]) in grams for i in range(len(ow) - n + 1))
 
 
+def canon(label):
+    for k, rx in CANON:
+        if re.search(rx, label, re.I):
+            return k
+    return None
+
+
+def spec_scan(text):
+    """Regex se article ke specs nikalo (LLM chhod de toh bhi). Sirf article ke words."""
+    t = re.sub(r"\s+", " ", text)
+    out = {}
+    m = re.search(r"(\d\.\d{1,2})\s?-?\s?(?:inch|\")", t, re.I)
+    if m:
+        ctx = t[max(0, m.start() - 60): m.end() + 140]
+        pn = re.search(r"\b(Super AMOLED|Dynamic AMOLED(?: 2X)?|AMOLED|P-OLED|LTPO[\w ]{0,12}OLED|OLED|IPS LCD|LCD|Super Retina XDR|Liquid Retina|Retina)\b", ctx, re.I)
+        hz = re.search(r"(\d{2,3})\s?Hz", ctx)
+        out["display"] = f"{m.group(1)}-inch" + (f" {pn.group(1)}" if pn else "") + (f", {hz.group(1)}Hz" if hz else "")
+    pm = (re.search(r"\b(Snapdragon (?:\d[\w+]*(?: Gen ?\d)?(?: Elite)?|8s? Gen ?\d|7s? Gen ?\d|6 Gen ?\d|4 Gen ?\d|8 Elite)(?: \w+)?)", t)
+          or re.search(r"\b(Dimensity \d{3,5}\w*(?: \w+)?)", t) or re.search(r"\b(Exynos \d{3,4}\w*)", t)
+          or re.search(r"\b((?:Google )?Tensor G\d)", t) or re.search(r"\b(Apple (?:A\d{2}|M\d)(?: Pro| Max| Ultra| Bionic)?)", t)
+          or re.search(r"\b(A\d{2}(?: Pro| Bionic))", t) or re.search(r"\b(Kirin \d+\w*)", t)
+          or re.search(r"\b(Helio G\d+\w*)", t) or re.search(r"\b(Unisoc \w+)", t))
+    if pm:
+        out["processor"] = pm.group(1).strip()
+    rams = sorted(set(re.findall(r"(\d{1,2})\s?GB\s?(?:of\s)?(?:LPDDR\w*\s)?RAM", t, re.I)), key=int)
+    sto = sorted({a or b + "TB" for a, b in re.findall(r"\b(?:(64|128|256|512)\s?GB|\b([12])\s?TB)\b", t)} , key=lambda x: (x.endswith("TB"), int(re.sub(r"\D", "", x))))
+    sto = [x if x.endswith("TB") else x + "GB" for x in sto]
+    if rams or sto:
+        out["ram"] = ("/".join(r + "GB" for r in rams[:3]) + " RAM" if rams else "") + (", " if rams and sto else "") + ("/".join(sto[:4]) + " storage" if sto else "")
+    rear = selfie = ""
+    for sn in re.split(r"(?<=[.!?])\s", t):
+        mps = re.findall(r"\d{1,3}\s?MP", sn)
+        if not mps:
+            continue
+        if re.search(r"selfie|front", sn, re.I):
+            selfie = selfie or mps[0].replace(" ", "")
+        elif re.search(r"camera|rear|main|primary|sensor|lens", sn, re.I) and not rear:
+            rear = " + ".join(dict.fromkeys(x.replace(" ", "") for x in mps[:3]))
+    if rear or selfie:
+        out["camera"] = rear + (", " if rear and selfie else "") + (f"Front {selfie}" if selfie else "")
+    bm = re.search(r"(\d[\d,]{3,5})\s?mAh", t, re.I)
+    if bm:
+        w = re.search(r"(\d{2,3})\s?W\b(?=[^.]{0,40}charg)", t, re.I) or re.search(r"charg\w*[^.]{0,40}?(\d{2,3})\s?W\b", t, re.I)
+        out["battery"] = f"{bm.group(1)} mAh" + (f", {w.group(1)}W charging" if w else "")
+    wm = re.search(r"weigh\w*[^.\d]{0,40}(\d{2,4}(?:\.\d)?)\s?(g|grams|kg)\b", t, re.I)
+    tm = re.search(r"(\d\.\d{1,2})\s?mm[^.]{0,20}(?:thick|thin|slim)", t, re.I) or re.search(r"(?:thick|thin|slim)\w*[^.\d]{0,30}(\d\.\d{1,2})\s?mm", t, re.I)
+    if wm or tm:
+        out["weight"] = (f"{wm.group(1)}{'kg' if wm.group(2).lower() == 'kg' else 'g'}" if wm else "") + (", " if wm and tm else "") + (f"{tm.group(1)}mm thick" if tm else "")
+    om = re.search(r"\b(Android \d{1,2}|iOS \d{2}|One UI \d(?:\.\d)?|HyperOS \d|OxygenOS \d+|ColorOS \d+|Funtouch OS \d+|HarmonyOS ?[\w.]*|watchOS \d+|Wear OS \d)", t)
+    if om:
+        out["os"] = om.group(1)
+    ip = re.search(r"\b(IP\s?\d{2}(?:/IP\s?\d{2})?)", t)
+    if ip:
+        out["build"] = ip.group(1).replace(" ", "")
+    return out
+
+
+def spec_fill(text, facts):
+    sc = spec_scan(text)
+    if sum(1 for k in ("display", "processor", "ram", "camera", "battery") if k in sc) < 3:
+        return facts
+    have = {canon(l) for l, _ in facts}
+    for k in SPEC_ORDER:
+        if k in sc and k not in have and sc[k].strip():
+            facts.append((SPEC_LABEL[k], sc[k].strip()[:90]))
+    return sorted(facts, key=lambda f: SPEC_ORDER.index(canon(f[0])) if canon(f[0]) in SPEC_ORDER else 99)
+
+
+def _flat(s):
+    s = s.lower().replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"').replace("–", "-").replace("—", "-")
+    return " " + re.sub(r"\W+", " ", s).strip() + " "
+
+
+def check_quote(j, text):
+    """LLM ka quote article mein hubahu hona chahiye (punctuation ignore). Warna quote hata do."""
+    q = j.get("quote")
+    if not isinstance(q, dict):
+        return None
+    qt, sp = str(q.get("text") or "").strip().strip('"“”‘’\' '), str(q.get("speaker") or "").strip()
+    n = len(qt.split())
+    if not qt or not sp or n < 4 or n > 45 or "…" in qt or "..." in qt:
+        return None
+    if _flat(qt) not in _flat(text):
+        return None
+    if not any(w in _flat(text) for w in _flat(sp).split() if len(w) > 2):
+        return None
+    return qt, sp[:60]
+
+
+def old_song(it, now):
+    """Purane gaane (title mein purana saal ya (c) saal) skip."""
+    pub = it["pub"] or now
+    thr = pub.year if pub.month > 2 else pub.year - 1
+    yrs = [int(x) for x in re.findall(r"\b(19[5-9]\d|20[0-4]\d)\b", it["title"])]
+    yrs += [int(x) for x in re.findall(r"[©℗]\s*(?:&\s*[©℗]\s*)?(\d{4})", it["summary"])]
+    yrs += [int(x) for x in re.findall(r"(?:copyright|\(c\)|\(p\))\s*(\d{4})", it["summary"], re.I)]
+    return any(1950 <= y < thr for y in yrs)
+
+
 # ---------- formatting ----------
 def hashtags(ch, blob, extra=None):
     tags = list(ch.get("hashtags", []))
@@ -522,7 +643,7 @@ def fact_icon(label):
     return "🔹"
 
 
-def fmt(head, summ, pts, dates, facts, cat, depth, it, ch, unc=False, lang="english"):
+def fmt(head, summ, pts, dates, facts, cat, depth, it, ch, unc=False, lang="english", quote=None):
     esc, lim, style = html.escape, LIM[depth], ch.get("style", "news")
     if depth == "flash":
         pts = []
@@ -531,16 +652,18 @@ def fmt(head, summ, pts, dates, facts, cat, depth, it, ch, unc=False, lang="engl
     if len(summ) > lim:
         summ = summ[:lim - 1].rsplit(" ", 1)[0] + "…"
     parts = [f"{ICON.get(cat, DEFAULT_ICON.get(style, '📢'))} <b>{esc(head)}</b>"]
-    parts += ["", esc(summ)]
+    parts += ["", f"<b>{esc(summ)}</b>"]
+    if quote:
+        parts += ["", f"<blockquote><b>“{esc(quote[0])}”</b>\n<b>— {esc(quote[1])}</b></blockquote>"]
     if pts:
-        parts += [""] + ["• " + esc(p) for p in pts]
+        parts += [""] + [f"<b>• {esc(p)}</b>" for p in pts]
     if facts:
-        parts += [""] + (["<b>Key specs</b>"] if style == "tech" and len(facts) >= 3 else [])
-        parts += [f"{fact_icon(l)} <b>{esc(l)}:</b> {esc(v)}" for l, v in facts[:9]]
+        parts += [""] + (["<b>📋 Key specs</b>"] if style == "tech" and len(facts) >= 3 else [])
+        parts += [f"<b>{fact_icon(l)} {esc(l)}: {esc(v)}</b>" for l, v in facts[:12]]
     if dates:
-        parts += [""] + [f"📅 {esc(str(d['label']))}: {esc(str(d['date']))}" for d in dates[:5]]
+        parts += [""] + [f"<b>📅 {esc(str(d['label']))}: {esc(str(d['date']))}</b>" for d in dates[:5]]
     if ch.get("show_source", True):
-        parts += ["", f'🔗 <a href="{esc(it["link"], quote=True)}">Source</a>']
+        parts += ["", f'<b>🔗 <a href="{esc(it["link"], quote=True)}">Source</a></b>']
     tags = hashtags(ch, it["title"] + " " + head, ["#Rumour"] if unc else None)
     if tags:
         parts.append(tags)
@@ -548,7 +671,7 @@ def fmt(head, summ, pts, dates, facts, cat, depth, it, ch, unc=False, lang="engl
     if isinstance(ft, dict):
         ft = ft.get(lang) or ft.get("english") or ""
     if ft and (depth == "detailed" or cat == "notification"):
-        parts.append(esc(ft))
+        parts.append(f"<b>{esc(ft)}</b>")
     return "\n".join(parts)[:4096]
 
 
@@ -560,9 +683,9 @@ def build_trailer(it, ch):
         icon = "🎬"
         label = ("Watch official trailer" if re.search(r"trailer", title, re.I) else
                  "Watch official teaser" if re.search(r"teaser", title, re.I) else "Watch promo")
-    parts = [f"{icon} <b>{html.escape(title)}</b>", "", f'▶️ <a href="{html.escape(it["link"], quote=True)}">{label}</a>']
+    parts = [f"{icon} <b>{html.escape(title)}</b>", "", f'<b>▶️ <a href="{html.escape(it["link"], quote=True)}">{label}</a></b>']
     if it.get("author"):
-        parts.append(f"📺 {html.escape(it['author'])}")
+        parts.append(f"<b>📺 {html.escape(it['author'])}</b>")
     tags = hashtags(ch, title)
     if tags:
         parts.append(tags)
@@ -572,7 +695,7 @@ def build_trailer(it, ch):
 def build_post(it, ch):
     if it["src"].get("kind") in ("trailer", "song"):
         return build_trailer(it, ch)
-    text = article_text(it)
+    text = article_text(it, 9000 if ch.get("style") == "tech" else 6000)
     titleonly = len(text) < (80 if it["src"].get("trust") == "official" else 200)
     if titleonly:
         if it["src"].get("trust") != "official" or len(it["title"]) < 40:
@@ -616,6 +739,8 @@ def build_post(it, ch):
             lab, val = str(f["label"]).strip()[:30], str(f["value"]).strip()[:90]
             if fact_ok(val, tl, tn, tnorm):
                 facts.append((lab, val))
+    if style == "tech" and not titleonly:
+        facts = [f for f in spec_fill(text, facts) if fact_ok(f[1], tl, tn, tnorm)]
     head, summ = str(j.get("headline", "")).strip(), str(j.get("summary", "")).strip()
     pts = [str(p).strip() for p in (j.get("key_points") or []) if str(p).strip()]
     if not head or not summ or bad_nums(head, tnorm) or bad_nums(summ, tnorm):
@@ -626,8 +751,9 @@ def build_post(it, ch):
         return "skip", "exclude keyword output mein", {}
     if copied(blob, text):
         return "skip", "article se copy", {}
+    quote = check_quote(j, text) if not titleonly else None
     img = it.get("image") if ch.get("image_mode") == "og" and ok_img(it.get("image", "")) else None
-    return "ok", fmt(head, summ, pts, dates, facts, cat, depth, it, ch, bool(j.get("unconfirmed")) and ch.get("style") == "filmy", lang), {"image": img, "head": head}
+    return "ok", fmt(head, summ, pts, dates, facts, cat, depth, it, ch, bool(j.get("unconfirmed")) and ch.get("style") == "filmy", lang, quote), {"image": img, "head": head}
 
 
 # ---------- channel runner ----------
@@ -667,7 +793,11 @@ def run_channel(ch):
         return bool(not DRY and k in kcaps and kdone.get(k, 0) >= kcaps[k])
 
     cands = [it for it in items if sid(it) not in ids and not dup_title(it) and keep(it, ch, now) and not capped(it)]
-    cands.sort(key=lambda i: (i["src"].get("tier", 3), -(i["pub"] or now).timestamp()))
+    def prio(i):
+        t, k = i["title"], i["src"].get("kind")
+        return (2 if (k == "trailer" or POSTER_RE.search(t)) else 1 if k == "song" else 0) + (2 if HYPE_RE.search(t) else 0)
+
+    cands.sort(key=lambda i: (i["src"].get("tier", 3), -prio(i), -(i["pub"] or now).timestamp()))
     posted, limit, run_titles, run_stories, blocked, skips = 0, (4 if DRY else int(ch.get("max_per_run", 5))), [], [], "", 0
     last0 = cl.get("last", 0)
     t_start, next_ok = time.time(), 0.0
@@ -684,7 +814,7 @@ def run_channel(ch):
                 if v[0]["src"].get("_sample"):
                     lines.append(f"row: {v[0]['src']['_sample']}")
         notify("\n".join(lines))
-    for it in cands[:10]:
+    for it in cands[:40]:
         if posted >= limit:
             break
         if any(SequenceMatcher(None, it["title"].lower(), t.lower()).ratio() >= 0.85 for t in run_titles):
@@ -697,11 +827,11 @@ def run_channel(ch):
             if not DRY:
                 mark_seen(it)
             continue
-        urgent = bool(ch.get("urgent_override") and URGENT_RE.search(it["title"]))
+        urgent = bool((ch.get("urgent_override") and URGENT_RE.search(it["title"])) or (ch.get("hype_override") and HYPE_RE.search(it["title"])))
         over = False
         if not DRY:
             over = not (time.time() - last0 >= sch["min_gap_minutes"] * 60 and cl["count"] < sch["posts_per_day"])
-            if over and not (urgent and cl["urgent"] < 3):
+            if over and not (urgent and cl["urgent"] < int(ch.get("urgent_max", 3))):
                 blocked = "gap/daily cap"
                 continue
         if not DRY and posted > 0 and time.time() - t_start + max(0.0, next_ok - time.time()) > budget:
