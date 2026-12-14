@@ -381,7 +381,13 @@
     "6b3402c561386c99",
     "6b827b7aa4e6a699",
     "2591ef01f28c3dae",
-    "20793ad9e5782de0"
+    "20793ad9e5782de0",
+    "f4b8aa5a38e7c8e0",
+    "ad9d8327be48dcdf",
+    "ffa2001708d4b6a5",
+    "653721cf91890c6c",
+    "8de2ea84758f7a00",
+    "fc4cc965589b2975"
    ],
    "titles": [
     "#SaifAliKhan and #PreityZinta's banter never misses ❤️| #SalaamNamaste | #drama | #romcom",
@@ -631,7 +637,13 @@
     "One Year Later, Jake Reiner Sets The Record Straight About His Parents’ Death",
     "'Mayan 'BO day 11: Jayasurya's film crosses Rs 60 Cr worldwide",
     "Abhishek Bachchan: 'King is for Suhana Khan'",
-    "'Train' Vs 'O.M: Operation Mole' BO: Vijay's film earns Rs 37 lakh"
+    "'Train' Vs 'O.M: Operation Mole' BO: Vijay's film earns Rs 37 lakh",
+    "Denis Villeneuve Reveals The “Most Important Decision” He’ll Make For His Bond Movie",
+    "Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Adore This Idea’",
+    "Maatrubhumi BO day 10: Salman adds Rs 1.40 cr to the tally",
+    "King Trailer: Siddharth Anand confirms December 14 launch",
+    "'Vrushakarma' vs 'AOT' BO: Naga Chaitanya's film behind DQ starrer",
+    "'Doomsday' and 'Dune' clash to rake in USD 1.07 billion"
    ],
    "stories": [
     {
@@ -1267,6 +1279,107 @@
       "update",
       "vijay"
      ]
+    },
+    {
+     "t": 1797217669.1109178,
+     "k": [
+      "bond",
+      "decision",
+      "denis",
+      "important",
+      "make",
+      "movie",
+      "reveals",
+      "villeneuve"
+     ]
+    },
+    {
+     "t": 1797217669.110927,
+     "k": [
+      "007",
+      "bond",
+      "calls",
+      "casting",
+      "choice",
+      "denis",
+      "important",
+      "villeneuve"
+     ]
+    },
+    {
+     "t": 1797217674.90289,
+     "k": [
+      "anand",
+      "confirms",
+      "december",
+      "king",
+      "launch",
+      "siddharth",
+      "trailer"
+     ]
+    },
+    {
+     "t": 1797217674.9028971,
+     "k": [
+      "anand",
+      "confirmed",
+      "director",
+      "king",
+      "launch",
+      "siddharth",
+      "today",
+      "trailer"
+     ]
+    },
+    {
+     "t": 1797217904.3603177,
+     "k": [
+      "aot",
+      "behind",
+      "chaitanya",
+      "film",
+      "naga",
+      "starrer",
+      "vrushakarma"
+     ]
+    },
+    {
+     "t": 1797217904.3603253,
+     "k": [
+      "aakasamlo",
+      "box",
+      "office",
+      "oka",
+      "tara",
+      "update",
+      "vrushakarma"
+     ]
+    },
+    {
+     "t": 1797217967.9358582,
+     "k": [
+      "billion",
+      "clash",
+      "doomsday",
+      "dune",
+      "rake",
+      "usd"
+     ]
+    },
+    {
+     "t": 1797217967.9358659,
+     "k": [
+      "avengers",
+      "box",
+      "clash",
+      "doomsday",
+      "dune",
+      "expected",
+      "major",
+      "office",
+      "part",
+      "three"
+     ]
     }
    ]
   },
@@ -1480,7 +1593,11 @@
     "24e9c6dc58b3579e",
     "ee59797191313f70",
     "7fcfb31293aff180",
-    "8664bcfeac301c98"
+    "8664bcfeac301c98",
+    "2c01fc4e838a3af8",
+    "2ea2a5a4c64c7c7f",
+    "b510083720465b75",
+    "46afc0677e333fa0"
    ],
    "titles": [
     "Ambala Student Turns AI Learning into Achievement Through Samsung Innovation Campus",
@@ -1691,7 +1808,11 @@
     "The clever way you can turn any smartphone into a pocket-sized thermal camera",
     "Never do these 10 things while on public Wi-Fi",
     "What happens when you plug too many things into your USB ports",
-    "Why you need to stop blindly scanning public QR codes (and what to check first)"
+    "Why you need to stop blindly scanning public QR codes (and what to check first)",
+    "Anthropic CEO Dario Amodei warns 'we don't know how' AI models work",
+    "Microsoft Azure outage disrupts cloud services across multiple regions; 80% of affected VMs restored",
+    "IndiGo flight services rescheduled or cancelled due to Microsoft Azure disruption",
+    "IndiGo flight disruption due to Microsoft outage impacts air travellers across the world"
    ],
    "stories": [
     {
@@ -2225,6 +2346,96 @@
       "safe",
       "scams",
       "stay"
+     ]
+    },
+    {
+     "t": 1797218205.876,
+     "k": [
+      "amodei",
+      "anthropic",
+      "ceo",
+      "dario",
+      "don",
+      "know",
+      "models",
+      "warns",
+      "work"
+     ]
+    },
+    {
+     "t": 1797218205.876007,
+     "k": [
+      "admits",
+      "anthropic",
+      "ceo",
+      "current",
+      "difficult",
+      "fully",
+      "models",
+      "remain",
+      "understand",
+      "unpredictable"
+     ]
+    },
+    {
+     "t": 1797218213.4751549,
+     "k": [
+      "across",
+      "affected",
+      "azure",
+      "cloud",
+      "disrupts",
+      "microsoft",
+      "multiple",
+      "outage",
+      "regions",
+      "restored",
+      "services",
+      "vms"
+     ]
+    },
+    {
+     "t": 1797218213.4751623,
+     "k": [
+      "azure",
+      "cloud",
+      "flight",
+      "impacts",
+      "microsoft",
+      "operations",
+      "outage",
+      "services"
+     ]
+    },
+    {
+     "t": 1797218466.3828208,
+     "k": [
+      "across",
+      "air",
+      "disruption",
+      "due",
+      "flight",
+      "impacts",
+      "indigo",
+      "microsoft",
+      "outage",
+      "travellers",
+      "world"
+     ]
+    },
+    {
+     "t": 1797218466.3828282,
+     "k": [
+      "azure",
+      "cancellations",
+      "causes",
+      "disruptions",
+      "flight",
+      "global",
+      "indigo",
+      "major",
+      "microsoft",
+      "outage"
      ]
     }
    ]
