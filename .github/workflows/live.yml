@@ -1,0 +1,43 @@
+name: live
+
+# Sirf IPL/India live scorecard. cron-job.org se har 5 min dispatch hota hai (post.yml jaisa hi POST, URL mein live.yml)
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "true = sirf owner chat mein preview"
+        default: "false"
+
+concurrency:
+  group: tg-live
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - run: pip install -q requests
+
+      - name: Live score
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          OWNER_ID: ${{ secrets.OWNER_ID }}
+        run: python live.py
+
+      - name: Commit state
+        if: always()
+        run: |
+          [ -f state/live.json ] || exit 0
+          git config user.name "tg-bot"
+          git config user.email "tg-bot@users.noreply.github.com"
+          git add state/live.json
+          git diff --cached --quiet && exit 0
+          git commit -m "live state"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 4; done
