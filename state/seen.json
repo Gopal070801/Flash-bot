@@ -2205,7 +2205,8 @@
     "3a2bfdbfcfb2ba0f",
     "cab4d981fa042c74",
     "ed015e92a50063d5",
-    "8720d07f60d46511"
+    "8720d07f60d46511",
+    "f17b30f8743eff5c"
    ],
    "titles": [
     "Ambala Student Turns AI Learning into Achievement Through Samsung Innovation Campus",
@@ -2460,7 +2461,8 @@
     "Samsung Notes will end support for S Note, Memo, and Scrapbook in July 2027",
     "Microsoft Azure outage affects hundreds of IndiGo flights in India | Explained",
     "Meta apps reportedly down in India; Microsoft Azure outage disrupts over 250 IndiGo flights",
-    "Samsung Galaxy Watch 9 drops to a record-low $369.99"
+    "Samsung Galaxy Watch 9 drops to a record-low $369.99",
+    "Shokz OpenFit Pro open-ear earbuds drop to $174.95, matching their record low"
    ],
    "stories": [
     {
@@ -3734,7 +3736,8 @@
     "92f6385b3d6d830c",
     "eee25b7ca8919b47",
     "d52e266e72c08ab3",
-    "16c16cff9f4ec7a4"
+    "16c16cff9f4ec7a4",
+    "ea1b462a92c5d3f4"
    ],
    "titles": [
     "BBL previews: Eyes on Khawaja for Brisbane Heat, new era for Sydney Sixers",
@@ -3980,38 +3983,10 @@
     "Jake Fraser-McGurk withdraws from IPL 2027 auction, signs one-year PSL deal with Multan Sultans",
     "Explainer: How PSL has found a way to poach players from IPL",
     "IPL auction: A ‘Big Four’ corporate consultant clocking 140kph – Delhi’s Anshuman Hooda",
-    "IPL auction: BCCI restores Jansen and Marsh’s fees to PBKS, LSG purses"
+    "IPL auction: BCCI restores Jansen and Marsh’s fees to PBKS, LSG purses",
+    "India A beats England A by 221 runs, clinches 2-1 win in women’s one-day series"
    ],
    "stories": [
-    {
-     "t": 1797149750.8614957,
-     "k": [
-      "2026",
-      "asia",
-      "commentary",
-      "cup",
-      "india",
-      "live",
-      "pakistan",
-      "playing",
-      "score",
-      "soon",
-      "toss",
-      "women",
-      "xis"
-     ]
-    },
-    {
-     "t": 1797149750.8615024,
-     "k": [
-      "asia",
-      "cup",
-      "faces",
-      "india",
-      "pakistan",
-      "women"
-     ]
-    },
     {
      "t": 1797152865.1420035,
      "k": [
@@ -5117,6 +5092,32 @@
       "purses",
       "updates",
       "withdrawals"
+     ]
+    },
+    {
+     "t": 1797262723.6820486,
+     "k": [
+      "221",
+      "beats",
+      "clinches",
+      "day",
+      "england",
+      "india",
+      "runs",
+      "series",
+      "win",
+      "women"
+     ]
+    },
+    {
+     "t": 1797262723.6820583,
+     "k": [
+      "against",
+      "clinch",
+      "england",
+      "india",
+      "series",
+      "women"
      ]
     }
    ]
