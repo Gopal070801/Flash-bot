@@ -8,42 +8,44 @@
   },
   "filmyflash": {
    "day": "2026-12-14",
-   "count": 20,
+   "count": 25,
    "urgent": 0,
-   "last": 1797225183.2258558,
-   "kinds": {}
+   "last": 1797254069.0550284,
+   "kinds": {
+    "trailer": 2
+   }
   },
   "techflash": {
    "day": "2026-12-14",
-   "count": 16,
+   "count": 20,
    "urgent": 0,
    "kinds": {},
-   "last": 1797225365.402922
+   "last": 1797254511.5655475
   },
   "iplflash": {
    "day": "2026-12-14",
-   "count": 19,
+   "count": 20,
    "urgent": 0,
    "kinds": {},
-   "last": 1797251887.305048
+   "last": 1797254522.0333977
   }
  },
  "llm": {
   "day": "2026-12-14",
-  "count": 94,
+  "count": 107,
   "warned": false,
   "by": {
    "filmyflash": {
     "day": "2026-12-14",
-    "count": 30
+    "count": 35
    },
    "iplflash": {
     "day": "2026-12-14",
-    "count": 32
+    "count": 33
    },
    "techflash": {
     "day": "2026-12-14",
-    "count": 31
+    "count": 38
    },
    "sscflash": {
     "day": "2026-12-14",
@@ -95,7 +97,23 @@
   "https://www.engadget.com/rss.xml": 0,
   "https://9to5google.com/feed/": 0,
   "https://www.androidauthority.com/feed/": 0,
-  "https://www.apple.com/newsroom/rss-feed.rss": 0
+  "https://www.apple.com/newsroom/rss-feed.rss": 0,
+  "https://www.youtube.com/@netflix": 0,
+  "https://www.youtube.com/@primevideo": 0,
+  "https://www.youtube.com/@JioHotstar": 0,
+  "https://www.youtube.com/@warnerbros": 0,
+  "https://www.youtube.com/@paramountpictures": 0,
+  "https://www.youtube.com/@lionsgatemovies": 0,
+  "https://www.youtube.com/@ZeeStudios": 0,
+  "https://www.youtube.com/@JioStudios": 0,
+  "https://www.youtube.com/@PenMovies": 0,
+  "https://www.youtube.com/@ExcelEntertainment": 0,
+  "https://www.youtube.com/@HombaleFilms": 0,
+  "https://www.youtube.com/@MythriMovieMakers": 0,
+  "https://www.youtube.com/@SunPictures": 0,
+  "https://www.youtube.com/@LycaProductions": 0,
+  "https://www.youtube.com/@RedChilliesEntertainment": 0,
+  "https://www.hindustantimes.com/feeds/rss/entertainment/rssfeed.xml": 0
  },
  "yt": {
   "yrf": "UCbTLwN10NoCU4WDzLf1JMOA",
@@ -113,6 +131,21 @@
   "UniversalPictures": "UCq0OueAsdxH6b8nyAspwViw",
   "zeemusiccompany": "UCFFbwnve3yF62-tVXkTyHqg",
   "SonyMusicIndia": "UC56gTxNs4f9xZ7Pa2i5xNzg",
-  "adityamusic": "UCNApqoVYJbYSrni4YsbXzyQ"
+  "adityamusic": "UCNApqoVYJbYSrni4YsbXzyQ",
+  "netflix": "UCWOA1ZGywLbqmigxE4Qlvuw",
+  "primevideo": "UCQJWtTnAHhEG5w4uN0udnUQ",
+  "JioHotstar": "UC0PTktRYpZXb6On0_zFKWIg",
+  "warnerbros": "UCjmJDM5pRKbUlVIzDYYWb6g",
+  "paramountpictures": "UCF9imwPMSGz4Vq1NiTWCC7g",
+  "lionsgatemovies": "UCJ6nMHaJPZvsJ-HmUmj1SeA",
+  "ZeeStudios": "UCP3O9A8Cy9eyyRJf6pZSsWQ",
+  "JioStudios": "UCcXQd6kHKm0b41x8zMVMmMg",
+  "PenMovies": "UC3ar28GS6o1p0m_wabfk2zw",
+  "ExcelEntertainment": "UCghOzQ7rTy6Ql7jdIEsMKQQ",
+  "HombaleFilms": "UCarJoVXH0T2pdtcHBu9J8Bw",
+  "MythriMovieMakers": "UCKZSn5C-RzrLjuWJF8wWiDw",
+  "SunPictures": "UCo2r1S9iXJshkeV9v_ZDicw",
+  "LycaProductions": "UCA7gwgLgmCZ8DSmdf2bhb8g",
+  "RedChilliesEntertainment": "UCjJKg01HAP01xCLVhDmnLhw"
  }
 }
