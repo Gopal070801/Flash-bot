@@ -392,7 +392,13 @@
     "bbc49a389643c5b5",
     "37c06d7cffa8ab4d",
     "296e9fd47b240c0e",
-    "d58ca37a8105a98f"
+    "d58ca37a8105a98f",
+    "9d5af3c79f9024eb",
+    "07078a930cd5d673",
+    "e9e48f49c96d0861",
+    "38f7b8a13c281fd0",
+    "3fc399ad5a82dda9",
+    "c5188a705a6954d6"
    ],
    "titles": [
     "#SaifAliKhan and #PreityZinta's banter never misses ❤️| #SalaamNamaste | #drama | #romcom",
@@ -653,7 +659,13 @@
     "'The Six Million Dollar Man' star Lee Majors passes away at 87",
     "Russell Brand’s Wife Denies ‘Offensive’ Claim That She’s His ‘Mouthpiece’ From Prison: ‘I’m a Person With Independent Thought’",
     "‘The Family Stone’ Sequel Wraps Production: “A Most Deeply Meaningful Experience”",
-    "Jean Smart Calls ‘The Family Stone’ Sequel a ‘Big Fat Love Fest’ As Production Wraps: ‘It’s Extraordinary’"
+    "Jean Smart Calls ‘The Family Stone’ Sequel a ‘Big Fat Love Fest’ As Production Wraps: ‘It’s Extraordinary’",
+    "‘Doomsday’ crosses Rs 200 cr; beats 'Adipurush' record",
+    "Shraddha nearly confirms relationship with Rahul Mody",
+    "'Asareeri' teaser: 'Happy Birthday' wish turns into a thriller mystery",
+    "How ‘Wild Horse Nine’ Captured ‘the Essence and Spirit’ of Rapa Nui, One of the World’s Most Isolated Islands",
+    "Lacey Turner forced to quit Strictly Come Dancing one week before final after injury",
+    "Robert Pattinson’s James Bond Casting Is a ‘Real Win for the Ladies’ Because ‘He’s the Least Misogynistic Man I Could Imagine,’ Says Christina Ricci"
    ],
    "stories": [
     {
@@ -1440,6 +1452,118 @@
       "sequel",
       "stone"
      ]
+    },
+    {
+     "t": 1797221261.6343226,
+     "k": [
+      "200",
+      "adipurush",
+      "beats",
+      "crosses",
+      "doomsday",
+      "record"
+     ]
+    },
+    {
+     "t": 1797221261.6343305,
+     "k": [
+      "advance",
+      "avengers",
+      "bookings",
+      "doomsday",
+      "india",
+      "massive",
+      "records",
+      "smashes"
+     ]
+    },
+    {
+     "t": 1797221271.8448153,
+     "k": [
+      "asareeri",
+      "birthday",
+      "happy",
+      "mystery",
+      "teaser",
+      "thriller",
+      "turns",
+      "wish"
+     ]
+    },
+    {
+     "t": 1797221271.844823,
+     "k": [
+      "asareeri",
+      "dark",
+      "faasil",
+      "fahadh",
+      "stars",
+      "teaser",
+      "thriller"
+     ]
+    },
+    {
+     "t": 1797221394.1992621,
+     "k": [
+      "captured",
+      "essence",
+      "horse",
+      "islands",
+      "isolated",
+      "nine",
+      "nui",
+      "rapa",
+      "spirit",
+      "wild",
+      "world"
+     ]
+    },
+    {
+     "t": 1797221394.1992695,
+     "k": [
+      "authentic",
+      "horse",
+      "insists",
+      "martin",
+      "mcdonagh",
+      "nine",
+      "nui",
+      "rapa",
+      "shoot",
+      "wild"
+     ]
+    },
+    {
+     "t": 1797221667.667499,
+     "k": [
+      "because",
+      "bond",
+      "casting",
+      "christina",
+      "could",
+      "imagine",
+      "james",
+      "ladies",
+      "least",
+      "man",
+      "misogynistic",
+      "pattinson",
+      "real",
+      "ricci",
+      "robert",
+      "win"
+     ]
+    },
+    {
+     "t": 1797221667.6675067,
+     "k": [
+      "007",
+      "backs",
+      "christina",
+      "pattinson",
+      "ricci",
+      "robert"
+     ]
     }
    ]
   },
@@ -1657,7 +1781,17 @@
     "2c01fc4e838a3af8",
     "2ea2a5a4c64c7c7f",
     "b510083720465b75",
-    "46afc0677e333fa0"
+    "46afc0677e333fa0",
+    "35933065b2a67e85",
+    "6bfa675c877bbdf8",
+    "2fb0f47c27a5c42e",
+    "374bf9e898275e30",
+    "7804033a033c1baf",
+    "928c682ba808b645",
+    "27bec7fd318397d3",
+    "2986533254a11fc6",
+    "28762f52fcaceb2f",
+    "e81026737a2e2146"
    ],
    "titles": [
     "Ambala Student Turns AI Learning into Achievement Through Samsung Innovation Campus",
@@ -1872,7 +2006,17 @@
     "Anthropic CEO Dario Amodei warns 'we don't know how' AI models work",
     "Microsoft Azure outage disrupts cloud services across multiple regions; 80% of affected VMs restored",
     "IndiGo flight services rescheduled or cancelled due to Microsoft Azure disruption",
-    "IndiGo flight disruption due to Microsoft outage impacts air travellers across the world"
+    "IndiGo flight disruption due to Microsoft outage impacts air travellers across the world",
+    "Australia PM to tell AI leaders humans must stay in control",
+    "Microsoft Azure disruption LIVE: Over 250 IndiGo flights cancelled; Delhi most affected",
+    "India tightens SIM-binding rules for messaging apps like WhatsApp in new setback",
+    "Exclusive: Google is giving Pixel’s Now Playing a major upgrade, and we’ve got an early look",
+    "5 downsides of switching from Google to Microsoft",
+    "Doubt abounds in Asias once-hot AI trade as governments step in",
+    "The useful food apps you probably never knew were available on Apple CarPlay",
+    "What to consider when using a portable projector in your home theater",
+    "How to get better results from Claude",
+    "5 Android phones with more RAM than the Samsung Galaxy S26"
    ],
    "stories": [
     {
@@ -2497,6 +2641,53 @@
       "microsoft",
       "outage"
      ]
+    },
+    {
+     "t": 1797221778.3624656,
+     "k": [
+      "apps",
+      "binding",
+      "india",
+      "like",
+      "messaging",
+      "rules",
+      "setback",
+      "sim",
+      "tightens",
+      "whatsapp"
+     ]
+    },
+    {
+     "t": 1797221778.3624725,
+     "k": [
+      "accounts",
+      "binding",
+      "india",
+      "january",
+      "mandates",
+      "sim",
+      "whatsapp"
+     ]
+    },
+    {
+     "t": 1797221802.5478535,
+     "k": [
+      "better",
+      "claude",
+      "get",
+      "results"
+     ]
+    },
+    {
+     "t": 1797221802.5478604,
+     "k": [
+      "better",
+      "claude",
+      "get",
+      "outputs",
+      "settings",
+      "tips"
+     ]
     }
    ]
   },
@@ -2696,7 +2887,11 @@
     "fa9a331e813b8e87",
     "0f556a38c12cf820",
     "21be9948050c17ba",
-    "21be9948050c17ba"
+    "21be9948050c17ba",
+    "a2c6c2b004b6d48b",
+    "a2c6c2b004b6d48b",
+    "42bb9789a21b34d2",
+    "42bb9789a21b34d2"
    ],
    "titles": [
     "BBL previews: Eyes on Khawaja for Brisbane Heat, new era for Sydney Sixers",
@@ -2893,7 +3088,11 @@
     "Kusal Mendis and Pavan Rathnayake achieve Sri Lanka’s highest partnership for any wicket in ODIs against India",
     "Turbulence in Australian cricket will not give India an edge: Waugh",
     "IPL 2027 Auction: BCCI restores Marco Jansen’s Rs. 7 Cr. fee to Punjab Kings’ purse",
-    "IPL 2027 Auction: BCCI restores Marco Jansen’s Rs. 7 Cr. fee to Punjab Kings’ purse"
+    "IPL 2027 Auction: BCCI restores Marco Jansen’s Rs. 7 Cr. fee to Punjab Kings’ purse",
+    "What Chennai Super Kings needs at IPL 2027 auction: Three big gaps to plug",
+    "What Chennai Super Kings needs at IPL 2027 auction: Three big gaps to plug",
+    "IPL 2027 auction: Three big gaps Kolkata Knight Riders must plug",
+    "IPL 2027 auction: Three big gaps Kolkata Knight Riders must plug"
    ],
    "stories": [
     {
@@ -3520,6 +3719,35 @@
       "punjab",
       "purse",
       "restores"
+     ]
+    },
+    {
+     "t": 1797221952.0072012,
+     "k": [
+      "2027",
+      "auction",
+      "big",
+      "chennai",
+      "gaps",
+      "ipl",
+      "kings",
+      "needs",
+      "plug",
+      "super",
+      "three"
+     ]
+    },
+    {
+     "t": 1797221952.0072076,
+     "k": [
+      "ahead",
+      "aims",
+      "auction",
+      "chennai",
+      "kings",
+      "squad",
+      "strengthen",
+      "super"
      ]
     }
    ]
