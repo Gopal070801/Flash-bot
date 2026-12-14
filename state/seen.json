@@ -3264,7 +3264,10 @@
     "831db204986891fd",
     "831db204986891fd",
     "ababbf98dfb96b08",
-    "72fd1cacc8ccdb35"
+    "72fd1cacc8ccdb35",
+    "99f61cd6a65e5e03",
+    "99f61cd6a65e5e03",
+    "2f84f31388d4f59b"
    ],
    "titles": [
     "BBL previews: Eyes on Khawaja for Brisbane Heat, new era for Sydney Sixers",
@@ -3472,7 +3475,10 @@
     "Mumbai Indians’ target list at IPL 2027 Auction: An Indian top-order batter, a leg-spinner and a pace-bowling option",
     "Mumbai Indians’ target list at IPL 2027 Auction: An Indian top-order batter, a leg-spinner and a pace-bowling option",
     "BCCI restores  ₹7 crore to Punjab Kings' purse for IPL 2027 auction after Marco Jansen's withdrawal",
-    "Ajinkya Rahane defends Virat Kohli after Gautam Gambhir's ‘so-called great captains’ remark, wants India coach to move on"
+    "Ajinkya Rahane defends Virat Kohli after Gautam Gambhir's ‘so-called great captains’ remark, wants India coach to move on",
+    "IPL 2027 auction: An Indian finisher and a backup for Rabada top Gujarat Titans’ wishlist",
+    "IPL 2027 auction: An Indian finisher and a backup for Rabada top Gujarat Titans’ wishlist",
+    "Indian woes mount with World Cup round the corner; Ro-Ko are the least of their concerns"
    ],
    "stories": [
     {
@@ -4228,6 +4234,38 @@
       "rahane",
       "remarks",
       "virat"
+     ]
+    },
+    {
+     "t": 1797228515.456872,
+     "k": [
+      "2027",
+      "auction",
+      "backup",
+      "finisher",
+      "gujarat",
+      "indian",
+      "ipl",
+      "rabada",
+      "titans",
+      "top",
+      "wishlist"
+     ]
+    },
+    {
+     "t": 1797228515.4568794,
+     "k": [
+      "ahead",
+      "auction",
+      "backup",
+      "bowling",
+      "fast",
+      "finisher",
+      "gujarat",
+      "indian",
+      "ipl",
+      "target",
+      "titans"
      ]
     }
    ]
