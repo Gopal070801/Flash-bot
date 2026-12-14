@@ -398,7 +398,11 @@
     "e9e48f49c96d0861",
     "38f7b8a13c281fd0",
     "3fc399ad5a82dda9",
-    "c5188a705a6954d6"
+    "c5188a705a6954d6",
+    "5fa22f78745987e0",
+    "a051d7084ec5c71e",
+    "312641c0b1b86a21",
+    "3ebb56dcbe3c45b6"
    ],
    "titles": [
     "#SaifAliKhan and #PreityZinta's banter never misses ❤️| #SalaamNamaste | #drama | #romcom",
@@ -665,7 +669,11 @@
     "'Asareeri' teaser: 'Happy Birthday' wish turns into a thriller mystery",
     "How ‘Wild Horse Nine’ Captured ‘the Essence and Spirit’ of Rapa Nui, One of the World’s Most Isolated Islands",
     "Lacey Turner forced to quit Strictly Come Dancing one week before final after injury",
-    "Robert Pattinson’s James Bond Casting Is a ‘Real Win for the Ladies’ Because ‘He’s the Least Misogynistic Man I Could Imagine,’ Says Christina Ricci"
+    "Robert Pattinson’s James Bond Casting Is a ‘Real Win for the Ladies’ Because ‘He’s the Least Misogynistic Man I Could Imagine,’ Says Christina Ricci",
+    "Box Office: Avengers: Doomsday Surpasses Avatar To Become 10th Highest-Grossing Hollywood Film Of All Time In India – Weekend Advance Booking Report!",
+    "‘Doomsday’ & ‘Dune 3’ Bound For Combined $1B+ WW Opening Weekend; ‘Hunger Games’ At $554M+ Cume – Global Box Office Update",
+    "Ryan Gosling Box Office Report Card 2026: How Project Hail Mary Turned His Lone Release Into A Winning Year",
+    "Jean Smart On Being “The Outsider” On ‘The Family Stone’ Sequel Set: “A Big Fat Love Fest”"
    ],
    "stories": [
     {
@@ -1564,6 +1572,106 @@
       "ricci",
       "robert"
      ]
+    },
+    {
+     "t": 1797223063.4238303,
+     "k": [
+      "10th",
+      "advance",
+      "avatar",
+      "avengers",
+      "become",
+      "booking",
+      "box",
+      "doomsday",
+      "film",
+      "grossing",
+      "highest",
+      "hollywood",
+      "india",
+      "office",
+      "report",
+      "surpasses",
+      "time",
+      "weekend"
+     ]
+    },
+    {
+     "t": 1797223063.423842,
+     "k": [
+      "advance",
+      "avengers",
+      "doomsday",
+      "enters",
+      "grossers",
+      "hollywood",
+      "india",
+      "sales",
+      "top",
+      "via"
+     ]
+    },
+    {
+     "t": 1797223068.9831114,
+     "k": [
+      "554m",
+      "bound",
+      "box",
+      "combined",
+      "cume",
+      "doomsday",
+      "dune",
+      "games",
+      "global",
+      "hunger",
+      "office",
+      "opening",
+      "update",
+      "weekend"
+     ]
+    },
+    {
+     "t": 1797223068.9831219,
+     "k": [
+      "avengers",
+      "doomsday",
+      "dune",
+      "global",
+      "heading",
+      "massive",
+      "opening",
+      "part",
+      "weekend"
+     ]
+    },
+    {
+     "t": 1797223310.3877869,
+     "k": [
+      "being",
+      "big",
+      "family",
+      "fat",
+      "fest",
+      "jean",
+      "love",
+      "outsider",
+      "sequel",
+      "set",
+      "smart",
+      "stone"
+     ]
+    },
+    {
+     "t": 1797223310.3877966,
+     "k": [
+      "cast",
+      "families",
+      "jean",
+      "joins",
+      "sequel",
+      "smart",
+      "stone"
+     ]
     }
    ]
   },
@@ -1791,7 +1899,12 @@
     "27bec7fd318397d3",
     "2986533254a11fc6",
     "28762f52fcaceb2f",
-    "e81026737a2e2146"
+    "e81026737a2e2146",
+    "29f4dc169626f17f",
+    "fd8bc1b4cc6412fe",
+    "788d95aed6217906",
+    "258e8668c1be5a13",
+    "bc6f88ee3a685571"
    ],
    "titles": [
     "Ambala Student Turns AI Learning into Achievement Through Samsung Innovation Campus",
@@ -2016,7 +2129,12 @@
     "The useful food apps you probably never knew were available on Apple CarPlay",
     "What to consider when using a portable projector in your home theater",
     "How to get better results from Claude",
-    "5 Android phones with more RAM than the Samsung Galaxy S26"
+    "5 Android phones with more RAM than the Samsung Galaxy S26",
+    "Android 18 Beta 1 is laying the groundwork for AV2 video support",
+    "Fortnite Is Getting a New Doctor Doom Skin and Marvel-Themed Reload Map",
+    "Android 18 could finally let you block spammers by area code or prefix",
+    "Microsoft says Azure outage contained, customer data not at risk as recovery continues",
+    "Is Amazon down or is it just your network? Here's how to check"
    ],
    "stories": [
     {
@@ -2688,6 +2806,104 @@
       "settings",
       "tips"
      ]
+    },
+    {
+     "t": 1797223521.676623,
+     "k": [
+      "android",
+      "av2",
+      "beta",
+      "groundwork",
+      "laying",
+      "support",
+      "video"
+     ]
+    },
+    {
+     "t": 1797223521.6766305,
+     "k": [
+      "android",
+      "av2",
+      "beta",
+      "prepares",
+      "support",
+      "video"
+     ]
+    },
+    {
+     "t": 1797223527.6049018,
+     "k": [
+      "doctor",
+      "doom",
+      "fortnite",
+      "getting",
+      "map",
+      "marvel",
+      "reload",
+      "skin",
+      "themed"
+     ]
+    },
+    {
+     "t": 1797223527.6049104,
+     "k": [
+      "add",
+      "doctor",
+      "doom",
+      "fortnite",
+      "map",
+      "marvel",
+      "reload",
+      "skin"
+     ]
+    },
+    {
+     "t": 1797223648.012534,
+     "k": [
+      "azure",
+      "contained",
+      "continues",
+      "customer",
+      "data",
+      "microsoft",
+      "outage",
+      "recovery",
+      "risk"
+     ]
+    },
+    {
+     "t": 1797223648.0125425,
+     "k": [
+      "azure",
+      "contained",
+      "data",
+      "microsoft",
+      "outage",
+      "safe",
+      "storage"
+     ]
+    },
+    {
+     "t": 1797223765.4700766,
+     "k": [
+      "amazon",
+      "check",
+      "down",
+      "here",
+      "network",
+      "your"
+     ]
+    },
+    {
+     "t": 1797223765.4700854,
+     "k": [
+      "amazon",
+      "check",
+      "down",
+      "issue",
+      "network",
+      "your"
+     ]
     }
    ]
   },
@@ -2891,7 +3107,13 @@
     "a2c6c2b004b6d48b",
     "a2c6c2b004b6d48b",
     "42bb9789a21b34d2",
-    "42bb9789a21b34d2"
+    "42bb9789a21b34d2",
+    "ba48148ee456fee2",
+    "ba48148ee456fee2",
+    "acc7ad08876cda71",
+    "831db204986891fd",
+    "831db204986891fd",
+    "ababbf98dfb96b08"
    ],
    "titles": [
     "BBL previews: Eyes on Khawaja for Brisbane Heat, new era for Sydney Sixers",
@@ -3092,7 +3314,13 @@
     "What Chennai Super Kings needs at IPL 2027 auction: Three big gaps to plug",
     "What Chennai Super Kings needs at IPL 2027 auction: Three big gaps to plug",
     "IPL 2027 auction: Three big gaps Kolkata Knight Riders must plug",
-    "IPL 2027 auction: Three big gaps Kolkata Knight Riders must plug"
+    "IPL 2027 auction: Three big gaps Kolkata Knight Riders must plug",
+    "IPL 2027 auction: Three roles RCB must strengthen to chase a historic hat-trick",
+    "IPL 2027 auction: Three roles RCB must strengthen to chase a historic hat-trick",
+    "The Sooryavanshi effect and problems beyond it: Rajasthan Royals’  ₹27.05 crore challenge at IPL 2027 auction",
+    "Mumbai Indians’ target list at IPL 2027 Auction: An Indian top-order batter, a leg-spinner and a pace-bowling option",
+    "Mumbai Indians’ target list at IPL 2027 Auction: An Indian top-order batter, a leg-spinner and a pace-bowling option",
+    "BCCI restores  ₹7 crore to Punjab Kings' purse for IPL 2027 auction after Marco Jansen's withdrawal"
    ],
    "stories": [
     {
@@ -3748,6 +3976,73 @@
       "squad",
       "strengthen",
       "super"
+     ]
+    },
+    {
+     "t": 1797223900.1742265,
+     "k": [
+      "2027",
+      "auction",
+      "chase",
+      "hat",
+      "historic",
+      "ipl",
+      "must",
+      "rcb",
+      "roles",
+      "strengthen",
+      "three",
+      "trick"
+     ]
+    },
+    {
+     "t": 1797223900.1742346,
+     "k": [
+      "aims",
+      "auction",
+      "consecutive",
+      "historic",
+      "mini",
+      "rcb",
+      "third",
+      "title",
+      "upcoming"
+     ]
+    },
+    {
+     "t": 1797223911.4537017,
+     "k": [
+      "2027",
+      "auction",
+      "batter",
+      "bowling",
+      "indian",
+      "indians",
+      "ipl",
+      "leg",
+      "list",
+      "mumbai",
+      "option",
+      "order",
+      "pace",
+      "spinner",
+      "target",
+      "top"
+     ]
+    },
+    {
+     "t": 1797223911.4537108,
+     "k": [
+      "auction",
+      "batter",
+      "indian",
+      "indians",
+      "ipl",
+      "leg",
+      "mumbai",
+      "pacer",
+      "spinner",
+      "target"
      ]
     }
    ]
