@@ -53,7 +53,30 @@
             "CHSL",
             "MTS",
             "Multi-Tasking",
-            "recruitment exam"
+            "recruitment exam",
+            "GD Constable",
+            "CPO",
+            "Junior Engineer",
+            "Stenographer"
+          ]
+        },
+        {
+          "name": "Business Standard Education",
+          "type": "rss",
+          "url": "https://www.business-standard.com/rss/education-179.rss",
+          "tier": 2,
+          "trust": "media",
+          "include_keywords": [
+            "SSC",
+            "Staff Selection Commission",
+            "CGL",
+            "CHSL",
+            "MTS",
+            "Multi-Tasking",
+            "GD Constable",
+            "CPO",
+            "Junior Engineer",
+            "Stenographer"
           ]
         }
       ],
@@ -120,7 +143,11 @@
       "style": "news",
       "strict_official": true,
       "llm_run_cap": 6,
-      "llm_day_cap": 30
+      "llm_day_cap": 30,
+      "send_pdf": true,
+      "media_ok_cats": [
+        "admit_card"
+      ]
     },
     {
       "id": "filmyflash",

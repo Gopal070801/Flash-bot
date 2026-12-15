@@ -147,7 +147,64 @@ def notify(text, parse_html=False):
             print("notify fail:", e)
 
 
-def send_post(chat, text, image=None, preview=None):
+def is_pdf(url):
+    return (url or "").lower().split("?")[0].split("#")[0].endswith(".pdf")
+
+
+def tg_file(method, data, files):
+    for _ in range(3):
+        r = requests.post(f"https://api.telegram.org/bot{TOKEN}/{method}", data=data, files=files, timeout=120)
+        if r.status_code == 429:
+            time.sleep(min(int(r.json().get("parameters", {}).get("retry_after", 5)) + 1, 60))
+            continue
+        if not r.ok:
+            raise RuntimeError(f"Telegram {method} {r.status_code}: {r.text[:200]}")
+        return r.json()["result"]
+    raise RuntimeError("Telegram 429 baar baar")
+
+
+def download_pdf(url):
+    r = requests.get(url, headers=H, timeout=60)
+    r.raise_for_status()
+    if not r.content.startswith(b"%PDF") or len(r.content) > 45_000_000:
+        raise RuntimeError("PDF nahi hai ya bahut bada")
+    return r.content
+
+
+def send_post(chat, text, image=None, preview=None, doc=None, doc_text=None, fname="notice.pdf"):
+    """doc (PDF url) ho toh direct PDF file bhejo (caption<=1024), warna photo/text."""
+    if doc:
+        cap = doc_text if doc_text and len(doc_text) <= 1024 else None
+        blob = None
+        try:
+            blob = download_pdf(doc)
+        except Exception as e:
+            print("pdf download fail:", e)
+
+        def put(caption):
+            d = {"chat_id": chat}
+            if caption:
+                d.update(caption=caption, parse_mode="HTML")
+            if blob:
+                return tg_file("sendDocument", d, {"document": (fname, blob, "application/pdf")})
+            d2 = {"chat_id": chat, "document": doc}
+            if caption:
+                d2.update(caption=caption, parse_mode="HTML")
+            return tg("sendDocument", **d2)
+
+        if cap:
+            try:
+                return put(cap)
+            except Exception as e:
+                print("sendDocument fail, text fallback:", e)
+        else:
+            r = tg("sendMessage", chat_id=chat, text=text, parse_mode="HTML", link_preview_options={"is_disabled": True})
+            try:
+                put(None)
+            except Exception as e:
+                print("sendDocument (no caption) fail:", e)
+            return r
+        image = None
     """photo (caption<=1024) -> long text with image preview -> plain text. preview = url for large link preview."""
     if image:
         try:
@@ -643,7 +700,7 @@ def fact_icon(label):
     return "🔹"
 
 
-def fmt(head, summ, pts, dates, facts, cat, depth, it, ch, unc=False, lang="english", quote=None):
+def fmt(head, summ, pts, dates, facts, cat, depth, it, ch, unc=False, lang="english", quote=None, maxlen=4096):
     esc, lim, style = html.escape, LIM[depth], ch.get("style", "news")
     if depth == "flash":
         pts = []
@@ -663,7 +720,7 @@ def fmt(head, summ, pts, dates, facts, cat, depth, it, ch, unc=False, lang="engl
     if dates:
         parts += [""] + [f"<b>📅 {esc(str(d['label']))}: {esc(str(d['date']))}</b>" for d in dates[:5]]
     if ch.get("show_source", True):
-        parts += ["", f'<b>🔗 <a href="{esc(it["link"], quote=True)}">Source</a></b>']
+        parts += ["", f'<b>{"📄" if is_pdf(it["link"]) else "🔗"} <a href="{esc(it["link"], quote=True)}">{"PDF" if is_pdf(it["link"]) else "Source"}</a></b>']
     tags = hashtags(ch, it["title"] + " " + head, ["#Rumour"] if unc else None)
     if tags:
         parts.append(tags)
@@ -672,7 +729,14 @@ def fmt(head, summ, pts, dates, facts, cat, depth, it, ch, unc=False, lang="engl
         ft = ft.get(lang) or ft.get("english") or ""
     if ft and (depth == "detailed" or cat == "notification"):
         parts.append(f"<b>{esc(ft)}</b>")
-    return "\n".join(parts)[:4096]
+    out = "\n".join(parts)
+    if len(out) > maxlen:
+        if pts:
+            return fmt(head, summ, [], dates, facts, cat, depth, it, ch, unc, lang, quote, maxlen)
+        cut = len(out) - maxlen + 20
+        if len(summ) - cut >= 60:
+            return fmt(head, summ[:len(summ) - cut].rsplit(" ", 1)[0] + "…", pts, dates, facts, cat, depth, it, ch, unc, lang, quote, maxlen)
+    return out[:4096]
 
 
 def build_trailer(it, ch):
@@ -721,9 +785,11 @@ def build_post(it, ch):
     cat, depth = j.get("category", "news"), j.get("depth", "standard")
     depth = depth if depth in LIM else "standard"
     if ch.get("strict_official", True) and it["src"].get("trust") != "official":
-        if cat in OFFICIAL_ONLY:
+        if cat in OFFICIAL_ONLY and cat not in ch.get("media_ok_cats", []):
             return "skip", "media source: official notice ka wait", {}
-        j["important_dates"], j["facts"] = [], []
+        j["facts"] = []
+        if cat not in ch.get("media_ok_cats", []):
+            j["important_dates"] = []
         depth = "standard" if depth == "detailed" else depth
     if titleonly:
         j["important_dates"], j["facts"], depth = [], [], "flash"
@@ -753,7 +819,13 @@ def build_post(it, ch):
         return "skip", "article se copy", {}
     quote = check_quote(j, text) if not titleonly else None
     img = it.get("image") if ch.get("image_mode") == "og" and ok_img(it.get("image", "")) else None
-    return "ok", fmt(head, summ, pts, dates, facts, cat, depth, it, ch, bool(j.get("unconfirmed")) and ch.get("style") == "filmy", lang, quote), {"image": img, "head": head}
+    unc = bool(j.get("unconfirmed")) and ch.get("style") == "filmy"
+    doc = it["link"] if ch.get("send_pdf") and is_pdf(it["link"]) else None
+    extra = {"image": img, "head": head}
+    if doc:
+        extra.update(doc=doc, doc_text=fmt(head, summ, pts, dates, facts, cat, depth, it, ch, unc, lang, quote, 1024),
+                     fname=(re.sub(r"[^\w\-]+", "_", head)[:60].strip("_") or "notice") + ".pdf")
+    return "ok", fmt(head, summ, pts, dates, facts, cat, depth, it, ch, unc, lang, quote), extra
 
 
 # ---------- channel runner ----------
@@ -859,11 +931,11 @@ def run_channel(ch):
             add_story(run_stories, it["title"], extra.get("head", ""))
         if DRY:
             tag = f"🧪 <i>DRY RUN · {html.escape(cid)} · {html.escape(it['src'].get('name', ''))}</i>\n\n"
-            send_post(OWNER, tag + res, extra.get("image"), extra.get("preview"))
+            send_post(OWNER, tag + res, extra.get("image"), extra.get("preview"), extra.get("doc"), (tag + extra["doc_text"]) if extra.get("doc_text") else None, extra.get("fname", "notice.pdf"))
         else:
             if next_ok > time.time():
                 time.sleep(next_ok - time.time())
-            send_post(ch["chat_id"], res, extra.get("image"), extra.get("preview"))
+            send_post(ch["chat_id"], res, extra.get("image"), extra.get("preview"), extra.get("doc"), extra.get("doc_text"), extra.get("fname", "notice.pdf"))
             next_ok = time.time() + random.uniform(g_lo, g_hi)
             cl["count"] += 1
             cl["urgent"] += 1 if over else 0
