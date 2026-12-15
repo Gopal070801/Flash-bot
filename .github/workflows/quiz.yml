@@ -1,0 +1,50 @@
+name: quiz
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "digest ya quiz"
+        default: "quiz"
+        type: choice
+        options:
+          - quiz
+          - digest
+      dry_run:
+        description: "true = sirf owner chat mein preview"
+        default: "true"
+concurrency:
+  group: tg-quiz
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run
+        env:
+          MODE: ${{ inputs.mode }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          QUIZ_BOT_TOKEN: ${{ secrets.QUIZ_BOT_TOKEN }}
+          OWNER_ID: ${{ secrets.OWNER_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          QUIZ_GEMINI_API_KEY: ${{ secrets.QUIZ_GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          MODEL_NAME: ${{ vars.MODEL_NAME }}
+        run: python quiz.py
+      - name: Commit state
+        if: always()
+        run: |
+          git config user.name "quiz-bot"
+          git config user.email "quiz-bot@users.noreply.github.com"
+          git add state
+          git diff --cached --quiet || git commit -qm "quiz state"
+          git pull --rebase -q || true
+          git push
