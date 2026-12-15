@@ -2625,7 +2625,8 @@
       "hype_override": true,
       "urgent_max": 5,
       "live": {
-        "enabled": true
+        "enabled": true,
+        "pin": true
       }
     }
   ]
