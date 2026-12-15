@@ -2524,7 +2524,8 @@
     "beb531d9ede50fce",
     "876b19efa15c0cb6",
     "a5c8e3380b5e5745",
-    "80ae24ebc1bc4639"
+    "80ae24ebc1bc4639",
+    "f75bb34ebc0ef46f"
    ],
    "titles": [
     "Ambala Student Turns AI Learning into Achievement Through Samsung Innovation Campus",
@@ -2859,36 +2860,10 @@
     "Gemini AI is getting a Muse-like agentic makeover",
     "‘Gemini agent’ in the Gemini app is a new continuous chat that proactively messages you",
     "The first Xreal Aura update improves hand tracking, thermals, wired mirror quality, and more",
-    "LineageOS now officially supports the Odin3 Portal and Retroid Pocket Duo"
+    "LineageOS now officially supports the Odin3 Portal and Retroid Pocket Duo",
+    "Fujifilm issues warning as vibe-coded firmware goes viral"
    ],
    "stories": [
-    {
-     "t": 1797221778.3624656,
-     "k": [
-      "apps",
-      "binding",
-      "india",
-      "like",
-      "messaging",
-      "rules",
-      "setback",
-      "sim",
-      "tightens",
-      "whatsapp"
-     ]
-    },
-    {
-     "t": 1797221778.3624725,
-     "k": [
-      "accounts",
-      "binding",
-      "india",
-      "january",
-      "mandates",
-      "sim",
-      "whatsapp"
-     ]
-    },
     {
      "t": 1797221802.5478535,
      "k": [
@@ -3907,6 +3882,33 @@
       "proactive",
       "use"
      ]
+    },
+    {
+     "t": 1797334732.063046,
+     "k": [
+      "coded",
+      "firmware",
+      "fujifilm",
+      "goes",
+      "issues",
+      "vibe",
+      "viral",
+      "warning"
+     ]
+    },
+    {
+     "t": 1797334732.063053,
+     "k": [
+      "against",
+      "camera",
+      "custom",
+      "firmware",
+      "fujifilm",
+      "installing",
+      "unauthorized",
+      "users",
+      "warns"
+     ]
     }
    ]
   },
@@ -4206,7 +4208,10 @@
     "cba1b84ccf4acd77",
     "cba1b84ccf4acd77",
     "6a7307e504000c2d",
-    "55b0d40fa344913a"
+    "55b0d40fa344913a",
+    "f9603fc3e1743e52",
+    "85593874af6fa346",
+    "85593874af6fa346"
    ],
    "titles": [
     "BBL previews: Eyes on Khawaja for Brisbane Heat, new era for Sydney Sixers",
@@ -4503,7 +4508,10 @@
     "IPL 2027 auction preview — Uncapped players set to be in spotlight with PSL tussle in the background",
     "IPL 2027 auction preview — Uncapped players set to be in spotlight with PSL tussle in the background",
     "Pathum Nissanka signs three-year deal with PSL's Karachi Kings, set to miss part of IPL 2027",
-    "IPL 2027 auction: Who could be the most expensive Indian buys and which uncapped players could trigger bidding wars?"
+    "IPL 2027 auction: Who could be the most expensive Indian buys and which uncapped players could trigger bidding wars?",
+    "IPL vs PSL: Who are the players to have switched leagues?",
+    "IPL 2027 auction – Five uncapped pacers to look out for",
+    "IPL 2027 auction – Five uncapped pacers to look out for"
    ],
    "stories": [
     {
