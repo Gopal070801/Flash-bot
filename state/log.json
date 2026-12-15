@@ -26,15 +26,15 @@
   },
   "iplflash": {
    "day": "2026-12-15",
-   "count": 23,
+   "count": 24,
    "urgent": 0,
    "kinds": {},
-   "last": 1797342031.0372849
+   "last": 1797343835.8272998
   }
  },
  "llm": {
   "day": "2026-12-15",
-  "count": 160,
+  "count": 163,
   "warned": false,
   "by": {
    "filmyflash": {
@@ -43,7 +43,7 @@
    },
    "iplflash": {
     "day": "2026-12-15",
-    "count": 38
+    "count": 41
    },
    "techflash": {
     "day": "2026-12-15",
@@ -67,7 +67,7 @@
   "https://www.bollywoodhungama.com/rss/news.xml": 0,
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": 0,
   "https://www.filmfare.com/feeds/feeds.xml": 0,
-  "https://www.koimoi.com/feed/": 0,
+  "https://www.koimoi.com/feed/": 1,
   "https://variety.com/v/film/feed/": 0,
   "https://deadline.com/v/film/feed/": 0,
   "https://deadline.com/v/box-office/feed/": 0,

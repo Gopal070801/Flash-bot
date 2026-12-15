@@ -4308,7 +4308,13 @@
     "4988b8cc8fb83c4a",
     "4988b8cc8fb83c4a",
     "1cabf9c6d67285b4",
-    "13e746d595676084"
+    "13e746d595676084",
+    "0cfca1615a655151",
+    "2e634c8d80c709ad",
+    "52770e59ff2336d3",
+    "8cc5c6fab8d630b9",
+    "f497b09d8f1fc21f",
+    "da0dee7378897c4a"
    ],
    "titles": [
     "BBL previews: Eyes on Khawaja for Brisbane Heat, new era for Sydney Sixers",
@@ -4623,38 +4629,15 @@
     "TVS Motors to acquire Rs. 500 crore-worth stake in Royal Challengers Bengaluru",
     "TVS Motors to acquire Rs. 500 crore-worth stake in Royal Challengers Bengaluru",
     "IND vs SL, 2nd ODI: Bengaluru hoping for ‘RoKo’ encore but concerns surround India middle-order",
-    "The stars are shining but India’s support cast needs to step up in the second ODI against Sri Lanka"
+    "The stars are shining but India’s support cast needs to step up in the second ODI against Sri Lanka",
+    "Shukri Conrad pleased Marco Jansen chose country over club",
+    "Rawat great fit in India Women setup, brings three skills to table: Muzumdar",
+    "SA, India clash in ODIs for the first time since 2025 World Cup final",
+    "Mayank Agarwal, Devon Conway and Rahmanullah Gurbaz added to IPL auction list after four players pull out",
+    "Mohammed Siraj ‘deadly bowler’, in running to play 2nd ODI against Sri Lanka: India bowling coach Morne Morkel",
+    "Rathod relies on timing in quest for IPL deal"
    ],
    "stories": [
-    {
-     "t": 1797230284.967797,
-     "k": [
-      "2027",
-      "auction",
-      "ben",
-      "bowler",
-      "fast",
-      "finisher",
-      "indian",
-      "ipl",
-      "reunion",
-      "stokes",
-      "wishlist"
-     ]
-    },
-    {
-     "t": 1797230284.9678044,
-     "k": [
-      "auction",
-      "gaps",
-      "ipl",
-      "prepare",
-      "purse",
-      "rajasthan",
-      "royals",
-      "squad"
-     ]
-    },
     {
      "t": 1797230291.5078957,
      "k": [
@@ -5787,6 +5770,39 @@
       "odi",
       "second",
       "sri"
+     ]
+    },
+    {
+     "t": 1797343835.2293704,
+     "k": [
+      "added",
+      "agarwal",
+      "auction",
+      "conway",
+      "devon",
+      "four",
+      "gurbaz",
+      "ipl",
+      "list",
+      "mayank",
+      "players",
+      "pull",
+      "rahmanullah"
+     ]
+    },
+    {
+     "t": 1797343835.2293818,
+     "k": [
+      "added",
+      "agarwal",
+      "auction",
+      "conway",
+      "devon",
+      "gurbaz",
+      "ipl",
+      "list",
+      "mayank",
+      "rahmanullah"
      ]
     }
    ]
