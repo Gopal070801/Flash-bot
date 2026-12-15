@@ -2619,7 +2619,8 @@
     "080c680c9cc04463",
     "8d55b72489c94555",
     "6b30b654d2673d05",
-    "40206f3274b4400f"
+    "40206f3274b4400f",
+    "9b1f056129ec37ac"
    ],
    "titles": [
     "Ambala Student Turns AI Learning into Achievement Through Samsung Innovation Campus",
@@ -2959,7 +2960,8 @@
     "Samsung Galaxy Buds 4 drop to a record-low price on Amazon",
     "Batman Arkham Shadow’s developer is back and better than ever, and Lumines Arise for Meta Quest is just the start",
     "UK orders Meta to let rival AI agents on WhatsApp",
-    "Apple Watch’s planned listening features paused: What are Siri Recap and Live Rewind, and why are they delayed?"
+    "Apple Watch’s planned listening features paused: What are Siri Recap and Live Rewind, and why are they delayed?",
+    "Save $60 on the Anker Prime Power Bank 20K, back at its record low"
    ],
    "stories": [
     {
@@ -4337,7 +4339,10 @@
     "9b143f56a7349540",
     "9c3869e4dde18cf6",
     "708f0ba73f534b4d",
-    "e691f2bebbf7b701"
+    "e691f2bebbf7b701",
+    "ebe618f55295a2c0",
+    "76265225387885b6",
+    "76265225387885b6"
    ],
    "titles": [
     "BBL previews: Eyes on Khawaja for Brisbane Heat, new era for Sydney Sixers",
@@ -4665,38 +4670,12 @@
     "Hockey, Cricket not guaranteed a spot at Brisbane 2032 Olympics",
     "Morne Morkel: Want to give Gurnoor Brar 'the confidence that we back him' as ODI enforcer",
     "IPL 2027 player auction in the shadow of PSL's lure",
-    "How regional leagues have made scouting for the IPL a new game"
+    "How regional leagues have made scouting for the IPL a new game",
+    "Nahid Rana, Taskin Ahmed, Hasan Mahmud make late entry into IPL auction shortlist",
+    "Former CSK coach breaks silence on PSL signings: The offers have rocked the foundation",
+    "Former CSK coach breaks silence on PSL signings: The offers have rocked the foundation"
    ],
    "stories": [
-    {
-     "t": 1797231760.356693,
-     "k": [
-      "2027",
-      "auction",
-      "check",
-      "date",
-      "ipl",
-      "live",
-      "time",
-      "venue",
-      "watch",
-      "where"
-     ]
-    },
-    {
-     "t": 1797231760.3567026,
-     "k": [
-      "2027",
-      "auction",
-      "date",
-      "details",
-      "ipl",
-      "mini",
-      "players",
-      "purse",
-      "venue"
-     ]
-    },
     {
      "t": 1797233924.565855,
      "k": [
@@ -5829,6 +5808,33 @@
       "remains",
       "t20",
       "uncertain"
+     ]
+    },
+    {
+     "t": 1797354566.088587,
+     "k": [
+      "breaks",
+      "coach",
+      "csk",
+      "former",
+      "foundation",
+      "offers",
+      "psl",
+      "rocked",
+      "signings",
+      "silence"
+     ]
+    },
+    {
+     "t": 1797354566.0885956,
+     "k": [
+      "cricket",
+      "fleming",
+      "foundations",
+      "offers",
+      "psl",
+      "shaken",
+      "stephen"
      ]
     }
    ]
