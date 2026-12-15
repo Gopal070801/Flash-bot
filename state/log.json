@@ -31,7 +31,7 @@
  },
  "llm": {
   "day": "2026-12-15",
-  "count": 1,
+  "count": 2,
   "warned": false,
   "by": {
    "filmyflash": {
@@ -40,7 +40,7 @@
    },
    "iplflash": {
     "day": "2026-12-15",
-    "count": 1
+    "count": 2
    },
    "techflash": {
     "day": "2026-12-14",
@@ -112,7 +112,8 @@
   "https://www.youtube.com/@SunPictures": 0,
   "https://www.youtube.com/@LycaProductions": 0,
   "https://www.youtube.com/@RedChilliesEntertainment": 0,
-  "https://www.hindustantimes.com/feeds/rss/entertainment/rssfeed.xml": 0
+  "https://www.hindustantimes.com/feeds/rss/entertainment/rssfeed.xml": 0,
+  "https://www.business-standard.com/rss/education-179.rss": 0
  },
  "yt": {
   "yrf": "UCbTLwN10NoCU4WDzLf1JMOA",
