@@ -38,6 +38,10 @@ CANON = [("display", r"display|screen"), ("processor", r"processor|chip|\bsoc\b|
 SPEC_LABEL = {"display": "Display", "processor": "Processor", "ram": "RAM/Storage", "camera": "Camera", "battery": "Battery",
               "os": "OS", "weight": "Weight", "build": "Build"}
 SPEC_ORDER = ["display", "processor", "ram", "camera", "battery", "os", "weight", "build", "price", "avail"]
+POSTER_STRICT = re.compile(r"\b(first look|motion poster|poster|look reveal|title reveal|character (?:poster|reveal|look))\b", re.I)
+SPACE_FACTS = False  # True = specs/facts lines ke beech bhi khali line
+YT_STATE = {"last": 0.0, "fails": 0}
+_feed_cache = {}
 OFFICIAL_ONLY = {"notification", "result", "admit_card", "answer_key", "date_change"}
 MON = re.compile(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b", re.I)
 LANG = {"hinglish": "Hinglish (Hindi written in Roman script, mixed with simple English words, like WhatsApp)",
@@ -95,7 +99,8 @@ Return ONLY one JSON object, no markdown, no extra text.
 STRICT RULES:
 - Use ONLY facts written in the article. Never add or guess dates, prices, vacancies, fees, eligibility, specs, links.
 - Never copy more than 10 consecutive words from the article. Rewrite in your own words. (Only quote.text is allowed to be copied, see below.)
-- quote: if a named person (player, actor, official, CEO, minister) made a direct statement and that statement IS the news or its key part, copy its most important part EXACTLY as printed in the article: same words, same language, ONE continuous excerpt of 4-40 words, no ellipsis, no paraphrase, no merging of two quotes. Put the speaker name in quote.speaker. Do not repeat its words in summary/key_points. Otherwise quote = {{"speaker":"","text":""}}.
+- quote: DEFAULT IS EMPTY. Most posts must have NO quote. Use one only when a named person's direct statement is itself the main news (a decision, announcement, controversy, strong reaction). If a named person (player, actor, official, CEO, minister) made such a statement, copy its most important part EXACTLY as printed in the article: same words, same language, ONE continuous excerpt of 4-40 words, no ellipsis, no paraphrase, no merging of two quotes. Put the speaker name in quote.speaker. Do not repeat its words in summary/key_points. Otherwise quote = {{"speaker":"","text":""}}.
+- summary: if it has more than 2 sentences, split it into short paragraphs separated by a blank line (\\n\\n). key_points: each one short line.
 - Write dates ONLY inside important_dates (or facts, if the style asks for facts). Do NOT put dates in headline/summary/key_points.
 - Language: {lang}. Write the whole post (headline, summary, key_points, labels) in this language only; keep names, titles and technical terms as they appear in the article.
 - skip=true if the item is rumour/speculation, off-topic, vague, clickbait or promotional.
@@ -324,10 +329,39 @@ def feed_image(e):
     return ""
 
 
+class _Resp:
+    def __init__(self, content):
+        self.content, self.status_code = content, 200
+        self.text = content.decode("utf-8", "ignore")
+
+
+def yt_get(url):
+    """YouTube feed: throttle + backoff + per-run cache + circuit breaker (503/429 se bachne ke liye)."""
+    if url in _feed_cache:
+        return _feed_cache[url]
+    if YT_STATE["fails"] >= 3:
+        raise RuntimeError("503 YouTube rate-limit: baaki feeds agle run mein (skip)")
+    for wait in (0, 5, 15):
+        time.sleep(max(0.0, YT_STATE["last"] + random.uniform(1.3, 2.6) - time.time()) + wait)
+        YT_STATE["last"] = time.time()
+        r = requests.get(url, headers=H, timeout=30)
+        if r.status_code in (429, 503):
+            continue
+        r.raise_for_status()
+        YT_STATE["fails"] = 0
+        _feed_cache[url] = r.content
+        return r.content
+    YT_STATE["fails"] += 1
+    raise RuntimeError("503 Server Error: Service Unavailable (YouTube rate-limit)")
+
+
 def fetch_source(src):
     url = yt_feed(src) if src["type"] == "youtube" else src["url"]
-    r = requests.get(url, headers=H, timeout=30)
-    r.raise_for_status()
+    if src["type"] == "youtube":
+        r = _Resp(yt_get(url))
+    else:
+        r = requests.get(url, headers=H, timeout=30)
+        r.raise_for_status()
     out = []
     if src["type"] in ("rss", "youtube"):
         for e in feedparser.parse(r.content).entries[:40]:
@@ -397,7 +431,9 @@ def fetch_source(src):
 
 def collect(ch):
     items, diag = [], {}
-    for src in ch["sources"]:
+    srcs = list(ch["sources"])
+    random.shuffle(srcs)  # rate-limit lage toh hamesha wahi sources na chhutein
+    for src in srcs:
         name = src.get("name", src.get("url", "?"))
         key = src.get("url") or src.get("handle")
         err = None
@@ -405,18 +441,26 @@ def collect(ch):
             try:
                 its = fetch_source(src)
                 log["src_fail"][key] = 0
+                log.setdefault("src_soft", {})[key] = 0
                 items += its
                 diag[name] = its
                 err = None
                 break
             except Exception as e:
                 err = e
+                if "503" in str(e) or "429" in str(e) or "rate-limit" in str(e):
+                    break  # yt_get already retry kar chuka
                 time.sleep(2)
         if err:
-            n = log["src_fail"][key] = log["src_fail"].get(key, 0) + 1
             diag[name] = f"❌ {str(err)[:250]}"
-            if n == 3 and not DRY:
-                notify(f"⚠️ {ch['id']} source 3 baar fail: {name}: {str(err)[:200]}")
+            if "503" in str(err) or "429" in str(err) or "rate-limit" in str(err):
+                n = log.setdefault("src_soft", {})[key] = log.setdefault("src_soft", {}).get(key, 0) + 1
+                if n == 24 and not DRY:  # ~12 ghante lagataar
+                    notify(f"⚠️ {ch['id']} source 12 ghante se rate-limit/503: {name}")
+            else:
+                n = log["src_fail"][key] = log["src_fail"].get(key, 0) + 1
+                if n == 3 and not DRY:
+                    notify(f"⚠️ {ch['id']} source 3 baar fail: {name}: {str(err)[:200]}")
     return items, diag
 
 
@@ -709,14 +753,20 @@ def fmt(head, summ, pts, dates, facts, cat, depth, it, ch, unc=False, lang="engl
     if len(summ) > lim:
         summ = summ[:lim - 1].rsplit(" ", 1)[0] + "…"
     parts = [f"{ICON.get(cat, DEFAULT_ICON.get(style, '📢'))} <b>{esc(head)}</b>"]
-    parts += ["", f"<b>{esc(summ)}</b>"]
+    paras = [p.strip() for p in re.split(r"\n+", summ) if p.strip()] or [summ]
+    for p in paras:
+        parts += ["", f"<b>{esc(p)}</b>"]
     if quote:
         parts += ["", f"<blockquote><b>“{esc(quote[0])}”</b>\n<b>— {esc(quote[1])}</b></blockquote>"]
     if pts:
-        parts += [""] + [f"<b>• {esc(p)}</b>" for p in pts]
+        for p in pts:
+            parts += ["", f"<b>• {esc(p)}</b>"]
     if facts:
         parts += [""] + (["<b>📋 Key specs</b>"] if style == "tech" and len(facts) >= 3 else [])
-        parts += [f"<b>{fact_icon(l)} {esc(l)}: {esc(v)}</b>" for l, v in facts[:12]]
+        for k, (l, v) in enumerate(facts[:12]):
+            if SPACE_FACTS and k:
+                parts.append("")
+            parts.append(f"<b>{fact_icon(l)} {esc(l)}: {esc(v)}</b>")
     if dates:
         parts += [""] + [f"<b>📅 {esc(str(d['label']))}: {esc(str(d['date']))}</b>" for d in dates[:5]]
     if ch.get("show_source", True):
@@ -747,12 +797,15 @@ def build_trailer(it, ch):
         icon = "🎬"
         label = ("Watch official trailer" if re.search(r"trailer", title, re.I) else
                  "Watch official teaser" if re.search(r"teaser", title, re.I) else "Watch promo")
-    parts = [f"{icon} <b>{html.escape(title)}</b>", "", f'<b>▶️ <a href="{html.escape(it["link"], quote=True)}">{label}</a></b>']
-    if it.get("author"):
-        parts.append(f"<b>📺 {html.escape(it['author'])}</b>")
-    tags = hashtags(ch, title)
-    if tags:
-        parts.append(tags)
+    poster = it["src"].get("kind") != "song" and bool(POSTER_STRICT.search(title))
+    parts = [f"{'🖼' if poster else icon} <b>{html.escape(title)}</b>"]
+    if not poster:  # first look / poster: bas title + link
+        if it.get("author"):
+            parts += ["", f"<b>📺 {html.escape(it['author'])}</b>"]
+        tags = hashtags(ch, title)
+        if tags:
+            parts.append(tags)
+    parts += ["", f'<b>▶️ <a href="{html.escape(it["link"], quote=True)}">{label}</a></b>']  # link sabse niche
     return "ok", "\n".join(parts), {"preview": it["link"]}
 
 
@@ -817,9 +870,11 @@ def build_post(it, ch):
         return "skip", "exclude keyword output mein", {}
     if copied(blob, text):
         return "skip", "article se copy", {}
-    quote = check_quote(j, text) if not titleonly else None
+    quote = check_quote(j, text) if not titleonly and depth != "flash" else None
     img = it.get("image") if ch.get("image_mode") == "og" and ok_img(it.get("image", "")) else None
     unc = bool(j.get("unconfirmed")) and ch.get("style") == "filmy"
+    if ch.get("style") == "filmy" and img and POSTER_STRICT.search(it["title"]):
+        return "ok", f"🖼 <b>{html.escape(head)}</b>", {"image": img, "head": head}  # poster: caption mein bas title
     doc = it["link"] if ch.get("send_pdf") and is_pdf(it["link"]) else None
     extra = {"image": img, "head": head}
     if doc:
