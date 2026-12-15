@@ -4211,7 +4211,10 @@
     "55b0d40fa344913a",
     "f9603fc3e1743e52",
     "85593874af6fa346",
-    "85593874af6fa346"
+    "85593874af6fa346",
+    "4bc2a879e3576e44",
+    "718d89acb4fbd8cb",
+    "6aa6bec8a200ef30"
    ],
    "titles": [
     "BBL previews: Eyes on Khawaja for Brisbane Heat, new era for Sydney Sixers",
@@ -4511,71 +4514,12 @@
     "IPL 2027 auction: Who could be the most expensive Indian buys and which uncapped players could trigger bidding wars?",
     "IPL vs PSL: Who are the players to have switched leagues?",
     "IPL 2027 auction – Five uncapped pacers to look out for",
-    "IPL 2027 auction – Five uncapped pacers to look out for"
+    "IPL 2027 auction – Five uncapped pacers to look out for",
+    "Shaking the foundation: England Test coach Stephen Fleming reacts to Marco Jansen, Mitchell Marsh retiring from IPL",
+    "IPL 2027 auction: Yash Rathod relies on timing in quest for maiden deal",
+    "India have a World Cup problem, and it’s not Rohit Sharma and Virat Kohli"
    ],
    "stories": [
-    {
-     "t": 1797216950.4860504,
-     "k": [
-      "2027",
-      "auction",
-      "bcci",
-      "fee",
-      "ipl",
-      "jansen",
-      "kings",
-      "marco",
-      "punjab",
-      "purse",
-      "restores"
-     ]
-    },
-    {
-     "t": 1797216950.4860575,
-     "k": [
-      "2027",
-      "auction",
-      "bcci",
-      "boost",
-      "fee",
-      "get",
-      "ipl",
-      "kings",
-      "player",
-      "punjab",
-      "purse",
-      "restores"
-     ]
-    },
-    {
-     "t": 1797221952.0072012,
-     "k": [
-      "2027",
-      "auction",
-      "big",
-      "chennai",
-      "gaps",
-      "ipl",
-      "kings",
-      "needs",
-      "plug",
-      "super",
-      "three"
-     ]
-    },
-    {
-     "t": 1797221952.0072076,
-     "k": [
-      "ahead",
-      "aims",
-      "auction",
-      "chennai",
-      "kings",
-      "squad",
-      "strengthen",
-      "super"
-     ]
-    },
     {
      "t": 1797223900.1742265,
      "k": [
@@ -5686,6 +5630,66 @@
       "psl",
       "set",
       "signs"
+     ]
+    },
+    {
+     "t": 1797336556.2190132,
+     "k": [
+      "coach",
+      "england",
+      "fleming",
+      "foundation",
+      "ipl",
+      "jansen",
+      "marco",
+      "marsh",
+      "mitchell",
+      "reacts",
+      "retiring",
+      "shaking",
+      "stephen",
+      "test"
+     ]
+    },
+    {
+     "t": 1797336556.2190237,
+     "k": [
+      "coach",
+      "england",
+      "fleming",
+      "ipl",
+      "players",
+      "reacts",
+      "retiring",
+      "stephen",
+      "test"
+     ]
+    },
+    {
+     "t": 1797336568.0714808,
+     "k": [
+      "cup",
+      "india",
+      "kohli",
+      "problem",
+      "rohit",
+      "sharma",
+      "virat",
+      "world"
+     ]
+    },
+    {
+     "t": 1797336568.0714908,
+     "k": [
+      "alive",
+      "bengaluru",
+      "face",
+      "india",
+      "keep",
+      "lanka",
+      "odi",
+      "series",
+      "sri"
      ]
     }
    ]
