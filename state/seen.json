@@ -4162,7 +4162,10 @@
     "5f4a3a4047a7a251",
     "57c5af26c7961290",
     "57c5af26c7961290",
-    "a78e150d689da8e8"
+    "a78e150d689da8e8",
+    "0c6183e825b023df",
+    "0c6183e825b023df",
+    "e7879de4344058df"
    ],
    "titles": [
     "BBL previews: Eyes on Khawaja for Brisbane Heat, new era for Sydney Sixers",
@@ -4440,62 +4443,12 @@
     "IPL 2027 Auction: Which Australian players are in the auction pool?",
     "IPL 2027 auction: All-rounder, death bowler among Punjab Kings’ priorities",
     "IPL 2027 auction: All-rounder, death bowler among Punjab Kings’ priorities",
-    "IPL 2027 exodus: Seven overseas stars who have walked away from deals and auction"
+    "IPL 2027 exodus: Seven overseas stars who have walked away from deals and auction",
+    "IPL 2027 auction: A captain and an overseas pacer among Lucknow Super Giants’ biggest needs",
+    "IPL 2027 auction: A captain and an overseas pacer among Lucknow Super Giants’ biggest needs",
+    "MS Dhoni and the untouched auction benchmark: Why even  ₹27 crore for Rishabh Pant falls short of CSK's 2008 deal"
    ],
    "stories": [
-    {
-     "t": 1797169992.506928,
-     "k": [
-      "both",
-      "hundreds",
-      "kohli",
-      "last",
-      "odi",
-      "rohit",
-      "same",
-      "scored",
-      "time"
-     ]
-    },
-    {
-     "t": 1797169992.506935,
-     "k": [
-      "centuries",
-      "hit",
-      "kohli",
-      "odi",
-      "rohit",
-      "same",
-      "sharma",
-      "virat"
-     ]
-    },
-    {
-     "t": 1797170180.9378054,
-     "k": [
-      "36th",
-      "century",
-      "india",
-      "lanka",
-      "match",
-      "odi",
-      "rohit",
-      "scores",
-      "sharma",
-      "sri"
-     ]
-    },
-    {
-     "t": 1797170180.9378116,
-     "k": [
-      "36th",
-      "century",
-      "hits",
-      "odi",
-      "rohit",
-      "sharma"
-     ]
-    },
     {
      "t": 1797171846.358124,
      "k": [
@@ -5590,6 +5543,70 @@
       "squad",
       "target",
       "trade"
+     ]
+    },
+    {
+     "t": 1797322164.9653802,
+     "k": [
+      "2027",
+      "among",
+      "auction",
+      "biggest",
+      "captain",
+      "giants",
+      "ipl",
+      "lucknow",
+      "needs",
+      "overseas",
+      "pacer",
+      "super"
+     ]
+    },
+    {
+     "t": 1797322164.96539,
+     "k": [
+      "2027",
+      "auction",
+      "biggest",
+      "giants",
+      "ipl",
+      "lucknow",
+      "needs",
+      "squad",
+      "super",
+      "targets"
+     ]
+    },
+    {
+     "t": 1797322174.287836,
+     "k": [
+      "2008",
+      "auction",
+      "benchmark",
+      "crore",
+      "csk",
+      "deal",
+      "dhoni",
+      "even",
+      "falls",
+      "pant",
+      "rishabh",
+      "short",
+      "untouched"
+     ]
+    },
+    {
+     "t": 1797322174.2878442,
+     "k": [
+      "2008",
+      "auction",
+      "deal",
+      "dhoni",
+      "ipl",
+      "relative",
+      "remains",
+      "unmatched",
+      "value"
      ]
     }
    ]
