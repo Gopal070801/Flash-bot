@@ -1,0 +1,26 @@
+{
+  "channel": {
+    "chat_id": "@CHANGE_ME",
+    "language": "english",
+    "hashtags": ["#SSC", "#CurrentAffairs", "#DailyQuiz"]
+  },
+  "sources": [
+    {"name": "PIB", "type": "rss", "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3", "tier": 1},
+    {"name": "The Hindu", "type": "rss", "url": "https://www.thehindu.com/news/national/feeder/default.rss", "tier": 2},
+    {"name": "The Hindu", "type": "rss", "url": "https://www.thehindu.com/news/international/feeder/default.rss", "tier": 2},
+    {"name": "The Hindu", "type": "rss", "url": "https://www.thehindu.com/business/feeder/default.rss", "tier": 2},
+    {"name": "The Hindu", "type": "rss", "url": "https://www.thehindu.com/sport/other-sports/feeder/default.rss", "tier": 2}
+  ],
+  "include_keywords": [
+    "scheme", "yojana", "mission", "launch", "summit", "agreement", "mou", "treaty", "appointed", "appoints",
+    "award", "awarded", "index", "report", "ranking", "rbi", "gdp", "isro", "dRDO", "exercise", "cabinet",
+    "budget", "world cup", "olympic", "asian games", "champion", "gold medal", "nobel", "unesco", "un "
+  ],
+  "exclude_keywords": [
+    "murder", "rape", "accused", "arrested", "killed in", "suicide", "obituary", "horoscope", "bollywood",
+    "box office", "celebrity", "gossip", "paper leak", "rumour"
+  ],
+  "digest": {"enabled": true, "points": [5, 8], "min_points": 4, "footer": "Quiz polls: 11 AM • 4 PM • 8 PM"},
+  "quiz": {"per_day": 10, "batches": 3, "min_gap_minutes": 90, "max_age_hours": 30},
+  "llm_daily_cap": 12
+}
