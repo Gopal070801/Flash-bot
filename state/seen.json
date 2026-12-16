@@ -4699,11 +4699,11 @@
     "918d0c260069a308",
     "879f2f2d122e9b0f",
     "c906f61ff6523cdd",
-    "edda68ff27ff7bf3"
+    "edda68ff27ff7bf3",
+    "3d5f8e48fed711ff",
+    "90938a3769ec20f3"
    ],
    "titles": [
-    "'There is just darkness for us' - Rashid appeals to ICC for place in WTC",
-    "KL Rahul to replace Axar Patel as Delhi Capitals captain",
     "Bangladesh desperate to break duck as gruelling tour moves to T20 leg",
     "Tom Haines named Sussex's County Championship captain",
     "RR-DC Jaiswal trade in limbo as deadline passes",
@@ -5101,36 +5101,11 @@
     "IPL 2027: Ben Stokes’ experience and character will add value to KKR, says Ryan ten Doeschate",
     "‘A connection for life’: Tushar Deshpande reunites with CSK at IPL auction",
     "IND vs SL second ODI: Sri Lanka opts to bowl against India",
-    "Mohammed Siraj makes his way back into the playing XI for the second ODI as he replaces Arshdeep Singh"
+    "Mohammed Siraj makes his way back into the playing XI for the second ODI as he replaces Arshdeep Singh",
+    "IPL 2027 auction: List of sold, unsold players",
+    "No such thing as ‘retirement from IPL’, players who withdrew won't be allowed in other leagues with Indian owners involvement: BCCI"
    ],
    "stories": [
-    {
-     "t": 1797329348.6649954,
-     "k": [
-      "2026",
-      "ball",
-      "bbl",
-      "chennai",
-      "edwards",
-      "fifty",
-      "jack",
-      "kings",
-      "scores",
-      "sixers",
-      "super"
-     ]
-    },
-    {
-     "t": 1797329348.6650035,
-     "k": [
-      "bbl",
-      "csk",
-      "edwards",
-      "jack",
-      "recruit",
-      "shines"
-     ]
-    },
     {
      "t": 1797329354.7549493,
      "k": [
@@ -6288,6 +6263,36 @@
       "ipl",
       "reunites",
       "tushar"
+     ]
+    },
+    {
+     "t": 1797413937.8551633,
+     "k": [
+      "allowed",
+      "bcci",
+      "indian",
+      "involvement",
+      "ipl",
+      "leagues",
+      "other",
+      "owners",
+      "players",
+      "retirement",
+      "such",
+      "thing",
+      "withdrew",
+      "won"
+     ]
+    },
+    {
+     "t": 1797413937.8551722,
+     "k": [
+      "bans",
+      "bcci",
+      "contracts",
+      "ipl",
+      "players",
+      "withdraw"
      ]
     }
    ]
