@@ -4342,7 +4342,18 @@
     "e691f2bebbf7b701",
     "ebe618f55295a2c0",
     "76265225387885b6",
-    "76265225387885b6"
+    "76265225387885b6",
+    "eab626eaf39f6285",
+    "0a0bed292ae13624",
+    "0a0bed292ae13624",
+    "414e5577eae76e9b",
+    "79e4adcdc01f8580",
+    "de6958799e471edb",
+    "de6958799e471edb",
+    "cd486c8998e68a61",
+    "cd486c8998e68a61",
+    "c397041d564c54fb",
+    "16943ad4add5a0f6"
    ],
    "titles": [
     "BBL previews: Eyes on Khawaja for Brisbane Heat, new era for Sydney Sixers",
@@ -4673,94 +4684,20 @@
     "How regional leagues have made scouting for the IPL a new game",
     "Nahid Rana, Taskin Ahmed, Hasan Mahmud make late entry into IPL auction shortlist",
     "Former CSK coach breaks silence on PSL signings: The offers have rocked the foundation",
-    "Former CSK coach breaks silence on PSL signings: The offers have rocked the foundation"
+    "Former CSK coach breaks silence on PSL signings: The offers have rocked the foundation",
+    "Life ban as players, no post-retirement income from Indian cricket for late IPL pullouts",
+    "IPL 2027 auction: Who is the auctioneer?",
+    "IPL 2027 auction: Who is the auctioneer?",
+    "Liam Livingstone set to give up IPL contract for lucrative PSL offer",
+    "IPL auction: who needs what?",
+    "IPL 2027 auction: Bangladesh players Nahid Rana, Taskin Ahmed and Mahmud Hasan added to auction pool",
+    "IPL 2027 auction: Bangladesh players Nahid Rana, Taskin Ahmed and Mahmud Hasan added to auction pool",
+    "IPL 2027 to commence on March 27, BCCI plans grand celebrations for 20th anniversary",
+    "IPL 2027 to commence on March 27, BCCI plans grand celebrations for 20th anniversary",
+    "IPL 2027: Fierce bidding in the offing for six players",
+    "By taking an axe to a fly, the BCCI has increased red tape"
    ],
    "stories": [
-    {
-     "t": 1797233924.565855,
-     "k": [
-      "batting",
-      "collapse",
-      "defeat",
-      "gavaskar",
-      "india",
-      "lanka",
-      "nitish",
-      "questions",
-      "reddy",
-      "role",
-      "slams",
-      "sri",
-      "sunil",
-      "unacceptable"
-     ]
-    },
-    {
-     "t": 1797233924.5658655,
-     "k": [
-      "against",
-      "batting",
-      "collapse",
-      "criticises",
-      "gavaskar",
-      "india",
-      "lanka",
-      "sri",
-      "sunil"
-     ]
-    },
-    {
-     "t": 1797233930.2500572,
-     "k": [
-      "before",
-      "chairman",
-      "deciding",
-      "franchises",
-      "hike",
-      "ipl",
-      "pay",
-      "talk"
-     ]
-    },
-    {
-     "t": 1797233930.2500646,
-     "k": [
-      "availability",
-      "chairman",
-      "ipl",
-      "overseas",
-      "pay",
-      "player"
-     ]
-    },
-    {
-     "t": 1797237478.4725196,
-     "k": [
-      "2027",
-      "fraser",
-      "instead",
-      "ipl",
-      "jake",
-      "league",
-      "mcgurk",
-      "pakistan",
-      "play",
-      "pulls",
-      "reports",
-      "super"
-     ]
-    },
-    {
-     "t": 1797237478.4725292,
-     "k": [
-      "2027",
-      "fraser",
-      "ipl",
-      "jake",
-      "mcgurk",
-      "miss"
-     ]
-    },
     {
      "t": 1797239293.504949,
      "k": [
@@ -5835,6 +5772,95 @@
       "psl",
       "shaken",
       "stephen"
+     ]
+    },
+    {
+     "t": 1797385118.1902792,
+     "k": [
+      "ban",
+      "cricket",
+      "income",
+      "indian",
+      "ipl",
+      "late",
+      "life",
+      "players",
+      "post",
+      "pullouts",
+      "retirement"
+     ]
+    },
+    {
+     "t": 1797385118.190291,
+     "k": [
+      "bans",
+      "discuss",
+      "ipl",
+      "late",
+      "life",
+      "overseas",
+      "post",
+      "pullouts",
+      "restrictions",
+      "retirement",
+      "stakeholders"
+     ]
+    },
+    {
+     "t": 1797385126.384232,
+     "k": [
+      "2027",
+      "added",
+      "ahmed",
+      "auction",
+      "bangladesh",
+      "hasan",
+      "ipl",
+      "mahmud",
+      "nahid",
+      "players",
+      "pool",
+      "rana",
+      "taskin"
+     ]
+    },
+    {
+     "t": 1797385126.3842409,
+     "k": [
+      "2027",
+      "added",
+      "auction",
+      "bangladeshi",
+      "ipl",
+      "players",
+      "pool"
+     ]
+    },
+    {
+     "t": 1797385282.1999245,
+     "k": [
+      "2027",
+      "20th",
+      "anniversary",
+      "bcci",
+      "celebrations",
+      "commence",
+      "grand",
+      "ipl",
+      "march",
+      "plans"
+     ]
+    },
+    {
+     "t": 1797385282.1999328,
+     "k": [
+      "2027",
+      "20th",
+      "edition",
+      "ipl",
+      "march",
+      "scheduled",
+      "start"
      ]
     }
    ]
