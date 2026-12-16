@@ -26,15 +26,15 @@
   },
   "iplflash": {
    "day": "2026-12-16",
-   "count": 30,
-   "urgent": 2,
+   "count": 32,
+   "urgent": 4,
    "kinds": {},
-   "last": 1797421174.1502793
+   "last": 1797423136.5990226
   }
  },
  "llm": {
   "day": "2026-12-16",
-  "count": 140,
+  "count": 143,
   "warned": false,
   "by": {
    "filmyflash": {
@@ -43,7 +43,7 @@
    },
    "iplflash": {
     "day": "2026-12-16",
-    "count": 44
+    "count": 47
    },
    "techflash": {
     "day": "2026-12-16",
@@ -71,7 +71,7 @@
   "https://variety.com/v/film/feed/": 0,
   "https://deadline.com/v/film/feed/": 0,
   "https://deadline.com/v/box-office/feed/": 0,
-  "https://news.samsung.com/in/feed": 0,
+  "https://news.samsung.com/in/feed": 1,
   "https://www.91mobiles.com/hub/rss-hub.xml": 0,
   "https://www.thehindu.com/sci-tech/technology/feeder/default.rss": 0,
   "https://www.livemint.com/rss/technology": 0,
