@@ -1,33 +1,30 @@
 {
  "channels": {
   "sscflash": {
-   "day": "2026-12-16",
-   "count": 1,
+   "day": "2026-12-17",
+   "count": 0,
    "urgent": 0,
    "kinds": {},
    "last": 1797433734.0550008
   },
   "filmyflash": {
-   "day": "2026-12-16",
-   "count": 37,
-   "urgent": 5,
+   "day": "2026-12-17",
+   "count": 0,
+   "urgent": 0,
    "last": 1797421152.3518987,
-   "kinds": {
-    "trailer": 14,
-    "song": 3
-   }
+   "kinds": {}
   },
   "techflash": {
-   "day": "2026-12-16",
-   "count": 26,
-   "urgent": 2,
+   "day": "2026-12-17",
+   "count": 0,
+   "urgent": 0,
    "kinds": {},
    "last": 1797430162.9861417
   },
   "iplflash": {
-   "day": "2026-12-16",
-   "count": 33,
-   "urgent": 5,
+   "day": "2026-12-17",
+   "count": 0,
+   "urgent": 0,
    "kinds": {},
    "last": 1797428380.1193357
   }
