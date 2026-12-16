@@ -4761,11 +4761,11 @@
     "d48efc94cbf56a6f",
     "07b52467a7522343",
     "fa3b374f9d67376e",
-    "fa3b374f9d67376e"
+    "fa3b374f9d67376e",
+    "92aff373c38d69ff",
+    "92aff373c38d69ff"
    ],
    "titles": [
-    "Shubman Gill talks up ‘valuable’ Kohli and Sharma ahead of first ODI against Sri Lanka",
-    "Jack Clayton eclipses 44-year-old record with historic Australia debut",
     "Ben Stokes and the economics of reputation: Decoding England superstar's market ahead of IPL 2027 auction",
     "Gurnoor Brar reveals how Jasprit Bumrah and Shubman Gill have helped him improve",
     "The  ₹30 lakh hidden gem: Karan Lal's batting aggression and off-spin make him an intriguing IPL auction prospect",
@@ -5163,36 +5163,11 @@
     "IPL 2027 auction highlights: Top five most expensive players and their teams",
     "SRH full squad after IPL 2027 auction: Yeswanth headlines seven new signings as Hyderabad strengthen their arsenal",
     "Aaryavir Sehwag goes unsold at IPL 2027 auction despite impressive U-19 Asia Cup campaign",
-    "Aaryavir Sehwag goes unsold at IPL 2027 auction despite impressive U-19 Asia Cup campaign"
+    "Aaryavir Sehwag goes unsold at IPL 2027 auction despite impressive U-19 Asia Cup campaign",
+    "Rajasthan Royals pledges Rs. 2.80 crore to IPL Opus book",
+    "Rajasthan Royals pledges Rs. 2.80 crore to IPL Opus book"
    ],
    "stories": [
-    {
-     "t": 1797336568.0714808,
-     "k": [
-      "cup",
-      "india",
-      "kohli",
-      "problem",
-      "rohit",
-      "sharma",
-      "virat",
-      "world"
-     ]
-    },
-    {
-     "t": 1797336568.0714908,
-     "k": [
-      "alive",
-      "bengaluru",
-      "face",
-      "india",
-      "keep",
-      "lanka",
-      "odi",
-      "series",
-      "sri"
-     ]
-    },
     {
      "t": 1797340188.9680603,
      "k": [
@@ -6339,6 +6314,30 @@
       "kaur",
       "odi",
       "south"
+     ]
+    },
+    {
+     "t": 1797428378.9080079,
+     "k": [
+      "book",
+      "crore",
+      "ipl",
+      "opus",
+      "pledges",
+      "rajasthan",
+      "royals"
+     ]
+    },
+    {
+     "t": 1797428378.908016,
+     "k": [
+      "book",
+      "commits",
+      "crore",
+      "ipl",
+      "opus",
+      "rajasthan",
+      "royals"
      ]
     }
    ]
