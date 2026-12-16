@@ -9,45 +9,45 @@
   },
   "filmyflash": {
    "day": "2026-12-16",
-   "count": 19,
+   "count": 22,
    "urgent": 0,
-   "last": 1797394572.2686036,
+   "last": 1797396331.4883122,
    "kinds": {
     "trailer": 14,
-    "song": 1
+    "song": 3
    }
   },
   "techflash": {
    "day": "2026-12-16",
-   "count": 16,
+   "count": 20,
    "urgent": 0,
    "kinds": {},
-   "last": 1797394890.8152304
+   "last": 1797396754.0764403
   },
   "iplflash": {
    "day": "2026-12-16",
-   "count": 9,
+   "count": 10,
    "urgent": 0,
    "kinds": {},
-   "last": 1797395004.4471412
+   "last": 1797396766.6779125
   }
  },
  "llm": {
   "day": "2026-12-16",
-  "count": 60,
+  "count": 69,
   "warned": false,
   "by": {
    "filmyflash": {
     "day": "2026-12-16",
-    "count": 7
+    "count": 9
    },
    "iplflash": {
     "day": "2026-12-16",
-    "count": 12
+    "count": 13
    },
    "techflash": {
     "day": "2026-12-16",
-    "count": 41
+    "count": 47
    },
    "sscflash": {
     "day": "2026-12-15",
@@ -161,7 +161,7 @@
   "https://www.youtube.com/@MythriMovieMakers": 0,
   "https://www.youtube.com/@primevideo": 0,
   "https://www.filmfare.com/feeds/feeds.xml": 0,
-  "https://www.youtube.com/@SunPictures": 0,
+  "https://www.youtube.com/@SunPictures": 1,
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": 0,
   "https://www.youtube.com/@JioHotstar": 0,
   "https://www.youtube.com/@TipsOfficial": 0,
@@ -187,7 +187,7 @@
   "https://www.youtube.com/@warnerbros": 0,
   "https://www.youtube.com/@marvel": 0,
   "https://www.youtube.com/@RedChilliesEntertainment": 0,
-  "https://www.youtube.com/@paramountpictures": 0,
+  "https://www.youtube.com/@paramountpictures": 1,
   "https://www.youtube.com/@adityamusic": 0,
   "https://www.youtube.com/@SonyMusicIndia": 0,
   "https://www.youtube.com/@netflix": 0,
