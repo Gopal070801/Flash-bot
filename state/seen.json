@@ -660,7 +660,12 @@
     "a2b5e334193938de",
     "dc3ae31adf3163f7",
     "876f7ec95de6303b",
-    "ec00c34290a4c642"
+    "ec00c34290a4c642",
+    "9c6e49ea55ae5392",
+    "40040ec6c85ef134",
+    "b6a64735809afc67",
+    "5543026f15e2e951",
+    "87c9ecb8cb13d7bc"
    ],
    "titles": [
     "#SaifAliKhan and #PreityZinta's banter never misses ❤️| #SalaamNamaste | #drama | #romcom",
@@ -1047,43 +1052,14 @@
     "The 10 Biggest AI Stories in Hollywood of 2026",
     "Eetha Worldwide Box Office: 8th Highest Grosser Of Maddock In Post-COVID Era, 10th For Shraddha Kapoor’s Entire Career!",
     "Dune 3 India Box Office Day 1 Advance Booking: With 61K Sold Tickets, Timothee Chalamet Delivers 6th Biggest Hollywood Opener Of 2026 Already!",
-    "Karōshi (2027) Official Trailer #2 - Teo Yoo, Isabel May, Giancarlo Esposito and Cynthia Erivo"
+    "Karōshi (2027) Official Trailer #2 - Teo Yoo, Isabel May, Giancarlo Esposito and Cynthia Erivo",
+    "Clerks III (2022) Official Trailer - Kevin Smith, Jason Mewes, Rosario Dawson",
+    "Clerks II (2006) Official Trailer - Kevin Smith, Jason Mewes, Rosario Dawson",
+    "Clown (2014) Official Trailer - Eli Roth, Laura Allen, Christian Distefano",
+    "Wonka’s The Golden Ticket | Season 2 Announcement | Netflix",
+    "Eetha box office collection day 12: Shraddha Kapoor film refuses to slow down, inches closer to  ₹100 crore"
    ],
    "stories": [
-    {
-     "t": 1797253692.8572805,
-     "k": [
-      "102",
-      "biopic",
-      "box",
-      "collection",
-      "crore",
-      "crosses",
-      "day",
-      "eetha",
-      "gross",
-      "india",
-      "kapoor",
-      "office",
-      "shraddha"
-     ]
-    },
-    {
-     "t": 1797253692.857291,
-     "k": [
-      "102",
-      "box",
-      "crore",
-      "crosses",
-      "eetha",
-      "gross",
-      "india",
-      "kapoor",
-      "office",
-      "shraddha",
-      "starrer"
-     ]
-    },
     {
      "t": 1797253701.6512835,
      "k": [
@@ -2301,6 +2277,42 @@
       "thomason",
       "veteran"
      ]
+    },
+    {
+     "t": 1797390717.0159063,
+     "k": [
+      "100",
+      "box",
+      "closer",
+      "collection",
+      "crore",
+      "day",
+      "down",
+      "eetha",
+      "film",
+      "inches",
+      "kapoor",
+      "office",
+      "refuses",
+      "shraddha",
+      "slow"
+     ]
+    },
+    {
+     "t": 1797390717.0159166,
+     "k": [
+      "100",
+      "box",
+      "crore",
+      "day",
+      "eetha",
+      "kapoor",
+      "milestone",
+      "nears",
+      "office",
+      "shraddha",
+      "starrer"
+     ]
     }
    ]
   },
@@ -2653,7 +2665,15 @@
     "6e667f40e9528e0c",
     "a6ddc7c5ccc15bca",
     "c21659d93bed296f",
-    "86ae537d1e60e737"
+    "86ae537d1e60e737",
+    "d0ad06918c531662",
+    "e085b76b863ee7ab",
+    "86bc02c4732daa8f",
+    "1af8672bb8e64a13",
+    "277f8764cd588afd",
+    "940236a6ee9b6f58",
+    "cc8f215d43086aee",
+    "87f29d047edad549"
    ],
    "titles": [
     "Ambala Student Turns AI Learning into Achievement Through Samsung Innovation Campus",
@@ -3003,126 +3023,17 @@
     "Android 18 Beta features get server-side rollouts: Lockscreen app shortcuts, notification badges",
     "Motorola plans foldable phone launch on January 6 at CES 2027",
     "Genshin Impact Anastasya Tsaritsa Build and Teams",
-    "Android Canary 2612 factory images start appearing on Google’s servers (Updated)"
+    "Android Canary 2612 factory images start appearing on Google’s servers (Updated)",
+    "FBI Raid Defense Codes (December 2026)",
+    "OpenAI says it has solved another million-dollar math problem",
+    "The Fitbit Air never goes on sale, but there are still ways to save a few bucks",
+    "The Meta Quest 3S and $25 Meta Quest gift cards are back on sale again one last time",
+    "Gemini’s hands-free texting is broken for some Android users",
+    "Gemini’s computer use is now free on Mac",
+    "Chrome 159 for Googlebook brings 11 new features & improvements",
+    "Google Fi says Super Network is now widely available for eligible Pixel phones"
    ],
    "stories": [
-    {
-     "t": 1797223765.4700766,
-     "k": [
-      "amazon",
-      "check",
-      "down",
-      "here",
-      "network",
-      "your"
-     ]
-    },
-    {
-     "t": 1797223765.4700854,
-     "k": [
-      "amazon",
-      "check",
-      "down",
-      "issue",
-      "network",
-      "your"
-     ]
-    },
-    {
-     "t": 1797225208.8311772,
-     "k": [
-      "app",
-      "location",
-      "samsung",
-      "showing",
-      "weather",
-      "wrong",
-      "your"
-     ]
-    },
-    {
-     "t": 1797225208.8311858,
-     "k": [
-      "app",
-      "fix",
-      "issues",
-      "location",
-      "samsung",
-      "weather",
-      "wrong"
-     ]
-    },
-    {
-     "t": 1797225219.3523834,
-     "k": [
-      "activation",
-      "apple",
-      "can",
-      "icloud",
-      "lock",
-      "removed"
-     ]
-    },
-    {
-     "t": 1797225219.352392,
-     "k": [
-      "activation",
-      "apple",
-      "icloud",
-      "lock",
-      "understanding",
-      "works"
-     ]
-    },
-    {
-     "t": 1797254124.7342794,
-     "k": [
-      "campaign",
-      "evolved",
-      "firefight",
-      "free",
-      "halo",
-      "massive",
-      "revives",
-      "update",
-      "week"
-     ]
-    },
-    {
-     "t": 1797254124.7342865,
-     "k": [
-      "campaign",
-      "evolved",
-      "firefight",
-      "free",
-      "gets",
-      "halo",
-      "update"
-     ]
-    },
-    {
-     "t": 1797254137.3262749,
-     "k": [
-      "character",
-      "confirmed",
-      "heroes",
-      "injustice",
-      "list",
-      "rumored"
-     ]
-    },
-    {
-     "t": 1797254137.3262825,
-     "k": [
-      "announced",
-      "date",
-      "injustice",
-      "officially",
-      "release",
-      "revealed",
-      "roster"
-     ]
-    },
     {
      "t": 1797254310.3259046,
      "k": [
@@ -4065,6 +3976,131 @@
       "pixel",
       "released"
      ]
+    },
+    {
+     "t": 1797390912.955073,
+     "k": [
+      "another",
+      "dollar",
+      "math",
+      "million",
+      "openai",
+      "problem",
+      "solved"
+     ]
+    },
+    {
+     "t": 1797390912.9550803,
+     "k": [
+      "another",
+      "claims",
+      "dollar",
+      "mathematical",
+      "million",
+      "openai",
+      "problem",
+      "solution"
+     ]
+    },
+    {
+     "t": 1797390933.3944156,
+     "k": [
+      "android",
+      "broken",
+      "free",
+      "gemini",
+      "hands",
+      "some",
+      "texting",
+      "users"
+     ]
+    },
+    {
+     "t": 1797390933.3944244,
+     "k": [
+      "android",
+      "facing",
+      "feature",
+      "free",
+      "gemini",
+      "hands",
+      "issues",
+      "messaging",
+      "some",
+      "users"
+     ]
+    },
+    {
+     "t": 1797391049.7813668,
+     "k": [
+      "computer",
+      "free",
+      "gemini",
+      "mac",
+      "use"
+     ]
+    },
+    {
+     "t": 1797391049.7813756,
+     "k": [
+      "computer",
+      "feature",
+      "free",
+      "gemini",
+      "indian",
+      "macos",
+      "use",
+      "users"
+     ]
+    },
+    {
+     "t": 1797391101.0498798,
+     "k": [
+      "159",
+      "brings",
+      "chrome",
+      "features",
+      "googlebook",
+      "improvements"
+     ]
+    },
+    {
+     "t": 1797391101.0498877,
+     "k": [
+      "159",
+      "brings",
+      "chrome",
+      "features",
+      "google",
+      "googlebooks",
+      "update"
+     ]
+    },
+    {
+     "t": 1797391191.8195393,
+     "k": [
+      "available",
+      "eligible",
+      "google",
+      "network",
+      "phones",
+      "pixel",
+      "super",
+      "widely"
+     ]
+    },
+    {
+     "t": 1797391191.8195457,
+     "k": [
+      "available",
+      "eligible",
+      "google",
+      "network",
+      "phones",
+      "pixel",
+      "super",
+      "widely"
+     ]
     }
    ]
   },
@@ -4412,7 +4448,8 @@
     "16943ad4add5a0f6",
     "0352fa3ee61bfb46",
     "7b288fbb173b891a",
-    "88a56a65fd7578a9"
+    "88a56a65fd7578a9",
+    "5be3dcaa21534d4b"
    ],
    "titles": [
     "BBL previews: Eyes on Khawaja for Brisbane Heat, new era for Sydney Sixers",
@@ -4757,40 +4794,10 @@
     "By taking an axe to a fly, the BCCI has increased red tape",
     "IPL 2027 Auction LIVE Updates: Big money, fierce bidding wars and life-changing deals await as Goa takes centre stage",
     "BCCI’s control exercise",
-    "IPL 2027 mini-auction LIVE: 282 players set to go under the hammer; Ben Stokes in limelight"
+    "IPL 2027 mini-auction LIVE: 282 players set to go under the hammer; Ben Stokes in limelight",
+    "IPL Auction 2027: When and where to watch the mini-auction ahead of the IPL 2027 season?"
    ],
    "stories": [
-    {
-     "t": 1797241081.0040047,
-     "k": [
-      "2027",
-      "auction",
-      "can",
-      "crore",
-      "dominance",
-      "hardik",
-      "indians",
-      "ipl",
-      "lost",
-      "mumbai",
-      "post",
-      "rebuild",
-      "reclaim"
-     ]
-    },
-    {
-     "t": 1797241081.0040143,
-     "k": [
-      "auction",
-      "crore",
-      "enter",
-      "indians",
-      "mini",
-      "mumbai",
-      "nine",
-      "vacancies"
-     ]
-    },
     {
      "t": 1797242873.252767,
      "k": [
@@ -5948,6 +5955,33 @@
       "players",
       "pool",
       "set"
+     ]
+    },
+    {
+     "t": 1797391262.908177,
+     "k": [
+      "2027",
+      "ahead",
+      "auction",
+      "ipl",
+      "mini",
+      "season",
+      "watch",
+      "where"
+     ]
+    },
+    {
+     "t": 1797391262.908185,
+     "k": [
+      "2027",
+      "auction",
+      "broadcast",
+      "date",
+      "details",
+      "ipl",
+      "mini",
+      "purses",
+      "venue"
      ]
     }
    ]
