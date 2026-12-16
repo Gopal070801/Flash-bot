@@ -4678,16 +4678,16 @@
     "fa315f9cd28a12fb",
     "d97c387553ab5e01",
     "3e8016c3b7f4e003",
-    "3543149d34377f27"
+    "3543149d34377f27",
+    "e887dd1fd7b0fcf4",
+    "dd7e354efac4d703",
+    "e887dd1fd7b0fcf4",
+    "6f93a7ada4c6c5f9",
+    "57339ef75a66bca4",
+    "b24d6e4469200b96",
+    "b24d6e4469200b96"
    ],
    "titles": [
-    "Swanepoel banned for six matches for leaving in the middle of a final",
-    "South Africa fight back but India remain in control",
-    "Nitish Kumar Reddy: I 'really want game time' during ODI series against Sri Lanka",
-    "Yorkshire sign Gaby Lewis for 2027 season",
-    "Sarfaraz Khan named Mumbai captain for Vijay Hazare Trophy",
-    "Jordan Hermann: Chasing 'personal milestones' cost Bangladesh at the death",
-    "Phillips, Blundell push New Zealand ahead after Nicholls hundred",
     "Pakistan level series after Shamas' 53 and three-wicket final over",
     "Paine: Sandpaper saga has 'harmed the game' in Australia",
     "Gay finger injury mars England progress in Durban warm-up",
@@ -5080,88 +5080,16 @@
     "AM Ghazanfar goes unsold at IPL 2027 auction",
     "IND vs SA Live Score, 1st WODI: Smriti Mandhana-led India faces South Africa in Paarl",
     "India vs Sri Lanka 2nd ODI Live Updates: Virat Kohli set for Chinnaswamy homecoming, IND face must-win situation",
-    "Matheesha Pathirana scripts history in IPL auction: List of 10 most expensive buys"
+    "Matheesha Pathirana scripts history in IPL auction: List of 10 most expensive buys",
+    "Uday Saharan, former India U-19 captain, sold to Lucknow Super Giants for Rs. 6.40 crore in IPL 2027 auction",
+    "IPL Auction: Ben Stokes ‘definitely’ an option as KKR captain, says Ten Doeschate after Rs. 14-crore buy",
+    "Uday Saharan, former India U-19 captain, sold to Lucknow Super Giants for Rs. 6.40 crore in IPL 2027 auction",
+    "IND vs SL Live Score, 2nd ODI: Sri Lanka opts to bowl against India; Siraj, Sundar including in Playing XI",
+    "India ask South Africa to field, hand Prema Rawat her ODI debut",
+    "KKR CEO Venky Mysore provides Ben Stokes captaincy update for IPL 2027",
+    "KKR CEO Venky Mysore provides Ben Stokes captaincy update for IPL 2027"
    ],
    "stories": [
-    {
-     "t": 1797315045.1601942,
-     "k": [
-      "auction",
-      "capped",
-      "ipl",
-      "mini",
-      "players",
-      "six",
-      "watch"
-     ]
-    },
-    {
-     "t": 1797315045.1602054,
-     "k": [
-      "auction",
-      "capped",
-      "ipl",
-      "mini",
-      "players",
-      "six",
-      "watch"
-     ]
-    },
-    {
-     "t": 1797315052.4046743,
-     "k": [
-      "auction",
-      "being",
-      "bought",
-      "happens",
-      "ipl",
-      "overseas",
-      "player",
-      "withdraws"
-     ]
-    },
-    {
-     "t": 1797315052.4046836,
-     "k": [
-      "auction",
-      "happens",
-      "ipl",
-      "overseas",
-      "player",
-      "withdraws"
-     ]
-    },
-    {
-     "t": 1797320479.8963437,
-     "k": [
-      "2027",
-      "among",
-      "auction",
-      "bowler",
-      "death",
-      "ipl",
-      "kings",
-      "priorities",
-      "punjab",
-      "rounder"
-     ]
-    },
-    {
-     "t": 1797320479.8963525,
-     "k": [
-      "2027",
-      "auction",
-      "ipl",
-      "kings",
-      "moves",
-      "players",
-      "priorities",
-      "punjab",
-      "squad",
-      "target",
-      "trade"
-     ]
-    },
     {
      "t": 1797322164.9653802,
      "k": [
@@ -6256,6 +6184,103 @@
       "south",
       "wodi",
       "women"
+     ]
+    },
+    {
+     "t": 1797408542.5072775,
+     "k": [
+      "auction",
+      "ben",
+      "buy",
+      "captain",
+      "crore",
+      "definitely",
+      "doeschate",
+      "ipl",
+      "kkr",
+      "option",
+      "stokes",
+      "ten"
+     ]
+    },
+    {
+     "t": 1797408542.507287,
+     "k": [
+      "auction",
+      "ben",
+      "buy",
+      "captaincy",
+      "crore",
+      "doeschate",
+      "kkr",
+      "option",
+      "ryan",
+      "stokes",
+      "ten"
+     ]
+    },
+    {
+     "t": 1797408551.2433488,
+     "k": [
+      "2nd",
+      "against",
+      "bowl",
+      "including",
+      "ind",
+      "india",
+      "lanka",
+      "live",
+      "odi",
+      "opts",
+      "playing",
+      "score",
+      "siraj",
+      "sri",
+      "sundar"
+     ]
+    },
+    {
+     "t": 1797408551.2433581,
+     "k": [
+      "2nd",
+      "bengaluru",
+      "bowl",
+      "chooses",
+      "first",
+      "ind",
+      "lanka",
+      "odi",
+      "sri"
+     ]
+    },
+    {
+     "t": 1797408682.8155632,
+     "k": [
+      "2027",
+      "ben",
+      "captaincy",
+      "ceo",
+      "ipl",
+      "kkr",
+      "mysore",
+      "provides",
+      "stokes",
+      "update",
+      "venky"
+     ]
+    },
+    {
+     "t": 1797408682.8155692,
+     "k": [
+      "2027",
+      "ben",
+      "captaincy",
+      "ceo",
+      "ipl",
+      "kkr",
+      "mysore",
+      "stokes",
+      "venky"
      ]
     }
    ]
