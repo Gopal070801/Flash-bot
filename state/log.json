@@ -9,31 +9,32 @@
   },
   "filmyflash": {
    "day": "2026-12-16",
-   "count": 13,
+   "count": 19,
    "urgent": 0,
-   "last": 1797392791.6334953,
+   "last": 1797394572.2686036,
    "kinds": {
-    "trailer": 9
+    "trailer": 14,
+    "song": 1
    }
   },
   "techflash": {
    "day": "2026-12-16",
-   "count": 13,
+   "count": 16,
    "urgent": 0,
    "kinds": {},
-   "last": 1797393117.1753867
+   "last": 1797394890.8152304
   },
   "iplflash": {
    "day": "2026-12-16",
-   "count": 7,
+   "count": 9,
    "urgent": 0,
    "kinds": {},
-   "last": 1797393132.9315302
+   "last": 1797395004.4471412
   }
  },
  "llm": {
   "day": "2026-12-16",
-  "count": 46,
+  "count": 60,
   "warned": false,
   "by": {
    "filmyflash": {
@@ -42,11 +43,11 @@
    },
    "iplflash": {
     "day": "2026-12-16",
-    "count": 10
+    "count": 12
    },
    "techflash": {
     "day": "2026-12-16",
-    "count": 29
+    "count": 41
    },
    "sscflash": {
     "day": "2026-12-15",
