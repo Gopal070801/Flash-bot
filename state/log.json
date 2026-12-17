@@ -9,9 +9,9 @@
   },
   "filmyflash": {
    "day": "2026-12-17",
-   "count": 34,
-   "urgent": 2,
-   "last": 1797502152.7898402,
+   "count": 35,
+   "urgent": 3,
+   "last": 1797503954.6241114,
    "kinds": {
     "trailer": 14,
     "song": 3
@@ -34,16 +34,16 @@
  },
  "llm": {
   "day": "2026-12-17",
-  "count": 133,
+  "count": 135,
   "warned": false,
   "by": {
    "filmyflash": {
     "day": "2026-12-17",
-    "count": 36
+    "count": 37
    },
    "iplflash": {
     "day": "2026-12-17",
-    "count": 46
+    "count": 47
    },
    "techflash": {
     "day": "2026-12-17",
