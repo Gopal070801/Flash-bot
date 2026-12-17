@@ -4829,18 +4829,18 @@
     "9a2189be2494fde3",
     "4de658b9da776ca9",
     "dbaa8d4af9410a44",
-    "a99c4dc6d2a44eec"
+    "a99c4dc6d2a44eec",
+    "3ff3c8862651ab30",
+    "b0fff2e152a9d8f3",
+    "cdecedf8ca64c273",
+    "17728d808fe806dc",
+    "6cf11065e6f91f00",
+    "df874c25ee36e574",
+    "df874c25ee36e574",
+    "651cc0b95e0f4dc8",
+    "8b5818d0904ccd4d"
    ],
    "titles": [
-    "Nitish Kumar Reddy hopes ‘increased’ pace helps him in Sri Lanka ODIs",
-    "The logic behind BBL’s Chennai pitstop",
-    "Nathan Lyon reveals how Ravichandran Ashwin influenced him: ‘Always going to miss Ash’",
-    "Rasikh Salam: The batter Kashmir knew, now making his mark for Baroda",
-    "Henry Nicholls becomes 17th cricketer to score a Test century against nine nations",
-    "Time Shreyas Iyer shows 2023 splendour wasn’t a one-off",
-    "IPL 2027 Auction: Ashwin tips English pacer Sonny Baker to trigger bidding war between LSG and DC",
-    "New Zealand edge into four-run lead over Australia after Henry Nicholls' 125",
-    "Punjab Kings seek INR 7 crore addition to auction purse after Marco Jansen's IPL retirement, write to BCCI",
     "India vs South Africa, one-off Women's Test Day 3 Highlights: SA lose openers, trail by 22 runs at stumps",
     "Mohammad Rizwan seeks ICC help as PCB yet to return phone allegedly seized after Lord's Test vs England in August",
     "Tim Paine ‘disappointed’ with how sandpapergate has played out in public: Harmed the game and people involved",
@@ -5231,132 +5231,18 @@
     "RR full squad after IPL 2027 auction: Nahid Rana joins Archer and Shami as Rajasthan assemble formidable pace attack",
     "Rajasthan Royals squad, IPL 2027 Auction: List of players bought, retained, and more",
     "Harmanpreet Kaur century puts India 1-0 up",
-    "RCB full squad after IPL 2027 Auction: Tom Curran top purchase for reigning champions"
+    "RCB full squad after IPL 2027 Auction: Tom Curran top purchase for reigning champions",
+    "How Sonny Baker became the IPL's highest-paid Englishman",
+    "IPL mini auction: Pathirana, Siddharth fetch record bids; Baker strikes it rich",
+    "Nehal Wadhera’s fresh IPL turn, KKR picks left-hander for  ₹6 crore",
+    "MI full squad after IPL 2027 auction: Matheesha Pathirana turns heads with all-time record buy",
+    "Gujarat Titans squad for IPL 2027: South Africa tearaway pacer Anrich Nortje biggest purchase for 2026 runners-up",
+    "How a Dhoni-like instinct for taking on the best helped Siddharth Joon land a Rs 19.75-crore IPL deal",
+    "How a Dhoni-like instinct for taking on the best helped Siddharth Joon land a Rs 19.75-crore IPL deal",
+    "The Siddharth Joon story: From a Delhi Premier League six-hitter to LSG’s  ₹19.75 crore record buy",
+    "Lucknow Super Giants squad for IPL 2027: Siddharth Joon makes league record as he goes for  ₹19.75 crore"
    ],
    "stories": [
-    {
-     "t": 1797340188.9680603,
-     "k": [
-      "2027",
-      "auction",
-      "can",
-      "chennai",
-      "crore",
-      "dhoni",
-      "engineer",
-      "ipl",
-      "kings",
-      "life",
-      "revival",
-      "super",
-      "use"
-     ]
-    },
-    {
-     "t": 1797340188.9680696,
-     "k": [
-      "2027",
-      "auction",
-      "chennai",
-      "ipl",
-      "kings",
-      "prepare",
-      "super",
-      "transition"
-     ]
-    },
-    {
-     "t": 1797340197.0391276,
-     "k": [
-      "2025",
-      "africa",
-      "cup",
-      "face",
-      "final",
-      "first",
-      "india",
-      "odis",
-      "off",
-      "since",
-      "south",
-      "time",
-      "women",
-      "world"
-     ]
-    },
-    {
-     "t": 1797340197.0391374,
-     "k": [
-      "africa",
-      "gear",
-      "india",
-      "match",
-      "odi",
-      "series",
-      "south",
-      "three"
-     ]
-    },
-    {
-     "t": 1797341956.1520662,
-     "k": [
-      "500",
-      "acquire",
-      "bengaluru",
-      "challengers",
-      "crore",
-      "motors",
-      "royal",
-      "stake",
-      "tvs",
-      "worth"
-     ]
-    },
-    {
-     "t": 1797341956.1520748,
-     "k": [
-      "500",
-      "acquisition",
-      "crore",
-      "invests",
-      "motors",
-      "rcb",
-      "stake",
-      "tvs"
-     ]
-    },
-    {
-     "t": 1797341970.512523,
-     "k": [
-      "against",
-      "but",
-      "cast",
-      "india",
-      "lanka",
-      "needs",
-      "odi",
-      "second",
-      "shining",
-      "sri",
-      "stars",
-      "step",
-      "support"
-     ]
-    },
-    {
-     "t": 1797341970.512532,
-     "k": [
-      "against",
-      "back",
-      "bounce",
-      "india",
-      "lanka",
-      "looks",
-      "odi",
-      "second",
-      "sri"
-     ]
-    },
     {
      "t": 1797343835.2293704,
      "k": [
@@ -6404,6 +6290,137 @@
       "opus",
       "rajasthan",
       "royals"
+     ]
+    },
+    {
+     "t": 1797471529.7360404,
+     "k": [
+      "auction",
+      "baker",
+      "bids",
+      "fetch",
+      "ipl",
+      "mini",
+      "pathirana",
+      "record",
+      "rich",
+      "siddharth",
+      "strikes"
+     ]
+    },
+    {
+     "t": 1797471529.7360492,
+     "k": [
+      "2027",
+      "auction",
+      "baker",
+      "bids",
+      "ipl",
+      "mini",
+      "pathirana",
+      "record",
+      "siddharth"
+     ]
+    },
+    {
+     "t": 1797471544.232106,
+     "k": [
+      "2027",
+      "auction",
+      "buy",
+      "full",
+      "heads",
+      "ipl",
+      "matheesha",
+      "pathirana",
+      "record",
+      "squad",
+      "time",
+      "turns"
+     ]
+    },
+    {
+     "t": 1797471544.2321136,
+     "k": [
+      "2027",
+      "auction",
+      "breaking",
+      "buy",
+      "complete",
+      "featuring",
+      "indians",
+      "ipl",
+      "mumbai",
+      "record",
+      "squad"
+     ]
+    },
+    {
+     "t": 1797471591.3059614,
+     "k": [
+      "2026",
+      "2027",
+      "africa",
+      "anrich",
+      "biggest",
+      "gujarat",
+      "ipl",
+      "nortje",
+      "pacer",
+      "purchase",
+      "runners",
+      "south",
+      "squad",
+      "tearaway",
+      "titans"
+     ]
+    },
+    {
+     "t": 1797471591.305969,
+     "k": [
+      "2027",
+      "anrich",
+      "biggest",
+      "gujarat",
+      "ipl",
+      "nortje",
+      "purchase",
+      "squad",
+      "titans"
+     ]
+    },
+    {
+     "t": 1797471766.917328,
+     "k": [
+      "2027",
+      "crore",
+      "giants",
+      "goes",
+      "ipl",
+      "joon",
+      "league",
+      "lucknow",
+      "makes",
+      "record",
+      "siddharth",
+      "squad",
+      "super"
+     ]
+    },
+    {
+     "t": 1797471766.917336,
+     "k": [
+      "2027",
+      "auction",
+      "crore",
+      "giants",
+      "ipl",
+      "joon",
+      "lucknow",
+      "record",
+      "siddharth",
+      "sign",
+      "super"
      ]
     }
    ]
