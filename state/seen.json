@@ -3027,10 +3027,10 @@
     "08e138ede1a51d9d",
     "207cb48d1f80a62d",
     "7de2db9f1ce74a43",
-    "f7655a068da30dd4"
+    "f7655a068da30dd4",
+    "08f2e8ddc01e4357"
    ],
    "titles": [
-    "Anthropic prohibits use of Claude to break encryption",
     "Microsoft wants governments to have power to block dangerous AI models before launch",
     "Apple MacBook ProLED XDR Review: It’s not about the Touch",
     "Usha Air Fryer smart ichef 4.5 L | Satisfactory for the first-time buyer",
@@ -3429,38 +3429,10 @@
     "Samsung’s working on a ‘Deep erase’ tool to securely overwrite Galaxy Watch data",
     "Google Vids increases free monthly AI video limit from 4 to 25 for the holiday season",
     "First look: Spotify is working on a cleaner settings page with customizable shortcuts",
-    "TikTok fined $2 billion by the EU over its 'addictive design'"
+    "TikTok fined $2 billion by the EU over its 'addictive design'",
+    "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design"
    ],
    "stories": [
-    {
-     "t": 1797392872.543475,
-     "k": [
-      "adds",
-      "automation",
-      "background",
-      "desktop",
-      "free",
-      "gemini",
-      "macs",
-      "makes",
-      "shortcut",
-      "windows"
-     ]
-    },
-    {
-     "t": 1797392872.543482,
-     "k": [
-      "automation",
-      "background",
-      "brings",
-      "free",
-      "gemini",
-      "google",
-      "macs",
-      "shortcut",
-      "windows"
-     ]
-    },
     {
      "t": 1797392880.4895144,
      "k": [
@@ -4516,6 +4488,30 @@
       "monthly",
       "video",
       "vids"
+     ]
+    },
+    {
+     "t": 1797514829.6874201,
+     "k": [
+      "addictive",
+      "billion",
+      "design",
+      "fine",
+      "hit",
+      "record",
+      "tiktok"
+     ]
+    },
+    {
+     "t": 1797514829.6874301,
+     "k": [
+      "addictive",
+      "billion",
+      "design",
+      "faces",
+      "fine",
+      "record",
+      "tiktok"
      ]
     }
    ]
