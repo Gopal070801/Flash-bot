@@ -947,13 +947,13 @@
     "d5b868818dc33937",
     "ee7af7f59d39c279",
     "697941929d8cbf96",
-    "4ba85daa445b2a28"
+    "4ba85daa445b2a28",
+    "a61fd8c4db1eb196",
+    "9bcc2f8caa760b18",
+    "9b971a9e30979e0a",
+    "be709b71f6067146"
    ],
    "titles": [
-    "Box Office: Avengers: Doomsday Already Becomes 3rd Highest Hollywood Grosser Of 2026 In India With Total Advance Sales Heading For 150 Crore Mark!",
-    "Akshay Kumar Box Office Report Card 2026: Makes A Strong Comeback With A 66% Success Ratio!",
-    "Box Office: Can Mohanlal End 2026 On A High By Becoming Mollywood’s Highest-Grossing Actor With Athimanoharam?",
-    "Dharman: 3 Interesting Things You Probably Didn’t Know About Rajinikanth’s Upcoming Film",
     "Sathyavan Savithiri Box Office (Closing Collection): Ends Run As Keerthy Suresh’s Lowest-Grossing Post-COVID Film In India",
     "Aakasamlo Oka Tara Worldwide Box Office: Enters Tollywood’s Top 10 In 2026, Eyes To Surpass Ranabaali Next",
     "Love And War Box Office: Needs To Gross 340 Crore+ To Help Alia Bhatt Unleash A Major Post-COVID Milestone",
@@ -1349,7 +1349,11 @@
     "EXCLUSIVE: Firoz A. Nadiadwallah plans MEGA film Mahabharata from Lord Krishna's point of view; Avengers: Doomsday second unit director, action and creative teams shortlisted",
     "‘Harry Potter’ series opens to glowing early reviews",
     "Guneet Monga on what Indian films need to crack Oscars: Indian films need stronger international backing to make it to the Oscars | Interview",
-    "Centre directs Netflix to carry disclaimer in Sukesh Chandrashekhar documentary Love, Scam aur Dhokha; asks to ‘exercise caution’"
+    "Centre directs Netflix to carry disclaimer in Sukesh Chandrashekhar documentary Love, Scam aur Dhokha; asks to ‘exercise caution’",
+    "Yogesh Rawat & Akanksha Choudhary Have Something To Share 👀 | Lock Upp | Netflix India",
+    "KING | Advance Bookings Now Open | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
+    "'Gunmaaster G9' box office collections day 21",
+    "'Maatrubhumi' box office collection day 14 vs 'Eetha'"
    ],
    "stories": [
     {
@@ -5180,10 +5184,10 @@
     "ad31a5f955362285",
     "9dd3da6f6f00d56d",
     "2dc7df4ded0c8fd9",
-    "d04f66d95856c26c"
+    "d04f66d95856c26c",
+    "ba8a55334da6bd11"
    ],
    "titles": [
-    "Ajinkya Rahane defends Virat Kohli after Gautam Gambhir's ‘so-called great captains’ remark, wants India coach to move on",
     "IPL 2027 auction: An Indian finisher and a backup for Rabada top Gujarat Titans’ wishlist",
     "IPL 2027 auction: An Indian finisher and a backup for Rabada top Gujarat Titans’ wishlist",
     "Indian woes mount with World Cup round the corner; Ro-Ko are the least of their concerns",
@@ -5582,39 +5586,10 @@
     "From Pawan Negi to Venkatesh Iyer: When big IPL money didn't translate to big performances",
     "Kieron Pollard announces retirement, ends playing career with MI family across all T20 leagues",
     "Kieron Pollard announces end of playing career with MI-based franchises",
-    "Punjab Kings to take legal action against Marco Jansen after IPL retirement: Franchises also need to look at their own interests"
+    "Punjab Kings to take legal action against Marco Jansen after IPL retirement: Franchises also need to look at their own interests",
+    "Shoaib Akhtar’s ‘request’ to Virat Kohli: India deserves another man with 100 hundreds"
    ],
    "stories": [
-    {
-     "t": 1797471529.7360404,
-     "k": [
-      "auction",
-      "baker",
-      "bids",
-      "fetch",
-      "ipl",
-      "mini",
-      "pathirana",
-      "record",
-      "rich",
-      "siddharth",
-      "strikes"
-     ]
-    },
-    {
-     "t": 1797471529.7360492,
-     "k": [
-      "2027",
-      "auction",
-      "baker",
-      "bids",
-      "ipl",
-      "mini",
-      "pathirana",
-      "record",
-      "siddharth"
-     ]
-    },
     {
      "t": 1797471544.232106,
      "k": [
@@ -6750,6 +6725,36 @@
       "playing",
       "pollard",
       "retires"
+     ]
+    },
+    {
+     "t": 1797572593.2638137,
+     "k": [
+      "100",
+      "akhtar",
+      "another",
+      "deserves",
+      "hundreds",
+      "india",
+      "kohli",
+      "man",
+      "request",
+      "shoaib",
+      "virat"
+     ]
+    },
+    {
+     "t": 1797572593.2638245,
+     "k": [
+      "100",
+      "akhtar",
+      "centuries",
+      "international",
+      "kohli",
+      "reach",
+      "shoaib",
+      "urges",
+      "virat"
      ]
     }
    ]
