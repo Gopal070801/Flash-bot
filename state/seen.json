@@ -5258,11 +5258,11 @@
     "705ca4dbab618ecc",
     "48c23ed4f7a2c90d",
     "aca168cf50f9083d",
-    "aca168cf50f9083d"
+    "aca168cf50f9083d",
+    "a4d852ff5cf31bf6",
+    "87994a6311f1a62c"
    ],
    "titles": [
-    "What the trend of sub-licensing cricket rights tells about the future",
-    "Jake Fraser-McGurk withdraws from IPL 2027 auction, signs one-year PSL deal with Multan Sultans",
     "Explainer: How PSL has found a way to poach players from IPL",
     "IPL auction: A ‘Big Four’ corporate consultant clocking 140kph – Delhi’s Anshuman Hooda",
     "IPL auction: BCCI restores Jansen and Marsh’s fees to PBKS, LSG purses",
@@ -5660,34 +5660,11 @@
     "Delhi Capitals'  ₹24-crore buy Sonny Baker stuns South Africa batters with his pace in Johannesburg Test",
     "CA chief offers support to Marsh amid IPL vs PSL power struggle",
     "Sonny Baker says he followed his IPL deal with Delhi Capitals on dodgy YouTube stream",
-    "Sonny Baker says he followed his IPL deal with Delhi Capitals on dodgy YouTube stream"
+    "Sonny Baker says he followed his IPL deal with Delhi Capitals on dodgy YouTube stream",
+    "Improving Sri Lanka eye big scalp of under-pressure India",
+    "‘Looks really down in the dumps’: Kevin Pietersen attributes poor Marco Jansen show to IPL controversy"
    ],
    "stories": [
-    {
-     "t": 1797477827.5903099,
-     "k": [
-      "2027",
-      "auction",
-      "full",
-      "ipl",
-      "list",
-      "squads",
-      "updated"
-     ]
-    },
-    {
-     "t": 1797477827.5903175,
-     "k": [
-      "2027",
-      "auction",
-      "concluded",
-      "franchises",
-      "ipl",
-      "squads",
-      "ten",
-      "updated"
-     ]
-    },
     {
      "t": 1797477899.8405774,
      "k": [
@@ -6798,6 +6775,37 @@
       "joining",
       "shares",
       "sonny"
+     ]
+    },
+    {
+     "t": 1797613821.8687553,
+     "k": [
+      "attributes",
+      "controversy",
+      "down",
+      "dumps",
+      "ipl",
+      "jansen",
+      "kevin",
+      "looks",
+      "marco",
+      "pietersen",
+      "poor",
+      "really",
+      "show"
+     ]
+    },
+    {
+     "t": 1797613821.8687637,
+     "k": [
+      "controversy",
+      "form",
+      "ipl",
+      "jansen",
+      "kevin",
+      "links",
+      "marco",
+      "pietersen"
      ]
     }
    ]
