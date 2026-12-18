@@ -931,15 +931,15 @@
     "1f42bdeb5d84fb25",
     "35ea7373b5e9cc08",
     "e17298f2dfe217a9",
-    "1d68132f9e9007ab"
+    "1d68132f9e9007ab",
+    "72930415a5e5f497",
+    "8aea4673e6462c76",
+    "bca0a46e28a1a2dc",
+    "6ddaca12d91e4bab",
+    "44fb3cbf7a35006d",
+    "aeca6a1cc2e836b4"
    ],
    "titles": [
-    "Pravin Bhatt: The Cinematographer Who Captured Some of Hindi Cinemas Most Memorable Moments",
-    "After Dragon Becomes a Two-part Saga Jr NTR Lines Up Four Films",
-    "Rashmika Mandannaâs Mysaa Has a New Release Date",
-    "Kabhi Khushi Kabhie Gham Turns 25: A Glimpse Into The Magic Behind The Film | Editors Take",
-    "Parwaana Release Date Revealed Ravi Kishan To Join Aditya Roy Kapur and More",
-    "Lakshya to Ansh Duggal: Leather Jacket Looks to Take Inspiration From",
     "Avengers: Doomsday Unveils Indian Anthem Composed By Shashwat Sachdev",
     "Yashvardhan Ahujaâs Hero Ki Horrorine To Release In February",
     "Saira Banu Remembers Dilip Kumar on His Birth Anniversary Calls Him Irreplaceable in Emotional Note",
@@ -1333,108 +1333,15 @@
     "Casually stealing the whole show 😍 | #Dhoom3 | #Kamli | #dance",
     "Nakhrewaalii: Betuka (Full Video) | Jasleen R,Vayu,Sharan | Jyoti Deshpande,Aanand L Rai,Himanshu S",
     "Nakhrewaalii: Kona (Full Video) | Tushar J,Vayu,Vaibhav P | Jyoti Deshpande,Aanand L Rai,Himanshu S",
-    "Vrushakarma: Swag of Arjun (Film Version) Hindi | Naga Chaitanya, Meenakshi | B. Ajaneesh,Aniruddha"
+    "Vrushakarma: Swag of Arjun (Film Version) Hindi | Naga Chaitanya, Meenakshi | B. Ajaneesh,Aniruddha",
+    "Rab Na Kare - Lyrical Audio | Bobby Deol, Kangana Ranaut | Babbu Maan | Vaada Raha",
+    "Wanted: Dil Leke 8K Video Song | Salmaan Khan | Ayesha Takia | Shaan, Shreya Ghosal | Sajid-Wajid",
+    "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
+    "'Eetha' actor Akshay Kharodia opens up on playing Shraddha Kapoor's son",
+    "The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier",
+    "Mona Singh: Women should be written as individuals, not just around their relationships with men"
    ],
    "stories": [
-    {
-     "t": 1797392342.3280163,
-     "k": [
-      "2027",
-      "arrive",
-      "date",
-      "february",
-      "hitman",
-      "preponed",
-      "release",
-      "shroff",
-      "starrer",
-      "theatres",
-      "tiger"
-     ]
-    },
-    {
-     "t": 1797392342.3280272,
-     "k": [
-      "2027",
-      "date",
-      "february",
-      "hitman",
-      "preponed",
-      "release",
-      "shroff",
-      "starrer",
-      "tiger"
-     ]
-    },
-    {
-     "t": 1797392655.6025178,
-     "k": [
-      "2027",
-      "april",
-      "arrive",
-      "date",
-      "fauzi",
-      "gets",
-      "prabhas",
-      "release",
-      "set",
-      "theatres"
-     ]
-    },
-    {
-     "t": 1797392655.602526,
-     "k": [
-      "date",
-      "fauzi",
-      "gets",
-      "prabhas",
-      "release",
-      "starrer",
-      "theatrical"
-     ]
-    },
-    {
-     "t": 1797396163.9273758,
-     "k": [
-      "000",
-      "bash",
-      "day",
-      "exclusive",
-      "exhibitors",
-      "footage",
-      "grand",
-      "inside",
-      "khan",
-      "king",
-      "minutes",
-      "requests",
-      "rukh",
-      "screens",
-      "shah",
-      "shows",
-      "srk",
-      "unseen"
-     ]
-    },
-    {
-     "t": 1797396163.9273896,
-     "k": [
-      "000",
-      "appeals",
-      "daily",
-      "footage",
-      "grand",
-      "hosts",
-      "khan",
-      "king",
-      "party",
-      "rukh",
-      "shah",
-      "showcases",
-      "shows",
-      "unreleased"
-     ]
-    },
     {
      "t": 1797397754.3552542,
      "k": [
@@ -2579,6 +2486,87 @@
       "strong",
       "worldwide"
      ]
+    },
+    {
+     "t": 1797567150.2538037,
+     "k": [
+      "avengers",
+      "cast",
+      "deaths",
+      "doomsday",
+      "secret",
+      "survives",
+      "wars"
+     ]
+    },
+    {
+     "t": 1797567150.2538111,
+     "k": [
+      "avengers",
+      "character",
+      "doomsday",
+      "explored",
+      "fates"
+     ]
+    },
+    {
+     "t": 1797567244.374093,
+     "k": [
+      "actor",
+      "akshay",
+      "eetha",
+      "kapoor",
+      "kharodia",
+      "opens",
+      "playing",
+      "shraddha",
+      "son"
+     ]
+    },
+    {
+     "t": 1797567244.3741004,
+     "k": [
+      "akshay",
+      "box",
+      "eetha",
+      "kapoor",
+      "kharodia",
+      "office",
+      "playing",
+      "run",
+      "shraddha",
+      "son",
+      "talks"
+     ]
+    },
+    {
+     "t": 1797567385.909776,
+     "k": [
+      "around",
+      "individuals",
+      "men",
+      "mona",
+      "relationships",
+      "should",
+      "singh",
+      "women",
+      "written"
+     ]
+    },
+    {
+     "t": 1797567385.9097838,
+     "k": [
+      "around",
+      "characters",
+      "female",
+      "individuals",
+      "men",
+      "mona",
+      "should",
+      "singh",
+      "women",
+      "written"
+     ]
     }
    ]
   },
@@ -3089,23 +3077,23 @@
     "19dfaf9d1d58a0db",
     "209301aaa51a7630",
     "d1bb363239757434",
-    "8f0a84e3bed208f3"
+    "8f0a84e3bed208f3",
+    "95efe66e27c3a60c",
+    "87a780fc1b1d5f77",
+    "7c269a32a77f4ba7",
+    "31eb9fa67afb9ea0",
+    "230f84d047b26ff3",
+    "3a71274c8b858f15",
+    "fde492212da2c349",
+    "f9813ab91efcb476",
+    "57a7e5a50e78d405",
+    "d48b170bf9d304a4",
+    "e39695742a18406d",
+    "650550891d274001",
+    "c14a4ec1457ec691",
+    "9627aebfa83d4e1e"
    ],
    "titles": [
-    "Why did Tesla and SpaceX merger talks fail? Valuation, shareholder control and financial hurdles explained",
-    "Nobel laureates urge AI lab employees to define limits of AI development",
-    "Microsoft president urges mandatory safety testing for advanced AI",
-    "UPI merchant fee risks wiping out  ₹2,000 crore subsidy saving, says report",
-    "RadNet says cyber incidents may have exposed patient data, disrupted some services",
-    "SoftBank sold data centre startup SkyVault over possible Alice Huang link: WSJ report",
-    "Popular AI agent Instinct expands from iMessage to Android and own app",
-    "OpenAI sets up first mainland China subsidiary",
-    "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
-    "Nvidia trades chip sales for rentals, taking on risks of aging hardware",
-    "OpenAI will not reveal hardware device in 2026 as planned: Fortune",
-    "Amazon quick commerce fast-growing in India, learnings help serve other markets: Amit Agarwal",
-    "Australian researchers create font to frustrate AI bots",
-    "Skyroot needs $500 million to ramp up launches: CEO Pawan Chandana",
     "Sachin Bansal’s Navi files draft papers for Rs 3,000 crore IPO",
     "Megaspeed disavowed indicted Chinese exec, but records show business dealings",
     "Autonomous drone race accelerates as year draws to a close",
@@ -3491,123 +3479,23 @@
     "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
     "Spotify’s custom app icons are taking shape, and here’s how you’ll access them",
     "When Do You Get the Snap Gun in GTA 6?",
-    "You can now speed up or slow down Gemini Live’s voice on Android, iOS"
+    "You can now speed up or slow down Gemini Live’s voice on Android, iOS",
+    "U.S. State Department takes some systems offline following 'potential security incident,' internal memo shows",
+    "Five takeaways from US commerce chief Howard Lutnick's Senate hearing on Nvidia, chips",
+    "Where is Rafa in GTA 6 Child’s Play Mission?",
+    "Redmi Pad 2 Pro, Pad 2 Pro 5G prices hiked in India again, this time by up to Rs 2,000",
+    "Anthropic rolls out dictation tool for desktop, expands language support",
+    "The latest MacBook Air is now as cheap as it was on Black Friday",
+    "Anthropic rolls out dictation tool for desktop, expands language support",
+    "Nvidia proposes revenue sharing terms of new business model: Bloomberg News",
+    "Garmin Forerunner 70 drops to a new low with $55 off",
+    "Anthropic adds live translation and more voice controls to its AI chatbot",
+    "Where to Find Crackshot’s Cabin in Fortnite Infinite",
+    "Samsung revealed some techy kitchen appliances ahead of CES",
+    "Critical Govee vulnerabilities left roughly 37.6 million devices open to remote hijacking (Updated)",
+    "Google backtracks on plans to kill off Gmail’s ‘Send as’ feature"
    ],
    "stories": [
-    {
-     "t": 1797398351.6507452,
-     "k": [
-      "can",
-      "give",
-      "here",
-      "home",
-      "mac",
-      "mini",
-      "old",
-      "purpose",
-      "server",
-      "you",
-      "your"
-     ]
-    },
-    {
-     "t": 1797398351.6507528,
-     "k": [
-      "home",
-      "mac",
-      "mini",
-      "old",
-      "repurpose",
-      "server",
-      "your"
-     ]
-    },
-    {
-     "t": 1797400010.314298,
-     "k": [
-      "app",
-      "comes",
-      "india",
-      "meta",
-      "muse",
-      "via",
-      "whatsapp"
-     ]
-    },
-    {
-     "t": 1797400010.314304,
-     "k": [
-      "app",
-      "india",
-      "launches",
-      "meta",
-      "muse",
-      "via",
-      "whatsapp"
-     ]
-    },
-    {
-     "t": 1797415751.0535893,
-     "k": [
-      "astra",
-      "can",
-      "claims",
-      "gpt",
-      "guess",
-      "phone",
-      "pin",
-      "test",
-      "type",
-      "viral",
-      "watching",
-      "you",
-      "your"
-     ]
-    },
-    {
-     "t": 1797415751.0535986,
-     "k": [
-      "but",
-      "can",
-      "claims",
-      "details",
-      "guess",
-      "missing",
-      "phone",
-      "pin",
-      "test",
-      "video",
-      "viral"
-     ]
-    },
-    {
-     "t": 1797430162.3139327,
-     "k": [
-      "dollar",
-      "features",
-      "first",
-      "following",
-      "legal",
-      "meta",
-      "multibillion",
-      "phase",
-      "rolls",
-      "safety",
-      "settlement"
-     ]
-    },
-    {
-     "t": 1797430162.3139434,
-     "k": [
-      "facebook",
-      "features",
-      "instagram",
-      "introduces",
-      "meta",
-      "safety",
-      "teen"
-     ]
-    },
     {
      "t": 1797475614.7528489,
      "k": [
@@ -4573,6 +4461,112 @@
       "speed",
       "voices"
      ]
+    },
+    {
+     "t": 1797567462.4804957,
+     "k": [
+      "anthropic",
+      "desktop",
+      "dictation",
+      "expands",
+      "language",
+      "rolls",
+      "support",
+      "tool"
+     ]
+    },
+    {
+     "t": 1797567462.4805017,
+     "k": [
+      "anthropic",
+      "claude",
+      "dictation",
+      "introduces",
+      "live",
+      "quick",
+      "translation",
+      "write"
+     ]
+    },
+    {
+     "t": 1797567489.7725997,
+     "k": [
+      "adds",
+      "anthropic",
+      "chatbot",
+      "controls",
+      "live",
+      "translation",
+      "voice"
+     ]
+    },
+    {
+     "t": 1797567489.772605,
+     "k": [
+      "anthropic",
+      "brings",
+      "claude",
+      "controls",
+      "live",
+      "translation",
+      "voice"
+     ]
+    },
+    {
+     "t": 1797567544.6032863,
+     "k": [
+      "critical",
+      "devices",
+      "govee",
+      "hijacking",
+      "left",
+      "million",
+      "open",
+      "remote",
+      "roughly",
+      "updated",
+      "vulnerabilities"
+     ]
+    },
+    {
+     "t": 1797567544.6032925,
+     "k": [
+      "critical",
+      "devices",
+      "flaws",
+      "govee",
+      "hijacking",
+      "home",
+      "left",
+      "millions",
+      "open",
+      "smart"
+     ]
+    },
+    {
+     "t": 1797567668.1332839,
+     "k": [
+      "backtracks",
+      "feature",
+      "gmail",
+      "google",
+      "kill",
+      "off",
+      "plans",
+      "send"
+     ]
+    },
+    {
+     "t": 1797567668.13329,
+     "k": [
+      "decision",
+      "feature",
+      "gmail",
+      "google",
+      "remove",
+      "reverses",
+      "send"
+     ]
     }
    ]
   },
@@ -5181,10 +5175,10 @@
     "6400f55ad2061906",
     "ad31a5f955362285",
     "9dd3da6f6f00d56d",
-    "2dc7df4ded0c8fd9"
+    "2dc7df4ded0c8fd9",
+    "d04f66d95856c26c"
    ],
    "titles": [
-    "BCCI restores  ₹7 crore to Punjab Kings' purse for IPL 2027 auction after Marco Jansen's withdrawal",
     "Ajinkya Rahane defends Virat Kohli after Gautam Gambhir's ‘so-called great captains’ remark, wants India coach to move on",
     "IPL 2027 auction: An Indian finisher and a backup for Rabada top Gujarat Titans’ wishlist",
     "IPL 2027 auction: An Indian finisher and a backup for Rabada top Gujarat Titans’ wishlist",
@@ -5583,7 +5577,8 @@
     "IPL vs. PSL: the cash-fuelled off-field battle",
     "From Pawan Negi to Venkatesh Iyer: When big IPL money didn't translate to big performances",
     "Kieron Pollard announces retirement, ends playing career with MI family across all T20 leagues",
-    "Kieron Pollard announces end of playing career with MI-based franchises"
+    "Kieron Pollard announces end of playing career with MI-based franchises",
+    "Punjab Kings to take legal action against Marco Jansen after IPL retirement: Franchises also need to look at their own interests"
    ],
    "stories": [
     {
