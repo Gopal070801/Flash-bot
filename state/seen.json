@@ -5202,10 +5202,10 @@
     "9dd3da6f6f00d56d",
     "2dc7df4ded0c8fd9",
     "d04f66d95856c26c",
-    "ba8a55334da6bd11"
+    "ba8a55334da6bd11",
+    "cf5d5d156ee9bc06"
    ],
    "titles": [
-    "IPL 2027 auction: An Indian finisher and a backup for Rabada top Gujarat Titans’ wishlist",
     "IPL 2027 auction: An Indian finisher and a backup for Rabada top Gujarat Titans’ wishlist",
     "Indian woes mount with World Cup round the corner; Ro-Ko are the least of their concerns",
     "IPL 2027 auction: Ben Stokes reunion, an Indian finisher and a fast bowler on RR’s wishlist",
@@ -5604,42 +5604,10 @@
     "Kieron Pollard announces retirement, ends playing career with MI family across all T20 leagues",
     "Kieron Pollard announces end of playing career with MI-based franchises",
     "Punjab Kings to take legal action against Marco Jansen after IPL retirement: Franchises also need to look at their own interests",
-    "Shoaib Akhtar’s ‘request’ to Virat Kohli: India deserves another man with 100 hundreds"
+    "Shoaib Akhtar’s ‘request’ to Virat Kohli: India deserves another man with 100 hundreds",
+    "‘I won’t go for Ben Stokes’: Ashwin wants Rinku Singh to captain KKR after IPL auction"
    ],
    "stories": [
-    {
-     "t": 1797471544.232106,
-     "k": [
-      "2027",
-      "auction",
-      "buy",
-      "full",
-      "heads",
-      "ipl",
-      "matheesha",
-      "pathirana",
-      "record",
-      "squad",
-      "time",
-      "turns"
-     ]
-    },
-    {
-     "t": 1797471544.2321136,
-     "k": [
-      "2027",
-      "auction",
-      "breaking",
-      "buy",
-      "complete",
-      "featuring",
-      "indians",
-      "ipl",
-      "mumbai",
-      "record",
-      "squad"
-     ]
-    },
     {
      "t": 1797471591.3059614,
      "k": [
@@ -6772,6 +6740,35 @@
       "shoaib",
       "urges",
       "virat"
+     ]
+    },
+    {
+     "t": 1797579825.9194074,
+     "k": [
+      "ashwin",
+      "auction",
+      "ben",
+      "captain",
+      "ipl",
+      "kkr",
+      "rinku",
+      "singh",
+      "stokes",
+      "wants",
+      "won"
+     ]
+    },
+    {
+     "t": 1797579825.9194152,
+     "k": [
+      "ashwin",
+      "backs",
+      "ben",
+      "captaincy",
+      "kkr",
+      "rinku",
+      "singh",
+      "stokes"
      ]
     }
    ]

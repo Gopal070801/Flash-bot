@@ -26,15 +26,15 @@
   },
   "iplflash": {
    "day": "2026-12-18",
-   "count": 13,
+   "count": 14,
    "urgent": 0,
    "kinds": {},
-   "last": 1797572594.0303862
+   "last": 1797579826.5168169
   }
  },
  "llm": {
   "day": "2026-12-18",
-  "count": 104,
+  "count": 105,
   "warned": false,
   "by": {
    "filmyflash": {
@@ -43,7 +43,7 @@
    },
    "iplflash": {
     "day": "2026-12-18",
-    "count": 15
+    "count": 16
    },
    "techflash": {
     "day": "2026-12-18",
@@ -56,7 +56,7 @@
   }
  },
  "src_fail": {
-  "https://ssc.gov.in/api/general-website/portal/notice-boards?page=1&limit=30&contentType=notice-boards&key=createdAt&order=DESC&isAttachment=true&language=english&attributes=id%2Cheadline%2CexamId%2CcontentType%2CredirectUrl%2CstartDate%2CendDate%2Clanguage%2CcreatedAt": 25,
+  "https://ssc.gov.in/api/general-website/portal/notice-boards?page=1&limit=30&contentType=notice-boards&key=createdAt&order=DESC&isAttachment=true&language=english&attributes=id%2Cheadline%2CexamId%2CcontentType%2CredirectUrl%2CstartDate%2CendDate%2Clanguage%2CcreatedAt": 26,
   "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3": 0,
   "https://www.thehindu.com/education/feeder/default.rss": 0,
   "https://www.youtube.com/@yrf": 0,
@@ -158,8 +158,8 @@
   "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3": 0,
   "https://www.youtube.com/@UniversalPictures": 0,
   "https://deadline.com/v/box-office/feed/": 0,
-  "https://www.youtube.com/@MythriMovieMakers": 3,
-  "https://www.youtube.com/@primevideo": 0,
+  "https://www.youtube.com/@MythriMovieMakers": 0,
+  "https://www.youtube.com/@primevideo": 1,
   "https://www.filmfare.com/feeds/feeds.xml": 0,
   "https://www.youtube.com/@SunPictures": 0,
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": 0,
@@ -176,7 +176,7 @@
   "https://www.youtube.com/@MaddockFilms": 0,
   "https://www.hindustantimes.com/feeds/rss/entertainment/rssfeed.xml": 0,
   "https://www.youtube.com/@primevideoin": 0,
-  "https://www.youtube.com/@HombaleFilms": 0,
+  "https://www.youtube.com/@HombaleFilms": 1,
   "https://www.youtube.com/@A24": 0,
   "https://www.youtube.com/@JioStudios": 0,
   "https://www.youtube.com/@tseries": 0,
@@ -186,13 +186,13 @@
   "https://www.youtube.com/@zeemusiccompany": 0,
   "https://www.youtube.com/@warnerbros": 0,
   "https://www.youtube.com/@marvel": 0,
-  "https://www.youtube.com/@RedChilliesEntertainment": 0,
+  "https://www.youtube.com/@RedChilliesEntertainment": 1,
   "https://www.youtube.com/@paramountpictures": 0,
   "https://www.youtube.com/@adityamusic": 0,
   "https://www.youtube.com/@SonyMusicIndia": 0,
   "https://www.youtube.com/@netflix": 0,
   "https://www.youtube.com/@yrf": 0,
-  "https://www.youtube.com/@sonypictures": 0,
+  "https://www.youtube.com/@sonypictures": 1,
   "https://variety.com/v/film/feed/": 0,
   "https://www.youtube.com/@ExcelEntertainment": 0,
   "https://www.theverge.com/rss/index.xml": 0,
