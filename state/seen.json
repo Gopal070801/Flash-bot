@@ -3126,11 +3126,11 @@
     "dc4464a47bbb63f0",
     "d33ce85450e69d79",
     "3d9afc2600d92550",
-    "04c131ed09ef676f"
+    "04c131ed09ef676f",
+    "dd05234a3c3de647",
+    "f0579617221abbe3"
    ],
    "titles": [
-    "Create, Build and Grow Online with Hostinger’s AI-powered tools",
-    "US Supreme Court rejects Intel, Google challenge to US agency's patent-review policy",
     "US defense tech boom heads for shakeout as startups fight for Pentagon dollars",
     "Nvidia agreed to 'non public' conditions with China to get key technology, testimony shows",
     "An evening of innovation, insights, networking: Technophiles India hosts 8th edition of Sundowner with DevOps",
@@ -3528,7 +3528,9 @@
     "Android 18’s screen recorder could soon remember your last-used settings",
     "EU’s record fine on TikTok over its ‘addictive design’ | Explained",
     "AirPods Max 2 are back to their record-low price with $150 off",
-    "Fitbit Edge hits a record low with $30 off Google’s new tracker"
+    "Fitbit Edge hits a record low with $30 off Google’s new tracker",
+    "Baseus BC2s LDAC clip-on earbuds hit a record low at 45% off",
+    "Save $22 on Belkin’s Qi2.2 3-in-1 charging station at its record low"
    ],
    "stories": [
     {
@@ -5254,11 +5256,11 @@
     "8c4134225fbdb4e8",
     "b401b408ea2f9a7a",
     "705ca4dbab618ecc",
-    "48c23ed4f7a2c90d"
+    "48c23ed4f7a2c90d",
+    "aca168cf50f9083d",
+    "aca168cf50f9083d"
    ],
    "titles": [
-    "IND vs SL: On batter-friendly track, India’s bowlers left searching for answers",
-    "India bowlers can’t keep falling flat on belters",
     "What the trend of sub-licensing cricket rights tells about the future",
     "Jake Fraser-McGurk withdraws from IPL 2027 auction, signs one-year PSL deal with Multan Sultans",
     "Explainer: How PSL has found a way to poach players from IPL",
@@ -5656,33 +5658,11 @@
     "A good opportunity to win ODI series in India: Sri Lanka captain Kusal Mendis",
     "I wake up and visualise playing for India again, says CSK’s new recruit Avesh Khan",
     "Delhi Capitals'  ₹24-crore buy Sonny Baker stuns South Africa batters with his pace in Johannesburg Test",
-    "CA chief offers support to Marsh amid IPL vs PSL power struggle"
+    "CA chief offers support to Marsh amid IPL vs PSL power struggle",
+    "Sonny Baker says he followed his IPL deal with Delhi Capitals on dodgy YouTube stream",
+    "Sonny Baker says he followed his IPL deal with Delhi Capitals on dodgy YouTube stream"
    ],
    "stories": [
-    {
-     "t": 1797477749.8992026,
-     "k": [
-      "bavuma",
-      "come",
-      "ipl",
-      "sign",
-      "times",
-      "withdrawals"
-     ]
-    },
-    {
-     "t": 1797477749.8992107,
-     "k": [
-      "bavuma",
-      "changing",
-      "ipl",
-      "show",
-      "signs",
-      "temba",
-      "times",
-      "withdrawals"
-     ]
-    },
     {
      "t": 1797477827.5903099,
      "k": [
@@ -6789,6 +6769,35 @@
       "shines",
       "sonny",
       "test"
+     ]
+    },
+    {
+     "t": 1797612060.5707607,
+     "k": [
+      "baker",
+      "capitals",
+      "deal",
+      "delhi",
+      "dodgy",
+      "followed",
+      "ipl",
+      "sonny",
+      "stream",
+      "youtube"
+     ]
+    },
+    {
+     "t": 1797612060.5707722,
+     "k": [
+      "auction",
+      "baker",
+      "capitals",
+      "delhi",
+      "experience",
+      "ipl",
+      "joining",
+      "shares",
+      "sonny"
      ]
     }
    ]
