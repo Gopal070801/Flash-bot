@@ -5108,16 +5108,16 @@
     "eaac06ab9b45a4c1",
     "eaac06ab9b45a4c1",
     "90efe4cc6c39bb04",
-    "90efe4cc6c39bb04"
+    "90efe4cc6c39bb04",
+    "3cc36a8753a6fa2d",
+    "ba196918f3b370f3",
+    "ba196918f3b370f3",
+    "3dc02de16aeb9949",
+    "770ebd8b8a5997f4",
+    "753b9cd53db9422a",
+    "569f118a31ba9bc8"
    ],
    "titles": [
-    "Shubman Gill says lack of runs in final 10 overs main reason for Vizag ODI loss to Sri Lanka: We thought 400 was on for us",
-    "India vs SL: Mendis-Ratnayake tons trump Kohli, Rohit hundreds",
-    "Naqvi questions ACC’s relevance, casting doubt over regional body’s future",
-    "Kusal, Rathnayake smash tons, help Sri Lanka overcome Rohit-Kohli show in first ODI",
-    "Kusal Mendis and Pavan Rathnayake achieve Sri Lanka’s highest partnership for any wicket in ODIs against India",
-    "Turbulence in Australian cricket will not give India an edge: Waugh",
-    "IPL 2027 Auction: BCCI restores Marco Jansen’s Rs. 7 Cr. fee to Punjab Kings’ purse",
     "IPL 2027 Auction: BCCI restores Marco Jansen’s Rs. 7 Cr. fee to Punjab Kings’ purse",
     "What Chennai Super Kings needs at IPL 2027 auction: Three big gaps to plug",
     "What Chennai Super Kings needs at IPL 2027 auction: Three big gaps to plug",
@@ -5510,160 +5510,16 @@
     "Punjab Kings to take legal action against Marco Jansen, confirms Ness Wadia",
     "Punjab Kings to take legal action against Marco Jansen, confirms Ness Wadia",
     "LSG Probable Playing XII, IPL 2027: Squad composition, full players list; Lucknow Super Giants predicted line-up",
-    "LSG Probable Playing XII, IPL 2027: Squad composition, full players list; Lucknow Super Giants predicted line-up"
+    "LSG Probable Playing XII, IPL 2027: Squad composition, full players list; Lucknow Super Giants predicted line-up",
+    "Consortium completes acquisition of RCB",
+    "IPL 2027: RCB’s ownership change completed after BCCI approval",
+    "IPL 2027: RCB’s ownership change completed after BCCI approval",
+    "IPL auction: Chennai Super Kings believes it has filled the gaps despite a quiet show",
+    "India vs Bangladesh LIVE streaming info: Where to watch Women’s U-19 Asia Cup 2026 semifinal?",
+    "Indomitable Mohammed Siraj recharges India with a rollercoaster night",
+    "We are in the IPL for long term, says Gujarat Titans owner"
    ],
    "stories": [
-    {
-     "t": 1797408551.2433488,
-     "k": [
-      "2nd",
-      "against",
-      "bowl",
-      "including",
-      "ind",
-      "india",
-      "lanka",
-      "live",
-      "odi",
-      "opts",
-      "playing",
-      "score",
-      "siraj",
-      "sri",
-      "sundar"
-     ]
-    },
-    {
-     "t": 1797408551.2433581,
-     "k": [
-      "2nd",
-      "bengaluru",
-      "bowl",
-      "chooses",
-      "first",
-      "ind",
-      "lanka",
-      "odi",
-      "sri"
-     ]
-    },
-    {
-     "t": 1797408682.8155632,
-     "k": [
-      "2027",
-      "ben",
-      "captaincy",
-      "ceo",
-      "ipl",
-      "kkr",
-      "mysore",
-      "provides",
-      "stokes",
-      "update",
-      "venky"
-     ]
-    },
-    {
-     "t": 1797408682.8155692,
-     "k": [
-      "2027",
-      "ben",
-      "captaincy",
-      "ceo",
-      "ipl",
-      "kkr",
-      "mysore",
-      "stokes",
-      "venky"
-     ]
-    },
-    {
-     "t": 1797410387.2256663,
-     "k": [
-      "2027",
-      "auction",
-      "batter",
-      "bought",
-      "chattisgarh",
-      "ipl",
-      "old",
-      "rajasthan",
-      "royals",
-      "tiwari",
-      "vikalp",
-      "year"
-     ]
-    },
-    {
-     "t": 1797410387.2256756,
-     "k": [
-      "2027",
-      "auction",
-      "crore",
-      "ipl",
-      "old",
-      "rajasthan",
-      "royals",
-      "sign",
-      "tiwari",
-      "vikalp",
-      "year"
-     ]
-    },
-    {
-     "t": 1797412157.5732923,
-     "k": [
-      "auction",
-      "connection",
-      "csk",
-      "deshpande",
-      "ipl",
-      "life",
-      "reunites",
-      "tushar"
-     ]
-    },
-    {
-     "t": 1797412157.5733404,
-     "k": [
-      "auction",
-      "csk",
-      "deshpande",
-      "ipl",
-      "reunites",
-      "tushar"
-     ]
-    },
-    {
-     "t": 1797413937.8551633,
-     "k": [
-      "allowed",
-      "bcci",
-      "indian",
-      "involvement",
-      "ipl",
-      "leagues",
-      "other",
-      "owners",
-      "players",
-      "retirement",
-      "such",
-      "thing",
-      "withdrew",
-      "won"
-     ]
-    },
-    {
-     "t": 1797413937.8551722,
-     "k": [
-      "bans",
-      "bcci",
-      "contracts",
-      "ipl",
-      "players",
-      "withdraw"
-     ]
-    },
     {
      "t": 1797415777.1289058,
      "k": [
@@ -6693,6 +6549,136 @@
       "marco",
       "punjab",
       "take"
+     ]
+    },
+    {
+     "t": 1797557991.733626,
+     "k": [
+      "acquisition",
+      "completes",
+      "consortium",
+      "rcb"
+     ]
+    },
+    {
+     "t": 1797557991.7336357,
+     "k": [
+      "acquisition",
+      "bengaluru",
+      "challengers",
+      "complete",
+      "owners",
+      "royal"
+     ]
+    },
+    {
+     "t": 1797557998.5911884,
+     "k": [
+      "2027",
+      "approval",
+      "bcci",
+      "change",
+      "completed",
+      "ipl",
+      "ownership",
+      "rcb"
+     ]
+    },
+    {
+     "t": 1797557998.5911982,
+     "k": [
+      "2027",
+      "approval",
+      "bcci",
+      "change",
+      "completed",
+      "ipl",
+      "ownership",
+      "rcb"
+     ]
+    },
+    {
+     "t": 1797558140.1791415,
+     "k": [
+      "2026",
+      "asia",
+      "bangladesh",
+      "cup",
+      "india",
+      "info",
+      "live",
+      "semifinal",
+      "streaming",
+      "watch",
+      "where",
+      "women"
+     ]
+    },
+    {
+     "t": 1797558140.1791513,
+     "k": [
+      "asia",
+      "bangladesh",
+      "cup",
+      "face",
+      "india",
+      "semifinal",
+      "u19",
+      "women"
+     ]
+    },
+    {
+     "t": 1797558227.1733196,
+     "k": [
+      "india",
+      "indomitable",
+      "mohammed",
+      "night",
+      "recharges",
+      "rollercoaster",
+      "siraj"
+     ]
+    },
+    {
+     "t": 1797558227.1733296,
+     "k": [
+      "against",
+      "india",
+      "lanka",
+      "mohammed",
+      "rollercoaster",
+      "siraj",
+      "sri",
+      "stars",
+      "win"
+     ]
+    },
+    {
+     "t": 1797558284.4032938,
+     "k": [
+      "gujarat",
+      "ipl",
+      "long",
+      "owner",
+      "term",
+      "titans"
+     ]
+    },
+    {
+     "t": 1797558284.403304,
+     "k": [
+      "business",
+      "continuity",
+      "future",
+      "gujarat",
+      "ipl",
+      "mehta",
+      "owner",
+      "shaan",
+      "talks",
+      "team",
+      "titans",
+      "vision"
      ]
     }
    ]
