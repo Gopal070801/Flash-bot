@@ -5115,13 +5115,13 @@
     "3dc02de16aeb9949",
     "770ebd8b8a5997f4",
     "753b9cd53db9422a",
-    "569f118a31ba9bc8"
+    "569f118a31ba9bc8",
+    "b1a25e50ffdcd119",
+    "3179b8db194060ce",
+    "be6b4b4dd0b35ec2",
+    "7f1e1ace9a33f45e"
    ],
    "titles": [
-    "IPL 2027 Auction: BCCI restores Marco Jansen’s Rs. 7 Cr. fee to Punjab Kings’ purse",
-    "What Chennai Super Kings needs at IPL 2027 auction: Three big gaps to plug",
-    "What Chennai Super Kings needs at IPL 2027 auction: Three big gaps to plug",
-    "IPL 2027 auction: Three big gaps Kolkata Knight Riders must plug",
     "IPL 2027 auction: Three big gaps Kolkata Knight Riders must plug",
     "IPL 2027 auction: Three roles RCB must strengthen to chase a historic hat-trick",
     "IPL 2027 auction: Three roles RCB must strengthen to chase a historic hat-trick",
@@ -5517,124 +5517,13 @@
     "IPL auction: Chennai Super Kings believes it has filled the gaps despite a quiet show",
     "India vs Bangladesh LIVE streaming info: Where to watch Women’s U-19 Asia Cup 2026 semifinal?",
     "Indomitable Mohammed Siraj recharges India with a rollercoaster night",
-    "We are in the IPL for long term, says Gujarat Titans owner"
+    "We are in the IPL for long term, says Gujarat Titans owner",
+    "Never taken it for granted: Liam Livingstone reveals reason behind sudden IPL retirement and choosing PSL",
+    "Don't even ask questions: Sunil Gavaskar throws weight behind Rohit Sharma after back-to-back tons against Sri Lanka",
+    "Will Ben Stokes give KKR fans a reason to return to the stands?",
+    "IPL auction: After a challenging maiden stint, Dahiya keen to deliver for Punjab Kings"
    ],
    "stories": [
-    {
-     "t": 1797415777.1289058,
-     "k": [
-      "auction",
-      "expensive",
-      "history",
-      "ipl",
-      "joon",
-      "player",
-      "siddharth",
-      "uncapped"
-     ]
-    },
-    {
-     "t": 1797415777.1289139,
-     "k": [
-      "auction",
-      "becomes",
-      "expensive",
-      "history",
-      "ipl",
-      "joon",
-      "player",
-      "siddharth",
-      "uncapped"
-     ]
-    },
-    {
-     "t": 1797417638.9358943,
-     "k": [
-      "akash",
-      "ambani",
-      "behind",
-      "bid",
-      "breaking",
-      "masterplan",
-      "pathirana",
-      "record",
-      "reveals",
-      "scouting",
-      "signing",
-      "six",
-      "years"
-     ]
-    },
-    {
-     "t": 1797417638.9359028,
-     "k": [
-      "akash",
-      "ambani",
-      "behind",
-      "breaking",
-      "masterplan",
-      "pathirana",
-      "record",
-      "reveals",
-      "signing"
-     ]
-    },
-    {
-     "t": 1797419344.4074895,
-     "k": [
-      "baker",
-      "capitals",
-      "crore",
-      "delhi",
-      "england",
-      "pacer",
-      "signed",
-      "sonny"
-     ]
-    },
-    {
-     "t": 1797419344.4074981,
-     "k": [
-      "2027",
-      "auction",
-      "baker",
-      "capitals",
-      "crore",
-      "delhi",
-      "ipl",
-      "joins",
-      "sonny"
-     ]
-    },
-    {
-     "t": 1797421173.3170989,
-     "k": [
-      "179",
-      "century",
-      "double",
-      "falls",
-      "fourth",
-      "misses",
-      "rohit",
-      "sharma"
-     ]
-    },
-    {
-     "t": 1797421173.3171065,
-     "k": [
-      "179",
-      "against",
-      "century",
-      "double",
-      "fourth",
-      "lanka",
-      "misses",
-      "odi",
-      "rohit",
-      "sharma",
-      "sri"
-     ]
-    },
     {
      "t": 1797422955.2593982,
      "k": [
@@ -6679,6 +6568,125 @@
       "team",
       "titans",
       "vision"
+     ]
+    },
+    {
+     "t": 1797559785.7536738,
+     "k": [
+      "behind",
+      "choosing",
+      "granted",
+      "ipl",
+      "liam",
+      "livingstone",
+      "never",
+      "psl",
+      "reason",
+      "retirement",
+      "reveals",
+      "sudden",
+      "taken"
+     ]
+    },
+    {
+     "t": 1797559785.7536843,
+     "k": [
+      "announces",
+      "ipl",
+      "join",
+      "liam",
+      "livingstone",
+      "psl",
+      "retirement",
+      "sudden"
+     ]
+    },
+    {
+     "t": 1797559791.5240557,
+     "k": [
+      "against",
+      "ask",
+      "back",
+      "behind",
+      "don",
+      "even",
+      "gavaskar",
+      "lanka",
+      "questions",
+      "rohit",
+      "sharma",
+      "sri",
+      "sunil",
+      "throws",
+      "tons",
+      "weight"
+     ]
+    },
+    {
+     "t": 1797559791.5240655,
+     "k": [
+      "against",
+      "back",
+      "backs",
+      "centuries",
+      "gavaskar",
+      "lanka",
+      "rohit",
+      "sharma",
+      "sri",
+      "sunil"
+     ]
+    },
+    {
+     "t": 1797559934.735289,
+     "k": [
+      "ben",
+      "fans",
+      "give",
+      "kkr",
+      "reason",
+      "return",
+      "stands",
+      "stokes"
+     ]
+    },
+    {
+     "t": 1797559934.7352977,
+     "k": [
+      "ben",
+      "ipl",
+      "joins",
+      "knight",
+      "kolkata",
+      "riders",
+      "stokes"
+     ]
+    },
+    {
+     "t": 1797560027.4593332,
+     "k": [
+      "auction",
+      "challenging",
+      "dahiya",
+      "deliver",
+      "ipl",
+      "keen",
+      "kings",
+      "maiden",
+      "punjab",
+      "stint"
+     ]
+    },
+    {
+     "t": 1797560027.4593418,
+     "k": [
+      "2027",
+      "dahiya",
+      "ipl",
+      "joins",
+      "kings",
+      "punjab",
+      "tejasvi"
      ]
     }
    ]
