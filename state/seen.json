@@ -954,12 +954,12 @@
     "be709b71f6067146",
     "0d24d97f6de7bf3a",
     "31f4fa02d7e07a53",
-    "cce0fb8e12daeedc"
+    "cce0fb8e12daeedc",
+    "dcd9357e651f7978",
+    "7cad2d380cf1e512",
+    "e71804de2d0ec4f1"
    ],
    "titles": [
-    "Ramayana Box Office: Will It Miss Out On A Spot In Top 5 Biggest Sixth-Weekend Grossers?",
-    "Marathi Box Office Collection & Verdicts 2026",
-    "Bollywood Box Office Collection & Verdicts 2026",
     "Kollywood (Tamil) Box Office Collection & Verdicts 2026",
     "Mollywood (Malayalam) Box Office Collection & Verdicts 2026",
     "Tollywood (Telugu) Box Office Collection & Verdicts 2026",
@@ -1356,44 +1356,12 @@
     "'Maatrubhumi' box office collection day 14 vs 'Eetha'",
     "Avengers: Doomsday China Box Office: Crashes 64% On Day 2 Despite Scoring 2nd Biggest Post-COVID Thursday For CBMs",
     "Irandu Vaanam Box Office: Can Mamitha Baiju’s 5th Film Of 2026 Push Her Worldwide Total Beyond 1000 Crore?",
-    "Maxton Hall starring Harriet Herbig-Matten and Damian Hardung draws 60 million viewers, emerges as Prime Video's biggest non-English original series"
+    "Maxton Hall starring Harriet Herbig-Matten and Damian Hardung draws 60 million viewers, emerges as Prime Video's biggest non-English original series",
+    "Goldy Dhillon claims responsibility for firing outside Guru Randhawa’s Punjab residence in viral Instagram story; threatens singer and Prem Dhillon",
+    "Rewind 2026: GenZ, original stories drive surge as Hollywood box office touches $10 billion for first time in years",
+    "Idupu Kayitham Box Office: How Much More Does It Need To Beat Court & Become Priyadarshi’s Highest Grosser In India?"
    ],
    "stories": [
-    {
-     "t": 1797408094.493125,
-     "k": [
-      "136",
-      "box",
-      "crore",
-      "despite",
-      "dhanush",
-      "gets",
-      "lukewarm",
-      "mammootty",
-      "netflix",
-      "office",
-      "ott",
-      "pallavi",
-      "release",
-      "reviews",
-      "run",
-      "sai"
-     ]
-    },
-    {
-     "t": 1797408094.4931335,
-     "k": [
-      "date",
-      "dhanush",
-      "locks",
-      "mammootty",
-      "netflix",
-      "ott",
-      "pallavi",
-      "release",
-      "sai"
-     ]
-    },
     {
      "t": 1797417546.6976736,
      "k": [
@@ -2560,6 +2528,42 @@
       "series",
       "video",
       "viewers"
+     ]
+    },
+    {
+     "t": 1797581283.0427418,
+     "k": [
+      "2026",
+      "billion",
+      "box",
+      "drive",
+      "first",
+      "genz",
+      "hollywood",
+      "office",
+      "original",
+      "rewind",
+      "stories",
+      "surge",
+      "time",
+      "touches",
+      "years"
+     ]
+    },
+    {
+     "t": 1797581283.0427516,
+     "k": [
+      "2026",
+      "billion",
+      "box",
+      "driven",
+      "genz",
+      "hollywood",
+      "office",
+      "original",
+      "past",
+      "stories",
+      "surges"
      ]
     }
    ]
