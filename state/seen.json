@@ -964,10 +964,10 @@
     "9ddea449de2ca6f8",
     "aeaffc204a937d26",
     "62bc0bc8895aa0f0",
-    "935d116b2fd75634"
+    "935d116b2fd75634",
+    "e73b163d7b031663"
    ],
    "titles": [
-    "France’s Lumiere Awards: ‘La Gradiva’ and ‘De Gaulle’ Lead Nominations",
     "China Film Archive Bets on AI Restoration as Thai Counterpart Warns of Fabricated Detail",
     "‘Bad Day’ Review: Cameron Diaz Misses the Mark in a Chaotic Netflix Comedy",
     "Screenwriters Larry Karaszewski and Scott Alexander Recount a Brilliant Career in the ‘Anti-Biopic’ Business: ‘Because They’re True Stories, the Wilder, the Better’",
@@ -1366,51 +1366,10 @@
     "Avengers: Doomsday Box Office: Crosses $100M With Wednesday’s International Rollout, But Misses Avengers: Endgame’s Record",
     "The Hunger Games: Sunrise On The Reaping North America Box Office: Inches Away From Surpassing 4th Highest-Grossing Harry Potter Film!",
     "Hungama's BrandLoreIQ brings a new micro drama led storytelling approach to brand communication, turning briefs into Stories in 24 Hours. Takes it to Screens and brings virality via Share too",
-    "Gunmaaster G9 Box Office (Closing Collection): Wraps Up Its Run As Emraan Hashmi’s 2nd Highest-Grossing Film Post-COVID!"
+    "Gunmaaster G9 Box Office (Closing Collection): Wraps Up Its Run As Emraan Hashmi’s 2nd Highest-Grossing Film Post-COVID!",
+    "Yamada Yoji’s ‘Tokyo Taxi,’ Ken Watanabe’s ‘Samurai Vengeance’ Set for Record Japan Foundation U.K. Film Tour (EXCLUSIVE)"
    ],
    "stories": [
-    {
-     "t": 1797417552.9895208,
-     "k": [
-      "125",
-      "avengers",
-      "baahubali",
-      "bad",
-      "better",
-      "box",
-      "crore",
-      "despite",
-      "dhurandhar",
-      "doomsday",
-      "film",
-      "kgf",
-      "marvel",
-      "office",
-      "opening",
-      "prediction",
-      "record",
-      "reviews",
-      "set"
-     ]
-    },
-    {
-     "t": 1797417552.9895337,
-     "k": [
-      "125",
-      "avengers",
-      "box",
-      "crore",
-      "doomsday",
-      "eyed",
-      "film",
-      "india",
-      "marvel",
-      "office",
-      "opening",
-      "prediction",
-      "record"
-     ]
-    },
     {
      "t": 1797421151.515066,
      "k": [
@@ -2573,6 +2532,41 @@
       "refund",
       "reviews",
       "wave"
+     ]
+    },
+    {
+     "t": 1797592218.777374,
+     "k": [
+      "exclusive",
+      "film",
+      "foundation",
+      "japan",
+      "ken",
+      "record",
+      "samurai",
+      "set",
+      "taxi",
+      "tokyo",
+      "tour",
+      "vengeance",
+      "watanabe",
+      "yamada",
+      "yoji"
+     ]
+    },
+    {
+     "t": 1797592218.777387,
+     "k": [
+      "film",
+      "films",
+      "headline",
+      "japanese",
+      "ken",
+      "record",
+      "tour",
+      "watanabe",
+      "yamada",
+      "yoji"
      ]
     }
    ]
@@ -5222,11 +5216,11 @@
     "595a04756ee43d01",
     "971621cff7e878b3",
     "9b3106d6ec17c458",
-    "fa305f6a5e7f508d"
+    "fa305f6a5e7f508d",
+    "3e2fd82b015acd15",
+    "d4e717c66d7f6fa9"
    ],
    "titles": [
-    "Can’t depend on Kohli and Rohit Sharma all the time; no excuse for collapse: Gavaskar",
-    "Gill admits India could have bowled better despite dew after six-wicket defeat",
     "When is the IPL 2027 auction? Check date, time, venue and where to watch live",
     "When is the IPL 2027 auction? Check date, time, venue and where to watch live",
     "Unacceptable: Sunil Gavaskar slams India’s batting collapse after Sri Lanka defeat, questions Nitish Reddy’s role",
@@ -5624,43 +5618,11 @@
     "India vs Bangladesh, Women's U-19 Asia Cup semifinal LIVE score: IND won the toss and chose to bat first",
     "Mukul Choudhary: ‘The hunger to win matches remains unchanged’",
     "Cricket South Africa denies receiving Marco Jansen’s NOC request to play in PSL",
-    "Pollard retires from Mumbai Indians franchises as a player"
+    "Pollard retires from Mumbai Indians franchises as a player",
+    "Indian sports wrap, December 18: Puducherry Thrash Gujarat 10-2 at Senior Women National Hockey Championship",
+    "Graeme Smith highlights BCCI support as key to SA20's rise: 'Fortunate we've good relationship with India'"
    ],
    "stories": [
-    {
-     "t": 1797471591.3059614,
-     "k": [
-      "2026",
-      "2027",
-      "africa",
-      "anrich",
-      "biggest",
-      "gujarat",
-      "ipl",
-      "nortje",
-      "pacer",
-      "purchase",
-      "runners",
-      "south",
-      "squad",
-      "tearaway",
-      "titans"
-     ]
-    },
-    {
-     "t": 1797471591.305969,
-     "k": [
-      "2027",
-      "anrich",
-      "biggest",
-      "gujarat",
-      "ipl",
-      "nortje",
-      "purchase",
-      "squad",
-      "titans"
-     ]
-    },
     {
      "t": 1797471766.917328,
      "k": [
@@ -6788,6 +6750,35 @@
       "rinku",
       "singh",
       "stokes"
+     ]
+    },
+    {
+     "t": 1797592246.761493,
+     "k": [
+      "bcci",
+      "fortunate",
+      "good",
+      "graeme",
+      "highlights",
+      "india",
+      "key",
+      "relationship",
+      "rise",
+      "sa20",
+      "smith",
+      "support"
+     ]
+    },
+    {
+     "t": 1797592246.7615063,
+     "k": [
+      "bcci",
+      "credits",
+      "graeme",
+      "growth",
+      "sa20",
+      "smith",
+      "support"
      ]
     }
    ]
