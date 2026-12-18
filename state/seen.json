@@ -967,10 +967,10 @@
     "935d116b2fd75634",
     "e73b163d7b031663",
     "e1d8e044b633be7c",
-    "2c16f072a084fe72"
+    "2c16f072a084fe72",
+    "91622dc3cdec32e1"
    ],
    "titles": [
-    "Screenwriters Larry Karaszewski and Scott Alexander Recount a Brilliant Career in the ‘Anti-Biopic’ Business: ‘Because They’re True Stories, the Wilder, the Better’",
     "Denis Villeneuve Explains Bold ‘Dune 3’ Choices, From Aging Up Chalamet to Changing Zendaya’s Arc, and Casting Pattinson as Bond: ‘I Think the Pope Must Have an Opinion’",
     "Jesse Eisenberg on Writing Musical Theater Songs for Years Before ‘The Debut,’ and How He Created Julianne Moore’s Big Musical Moment",
     "‘Werwulf’ Artisans on Creating a Bleak and Emotional 13th-Century World and Music Score for Robert Eggers",
@@ -1369,7 +1369,8 @@
     "Gunmaaster G9 Box Office (Closing Collection): Wraps Up Its Run As Emraan Hashmi’s 2nd Highest-Grossing Film Post-COVID!",
     "Yamada Yoji’s ‘Tokyo Taxi,’ Ken Watanabe’s ‘Samurai Vengeance’ Set for Record Japan Foundation U.K. Film Tour (EXCLUSIVE)",
     "Vrushakarma Box Office: Naga Chaitanya’s Film Surpasses Akhil Akkineni’s Lenin In India",
-    "Udta Teer OTT release: Ayushmann Khurrana and Sara Ali Khan's spy comedy arrives on Netflix after collecting  ₹50 crore"
+    "Udta Teer OTT release: Ayushmann Khurrana and Sara Ali Khan's spy comedy arrives on Netflix after collecting  ₹50 crore",
+    "Eetha Worldwide Box Office: Shraddha Kapoor’s Film Needs 32 Crore Globally To Hit Next 3 Milestones In Line!"
    ],
    "stories": [
     {
@@ -5230,14 +5231,14 @@
     "d4e717c66d7f6fa9",
     "75a77a3784abdf8b",
     "0ee8678499597de8",
-    "65f0e8316eaac5e1"
+    "65f0e8316eaac5e1",
+    "873c80450bc24fcb",
+    "730f0cae4e599cf3",
+    "0f55c599f393fa04",
+    "0ea972c2dfa9f579",
+    "3c469fcdeb3e0c65"
    ],
    "titles": [
-    "Will talk with franchises before deciding pay hike: IPL chairman",
-    "Jake Fraser-McGurk pulls out of IPL 2027, will play in Pakistan Super League instead: Reports",
-    "Nayudu’s knock: Gulu Ezekiel’s book brings an innings for the ages alive, 100 years later",
-    "Sunil Gavaskar: The IPL can do without its overseas stars",
-    "Sunil Gavaskar: The IPL can do without its overseas stars",
     "NODWIN opens pathway to Dhoni’s esports team through Google Play Arena qualifiers, crosses 490,000+ registrations",
     "Beyond Jasprit Bumrah, a genuine problem for India",
     "₹30.25 crore and a post-Hardik rebuild: How Mumbai Indians can reclaim their lost dominance at IPL 2027 auction",
@@ -5632,68 +5633,14 @@
     "Graeme Smith highlights BCCI support as key to SA20's rise: 'Fortunate we've good relationship with India'",
     "SC extends tenure of BCCI office-bearers whose terms are expiring",
     "New Zealand's Matt Fisher joins Leicestershire for T20 Blast",
-    "SA women fined for slow over-rate against India"
+    "SA women fined for slow over-rate against India",
+    "India vs Bangladesh, Women's U-19 Asia Cup semifinal Highlights: IND defeats BAN by 55 runs",
+    "Sri Lanka seek a slice of history in Ahmedabad decider",
+    "SC extends stint of BCCI office bearers whose terms are expiring till further orders",
+    "IND-W vs SA-W: Top order concerns linger as India looks to seal series against South Africa",
+    "The Gen Z takeover: How IPL’s centre is shifting"
    ],
    "stories": [
-    {
-     "t": 1797473326.9900382,
-     "k": [
-      "2027",
-      "223",
-      "auction",
-      "create",
-      "crore",
-      "franchises",
-      "history",
-      "inr",
-      "joon",
-      "matheesha",
-      "pathirana",
-      "players",
-      "siddharth",
-      "spend"
-     ]
-    },
-    {
-     "t": 1797473326.9900465,
-     "k": [
-      "2027",
-      "auction",
-      "break",
-      "ipl",
-      "joon",
-      "matheesha",
-      "pathirana",
-      "records",
-      "siddharth"
-     ]
-    },
-    {
-     "t": 1797473455.3801138,
-     "k": [
-      "2027",
-      "auction",
-      "base",
-      "biggest",
-      "ipl",
-      "jump",
-      "price",
-      "recorded"
-     ]
-    },
-    {
-     "t": 1797473455.3801212,
-     "k": [
-      "2027",
-      "auction",
-      "biggest",
-      "ipl",
-      "jumps",
-      "players",
-      "price",
-      "uncapped"
-     ]
-    },
     {
      "t": 1797473636.535688,
      "k": [
@@ -6771,6 +6718,59 @@
       "slow",
       "south",
       "women"
+     ]
+    },
+    {
+     "t": 1797595849.4443908,
+     "k": [
+      "africa",
+      "against",
+      "concerns",
+      "ind",
+      "india",
+      "linger",
+      "looks",
+      "order",
+      "seal",
+      "series",
+      "south",
+      "top"
+     ]
+    },
+    {
+     "t": 1797595849.444402,
+     "k": [
+      "africa",
+      "against",
+      "aims",
+      "ind",
+      "india",
+      "odi",
+      "seal",
+      "series",
+      "south"
+     ]
+    },
+    {
+     "t": 1797595856.003128,
+     "k": [
+      "centre",
+      "gen",
+      "ipl",
+      "shifting",
+      "takeover"
+     ]
+    },
+    {
+     "t": 1797595856.0031374,
+     "k": [
+      "focus",
+      "gen",
+      "ipl",
+      "power",
+      "shifts",
+      "takeover",
+      "youth"
      ]
     }
    ]
