@@ -5244,12 +5244,12 @@
     "44d74b32c804a8dd",
     "44d74b32c804a8dd",
     "07c6b690663bbe6d",
-    "526abb215b57ed02"
+    "526abb215b57ed02",
+    "83866c406f275b03",
+    "bc8b6e58cf378114",
+    "33d569a7887127a8"
    ],
    "titles": [
-    "KL Rahul named Delhi Capitals captain for IPL 2027",
-    "Five overseas players who have pulled out of IPL 2027",
-    "Five overseas players who have pulled out of IPL 2027",
     "The art of denying runs: How Chiragvir Dhindsa could solve a growing tactical problem for IPL franchises",
     "Raza decides not to put his name in IPL auction despite BCCI's request",
     "IPL open to reviewing players' salaries to deter overseas talent exodus",
@@ -5646,39 +5646,12 @@
     "IPL franchise owners call for revised team purse and player base prices",
     "IPL franchise owners call for revised team purse and player base prices",
     "Mukul Choudhary eager to build on his IPl breakthrough and bring greater consistency to his performances for Rajasthan",
-    "Financial overhaul long overdue in IPL to keep rival leagues at bay, feel franchise executives"
+    "Financial overhaul long overdue in IPL to keep rival leagues at bay, feel franchise executives",
+    "IND vs SL ODIs: Bahutule hints at India trying out different players and combinations",
+    "IND vs SL: India faces Sri Lanka in decider amid lingering World Cup concerns",
+    "A tantalising decider awaits India and Sri Lanka in the third ODI"
    ],
    "stories": [
-    {
-     "t": 1797476296.357912,
-     "k": [
-      "auction",
-      "big",
-      "contracts",
-      "gear",
-      "himateja",
-      "ipl",
-      "maiden",
-      "prasad",
-      "rathod",
-      "stage",
-      "yash"
-     ]
-    },
-    {
-     "t": 1797476296.3579202,
-     "k": [
-      "auction",
-      "contracts",
-      "himateja",
-      "ipl",
-      "maiden",
-      "prasad",
-      "rathod",
-      "secure",
-      "yash"
-     ]
-    },
     {
      "t": 1797477737.6139822,
      "k": [
@@ -6779,6 +6752,36 @@
       "major",
       "overhaul",
       "push"
+     ]
+    },
+    {
+     "t": 1797601237.2786984,
+     "k": [
+      "amid",
+      "concerns",
+      "cup",
+      "decider",
+      "faces",
+      "ind",
+      "india",
+      "lanka",
+      "lingering",
+      "sri",
+      "world"
+     ]
+    },
+    {
+     "t": 1797601237.278707,
+     "k": [
+      "ahmedabad",
+      "decider",
+      "faces",
+      "ind",
+      "india",
+      "lanka",
+      "odi",
+      "series",
+      "sri"
      ]
     }
    ]
