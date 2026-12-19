@@ -5486,10 +5486,10 @@
     "f236d42ee91f5c35",
     "71a4325080a7de59",
     "df58d79ddb238db8",
-    "9034011204469e74"
+    "9034011204469e74",
+    "278e1da7d6b239db"
    ],
    "titles": [
-    "PSL 2027 — Pathum Nissanka joins Pakistan Super League, will still be available for IPL auction",
     "IPL 2027 auction: Delhi Capitals’ key gaps to plug after major squad changes",
     "IPL 2027 auction: Delhi Capitals’ key gaps to plug after major squad changes",
     "IPL 2027 auction: SRH’s search for a Travis Head replacement and new-ball firepower",
@@ -5888,42 +5888,10 @@
     "Ponting: 'Jansen left us in the lurch'",
     "India opt to bat in Cape Town's first women's ODI in 17 years",
     "India elect to bat against South Africa in 2nd One-dayer",
-    "‘TV ratings double when Vaibhav Sooryavanshi bats’: Kumar Sangakkara compares 15-year-old to Tiger Woods"
+    "‘TV ratings double when Vaibhav Sooryavanshi bats’: Kumar Sangakkara compares 15-year-old to Tiger Woods",
+    "Virat Kohli becomes second Indian to go past 17000 List A runs"
    ],
    "stories": [
-    {
-     "t": 1797498561.5555716,
-     "k": [
-      "asia",
-      "cup",
-      "doesn",
-      "doubts",
-      "india",
-      "iqbal",
-      "know",
-      "mohsin",
-      "naqvi",
-      "participation",
-      "questions",
-      "tamim"
-     ]
-    },
-    {
-     "t": 1797498561.5555813,
-     "k": [
-      "asia",
-      "backs",
-      "chief",
-      "cup",
-      "doubts",
-      "india",
-      "iqbal",
-      "participation",
-      "pcb",
-      "questions",
-      "tamim"
-     ]
-    },
     {
      "t": 1797507609.533567,
      "k": [
@@ -7058,6 +7026,32 @@
       "sangakkara",
       "sooryavanshi",
       "vaibhav"
+     ]
+    },
+    {
+     "t": 1797689138.5655398,
+     "k": [
+      "17000",
+      "becomes",
+      "indian",
+      "kohli",
+      "list",
+      "past",
+      "runs",
+      "second",
+      "virat"
+     ]
+    },
+    {
+     "t": 1797689138.5655482,
+     "k": [
+      "000",
+      "cricket",
+      "crosses",
+      "kohli",
+      "list",
+      "runs",
+      "virat"
      ]
     }
    ]
