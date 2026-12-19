@@ -5260,11 +5260,11 @@
     "aca168cf50f9083d",
     "aca168cf50f9083d",
     "a4d852ff5cf31bf6",
-    "87994a6311f1a62c"
+    "87994a6311f1a62c",
+    "1b76c26553f2311e",
+    "97ed10126d9dd730"
    ],
    "titles": [
-    "Explainer: How PSL has found a way to poach players from IPL",
-    "IPL auction: A ‘Big Four’ corporate consultant clocking 140kph – Delhi’s Anshuman Hooda",
     "IPL auction: BCCI restores Jansen and Marsh’s fees to PBKS, LSG purses",
     "India A beats England A by 221 runs, clinches 2-1 win in women’s one-day series",
     "Naqvi gets maiden ODI call-up for Zimbabwe's historic tour of India; Ngarava still unavailable",
@@ -5662,37 +5662,11 @@
     "Sonny Baker says he followed his IPL deal with Delhi Capitals on dodgy YouTube stream",
     "Sonny Baker says he followed his IPL deal with Delhi Capitals on dodgy YouTube stream",
     "Improving Sri Lanka eye big scalp of under-pressure India",
-    "‘Looks really down in the dumps’: Kevin Pietersen attributes poor Marco Jansen show to IPL controversy"
+    "‘Looks really down in the dumps’: Kevin Pietersen attributes poor Marco Jansen show to IPL controversy",
+    "Baker looks forward to 'phenomenal' IPL learnings ahead of the 2027 Ashes",
+    "I get the frustration : Ben Stokes on IPL withdrawals, urges understanding of players' family needs"
    ],
    "stories": [
-    {
-     "t": 1797477899.8405774,
-     "k": [
-      "away",
-      "carried",
-      "deal",
-      "focused",
-      "getting",
-      "improving",
-      "ipl",
-      "rather",
-      "saharan",
-      "uday"
-     ]
-    },
-    {
-     "t": 1797477899.8405848,
-     "k": [
-      "contract",
-      "focuses",
-      "growth",
-      "ipl",
-      "major",
-      "saharan",
-      "securing",
-      "uday"
-     ]
-    },
     {
      "t": 1797481448.2750635,
      "k": [
@@ -6806,6 +6780,34 @@
       "links",
       "marco",
       "pietersen"
+     ]
+    },
+    {
+     "t": 1797644414.0429232,
+     "k": [
+      "ben",
+      "family",
+      "frustration",
+      "get",
+      "ipl",
+      "needs",
+      "players",
+      "stokes",
+      "understanding",
+      "urges",
+      "withdrawals"
+     ]
+    },
+    {
+     "t": 1797644414.0429296,
+     "k": [
+      "ben",
+      "commitments",
+      "family",
+      "ipl",
+      "stokes",
+      "talks",
+      "withdrawals"
      ]
     }
    ]
