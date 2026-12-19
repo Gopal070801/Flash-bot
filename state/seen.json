@@ -5484,11 +5484,11 @@
     "5f52352f047a1baf",
     "b637a16f1aadb51d",
     "f236d42ee91f5c35",
-    "71a4325080a7de59"
+    "71a4325080a7de59",
+    "df58d79ddb238db8",
+    "9034011204469e74"
    ],
    "titles": [
-    "Sikandar Raza turns down BCCI request to enter IPL 2027 auction, opts to honour PSL contract",
-    "PSL's USD 10 million offer for Harry Brook rejected as ECB sticks to IPL exception",
     "PSL 2027 — Pathum Nissanka joins Pakistan Super League, will still be available for IPL auction",
     "IPL 2027 auction: Delhi Capitals’ key gaps to plug after major squad changes",
     "IPL 2027 auction: Delhi Capitals’ key gaps to plug after major squad changes",
@@ -5886,35 +5886,11 @@
     "Ricky Ponting reacts to Marco Jansen retiring from the IPL: ‘Haven’t heard from him; he left Punjab Kings in the lurch'",
     "IND vs SL ODIs: India opt to bowl against Sri Lanka in 3rd ODI",
     "Ponting: 'Jansen left us in the lurch'",
-    "India opt to bat in Cape Town's first women's ODI in 17 years"
+    "India opt to bat in Cape Town's first women's ODI in 17 years",
+    "India elect to bat against South Africa in 2nd One-dayer",
+    "‘TV ratings double when Vaibhav Sooryavanshi bats’: Kumar Sangakkara compares 15-year-old to Tiger Woods"
    ],
    "stories": [
-    {
-     "t": 1797495745.6911957,
-     "k": [
-      "format",
-      "host",
-      "india",
-      "ireland",
-      "multi",
-      "series",
-      "women",
-      "years"
-     ]
-    },
-    {
-     "t": 1797495745.691204,
-     "k": [
-      "2027",
-      "format",
-      "india",
-      "ireland",
-      "multi",
-      "series",
-      "tour",
-      "women"
-     ]
-    },
     {
      "t": 1797498561.5555716,
      "k": [
@@ -7053,6 +7029,35 @@
       "retirement",
       "ricky",
       "sudden"
+     ]
+    },
+    {
+     "t": 1797685819.7920368,
+     "k": [
+      "bats",
+      "compares",
+      "double",
+      "kumar",
+      "old",
+      "ratings",
+      "sangakkara",
+      "sooryavanshi",
+      "tiger",
+      "vaibhav",
+      "woods",
+      "year"
+     ]
+    },
+    {
+     "t": 1797685819.7920449,
+     "k": [
+      "impact",
+      "kumar",
+      "massive",
+      "praises",
+      "sangakkara",
+      "sooryavanshi",
+      "vaibhav"
      ]
     }
    ]
