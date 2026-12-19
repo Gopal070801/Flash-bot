@@ -5461,11 +5461,11 @@
     "590bf3c3000fdecd",
     "1a8f02bf8755f31e",
     "55114df5ea677e34",
-    "ea7c067514f61cac"
+    "ea7c067514f61cac",
+    "8644e3cfb067b9b1",
+    "5f52352f047a1baf"
    ],
    "titles": [
-    "Josh Hazlewood committed to IPL 2027 with RCB, but Australia’s busy Test calendar a consideration",
-    "Josh Hazlewood committed to IPL 2027 with RCB, but Australia’s busy Test calendar a consideration",
     "Mitchell Marsh's USD 8.4m PSL deal: Highest-ever in league, over 7 times his IPL salary",
     "IPL 2027 auction: Who are the overseas uncapped players in the auction list?",
     "IPL 2027 auction: Who are the overseas uncapped players in the auction list?",
@@ -5863,68 +5863,11 @@
     "India vs Sri Lanka 3rd ODI LIVE score: Ahmedabad hosts series-decider; Momentum with Shubman Gill-led side; Toss time, playing XIs, squad news",
     "India vs Sri Lanka 3rd ODI LIVE score: IND wins toss and opts to bowl against SL; no changes in playing XI",
     "Unchanged India field in ODI series decider; Sri Lanka bring in Kamindu Mendis",
-    "Sooryavanshi is a talent that comes once in centuries: Wasim Akram"
+    "Sooryavanshi is a talent that comes once in centuries: Wasim Akram",
+    "India vs Sri Lanka 3rd ODI LIVE score: Nissanka scores fifty; Jadeja breaks partnership, snares Kamindu; SL 80/1 (15)",
+    "Ricky Ponting reacts to Marco Jansen retiring from the IPL: ‘Haven’t heard from him; he left Punjab Kings in the lurch'"
    ],
    "stories": [
-    {
-     "t": 1797489570.1821258,
-     "k": [
-      "2027",
-      "auction",
-      "chennai",
-      "csk",
-      "ipl",
-      "kings",
-      "line",
-      "might",
-      "playing",
-      "probable",
-      "super",
-      "xii"
-     ]
-    },
-    {
-     "t": 1797489570.1821346,
-     "k": [
-      "2027",
-      "auction",
-      "csk",
-      "ipl",
-      "line",
-      "probable",
-      "squad"
-     ]
-    },
-    {
-     "t": 1797493421.8239768,
-     "k": [
-      "baker",
-      "distract",
-      "duties",
-      "england",
-      "ipl",
-      "riches",
-      "root",
-      "won"
-     ]
-    },
-    {
-     "t": 1797493421.8239882,
-     "k": [
-      "backs",
-      "baker",
-      "deal",
-      "duties",
-      "england",
-      "focused",
-      "ipl",
-      "joe",
-      "record",
-      "root",
-      "sonny",
-      "stay"
-     ]
-    },
     {
      "t": 1797495745.6911957,
      "k": [
@@ -7022,6 +6965,73 @@
       "third",
       "toss",
       "wins"
+     ]
+    },
+    {
+     "t": 1797673232.5417314,
+     "k": [
+      "3rd",
+      "breaks",
+      "fifty",
+      "india",
+      "jadeja",
+      "kamindu",
+      "lanka",
+      "live",
+      "nissanka",
+      "odi",
+      "partnership",
+      "score",
+      "scores",
+      "snares",
+      "sri"
+     ]
+    },
+    {
+     "t": 1797673232.5417445,
+     "k": [
+      "3rd",
+      "fifty",
+      "india",
+      "lanka",
+      "nissanka",
+      "odi",
+      "pathum",
+      "progress",
+      "scores",
+      "sri"
+     ]
+    },
+    {
+     "t": 1797673241.8347392,
+     "k": [
+      "haven",
+      "heard",
+      "him",
+      "ipl",
+      "jansen",
+      "kings",
+      "left",
+      "lurch",
+      "marco",
+      "ponting",
+      "punjab",
+      "reacts",
+      "retiring",
+      "ricky"
+     ]
+    },
+    {
+     "t": 1797673241.834749,
+     "k": [
+      "addresses",
+      "ipl",
+      "jansen",
+      "marco",
+      "ponting",
+      "retirement",
+      "ricky",
+      "sudden"
      ]
     }
    ]
