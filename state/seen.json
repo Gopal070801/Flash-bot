@@ -5487,10 +5487,10 @@
     "71a4325080a7de59",
     "df58d79ddb238db8",
     "9034011204469e74",
-    "278e1da7d6b239db"
+    "278e1da7d6b239db",
+    "95e34dc389a7dfde"
    ],
    "titles": [
-    "IPL 2027 auction: Delhi Capitals’ key gaps to plug after major squad changes",
     "IPL 2027 auction: Delhi Capitals’ key gaps to plug after major squad changes",
     "IPL 2027 auction: SRH’s search for a Travis Head replacement and new-ball firepower",
     "IPL 2027 auction: SRH’s search for a Travis Head replacement and new-ball firepower",
@@ -5889,31 +5889,10 @@
     "India opt to bat in Cape Town's first women's ODI in 17 years",
     "India elect to bat against South Africa in 2nd One-dayer",
     "‘TV ratings double when Vaibhav Sooryavanshi bats’: Kumar Sangakkara compares 15-year-old to Tiger Woods",
-    "Virat Kohli becomes second Indian to go past 17000 List A runs"
+    "Virat Kohli becomes second Indian to go past 17000 List A runs",
+    "IND vs SL: Shubman Gill reaches 12th ODI hundred, breaks Hashim Amla’s record"
    ],
    "stories": [
-    {
-     "t": 1797507609.533567,
-     "k": [
-      "arrives",
-      "harmanpreet",
-      "kaur",
-      "own",
-      "schedule",
-      "storm"
-     ]
-    },
-    {
-     "t": 1797507609.5335748,
-     "k": [
-      "century",
-      "harmanpreet",
-      "journey",
-      "kaur",
-      "maiden",
-      "test"
-     ]
-    },
     {
      "t": 1797507616.8821056,
      "k": [
@@ -7052,6 +7031,36 @@
       "list",
       "runs",
       "virat"
+     ]
+    },
+    {
+     "t": 1797691235.3398073,
+     "k": [
+      "12th",
+      "amla",
+      "breaks",
+      "gill",
+      "hashim",
+      "hundred",
+      "ind",
+      "odi",
+      "reaches",
+      "record",
+      "shubman"
+     ]
+    },
+    {
+     "t": 1797691235.339819,
+     "k": [
+      "12th",
+      "amla",
+      "breaks",
+      "gill",
+      "hashim",
+      "hundred",
+      "odi",
+      "record",
+      "shubman"
      ]
     }
    ]
