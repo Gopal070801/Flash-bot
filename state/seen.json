@@ -5498,14 +5498,14 @@
     "1169b00680da49e6",
     "f196123e7973efd3",
     "6a3e04763bb44f1f",
-    "915c5b25b468c390"
+    "915c5b25b468c390",
+    "f525edc41bdeb004",
+    "8029c8aea459010a",
+    "797b52210dab7fff",
+    "39945e5802b6e624",
+    "544ab42665a0f9ce"
    ],
    "titles": [
-    "What happens if an overseas player withdraws after being bought at the IPL auction?",
-    "IPL 2027 Auction: Which Australian players are in the auction pool?",
-    "IPL 2027 auction: All-rounder, death bowler among Punjab Kings’ priorities",
-    "IPL 2027 auction: All-rounder, death bowler among Punjab Kings’ priorities",
-    "IPL 2027 exodus: Seven overseas stars who have walked away from deals and auction",
     "IPL 2027 auction: A captain and an overseas pacer among Lucknow Super Giants’ biggest needs",
     "IPL 2027 auction: A captain and an overseas pacer among Lucknow Super Giants’ biggest needs",
     "MS Dhoni and the untouched auction benchmark: Why even  ₹27 crore for Rishabh Pant falls short of CSK's 2008 deal",
@@ -5900,55 +5900,14 @@
     "Kohli: 'I got into a template where I just wanted to rotate strike'",
     "Gill, Kohli show how it's done at Ahmedabad",
     "When does India next play ODIs after Sri Lanka series?",
-    "'When Gill is in flow, it's tough to stop him': Virat Kohli praises India captain after 2-1 series win"
+    "'When Gill is in flow, it's tough to stop him': Virat Kohli praises India captain after 2-1 series win",
+    "Mitchell Marsh had 'every right' to leave IPL for PSL, says ACA CEO",
+    "Batting might meets spin threat as India face Sri Lanka in U19 Women's Asia Cup final",
+    "India Women’s A set to take lead against England in one-off Test",
+    "Harmanpreet, Ghosh, Mandhana and Shafali power India to series victory",
+    "Shubman Gill confirms Test regulars will miss Zimbabwe ODI series; only 20 players to be in contention for 2027 World Cup"
    ],
    "stories": [
-    {
-     "t": 1797557991.733626,
-     "k": [
-      "acquisition",
-      "completes",
-      "consortium",
-      "rcb"
-     ]
-    },
-    {
-     "t": 1797557991.7336357,
-     "k": [
-      "acquisition",
-      "bengaluru",
-      "challengers",
-      "complete",
-      "owners",
-      "royal"
-     ]
-    },
-    {
-     "t": 1797557998.5911884,
-     "k": [
-      "2027",
-      "approval",
-      "bcci",
-      "change",
-      "completed",
-      "ipl",
-      "ownership",
-      "rcb"
-     ]
-    },
-    {
-     "t": 1797557998.5911982,
-     "k": [
-      "2027",
-      "approval",
-      "bcci",
-      "change",
-      "completed",
-      "ipl",
-      "ownership",
-      "rcb"
-     ]
-    },
     {
      "t": 1797558140.1791415,
      "k": [
@@ -7069,6 +7028,73 @@
       "schedule",
       "upcoming",
       "world",
+      "zimbabwe"
+     ]
+    },
+    {
+     "t": 1797730790.8053539,
+     "k": [
+      "asia",
+      "batting",
+      "cup",
+      "face",
+      "final",
+      "india",
+      "lanka",
+      "meets",
+      "might",
+      "spin",
+      "sri",
+      "threat",
+      "u19",
+      "women"
+     ]
+    },
+    {
+     "t": 1797730790.805365,
+     "k": [
+      "asia",
+      "cup",
+      "face",
+      "final",
+      "india",
+      "lanka",
+      "sri",
+      "t20",
+      "u19",
+      "women"
+     ]
+    },
+    {
+     "t": 1797730802.3864672,
+     "k": [
+      "2027",
+      "confirms",
+      "contention",
+      "cup",
+      "gill",
+      "miss",
+      "odi",
+      "only",
+      "players",
+      "regulars",
+      "series",
+      "shubman",
+      "test",
+      "world",
+      "zimbabwe"
+     ]
+    },
+    {
+     "t": 1797730802.3864763,
+     "k": [
+      "gill",
+      "miss",
+      "odi",
+      "regulars",
+      "series",
+      "shubman",
+      "test",
       "zimbabwe"
      ]
     }
