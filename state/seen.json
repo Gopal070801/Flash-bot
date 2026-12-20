@@ -3388,10 +3388,10 @@
     "85cf91aa3c098461",
     "6826ef3298f36af6",
     "bfa9a3fa61d8e0f1",
-    "24d3c637cf72f353"
+    "24d3c637cf72f353",
+    "c42d35410246bad7"
    ],
    "titles": [
-    "Here’s your first look at Safety Check in Google Messages",
     "Android 18 could separate your voice from device audio in screen recordings",
     "The EPA is about to pull the plug on 30 years of environmental records",
     "Here's how you can adjust the intensity of your Apple Watch's vibrations",
@@ -3790,37 +3790,10 @@
     "Anthropic offers $100 million in grants to help prove hundreds of biology 'conjectures'",
     "Ride Storm Codes (December 2026)",
     "Vivo V80 FE, Oppo Reno 16c or Nothing 4a Pro: What do you get for your money? Price, camera and battery compared",
-    "AI disruption could turn Indian IT firms into global AI deployment partners: Report"
+    "AI disruption could turn Indian IT firms into global AI deployment partners: Report",
+    "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics"
    ],
    "stories": [
-    {
-     "t": 1797571238.620017,
-     "k": [
-      "books",
-      "can",
-      "influenced",
-      "linkedin",
-      "podcasts",
-      "spotify",
-      "tag",
-      "teams",
-      "you"
-     ]
-    },
-    {
-     "t": 1797571238.6200264,
-     "k": [
-      "audiobooks",
-      "influential",
-      "introduces",
-      "linkedin",
-      "podcasts",
-      "profile",
-      "section",
-      "spotify",
-      "tag"
-     ]
-    },
     {
      "t": 1797571299.1698742,
      "k": [
@@ -4908,6 +4881,31 @@
       "v80",
       "vivo"
      ]
+    },
+    {
+     "t": 1797768657.40144,
+     "k": [
+      "another",
+      "claims",
+      "mathematics",
+      "millennium",
+      "openai",
+      "prestigious",
+      "prize",
+      "problem",
+      "solved"
+     ]
+    },
+    {
+     "t": 1797768657.4014478,
+     "k": [
+      "claims",
+      "major",
+      "math",
+      "openai",
+      "problem",
+      "solved"
+     ]
     }
    ]
   },
@@ -5610,10 +5608,10 @@
     "e1468d70136ab6b7",
     "584fdedd71423a6f",
     "4155453bc15f0343",
-    "1dadcd5e6c78332e"
+    "1dadcd5e6c78332e",
+    "f367d5f31b45a4ce"
    ],
    "titles": [
-    "Shaking the foundation: England Test coach Stephen Fleming reacts to Marco Jansen, Mitchell Marsh retiring from IPL",
     "IPL 2027 auction: Yash Rathod relies on timing in quest for maiden deal",
     "India have a World Cup problem, and it’s not Rohit Sharma and Virat Kohli",
     "Which players will be part of the first set at the 2027 IPL Auction?",
@@ -6012,7 +6010,8 @@
     "BCCI confirms that funds are secure after Bank of Maharashtra cyber-attack",
     "India vs Sri Lanka, Women's U-19 Asia Cup Final LIVE score: Ira Jadhav, Deeya Yadav bring up 50-run partnership; IND 50/0 (8)",
     "Travis Head offered record A$ 23.2 million PSL deal — reports",
-    "IND vs SL ODI series Review: Rohit, Kohli turn back the clocks but middle-order questions persist"
+    "IND vs SL ODI series Review: Rohit, Kohli turn back the clocks but middle-order questions persist",
+    "India defends Women’s U-19 Asia Cup title, beats Sri Lanka by 65 runs in final"
    ],
    "stories": [
     {
