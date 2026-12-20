@@ -3389,10 +3389,10 @@
     "6826ef3298f36af6",
     "bfa9a3fa61d8e0f1",
     "24d3c637cf72f353",
-    "c42d35410246bad7"
+    "c42d35410246bad7",
+    "b676e89ec31daddd"
    ],
    "titles": [
-    "Android 18 could separate your voice from device audio in screen recordings",
     "The EPA is about to pull the plug on 30 years of environmental records",
     "Here's how you can adjust the intensity of your Apple Watch's vibrations",
     "5 of the most common issues with Starlink internet",
@@ -3791,7 +3791,8 @@
     "Ride Storm Codes (December 2026)",
     "Vivo V80 FE, Oppo Reno 16c or Nothing 4a Pro: What do you get for your money? Price, camera and battery compared",
     "AI disruption could turn Indian IT firms into global AI deployment partners: Report",
-    "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics"
+    "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "The US is supercharging car dependency"
    ],
    "stories": [
     {
@@ -5609,12 +5610,12 @@
     "584fdedd71423a6f",
     "4155453bc15f0343",
     "1dadcd5e6c78332e",
-    "f367d5f31b45a4ce"
+    "f367d5f31b45a4ce",
+    "8168e17b1e0a9470",
+    "eecfec16dfd2fdff",
+    "df04f30172d73a98"
    ],
    "titles": [
-    "IPL 2027 auction: Yash Rathod relies on timing in quest for maiden deal",
-    "India have a World Cup problem, and it’s not Rohit Sharma and Virat Kohli",
-    "Which players will be part of the first set at the 2027 IPL Auction?",
     "Which players will be part of the first set at the 2027 IPL Auction?",
     "Life after MS Dhoni: How Chennai Super Kings can use  ₹28.05 crore to engineer a revival at the IPL 2027 auction",
     "Conway, Agarwal, Gurbaz added to IPL 2027 auction; Fraser-McGurk, Mendis, Bracewell pull out after PSL deals",
@@ -6011,36 +6012,12 @@
     "India vs Sri Lanka, Women's U-19 Asia Cup Final LIVE score: Ira Jadhav, Deeya Yadav bring up 50-run partnership; IND 50/0 (8)",
     "Travis Head offered record A$ 23.2 million PSL deal — reports",
     "IND vs SL ODI series Review: Rohit, Kohli turn back the clocks but middle-order questions persist",
-    "India defends Women’s U-19 Asia Cup title, beats Sri Lanka by 65 runs in final"
+    "India defends Women’s U-19 Asia Cup title, beats Sri Lanka by 65 runs in final",
+    "India refuses to accept Women’s Under-19 Asia Cup trophy from Mohsin Naqvi",
+    "U-19 Women’s Asia Cup: India colts beat Sri Lanka by 65 runs to win title",
+    "PSL's multimillion-dollar raid on IPL stars: Why the numbers raise serious questions about its financial sustainability"
    ],
    "stories": [
-    {
-     "t": 1797564301.642728,
-     "k": [
-      "big",
-      "didn",
-      "ipl",
-      "iyer",
-      "money",
-      "negi",
-      "pawan",
-      "performances",
-      "translate",
-      "venkatesh"
-     ]
-    },
-    {
-     "t": 1797564301.6427374,
-     "k": [
-      "expectations",
-      "high",
-      "ipl",
-      "meet",
-      "signings",
-      "struggled",
-      "value"
-     ]
-    },
     {
      "t": 1797564309.4237773,
      "k": [
@@ -7217,6 +7194,33 @@
       "maharashtra",
       "reverses",
       "secure"
+     ]
+    },
+    {
+     "t": 1797772237.4064577,
+     "k": [
+      "accept",
+      "asia",
+      "cup",
+      "india",
+      "mohsin",
+      "naqvi",
+      "refuses",
+      "trophy",
+      "under",
+      "women"
+     ]
+    },
+    {
+     "t": 1797772237.4064684,
+     "k": [
+      "asia",
+      "cup",
+      "india",
+      "title",
+      "under",
+      "win",
+      "women"
      ]
     }
    ]
