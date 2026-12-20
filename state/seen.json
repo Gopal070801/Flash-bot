@@ -1098,10 +1098,10 @@
     "c14b37083e80bf2e",
     "4004232e4bb0348a",
     "de36777479549554",
-    "746e6090e016d782"
+    "746e6090e016d782",
+    "e3287418cc64bae3"
    ],
    "titles": [
-    "‘Lord of the Rings: Hunt for Gollum’ Trailer: Jamie Dornan Is Aragorn, Ian McKellen Back as Gandalf in First Look at Prequel",
     "Eetha box office collection day 11: Shraddha Kapoor film refuses to slow down even on 2nd Monday, reaches  ₹90 crore mark",
     "'Eetha' box office collection day 11: Shraddha Kapoor's film earns Rs 5.25 crore",
     "WATCH: 'The Hunt for Gollum' teaser reveals cast and release date",
@@ -1500,7 +1500,8 @@
     "Shah Rukh Khan's King beats Salman Khan's Maatrubhumi's opening day haul with just advance bookings, surpasses Dhurandhar 4 days before release",
     "Avengers: Doomsday China Box Office: Crosses $100M In Just 4 Days, Becomes 2nd Highest-Grossing Post-COVID Comic Book Movie!",
     "Avengers: Doomsday Box Office Day 3: Marvel Film Falls Short of Indias Biggest Openers",
-    "Abhishek Bachchan Thanks Shah Rukh Khan for Believing in Him at King Event"
+    "Abhishek Bachchan Thanks Shah Rukh Khan for Believing in Him at King Event",
+    "Box Office: ‘Avengers: Doomsday’ Shatters Opening Weekend Records With $365 Million, ‘Dune 3’ Launches to $78 Million"
    ],
    "stories": [
     {
@@ -3404,10 +3405,10 @@
     "3ba2327014b71ca9",
     "0cb390dfc80b9f51",
     "830087e6ba4f0c44",
-    "0ed34a67967ca138"
+    "0ed34a67967ca138",
+    "b8abd98313582e1f"
    ],
    "titles": [
-    "Lumines Arise has absolutely entranced me on Quest, and it’s just the beginning for Camouflaj",
     "Kodiak launches daily driverless freight runs in Texas",
     "Google Calendar now lets you temporarily switch time zones",
     "Oracle resells Microsoft's abandoned AI GPUs at 12% premium, finds new customer in just 6.5 hours",
@@ -3806,35 +3807,10 @@
     "Here's what the Parallel Port on older PCs was used for",
     "These Ring devices will stop getting security updates after 2027",
     "What the little satellite icon means on your iPhone",
-    "Which discs does the Xbox Series X support? Here's what you need to know"
+    "Which discs does the Xbox Series X support? Here's what you need to know",
+    "A Samsung One UI 9 issue that broke Android Auto has been fixed"
    ],
    "stories": [
-    {
-     "t": 1797648669.025257,
-     "k": [
-      "free",
-      "party",
-      "spinoff",
-      "sunday",
-      "survivors",
-      "time",
-      "until",
-      "vampire",
-      "waster"
-     ]
-    },
-    {
-     "t": 1797648669.0252645,
-     "k": [
-      "game",
-      "off",
-      "party",
-      "released",
-      "spin",
-      "steam",
-      "vampire"
-     ]
-    },
     {
      "t": 1797650263.0040941,
      "k": [
@@ -4910,6 +4886,28 @@
       "status",
       "your"
      ]
+    },
+    {
+     "t": 1797784820.1516159,
+     "k": [
+      "android",
+      "auto",
+      "broke",
+      "fixed",
+      "issue",
+      "samsung"
+     ]
+    },
+    {
+     "t": 1797784820.1516228,
+     "k": [
+      "android",
+      "auto",
+      "bug",
+      "connectivity",
+      "fixed",
+      "samsung"
+     ]
     }
    ]
   },
@@ -5628,10 +5626,10 @@
     "198dee7cd2b7e469",
     "5a74a85c771a5fdf",
     "820ba07a1b0db11b",
-    "7d0ab9289e1a3757"
+    "7d0ab9289e1a3757",
+    "c0df198a21d63ac0"
    ],
    "titles": [
-    "Rawat great fit in India Women setup, brings three skills to table: Muzumdar",
     "SA, India clash in ODIs for the first time since 2025 World Cup final",
     "Mayank Agarwal, Devon Conway and Rahmanullah Gurbaz added to IPL auction list after four players pull out",
     "Mohammed Siraj ‘deadly bowler’, in running to play 2nd ODI against Sri Lanka: India bowling coach Morne Morkel",
@@ -6030,38 +6028,10 @@
     "I was confident of being picked, but not for Rs. 5 crore: Samant Jakhar",
     "WTC Points Table 2025-27 after SA vs ENG 1st Test: South Africa remains first despite loss; England stays behind India in fifth",
     "Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi",
-    "Harmanpreet, skipper Smriti lead a transition as India seal ODI series vs SA"
+    "Harmanpreet, skipper Smriti lead a transition as India seal ODI series vs SA",
+    "India’s ODI plans: Top order a perfect fit, focus now for strong finish"
    ],
    "stories": [
-    {
-     "t": 1797592246.761493,
-     "k": [
-      "bcci",
-      "fortunate",
-      "good",
-      "graeme",
-      "highlights",
-      "india",
-      "key",
-      "relationship",
-      "rise",
-      "sa20",
-      "smith",
-      "support"
-     ]
-    },
-    {
-     "t": 1797592246.7615063,
-     "k": [
-      "bcci",
-      "credits",
-      "graeme",
-      "growth",
-      "sa20",
-      "smith",
-      "support"
-     ]
-    },
     {
      "t": 1797594035.728108,
      "k": [
@@ -7244,6 +7214,34 @@
       "top",
       "update",
       "world"
+     ]
+    },
+    {
+     "t": 1797784833.0223982,
+     "k": [
+      "finish",
+      "fit",
+      "focus",
+      "india",
+      "odi",
+      "order",
+      "perfect",
+      "plans",
+      "strong",
+      "top"
+     ]
+    },
+    {
+     "t": 1797784833.0224068,
+     "k": [
+      "bowling",
+      "death",
+      "focus",
+      "india",
+      "middle",
+      "odi",
+      "order",
+      "shifts"
      ]
     }
    ]
