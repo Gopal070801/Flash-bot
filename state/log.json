@@ -26,15 +26,15 @@
   },
   "iplflash": {
    "day": "2026-12-20",
-   "count": 9,
+   "count": 10,
    "urgent": 0,
    "kinds": {},
-   "last": 1797745886.5313895
+   "last": 1797754227.0077019
   }
  },
  "llm": {
   "day": "2026-12-20",
-  "count": 80,
+  "count": 81,
   "warned": false,
   "by": {
    "filmyflash": {
@@ -43,7 +43,7 @@
    },
    "iplflash": {
     "day": "2026-12-20",
-    "count": 16
+    "count": 17
    },
    "techflash": {
     "day": "2026-12-20",
@@ -56,7 +56,7 @@
   }
  },
  "src_fail": {
-  "https://ssc.gov.in/api/general-website/portal/notice-boards?page=1&limit=30&contentType=notice-boards&key=createdAt&order=DESC&isAttachment=true&language=english&attributes=id%2Cheadline%2CexamId%2CcontentType%2CredirectUrl%2CstartDate%2CendDate%2Clanguage%2CcreatedAt": 100,
+  "https://ssc.gov.in/api/general-website/portal/notice-boards?page=1&limit=30&contentType=notice-boards&key=createdAt&order=DESC&isAttachment=true&language=english&attributes=id%2Cheadline%2CexamId%2CcontentType%2CredirectUrl%2CstartDate%2CendDate%2Clanguage%2CcreatedAt": 101,
   "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3": 0,
   "https://www.thehindu.com/education/feeder/default.rss": 0,
   "https://www.youtube.com/@yrf": 0,
@@ -67,7 +67,7 @@
   "https://www.bollywoodhungama.com/rss/news.xml": 0,
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": 0,
   "https://www.filmfare.com/feeds/feeds.xml": 0,
-  "https://www.koimoi.com/feed/": 1,
+  "https://www.koimoi.com/feed/": 0,
   "https://variety.com/v/film/feed/": 0,
   "https://deadline.com/v/film/feed/": 0,
   "https://deadline.com/v/box-office/feed/": 0,
@@ -165,7 +165,7 @@
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": 0,
   "https://www.youtube.com/@JioHotstar": 0,
   "https://www.youtube.com/@TipsOfficial": 0,
-  "https://www.youtube.com/@PenMovies": 5,
+  "https://www.youtube.com/@PenMovies": 0,
   "https://www.youtube.com/@NetflixIndiaOfficial": 0,
   "https://www.youtube.com/@lionsgatemovies": 0,
   "https://www.youtube.com/@DharmaMovies": 0,
@@ -183,7 +183,7 @@
   "https://www.youtube.com/@SonyLIV": 0,
   "https://www.youtube.com/@ZeeStudios": 0,
   "https://www.youtube.com/@zee5": 0,
-  "https://www.youtube.com/@zeemusiccompany": 4,
+  "https://www.youtube.com/@zeemusiccompany": 0,
   "https://www.youtube.com/@warnerbros": 0,
   "https://www.youtube.com/@marvel": 0,
   "https://www.youtube.com/@RedChilliesEntertainment": 0,
