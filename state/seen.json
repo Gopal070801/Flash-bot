@@ -3390,11 +3390,11 @@
     "bfa9a3fa61d8e0f1",
     "24d3c637cf72f353",
     "c42d35410246bad7",
-    "b676e89ec31daddd"
+    "b676e89ec31daddd",
+    "d1c8bca719474572",
+    "755726b1c8e345ee"
    ],
    "titles": [
-    "The EPA is about to pull the plug on 30 years of environmental records",
-    "Here's how you can adjust the intensity of your Apple Watch's vibrations",
     "5 of the most common issues with Starlink internet",
     "What are considered good specs for a power bank?",
     "What’s new in Android’s December 2026 Google System Updates [U]",
@@ -3792,7 +3792,9 @@
     "Vivo V80 FE, Oppo Reno 16c or Nothing 4a Pro: What do you get for your money? Price, camera and battery compared",
     "AI disruption could turn Indian IT firms into global AI deployment partners: Report",
     "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-    "The US is supercharging car dependency"
+    "The US is supercharging car dependency",
+    "9 cool Googlebook tricks new owners should know",
+    "Why are long-lasting electronics rarely sold these days?"
    ],
    "stories": [
     {
@@ -5613,13 +5615,13 @@
     "f367d5f31b45a4ce",
     "8168e17b1e0a9470",
     "eecfec16dfd2fdff",
-    "df04f30172d73a98"
+    "df04f30172d73a98",
+    "d4c07332c70bdbe7",
+    "44b1129d9c1a9616",
+    "9faaf4db2a0f5c98",
+    "9faaf4db2a0f5c98"
    ],
    "titles": [
-    "Which players will be part of the first set at the 2027 IPL Auction?",
-    "Life after MS Dhoni: How Chennai Super Kings can use  ₹28.05 crore to engineer a revival at the IPL 2027 auction",
-    "Conway, Agarwal, Gurbaz added to IPL 2027 auction; Fraser-McGurk, Mendis, Bracewell pull out after PSL deals",
-    "Conway, Agarwal, Gurbaz added to IPL 2027 auction; Fraser-McGurk, Mendis, Bracewell pull out after PSL deals",
     "Women’s ODIs: India, South Africa face-off for first time since 2025 World Cup final",
     "Full list of IPL 2027 auction players who have signed deals with PSL franchises",
     "Full list of IPL 2027 auction players who have signed deals with PSL franchises",
@@ -6015,35 +6017,13 @@
     "India defends Women’s U-19 Asia Cup title, beats Sri Lanka by 65 runs in final",
     "India refuses to accept Women’s Under-19 Asia Cup trophy from Mohsin Naqvi",
     "U-19 Women’s Asia Cup: India colts beat Sri Lanka by 65 runs to win title",
-    "PSL's multimillion-dollar raid on IPL stars: Why the numbers raise serious questions about its financial sustainability"
+    "PSL's multimillion-dollar raid on IPL stars: Why the numbers raise serious questions about its financial sustainability",
+    "Badal Rawat — athlete, pacer and now a left-arm wrist-spinner for RCB",
+    "Middle-order issues and fielding lapses real concern for India",
+    "Glenn Phillips hints he was offered a contract in PSL but opted to stay with Gujarat Titans in IPL",
+    "Glenn Phillips hints he was offered a contract in PSL but opted to stay with Gujarat Titans in IPL"
    ],
    "stories": [
-    {
-     "t": 1797564309.4237773,
-     "k": [
-      "across",
-      "announces",
-      "career",
-      "ends",
-      "family",
-      "kieron",
-      "leagues",
-      "playing",
-      "pollard",
-      "retirement",
-      "t20"
-     ]
-    },
-    {
-     "t": 1797564309.4237862,
-     "k": [
-      "franchises",
-      "kieron",
-      "playing",
-      "pollard",
-      "retires"
-     ]
-    },
     {
      "t": 1797572593.2638137,
      "k": [
@@ -7221,6 +7201,36 @@
       "under",
       "win",
       "women"
+     ]
+    },
+    {
+     "t": 1797774029.257546,
+     "k": [
+      "but",
+      "contract",
+      "glenn",
+      "gujarat",
+      "hints",
+      "ipl",
+      "offered",
+      "opted",
+      "phillips",
+      "psl",
+      "stay",
+      "titans"
+     ]
+    },
+    {
+     "t": 1797774029.2575555,
+     "k": [
+      "chose",
+      "glenn",
+      "gujarat",
+      "ipl",
+      "phillips",
+      "psl",
+      "stay",
+      "titans"
      ]
     }
    ]
