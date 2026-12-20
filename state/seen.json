@@ -1088,12 +1088,12 @@
     "1526a41e5cc0a875",
     "d7de14bf34ef36f0",
     "6dfdc1edbfa325ea",
-    "ce29bdfefaeb63c7"
+    "ce29bdfefaeb63c7",
+    "9a639593e026ecc8",
+    "a12b064ff958684d",
+    "8a78f478227bc59b"
    ],
    "titles": [
-    "Saif-Kareena add Rs 4.90 crore gold plated luxury SUV to their car collection",
-    "Avengers Doomsday nears  ₹200 crore in advance bookings, sets unprecedented record ahead of December 17 release",
-    "Laxman Utekar says ‘no one is beating anyone’ as his Eetha crosses  ₹114 crore while Salman Khan's Maatrubhumi struggles at  ₹52 crore",
     "Jaideep Ahlawat, Abhishek Banerjee and Barun Sobti’s crime comedy Pushpak Vimaan gets release date, premieres January 6 on Netflix",
     "Shreya Ghoshal, parents sell two Goregaon apartments for  ₹15.50 crore; clock over 300% appreciation in 11 years",
     "Arjun Rampal reveals Dhurandhar's  ₹3000-crore success changed everyone's lives, says banned film Satluj is similar to Aditya Dhar's film",
@@ -1490,47 +1490,12 @@
     "Abhishek Bachchan thanks SRK at 'King' promotions in Dubai: 'For always believing in me'",
     "Timothée Chalamet and Pete Davidson Reunite Their Rap Duo Xan Mob on ‘SNL’ for Variety’s Actors on Actors Parody",
     "'Love Bite' BO day 2: Santhanam starrer jumps 62.2%",
-    "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things!’"
+    "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things!’",
+    "Ajith Kumar adopts rugged avatar in DareDevil first look, Adhik Ravichandran announces release window",
+    "Athimanoharam Box Office Day 1 Advance: Crosses 2.4 Crore, Aims To Surpass Thudarum Opening With Pre-Sales",
+    "Ajith Kumar’s ‘Dare Devil’ to release in October 2027"
    ],
    "stories": [
-    {
-     "t": 1797653416.7226987,
-     "k": [
-      "avengers",
-      "before",
-      "bring",
-      "clock",
-      "crowds",
-      "doomsday",
-      "dune",
-      "dunesday",
-      "here",
-      "mania",
-      "million",
-      "open",
-      "part",
-      "release",
-      "round",
-      "theatres",
-      "three",
-      "throng"
-     ]
-    },
-    {
-     "t": 1797653416.7227082,
-     "k": [
-      "avengers",
-      "doomsday",
-      "dune",
-      "massive",
-      "numbers",
-      "part",
-      "pre",
-      "release",
-      "score",
-      "three"
-     ]
-    },
     {
      "t": 1797653515.1027312,
      "k": [
@@ -2695,6 +2660,39 @@
       "sci",
       "three",
       "zendaya"
+     ]
+    },
+    {
+     "t": 1797748920.6554391,
+     "k": [
+      "adhik",
+      "adopts",
+      "ajith",
+      "announces",
+      "avatar",
+      "daredevil",
+      "first",
+      "kumar",
+      "look",
+      "ravichandran",
+      "release",
+      "rugged",
+      "window"
+     ]
+    },
+    {
+     "t": 1797748920.6554506,
+     "k": [
+      "2027",
+      "ajith",
+      "announced",
+      "daredevil",
+      "first",
+      "kumar",
+      "look",
+      "october",
+      "release",
+      "window"
      ]
     }
    ]
