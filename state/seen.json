@@ -3399,11 +3399,11 @@
     "1db48a15c567db32",
     "20e3847c1821c977",
     "2fcbef4e7a51b625",
-    "cb32a136b3c7acbf"
+    "cb32a136b3c7acbf",
+    "e31aeecea12997b5",
+    "3ba2327014b71ca9"
    ],
    "titles": [
-    "How long do SSDs typically last?",
-    "Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say",
     "UK orders Meta to open WhatsApp to third-party AI agents",
     "New FCC rules will change how Amazon and other retailers list wireless gadgets next year",
     "Claude can now make widgets for your Android home screen",
@@ -3801,59 +3801,11 @@
     "5 helpful MacBook Pro features you've probably never heard of",
     "Change these Outlook settings to make it more like Gmail",
     "'Not just a tick-box approach': Cyber expert flags AI risks following Bank of Maharashtra cyber breach",
-    "How a Nest thermostat can help explain your energy bill"
+    "How a Nest thermostat can help explain your energy bill",
+    "Are Uber drivers allowed to have cameras in their cars, and can they legally record you?",
+    "Here's what the Parallel Port on older PCs was used for"
    ],
    "stories": [
-    {
-     "t": 1797583218.1554873,
-     "k": [
-      "android",
-      "could",
-      "last",
-      "recorder",
-      "remember",
-      "screen",
-      "settings",
-      "soon",
-      "used",
-      "your"
-     ]
-    },
-    {
-     "t": 1797583218.1554933,
-     "k": [
-      "android",
-      "get",
-      "memory",
-      "preference",
-      "recorder",
-      "screen"
-     ]
-    },
-    {
-     "t": 1797648458.7821665,
-     "k": [
-      "chatgpt",
-      "control",
-      "skydive",
-      "voice",
-      "windows"
-     ]
-    },
-    {
-     "t": 1797648458.7821736,
-     "k": [
-      "access",
-      "brings",
-      "chatgpt",
-      "control",
-      "expands",
-      "plans",
-      "skydive",
-      "voice",
-      "windows"
-     ]
-    },
     {
      "t": 1797648465.056907,
      "k": [
@@ -4910,6 +4862,53 @@
       "expert",
       "maharashtra",
       "stronger"
+     ]
+    },
+    {
+     "t": 1797779403.7436907,
+     "k": [
+      "allowed",
+      "cameras",
+      "can",
+      "cars",
+      "drivers",
+      "legally",
+      "record",
+      "they",
+      "uber",
+      "you"
+     ]
+    },
+    {
+     "t": 1797779403.7436993,
+     "k": [
+      "car",
+      "policies",
+      "recording",
+      "uber",
+      "understanding"
+     ]
+    },
+    {
+     "t": 1797779410.6959252,
+     "k": [
+      "here",
+      "older",
+      "parallel",
+      "pcs",
+      "port",
+      "used"
+     ]
+    },
+    {
+     "t": 1797779410.695932,
+     "k": [
+      "back",
+      "computing",
+      "legacy",
+      "look",
+      "parallel",
+      "port"
      ]
     }
    ]
