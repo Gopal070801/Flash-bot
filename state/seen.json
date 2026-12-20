@@ -1044,10 +1044,10 @@
     "06c7895f28ac7ee3",
     "0e34c22e9f28f702",
     "5a712ab5d7a0e22c",
-    "8e966b967be95ae3"
+    "8e966b967be95ae3",
+    "93188592de907c51"
    ],
    "titles": [
-    "Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Adore This Idea’",
     "Maatrubhumi BO day 10: Salman adds Rs 1.40 cr to the tally",
     "King Trailer: Siddharth Anand confirms December 14 launch",
     "'Vrushakarma' vs 'AOT' BO: Naga Chaitanya's film behind DQ starrer",
@@ -1446,7 +1446,8 @@
     "Avengers Doomsday box office collection day 3: Marvel film beats The Odyssey, Avatar 3's lifetime collections in India, earns  ₹274 crore",
     "Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record With $180 Million on Friday, Unseating ‘Spider-Man: Brand New Day’",
     "Pushpak Vimaan | Promo | Jaideep Ahlawat, Abhishek Banerjee, Barun Sobti | Netflix India",
-    "Golmaal 5: Rohit Shetty’s Comedy Franchise Crosses 75 Million Views In 24 Hours!"
+    "Golmaal 5: Rohit Shetty’s Comedy Franchise Crosses 75 Million Views In 24 Hours!",
+    "#MereHaathMein lowkey brings back a thousand memories | #Fanaa | #AamirKhan | #Kajol"
    ],
    "stories": [
     {
@@ -3339,18 +3340,18 @@
     "1d0b81f670110c28",
     "9912d694639b67c3",
     "e90ce87706bd17ba",
-    "dfcae6b05a02469d"
+    "dfcae6b05a02469d",
+    "f52ce69239d7c3a3",
+    "9069dcf5291c1203",
+    "01bb0b2416aa754c",
+    "69f901a7d5c646a1",
+    "fc8b2294a3127d99",
+    "bed6415977432298",
+    "de97b1334925a822",
+    "55036d1e032c3743",
+    "e6d959b1ae835dec"
    ],
    "titles": [
-    "Microsoft outages in 2026: A timeline",
-    "Prolonged global outages raise cyber terror concerns, India needs dedicated cyber laws: Expert",
-    "From AI PCs to always-on 24-hour laptops: in conversation with HP's Deepak Patil",
-    "iOS 28 could help the iPhone Duo close the multitasking gap with the Galaxy Z Fold 8",
-    "Android Auto redesign will probably remove your weather card again, at least for now",
-    "Someone got macOS running on a OnePlus Pad 3, and it makes the MacBook Neo look pricey",
-    "scrcpy 5.1 fixes apps not opening in Android 17 desktop mode",
-    "The best games of 2026",
-    "GTA 6 Actor Manni L. Perez Recreates Lucia’s Gold Dress Look in Rumored Travis Scott Video",
     "Samsung Notes will end support for S Note, Memo, and Scrapbook in July 2027",
     "Microsoft Azure outage affects hundreds of IndiGo flights in India | Explained",
     "Meta apps reportedly down in India; Microsoft Azure outage disrupts over 250 IndiGo flights",
@@ -3741,113 +3742,18 @@
     "How AI solved a 200-year-old art mystery in less than 30 minutes",
     "Everything on your PS5 you can (and can't) store on a USB external drive",
     "4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button",
-    "You can mass-delete all of your iCloud emails in only a few clicks"
+    "You can mass-delete all of your iCloud emails in only a few clicks",
+    "You can measure your yard with Google Maps - here's how",
+    "What to do if your MacBook cursor keeps moving on its own",
+    "6 Windows security settings you should check immediately",
+    "Why you should never buy a video doorbell without two-factor authentication",
+    "These Android apps can stop video playback when you accidentally fall asleep",
+    "How your phone's photos reveal your location through metadata",
+    "Draft guidelines on social media curbs for children finalised after considering all stakeholders, says NCPCR",
+    "The Verge’s 2026 holiday gift guide for kids",
+    "Of course AI can’t make GTA VI"
    ],
    "stories": [
-    {
-     "t": 1797567668.1332839,
-     "k": [
-      "backtracks",
-      "feature",
-      "gmail",
-      "google",
-      "kill",
-      "off",
-      "plans",
-      "send"
-     ]
-    },
-    {
-     "t": 1797567668.13329,
-     "k": [
-      "decision",
-      "feature",
-      "gmail",
-      "google",
-      "remove",
-      "reverses",
-      "send"
-     ]
-    },
-    {
-     "t": 1797569191.3977096,
-     "k": [
-      "far",
-      "gta",
-      "made",
-      "money",
-      "much"
-     ]
-    },
-    {
-     "t": 1797569191.3977175,
-     "k": [
-      "billion",
-      "copies",
-      "crosses",
-      "estimated",
-      "gta",
-      "million",
-      "revenue",
-      "sells"
-     ]
-    },
-    {
-     "t": 1797569198.4623053,
-     "k": [
-      "abruptly",
-      "canceled",
-      "collab",
-      "depresso",
-      "fortnite",
-      "palworld",
-      "removed",
-      "skin"
-     ]
-    },
-    {
-     "t": 1797569198.462314,
-     "k": [
-      "canceled",
-      "collaboration",
-      "depresso",
-      "fortnite",
-      "palworld",
-      "pulled",
-      "skin",
-      "suddenly"
-     ]
-    },
-    {
-     "t": 1797569374.7138112,
-     "k": [
-      "friends",
-      "imported",
-      "lets",
-      "music",
-      "share",
-      "spotify",
-      "you",
-      "your"
-     ]
-    },
-    {
-     "t": 1797569374.713821,
-     "k": [
-      "across",
-      "devices",
-      "files",
-      "imported",
-      "lets",
-      "local",
-      "music",
-      "share",
-      "spotify",
-      "sync",
-      "update",
-      "users"
-     ]
-    },
     {
      "t": 1797569548.7803984,
      "k": [
@@ -4841,6 +4747,112 @@
       "specific",
       "users"
      ]
+    },
+    {
+     "t": 1797736326.1654015,
+     "k": [
+      "cursor",
+      "keeps",
+      "macbook",
+      "moving",
+      "own",
+      "your"
+     ]
+    },
+    {
+     "t": 1797736326.1654093,
+     "k": [
+      "cursor",
+      "macbook",
+      "moving",
+      "own",
+      "steps",
+      "troubleshooting"
+     ]
+    },
+    {
+     "t": 1797736342.80496,
+     "k": [
+      "accidentally",
+      "android",
+      "apps",
+      "asleep",
+      "can",
+      "fall",
+      "playback",
+      "stop",
+      "these",
+      "video",
+      "you"
+     ]
+    },
+    {
+     "t": 1797736342.804967,
+     "k": [
+      "android",
+      "apps",
+      "asleep",
+      "automatically",
+      "fall",
+      "playback",
+      "stop",
+      "video",
+      "you"
+     ]
+    },
+    {
+     "t": 1797736484.056575,
+     "k": [
+      "children",
+      "considering",
+      "curbs",
+      "draft",
+      "finalised",
+      "guidelines",
+      "media",
+      "ncpcr",
+      "social",
+      "stakeholders"
+     ]
+    },
+    {
+     "t": 1797736484.056582,
+     "k": [
+      "children",
+      "draft",
+      "finalises",
+      "gaming",
+      "guidelines",
+      "india",
+      "media",
+      "ncpcr",
+      "regulate",
+      "social"
+     ]
+    },
+    {
+     "t": 1797736627.9943984,
+     "k": [
+      "can",
+      "course",
+      "gta",
+      "make"
+     ]
+    },
+    {
+     "t": 1797736627.9944048,
+     "k": [
+      "can",
+      "claim",
+      "debate",
+      "epic",
+      "executives",
+      "games",
+      "gta",
+      "like",
+      "replicate",
+      "sparking"
+     ]
     }
    ]
   },
@@ -5525,10 +5537,10 @@
     "96c751cc3e5e83ee",
     "c795dca9bd22f46f",
     "ddc070b1b68d9571",
-    "2dd6a77200329f20"
+    "2dd6a77200329f20",
+    "e2105567ff5e1e14"
    ],
    "titles": [
-    "IPL 2027 mini-auction: 12 uncapped Indian players to watch",
     "IPL 2027 auction: Who could be the most expensive overseas buys and which big names could go unsold?",
     "Bracewell signs PSL deal despite being in IPL auction; Brook declines Sultans offer",
     "Chennai Super Kings’ Jack Edwards scores 15-ball fifty for Sixers in BBL 2026/27",
@@ -5927,35 +5939,10 @@
     "Travis Head offered record franchise cricket deal by PSL side, almost double Matheesha Pathirana's IPL 2027 salary",
     "SA-W vs IND-W,  2nd ODI: Harmanpreet’s purple patch continues as India cruises to series win",
     "Shubman Gill confirms frontline players will miss ODI series against Zimbabwe, says India have narrowed down 20 players for World Cup",
-    "Harmanpreet Kaur's purple patch continues as India crush South Africa, seal ODI series"
+    "Harmanpreet Kaur's purple patch continues as India crush South Africa, seal ODI series",
+    "ACA chief backs Mitchell Marsh, says he had ‘every right’ to leave IPL for PSL: ‘His contract expired in November 2026’"
    ],
    "stories": [
-    {
-     "t": 1797558227.1733196,
-     "k": [
-      "india",
-      "indomitable",
-      "mohammed",
-      "night",
-      "recharges",
-      "rollercoaster",
-      "siraj"
-     ]
-    },
-    {
-     "t": 1797558227.1733296,
-     "k": [
-      "against",
-      "india",
-      "lanka",
-      "mohammed",
-      "rollercoaster",
-      "siraj",
-      "sri",
-      "stars",
-      "win"
-     ]
-    },
     {
      "t": 1797558284.4032938,
      "k": [
@@ -7119,6 +7106,38 @@
       "south",
       "win",
       "women"
+     ]
+    },
+    {
+     "t": 1797736726.1296053,
+     "k": [
+      "2026",
+      "aca",
+      "backs",
+      "chief",
+      "contract",
+      "every",
+      "expired",
+      "had",
+      "ipl",
+      "leave",
+      "marsh",
+      "mitchell",
+      "november",
+      "psl",
+      "right"
+     ]
+    },
+    {
+     "t": 1797736726.1296158,
+     "k": [
+      "aca",
+      "defends",
+      "ipl",
+      "marsh",
+      "mitchell",
+      "move",
+      "psl"
      ]
     }
    ]
