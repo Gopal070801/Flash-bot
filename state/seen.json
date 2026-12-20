@@ -3401,11 +3401,11 @@
     "2fcbef4e7a51b625",
     "cb32a136b3c7acbf",
     "e31aeecea12997b5",
-    "3ba2327014b71ca9"
+    "3ba2327014b71ca9",
+    "0cb390dfc80b9f51",
+    "830087e6ba4f0c44"
    ],
    "titles": [
-    "UK orders Meta to open WhatsApp to third-party AI agents",
-    "New FCC rules will change how Amazon and other retailers list wireless gadgets next year",
     "Claude can now make widgets for your Android home screen",
     "Lumines Arise has absolutely entranced me on Quest, and it’s just the beginning for Camouflaj",
     "Kodiak launches daily driverless freight runs in Texas",
@@ -3803,35 +3803,11 @@
     "'Not just a tick-box approach': Cyber expert flags AI risks following Bank of Maharashtra cyber breach",
     "How a Nest thermostat can help explain your energy bill",
     "Are Uber drivers allowed to have cameras in their cars, and can they legally record you?",
-    "Here's what the Parallel Port on older PCs was used for"
+    "Here's what the Parallel Port on older PCs was used for",
+    "These Ring devices will stop getting security updates after 2027",
+    "What the little satellite icon means on your iPhone"
    ],
    "stories": [
-    {
-     "t": 1797648465.056907,
-     "k": [
-      "accusations",
-      "agents",
-      "changes",
-      "fender",
-      "injection",
-      "instructions",
-      "online",
-      "prompt",
-      "store"
-     ]
-    },
-    {
-     "t": 1797648465.0569134,
-     "k": [
-      "claims",
-      "fender",
-      "injection",
-      "instructions",
-      "prompt",
-      "shopping",
-      "updates"
-     ]
-    },
     {
      "t": 1797648669.025257,
      "k": [
@@ -4910,6 +4886,29 @@
       "parallel",
       "port"
      ]
+    },
+    {
+     "t": 1797781199.6735625,
+     "k": [
+      "icon",
+      "iphone",
+      "little",
+      "means",
+      "satellite",
+      "your"
+     ]
+    },
+    {
+     "t": 1797781199.6735704,
+     "k": [
+      "bar",
+      "icon",
+      "iphone",
+      "means",
+      "satellite",
+      "status",
+      "your"
+     ]
     }
    ]
   },
@@ -5626,10 +5625,10 @@
     "6b44b2ce6e7f48e2",
     "198dee7cd2b7e469",
     "198dee7cd2b7e469",
-    "5a74a85c771a5fdf"
+    "5a74a85c771a5fdf",
+    "820ba07a1b0db11b"
    ],
    "titles": [
-    "The stars are shining but India’s support cast needs to step up in the second ODI against Sri Lanka",
     "Shukri Conrad pleased Marco Jansen chose country over club",
     "Rawat great fit in India Women setup, brings three skills to table: Muzumdar",
     "SA, India clash in ODIs for the first time since 2025 World Cup final",
@@ -6028,7 +6027,8 @@
     "I was confident of being picked, but not for five crore: Samant Jakhar on IPL 2027 auction",
     "I was confident of being picked, but not for Rs. 5 crore: Samant Jakhar",
     "I was confident of being picked, but not for Rs. 5 crore: Samant Jakhar",
-    "WTC Points Table 2025-27 after SA vs ENG 1st Test: South Africa remains first despite loss; England stays behind India in fifth"
+    "WTC Points Table 2025-27 after SA vs ENG 1st Test: South Africa remains first despite loss; England stays behind India in fifth",
+    "Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi"
    ],
    "stories": [
     {
