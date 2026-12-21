@@ -1110,16 +1110,16 @@
     "7373e20ccb0d14e3",
     "47b869df776f9c5a",
     "84de397002da66db",
-    "9becb8e6e74c4f12"
+    "9becb8e6e74c4f12",
+    "ad436f7d17b33d9d",
+    "0a9fe9e1e67314bf",
+    "878cecd3ad72c68d",
+    "85a61a57c040305d",
+    "bfcd59af5db8828b",
+    "1d780781fd4bccf8",
+    "224af665ad19da14"
    ],
    "titles": [
-    "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
-    "Maatrubhumi box office collection day 11: Salman Khan film continues to struggle on 2nd Monday, fails to collect even  ₹ 1 crore",
-    "Marvel Animation's Your Friendly Neighborhood Spider-Man Season 2 | Official Trailer",
-    "UPPERCUT | Pre-Trailer | Yash D | Hiya C | Nigel A | Premieres  24th Dec",
-    "Attitude 💯 | #Alpha | #Massacre | #YRFSpyUniverse",
-    "Chris Evans Makes a Terrible Bet With Krampus in Red One | Clip | Prime Video",
-    "‘O.M: Operation Mole’ crosses Rs. 128 crore worldwide, ‘Train’ at Rs. 12 crore",
     "'Doomsday' advance crosses Rs 225 crore; set for Rs 100 crore debut",
     "Bhai Tera Star Hai - Title Track (Film Version) | Raghav Juyal | Amit Trivedi | Kumaar",
     "Marvel Shares Heartfelt Patrick Stewart Tribute Ahead of ‘Avengers: Doomsday’ World Premiere: ‘We Got to Work With Our Hero’",
@@ -1512,90 +1512,16 @@
     "Every Unforgettable Moment Between Ruby Bell & James Beaufort | Maxton Hall | Prime Video",
     "Box Office: ‘Avengers: Doomsday’ Assembles Second-Biggest Global Debut Ever With $975 Million",
     "King Box Office: Can Suhana Khan Score The Biggest Theatrical Opening Among The Archies Co-Stars? A Look At Their Big Screen Debuts",
-    "‘Avengers: Doomsday’ and ‘Dune 3’ Obliterate Record for Biggest Weekend in Box Office History With $465 Million"
+    "‘Avengers: Doomsday’ and ‘Dune 3’ Obliterate Record for Biggest Weekend in Box Office History With $465 Million",
+    "‘Love Bite’ BO day 3: Santhanam’s film earns Rs. 8.55 crore",
+    "Avengers Doomsday box office collection day 4: Marvel film surpasses Spider-Man Brand New Day's opening weekend haul in India, crosses  ₹358 crore",
+    "Dune Part Three box office collection day 3: Timothée Chalamet and Robert Pattinson's sci-fi saga shows no growth on first Sunday, crosses  ₹24 crore",
+    "‘Avengers: Doomsday’ $975M WW Is 2nd Highest Opening Of All-Time Behind ‘Endgame’; ‘Dune 3’ $181M WW – Global Box Office Update",
+    "Salman Khan declares Bigg Boss 20 the biggest season ever as it clocks 200 crore watch hours, reveals being unsure about returning next year as host",
+    "Bigg Boss 20 Grand Finale: Yung DSA Lifts The Trophy, Beating Qazi Touqeer – Finishes A Massive Season With 12.25 Billion Votes!",
+    "MYSAA Trailer (Hindi) | Rashmika | Rawindra Pulle | Jakes Bejoy | UnFormula Films"
    ],
    "stories": [
-    {
-     "t": 1797655485.812217,
-     "k": [
-      "amitabh",
-      "bachchan",
-      "discussed",
-      "fallout",
-      "khan",
-      "salim"
-     ]
-    },
-    {
-     "t": 1797655485.812227,
-     "k": [
-      "amitabh",
-      "bachchan",
-      "bond",
-      "fallout",
-      "khan",
-      "opens",
-      "salim",
-      "working"
-     ]
-    },
-    {
-     "t": 1797655558.9617748,
-     "k": [
-      "ahamed",
-      "back",
-      "delivers",
-      "does",
-      "drama",
-      "gripping",
-      "hold",
-      "identities",
-      "leftover",
-      "lost",
-      "review",
-      "salim"
-     ]
-    },
-    {
-     "t": 1797655558.961784,
-     "k": [
-      "ahamed",
-      "delivers",
-      "drama",
-      "gripping",
-      "identities",
-      "leftover",
-      "lost",
-      "salim"
-     ]
-    },
-    {
-     "t": 1797657017.2336013,
-     "k": [
-      "chiranjeevi",
-      "daughter",
-      "elopement",
-      "isn",
-      "konidela",
-      "love",
-      "oppose",
-      "petty",
-      "recalls",
-      "sreeja"
-     ]
-    },
-    {
-     "t": 1797657017.2336116,
-     "k": [
-      "chiranjeevi",
-      "daughter",
-      "elopement",
-      "megaverse",
-      "recalls",
-      "show",
-      "sreeja"
-     ]
-    },
     {
      "t": 1797657099.8441477,
      "k": [
@@ -2747,6 +2673,131 @@
       "time",
       "weekend"
      ]
+    },
+    {
+     "t": 1797822598.960213,
+     "k": [
+      "358",
+      "avengers",
+      "box",
+      "brand",
+      "collection",
+      "crore",
+      "crosses",
+      "day",
+      "doomsday",
+      "film",
+      "haul",
+      "india",
+      "man",
+      "marvel",
+      "office",
+      "opening",
+      "spider",
+      "surpasses",
+      "weekend"
+     ]
+    },
+    {
+     "t": 1797822598.9602237,
+     "k": [
+      "358",
+      "avengers",
+      "box",
+      "crore",
+      "crosses",
+      "days",
+      "doomsday",
+      "film",
+      "four",
+      "india",
+      "marvel",
+      "office"
+     ]
+    },
+    {
+     "t": 1797822608.1776414,
+     "k": [
+      "box",
+      "chalamet",
+      "collection",
+      "crore",
+      "crosses",
+      "day",
+      "dune",
+      "first",
+      "growth",
+      "office",
+      "part",
+      "pattinson",
+      "robert",
+      "saga",
+      "sci",
+      "shows",
+      "sunday",
+      "three",
+      "timoth"
+     ]
+    },
+    {
+     "t": 1797822608.1776526,
+     "k": [
+      "box",
+      "chalamet",
+      "crore",
+      "crosses",
+      "dune",
+      "office",
+      "opening",
+      "part",
+      "pattinson",
+      "robert",
+      "starrer",
+      "three",
+      "timoth",
+      "weekend"
+     ]
+    },
+    {
+     "t": 1797822782.4740536,
+     "k": [
+      "200",
+      "being",
+      "bigg",
+      "biggest",
+      "boss",
+      "clocks",
+      "crore",
+      "declares",
+      "ever",
+      "host",
+      "hours",
+      "khan",
+      "next",
+      "returning",
+      "reveals",
+      "salman",
+      "season",
+      "unsure",
+      "watch",
+      "year"
+     ]
+    },
+    {
+     "t": 1797822782.4740627,
+     "k": [
+      "bigg",
+      "biggest",
+      "boss",
+      "calls",
+      "hosting",
+      "khan",
+      "next",
+      "salman",
+      "season",
+      "unsure",
+      "year"
+     ]
     }
    ]
   },
@@ -3440,13 +3491,13 @@
     "12ec57668b5438b5",
     "fddfa77b64590f96",
     "1f8e993752868a4c",
-    "0b4463423b47cd7a"
+    "0b4463423b47cd7a",
+    "f18fdd753def848f",
+    "f2bda723fa105fe3",
+    "1038bf08cc9a5b0f",
+    "257a689d28187059"
    ],
    "titles": [
-    "Google Photos is bringing one of its best mobile features to the web",
-    "Apple's Siri AI is now on HomePod mini 2",
-    "Google launches Gemini AI assistant to handle emails and errands",
-    "Google launches Gemini AI assistant to handle emails and errands",
     "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models",
     "One label is about to change how you shop online",
     "Monday’s Android app deals and freebies: Balatro, SENTINEL 519, Branch Line, more",
@@ -3842,127 +3893,13 @@
     "Which automakers are planning to use CarPlay Ultra?",
     "Tesla's Cybertruck is winding down in production but gearing up in the used market",
     "Why iOS is hiding an invisible watermark in your AI-edited photos",
-    "Googlebook ‘Apps Lab’ adds Linux app support that’s even better than Chromebook"
+    "Googlebook ‘Apps Lab’ adds Linux app support that’s even better than Chromebook",
+    "Acer Swift Air 14: Big on AI, Light on Your Shoulders",
+    "Quantum Leap Day: Andhra Pradesh Chief Minister Chandrababu Naidu to introduce first ‘Made-In-India’ Quantum Chip today",
+    "Google Antigravity now lets you create custom UI themes as free tier gets Remote Agents",
+    "5 Apple CarPlay workarounds to try when your iPhone loses service"
    ],
    "stories": [
-    {
-     "t": 1797652091.294829,
-     "k": [
-      "007",
-      "first",
-      "getting",
-      "light",
-      "sequel"
-     ]
-    },
-    {
-     "t": 1797652091.2948365,
-     "k": [
-      "007",
-      "announces",
-      "first",
-      "interactive",
-      "light",
-      "sequel"
-     ]
-    },
-    {
-     "t": 1797653866.2915878,
-     "k": [
-      "action",
-      "coming",
-      "first",
-      "footage",
-      "live",
-      "movie",
-      "next",
-      "week",
-      "zelda"
-     ]
-    },
-    {
-     "t": 1797653866.2915967,
-     "k": [
-      "action",
-      "direct",
-      "first",
-      "footage",
-      "live",
-      "movie",
-      "nintendo",
-      "showcase",
-      "zelda"
-     ]
-    },
-    {
-     "t": 1797653872.890379,
-     "k": [
-      "000",
-      "around",
-      "bridge",
-      "build",
-      "can",
-      "ceo",
-      "frontier",
-      "gap",
-      "globally",
-      "hang",
-      "models",
-      "need",
-      "only",
-      "people",
-      "sikka",
-      "skills",
-      "systems",
-      "ten",
-      "urgent",
-      "vishal"
-     ]
-    },
-    {
-     "t": 1797653872.8903875,
-     "k": [
-      "000",
-      "build",
-      "can",
-      "frontier",
-      "globally",
-      "models",
-      "only",
-      "people",
-      "sikka",
-      "vishal"
-     ]
-    },
-    {
-     "t": 1797653975.7749233,
-     "k": [
-      "2026",
-      "awards",
-      "blog",
-      "goty",
-      "gta",
-      "platinum",
-      "playstation",
-      "trophies",
-      "wins"
-     ]
-    },
-    {
-     "t": 1797653975.7749307,
-     "k": [
-      "2026",
-      "awards",
-      "blog",
-      "dominates",
-      "goty",
-      "gta",
-      "nine",
-      "platinum",
-      "playstation",
-      "trophies"
-     ]
-    },
     {
      "t": 1797655656.5161548,
      "k": [
@@ -4949,6 +4886,124 @@
       "support",
       "update"
      ]
+    },
+    {
+     "t": 1797823066.2173507,
+     "k": [
+      "acer",
+      "air",
+      "big",
+      "light",
+      "shoulders",
+      "swift",
+      "your"
+     ]
+    },
+    {
+     "t": 1797823066.2173576,
+     "k": [
+      "120hz",
+      "acer",
+      "air",
+      "core",
+      "display",
+      "intel",
+      "launched",
+      "series",
+      "swift"
+     ]
+    },
+    {
+     "t": 1797823073.7114015,
+     "k": [
+      "andhra",
+      "chandrababu",
+      "chief",
+      "chip",
+      "day",
+      "first",
+      "india",
+      "introduce",
+      "leap",
+      "made",
+      "minister",
+      "naidu",
+      "pradesh",
+      "quantum",
+      "today"
+     ]
+    },
+    {
+     "t": 1797823073.7114105,
+     "k": [
+      "andhra",
+      "chandrababu",
+      "chip",
+      "first",
+      "india",
+      "indigenous",
+      "naidu",
+      "pradesh",
+      "quantum",
+      "unveil"
+     ]
+    },
+    {
+     "t": 1797823161.768295,
+     "k": [
+      "agents",
+      "antigravity",
+      "create",
+      "custom",
+      "free",
+      "gets",
+      "google",
+      "lets",
+      "remote",
+      "themes",
+      "tier",
+      "you"
+     ]
+    },
+    {
+     "t": 1797823161.7683027,
+     "k": [
+      "agents",
+      "antigravity",
+      "brings",
+      "custom",
+      "free",
+      "google",
+      "remote",
+      "themes",
+      "update"
+     ]
+    },
+    {
+     "t": 1797823311.7990215,
+     "k": [
+      "apple",
+      "carplay",
+      "iphone",
+      "loses",
+      "service",
+      "try",
+      "workarounds",
+      "your"
+     ]
+    },
+    {
+     "t": 1797823311.7990282,
+     "k": [
+      "apple",
+      "carplay",
+      "iphone",
+      "loses",
+      "service",
+      "try",
+      "workarounds",
+      "your"
+     ]
     }
    ]
   },
@@ -5672,10 +5727,10 @@
     "ba0ad9b1ee85dac3",
     "3192606932ef2269",
     "51f23b746d549604",
-    "55ad9b34cf6a5562"
+    "55ad9b34cf6a5562",
+    "7737eb828eed4f68"
    ],
    "titles": [
-    "Hasaranga signs deal with Gladiators; Pathirana rejects PSL for IPL auction",
     "Liam Livingstone set to snub CSK IPL deal for PSL: reports",
     "Liam Livingstone set to snub CSK IPL deal for PSL: reports",
     "Hockey, Cricket not guaranteed a spot at Brisbane 2032 Olympics",
@@ -6074,33 +6129,10 @@
     "Gill hints at Test-bound players missing Zimbabwe ODIs for Australia preparatory camp in January",
     "India backed in-form spinners after finding Newlands pitch dry: Shafali",
     "Kuhnemann added to Australia's injury list; Rocchiccioli set to miss start of India",
-    "Kohli the chasing beast"
+    "Kohli the chasing beast",
+    "Matthew Hayden questions Australia's workload management philosophy as injuries pile up ahead of India tour"
    ],
    "stories": [
-    {
-     "t": 1797594042.0165262,
-     "k": [
-      "against",
-      "fined",
-      "india",
-      "rate",
-      "slow",
-      "women"
-     ]
-    },
-    {
-     "t": 1797594042.016535,
-     "k": [
-      "africa",
-      "against",
-      "fined",
-      "india",
-      "rate",
-      "slow",
-      "south",
-      "women"
-     ]
-    },
     {
      "t": 1797595849.4443908,
      "k": [
@@ -7282,6 +7314,39 @@
       "series",
       "sri",
       "victory"
+     ]
+    },
+    {
+     "t": 1797823392.6551976,
+     "k": [
+      "ahead",
+      "australia",
+      "hayden",
+      "india",
+      "injuries",
+      "management",
+      "matthew",
+      "philosophy",
+      "pile",
+      "questions",
+      "tour",
+      "workload"
+     ]
+    },
+    {
+     "t": 1797823392.6552062,
+     "k": [
+      "australia",
+      "before",
+      "criticises",
+      "hayden",
+      "india",
+      "injuries",
+      "management",
+      "matthew",
+      "mount",
+      "tour",
+      "workload"
      ]
     }
    ]
