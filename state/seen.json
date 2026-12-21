@@ -1137,14 +1137,14 @@
     "6c1ca681d347a0ce",
     "544dfe941883c7cf",
     "54368b5f7c46a7a9",
-    "37dde27c72df978e"
+    "37dde27c72df978e",
+    "2c1f9237361d0eb4",
+    "a384447316d06370",
+    "0dfffc029178c7a7",
+    "66c600ce6afea79c",
+    "305380d797219e6e"
    ],
    "titles": [
-    "‘Avengers: Doomsday’ Premiere Photos: Robert Downey Jr., Chris Evans and More Assemble",
-    "How Andrew Scott embodied Ian Charleson in 'Elsinore'",
-    "Mahesh Babu says 'Varanasi' will be bigger than 'RRR'",
-    "Carrie Coon Slams Claim Actresses Aren’t Supporting Female Directors: ‘Most Of Us’ Are Not ‘Stars’ and Our ‘Attachment Does Not Guarantee Financing’",
-    "Manjummel Boys director Chidambaram says he was confused after the film's huge box office success about what to make next",
     "Rapper Yashraj on new mixtape Mayanagri, working with Dropped Out and why artists shouldn't let commercial success dictate their music | Interview",
     "At 86, Dionne Warwick retires from live performing",
     "'Maatrubhumi' box office collection day 11 vs 'Ramayana: Rise of a Legend' day 40",
@@ -1539,109 +1539,14 @@
     "Kat Dennings Recalls Studio Executive Sat In On Her Fitting “To Make Sure I Didn’t Look Too Fat”",
     "'Vrushakarma' box office collections day 17",
     "Timothée Chalamet goes off script during Saturday Night Live closing with fiery anti-AI message, urges those in power to introduce safeguards",
-    "'Maatrubhumi' BO day 17: Salman Khan starrer crosses Rs. 54.84 cr globally"
+    "'Maatrubhumi' BO day 17: Salman Khan starrer crosses Rs. 54.84 cr globally",
+    "Naga Chaitanya’s ‘Vrushakarma’ OTT release date out",
+    "Salman Khan faces backlash for ‘will make you sing songs’ remark to Qazi Touqeer after his defeat to Yung DSA in Bigg Boss 20",
+    "Suhana Khan reveals she trained for over 2 years in kickboxing and martial arts before King shoot",
+    "Rakul Preet Singh says she was unsure about playing Surpanakha in Ramayana; husband Jackky Bhagnani's suggestion helped her say yes",
+    "Tom Cruise Supports ‘Dunesday’ With Cinema Double Feature: “I Am All In”"
    ],
    "stories": [
-    {
-     "t": 1797734399.0845263,
-     "k": [
-      "150",
-      "crore",
-      "crosses",
-      "day",
-      "eetha",
-      "film",
-      "shraddha",
-      "worldwide"
-     ]
-    },
-    {
-     "t": 1797734399.084534,
-     "k": [
-      "150",
-      "crore",
-      "crosses",
-      "day",
-      "eetha",
-      "kapoor",
-      "shraddha",
-      "starrer",
-      "worldwide"
-     ]
-    },
-    {
-     "t": 1797734414.603603,
-     "k": [
-      "274",
-      "avatar",
-      "avengers",
-      "beats",
-      "box",
-      "collection",
-      "collections",
-      "crore",
-      "day",
-      "doomsday",
-      "earns",
-      "film",
-      "india",
-      "lifetime",
-      "marvel",
-      "odyssey",
-      "office"
-     ]
-    },
-    {
-     "t": 1797734414.6036117,
-     "k": [
-      "274",
-      "avengers",
-      "box",
-      "crore",
-      "crosses",
-      "day",
-      "doomsday",
-      "film",
-      "india",
-      "marvel",
-      "office"
-     ]
-    },
-    {
-     "t": 1797734571.715653,
-     "k": [
-      "180",
-      "avengers",
-      "box",
-      "brand",
-      "breaks",
-      "day",
-      "doomsday",
-      "friday",
-      "man",
-      "million",
-      "office",
-      "opening",
-      "record",
-      "spider",
-      "unseating"
-     ]
-    },
-    {
-     "t": 1797734571.715661,
-     "k": [
-      "180",
-      "avengers",
-      "day",
-      "domestic",
-      "doomsday",
-      "massive",
-      "million",
-      "opening",
-      "record",
-      "smashes"
-     ]
-    },
     {
      "t": 1797734687.5422914,
      "k": [
@@ -2846,6 +2751,91 @@
       "salman",
       "starrer",
       "worldwide"
+     ]
+    },
+    {
+     "t": 1797829802.9384303,
+     "k": [
+      "chaitanya",
+      "date",
+      "naga",
+      "ott",
+      "release",
+      "vrushakarma"
+     ]
+    },
+    {
+     "t": 1797829802.9384391,
+     "k": [
+      "announced",
+      "chaitanya",
+      "date",
+      "naga",
+      "ott",
+      "release",
+      "vrushakarma"
+     ]
+    },
+    {
+     "t": 1797829810.067928,
+     "k": [
+      "arts",
+      "before",
+      "khan",
+      "kickboxing",
+      "king",
+      "martial",
+      "reveals",
+      "she",
+      "shoot",
+      "suhana",
+      "trained",
+      "years"
+     ]
+    },
+    {
+     "t": 1797829810.0679371,
+     "k": [
+      "debut",
+      "details",
+      "intense",
+      "khan",
+      "king",
+      "physical",
+      "prep",
+      "shares",
+      "suhana",
+      "theatrical"
+     ]
+    },
+    {
+     "t": 1797829964.1526961,
+     "k": [
+      "bhagnani",
+      "helped",
+      "husband",
+      "jackky",
+      "playing",
+      "preet",
+      "rakul",
+      "ramayana",
+      "she",
+      "singh",
+      "suggestion",
+      "surpanakha",
+      "unsure",
+      "yes"
+     ]
+    },
+    {
+     "t": 1797829964.152704,
+     "k": [
+      "joining",
+      "preet",
+      "rakul",
+      "ramayana",
+      "singh",
+      "surpanakha"
      ]
     }
    ]
