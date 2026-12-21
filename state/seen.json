@@ -5869,10 +5869,10 @@
     "a8a33613381a74b4",
     "137166f10b546463",
     "6a912d4dc299e593",
-    "f2e8ab689a19c133"
+    "f2e8ab689a19c133",
+    "9e0be3416388f083"
    ],
    "titles": [
-    "Nahid Rana, Taskin Ahmed, Hasan Mahmud make late entry into IPL auction shortlist",
     "Former CSK coach breaks silence on PSL signings: The offers have rocked the foundation",
     "Former CSK coach breaks silence on PSL signings: The offers have rocked the foundation",
     "Life ban as players, no post-retirement income from Indian cricket for late IPL pullouts",
@@ -6271,38 +6271,10 @@
     "Bavuma says Jansen needs to ask himself if IPL exit is affecting his perfomance for South Africa",
     "From Sunil Gavaskar to Wasim Akram to Michael Clarke: Who said what on the IPL vs PSL power tussle",
     "'Don't want to make the wrong people mad' - Phillips on staying with the IPL",
-    "IND-W vs SA-W: India eyes series sweep against South Africa"
+    "IND-W vs SA-W: India eyes series sweep against South Africa",
+    "Sunil Gavaskar urges use of Sandpapergate to unsettle Australia during five-Test series against India"
    ],
    "stories": [
-    {
-     "t": 1797599444.0685043,
-     "k": [
-      "base",
-      "call",
-      "franchise",
-      "ipl",
-      "owners",
-      "player",
-      "prices",
-      "purse",
-      "revised",
-      "team"
-     ]
-    },
-    {
-     "t": 1797599444.0685139,
-     "k": [
-      "base",
-      "demand",
-      "franchise",
-      "hike",
-      "ipl",
-      "owners",
-      "price",
-      "purse",
-      "team"
-     ]
-    },
     {
      "t": 1797599517.5383394,
      "k": [
@@ -7490,6 +7462,39 @@
       "psl",
       "reactions",
       "scheduling"
+     ]
+    },
+    {
+     "t": 1797842945.026078,
+     "k": [
+      "against",
+      "australia",
+      "during",
+      "five",
+      "gavaskar",
+      "india",
+      "sandpapergate",
+      "series",
+      "sunil",
+      "test",
+      "unsettle",
+      "urges",
+      "use"
+     ]
+    },
+    {
+     "t": 1797842945.0260873,
+     "k": [
+      "australia",
+      "gavaskar",
+      "mental",
+      "pressure",
+      "sandpapergate",
+      "series",
+      "suggests",
+      "sunil",
+      "tactics",
+      "using"
      ]
     }
    ]
