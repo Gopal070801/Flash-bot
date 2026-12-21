@@ -1,5 +1,5 @@
 {
-  "run_report": true,
+  "run_report": false,
   "channels": [
     {
       "id": "sscflash",
