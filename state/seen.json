@@ -3645,10 +3645,10 @@
     "3ef8f974a6eb6786",
     "b273ee46865f1daa",
     "20ec032dfcadb5b1",
-    "f4a5284c02b756eb"
+    "f4a5284c02b756eb",
+    "371a2e7b67912a5c"
    ],
    "titles": [
-    "LineageOS now officially supports the Odin3 Portal and Retroid Pocket Duo",
     "Fujifilm issues warning as vibe-coded firmware goes viral",
     "Samsung Galaxy Buds 4 drop to a record-low price on Amazon",
     "Batman Arkham Shadow’s developer is back and better than ever, and Lumines Arise for Meta Quest is just the start",
@@ -4047,7 +4047,8 @@
     "Samsung and Apple reportedly scale back their 2027 foldable phone ambitions",
     "Infinix INBOOK Air i3 launched in India with 13th Gen Intel Core i3 processor and 8GB RAM: check price, specifications",
     "Lava Shark 3 5G launched in India with 6,000mAh battery and 120Hz display: price, specifications",
-    "CES 2027: What to expect from the world’s biggest tech expo?"
+    "CES 2027: What to expect from the world’s biggest tech expo?",
+    "SoundPEATS Air 5 Pro Plus hit a record low at 49% off"
    ],
    "stories": [
     {
@@ -5914,11 +5915,11 @@
     "0e1c2b9f114ee588",
     "38ff5079786b3f6c",
     "e93860076e87dcf2",
-    "56402c67b961aa44"
+    "56402c67b961aa44",
+    "60a31b15d6dfb329",
+    "85621df52c2f54e0"
    ],
    "titles": [
-    "IPL 2027 mini-auction LIVE: 282 players set to go under the hammer; Ben Stokes in limelight",
-    "IPL Auction 2027: When and where to watch the mini-auction ahead of the IPL 2027 season?",
     "IPL mulls lifetime ban, post-retirement freeze for players pulling out at last minute",
     "Liam Livingstone retires from IPL, Rs. 6 crore added to CSK’s Auction purse",
     "Liam Livingstone retires from IPL, Rs. 6 crore added to CSK’s Auction purse",
@@ -6316,46 +6317,11 @@
     "IPL 2027 — Ben Stokes named KKR captain",
     "IND vs SL, 1st T20I: Kusal Mendis backs young side to deliver against India",
     "India and Sri Lanka meet in Rajkot mismatch",
-    "Ben Stokes named KKR captain for IPL 2027 after being signed for  ₹14 crore"
+    "Ben Stokes named KKR captain for IPL 2027 after being signed for  ₹14 crore",
+    "Kusal looks to 'create new players and a new team' ahead of T20Is against India",
+    "'Won't be fair': Shreyas Iyer remains tight-lipped on Vaibhav Sooryavanshi's spot in playing XI for 1st T20I vs Sri Lanka"
    ],
    "stories": [
-    {
-     "t": 1797652251.7875483,
-     "k": [
-      "australia",
-      "between",
-      "chief",
-      "competition",
-      "cricket",
-      "finds",
-      "himself",
-      "india",
-      "ipl",
-      "marsh",
-      "middle",
-      "mitchell",
-      "pakistan",
-      "power",
-      "psl",
-      "reacts",
-      "struggle"
-     ]
-    },
-    {
-     "t": 1797652251.7875588,
-     "k": [
-      "australia",
-      "between",
-      "caught",
-      "cricket",
-      "gets",
-      "ipl",
-      "marsh",
-      "mitchell",
-      "psl",
-      "reacts"
-     ]
-    },
     {
      "t": 1797652257.7867475,
      "k": [
@@ -7530,6 +7496,44 @@
       "sri",
       "t20i",
       "young"
+     ]
+    },
+    {
+     "t": 1797869447.8566887,
+     "k": [
+      "1st",
+      "fair",
+      "iyer",
+      "lanka",
+      "lipped",
+      "playing",
+      "remains",
+      "shreyas",
+      "sooryavanshi",
+      "spot",
+      "sri",
+      "t20i",
+      "tight",
+      "vaibhav",
+      "won"
+     ]
+    },
+    {
+     "t": 1797869447.8567002,
+     "k": [
+      "1st",
+      "iyer",
+      "lanka",
+      "lipped",
+      "playing",
+      "shreyas",
+      "sooryavanshi",
+      "spot",
+      "sri",
+      "stays",
+      "t20i",
+      "tight",
+      "vaibhav"
      ]
     }
    ]
