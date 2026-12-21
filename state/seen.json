@@ -1160,10 +1160,10 @@
     "401637b5632b681c",
     "2d44e4dedaea6466",
     "2d3dc91ab89e187b",
-    "87918473c2b22a47"
+    "87918473c2b22a47",
+    "b9e46be41f9d92ed"
    ],
    "titles": [
-    "Love And War: Sanjay Leela Bhansali Eyeing Yet Another 75+ Crore Global Opening!",
     "The Hunger Games: Sunrise On The Reaping North America Box Office: Beats Mockingjay – Part 2 To Become The Franchise’s 4th Highest-Grossing Film",
     "Pawan Kalyan acquires IP rights to his highest-grossing film They Call Him OG: Teases ‘OG universe’, warns of legal action over encroachment",
     "EXCLUSIVE: Akshay Kumar and Vipul Amrutlal Shah’s Samuk first look to be shown with Avengers: Doomsday",
@@ -1562,7 +1562,8 @@
     "Yung DSA, 22, becomes the youngest winner ever as he beats Qazi Touqeer to lift Bigg Boss 20's trophy, takes  ₹50 lakh home",
     "Mysaa trailer: Rashmika Mandanna unleashes her fiercest avatar as she sets out on a mission to find her missing father",
     "Bigg Boss 20 Winner highlights: Yung DSA beats Qazi Touqeer to lift the trophy of Salman Khan's show",
-    "Bigg Boss 20 finale prediction: Qazi Touqeer and ScoutOP set to beat Arishfa Khan, Gullu and Yung DSA to enter top 2"
+    "Bigg Boss 20 finale prediction: Qazi Touqeer and ScoutOP set to beat Arishfa Khan, Gullu and Yung DSA to enter top 2",
+    "Mayan – Beyond The Shadows Worldwide Box Office: Jayasurya Starrer Surpasses Athiradi To Become 6th Highest Mollywood Grosser In 2026"
    ],
    "stories": [
     {
@@ -3592,12 +3593,12 @@
     "824c66354250992d",
     "4a378f20cad8ff0a",
     "7c3d8023486bfd7f",
-    "e29917ddca884bdc"
+    "e29917ddca884bdc",
+    "5c064b5a939972dd",
+    "7ca53c41b0483cc1",
+    "17703b785717c16c"
    ],
    "titles": [
-    "Australian regulators urge financial firms to bolster cyber defences as attacks mount",
-    "ChatGPT’s new Skydive mode can control your Mac while you’re still talking",
-    "Motorola Razr Flex 27 seemingly teased ahead of CES 2027; Razr 27 gets UAE certification",
     "iQOO 15R price in India hiked by up to Rs 10,000: here's how much it costs now",
     "5 hidden Tesla features you probably didn't realize existed",
     "Here's what you should do if your OLED TV is randomly getting brighter",
@@ -3994,64 +3995,12 @@
     "Another Country Bans GTA 6 over Violence and Adult Theme, Following Iraq",
     "Motorola Signature 27 isn’t available via carriers, GrapheneOS team says it’s for the best",
     "iPhone 18e dummy units point to a Dynamic Island, larger camera cutout: here's what to expect",
-    "ColorOS 17 December rollout: OnePlus 12R, Nord 5, OnePlus 11 and select OPPO phones get update"
+    "ColorOS 17 December rollout: OnePlus 12R, Nord 5, OnePlus 11 and select OPPO phones get update",
+    "PlayStation’s Christmas Nostalgia Post Backfires as Fans Remind Sony It’s Killing Physical Games",
+    "Jio removes Rs 198 prepaid recharge plan, unlimited 5G benefit now starts at Rs 349",
+    "Grow Fruit to Fight Codes (December 2026)"
    ],
    "stories": [
-    {
-     "t": 1797658892.7928157,
-     "k": [
-      "app",
-      "appearance",
-      "color",
-      "glow",
-      "option",
-      "palette",
-      "snapseed",
-      "testing"
-     ]
-    },
-    {
-     "t": 1797658892.7928214,
-     "k": [
-      "color",
-      "customization",
-      "feature",
-      "interface",
-      "palette",
-      "snapseed",
-      "tests"
-     ]
-    },
-    {
-     "t": 1797659067.3140984,
-     "k": [
-      "adds",
-      "anthropics",
-      "claude",
-      "kannada",
-      "marathi",
-      "support",
-      "tamil",
-      "telugu",
-      "urdu",
-      "voice"
-     ]
-    },
-    {
-     "t": 1797659067.3141048,
-     "k": [
-      "adds",
-      "anthropic",
-      "claude",
-      "kannada",
-      "marathi",
-      "support",
-      "tamil",
-      "telugu",
-      "urdu",
-      "voice"
-     ]
-    },
     {
      "t": 1797659105.6659372,
      "k": [
@@ -5087,6 +5036,69 @@
       "oppo",
       "rollout"
      ]
+    },
+    {
+     "t": 1797835401.3814807,
+     "k": [
+      "backfires",
+      "christmas",
+      "fans",
+      "games",
+      "killing",
+      "nostalgia",
+      "physical",
+      "playstation",
+      "post",
+      "remind",
+      "sony"
+     ]
+    },
+    {
+     "t": 1797835401.3814917,
+     "k": [
+      "backlash",
+      "christmas",
+      "deletes",
+      "disc",
+      "following",
+      "germany",
+      "media",
+      "physical",
+      "plans",
+      "playstation",
+      "post",
+      "social"
+     ]
+    },
+    {
+     "t": 1797835409.568307,
+     "k": [
+      "198",
+      "349",
+      "benefit",
+      "jio",
+      "plan",
+      "prepaid",
+      "recharge",
+      "removes",
+      "starts",
+      "unlimited"
+     ]
+    },
+    {
+     "t": 1797835409.5683162,
+     "k": [
+      "198",
+      "349",
+      "benefit",
+      "jio",
+      "plan",
+      "prepaid",
+      "recharge",
+      "removes",
+      "starts",
+      "unlimited"
+     ]
     }
    ]
   },
@@ -5812,10 +5824,10 @@
     "51f23b746d549604",
     "55ad9b34cf6a5562",
     "7737eb828eed4f68",
-    "7fbc3e04cfa417ce"
+    "7fbc3e04cfa417ce",
+    "8a3a7d0c5b1548e2"
    ],
    "titles": [
-    "Liam Livingstone set to snub CSK IPL deal for PSL: reports",
     "Hockey, Cricket not guaranteed a spot at Brisbane 2032 Olympics",
     "Morne Morkel: Want to give Gurnoor Brar 'the confidence that we back him' as ODI enforcer",
     "IPL 2027 player auction in the shadow of PSL's lure",
@@ -6214,31 +6226,10 @@
     "Kuhnemann added to Australia's injury list; Rocchiccioli set to miss start of India",
     "Kohli the chasing beast",
     "Matthew Hayden questions Australia's workload management philosophy as injuries pile up ahead of India tour",
-    "Virat Kohli will get ‘really close’ to 100 international centuries: Ravichandran Ashwin says former India captain will finish between 97 and 99 tons"
+    "Virat Kohli will get ‘really close’ to 100 international centuries: Ravichandran Ashwin says former India captain will finish between 97 and 99 tons",
+    "Travis head reportedly offered Rs. 1383 Cr. PSL contract — Tim Payne reacts on development"
    ],
    "stories": [
-    {
-     "t": 1797595856.003128,
-     "k": [
-      "centre",
-      "gen",
-      "ipl",
-      "shifting",
-      "takeover"
-     ]
-    },
-    {
-     "t": 1797595856.0031374,
-     "k": [
-      "focus",
-      "gen",
-      "ipl",
-      "power",
-      "shifts",
-      "takeover",
-      "youth"
-     ]
-    },
     {
      "t": 1797597642.4553127,
      "k": [
@@ -7435,6 +7426,35 @@
       "predicts",
       "ravichandran",
       "virat"
+     ]
+    },
+    {
+     "t": 1797835603.1378784,
+     "k": [
+      "1383",
+      "contract",
+      "development",
+      "head",
+      "offered",
+      "payne",
+      "psl",
+      "reacts",
+      "reportedly",
+      "tim",
+      "travis"
+     ]
+    },
+    {
+     "t": 1797835603.137888,
+     "k": [
+      "bans",
+      "bcci",
+      "ipl",
+      "jumping",
+      "lifetime",
+      "players",
+      "psl",
+      "warns"
      ]
     }
    ]
