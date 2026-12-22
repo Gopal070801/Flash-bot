@@ -5988,11 +5988,11 @@
     "d926e4b86f5e0008",
     "61c601649b8c1c68",
     "2299d23386952211",
-    "c52c75d5e09b1714"
+    "c52c75d5e09b1714",
+    "678717655ebf1385",
+    "da34703ab41d679e"
    ],
    "titles": [
-    "RR LIVE Squad updates, IPL Auction 2027: Full list of players bought by Rajasthan Royals; slots remaining, purse left",
-    "RR LIVE Squad updates, IPL Auction 2027: Full list of players bought by Rajasthan Royals; slots remaining, purse left",
     "SRH LIVE Squad updates, IPL Auction 2027: Full list of players bought by Sunrisers Hyderabad; slots remaining, purse left",
     "SRH LIVE Squad updates, IPL Auction 2027: Full list of players bought by Sunrisers Hyderabad; slots remaining, purse left",
     "IPL 2027: Retro jerseys, home-and-away kits mooted for 20th season",
@@ -6390,43 +6390,11 @@
     "Abhishek Sharma smashes 32 runs in one over off Maheesh Theekshana",
     "Smriti Mandhana draws level with Meg Lanning for most centuries in women's ODI history",
     "Mandhana and Shafali's epic centuries power India to 378",
-    "‘Life-changing money for half the time’: Multan Sultans owner questions ECB's IPL-PSL policy"
+    "‘Life-changing money for half the time’: Multan Sultans owner questions ECB's IPL-PSL policy",
+    "Axar, Abhishek, Kishan help India cruise to 1-0 lead",
+    "IND vs SL, 1st T20I report: Abhishek ensures India canters to a win after Axar’s career-best haul"
    ],
    "stories": [
-    {
-     "t": 1797730790.8053539,
-     "k": [
-      "asia",
-      "batting",
-      "cup",
-      "face",
-      "final",
-      "india",
-      "lanka",
-      "meets",
-      "might",
-      "spin",
-      "sri",
-      "threat",
-      "u19",
-      "women"
-     ]
-    },
-    {
-     "t": 1797730790.805365,
-     "k": [
-      "asia",
-      "cup",
-      "face",
-      "final",
-      "india",
-      "lanka",
-      "sri",
-      "t20",
-      "u19",
-      "women"
-     ]
-    },
     {
      "t": 1797730802.3864672,
      "k": [
@@ -7590,6 +7558,40 @@
       "psl",
       "questions",
       "sultans"
+     ]
+    },
+    {
+     "t": 1797959450.5264468,
+     "k": [
+      "1st",
+      "abhishek",
+      "axar",
+      "best",
+      "canters",
+      "career",
+      "ensures",
+      "haul",
+      "ind",
+      "india",
+      "report",
+      "t20i",
+      "win"
+     ]
+    },
+    {
+     "t": 1797959450.5264573,
+     "k": [
+      "1st",
+      "abhishek",
+      "axar",
+      "batting",
+      "behind",
+      "bowling",
+      "defeats",
+      "india",
+      "lanka",
+      "sri",
+      "t20i"
      ]
     }
    ]
