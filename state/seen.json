@@ -1205,14 +1205,14 @@
     "122ba2f000cece4e",
     "a8006405ad41922f",
     "b41ec876c8dd4a25",
-    "95dd6f7417e37e8c"
+    "95dd6f7417e37e8c",
+    "e67501a2663277ab",
+    "806707c925c34c51",
+    "31e1f44a3e0dd7f3",
+    "33cf890b9648d4d3",
+    "43dc0826bfa74365"
    ],
    "titles": [
-    "Physical 100: Sweden | Official Teaser | Netflix",
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
-    "Maa Behen: Kaari Kaari (Lyrical Video) | Madhuri, Triptii, Dharna | Neelkamal Singh | Akashdeep S",
-    "Nykaa acquires 55% stake in Deepika Padukone’s skincare brand 82°E for up to Rs 40.4 crores",
-    "GLORY: Laadli Roothe Na (Lyrical Video) | Divyenndu | Pulkit Samrat | Gauranga Bixal",
     "Rang Barse (Film Version) | Bhai Tera Star Hai | Raghav Juyal | Amit T, Raghav C, Shilpa R, Kumaar",
     "EXCLUSIVE: INSIDE Shah Rukh Khan's GRAND King bash for exhibitors: SRK screens 4 minutes of unseen footage, requests over 18,000 shows a day",
     "CONFIRMED: Ajay Devgn-Akshay Kumar starrer Golmaal 5 trailer to be unveiled on December 18 in the presence of the ENTIRE star cast; here's what to expect at the GRAND launch event",
@@ -1607,7 +1607,12 @@
     "Avengers Doomsday box office collection day 5: MCU film sees 74% drop on first Monday, crosses  ₹378 crore",
     "Nora to record statement in Rs 200-crore Sukesh Chandrasekhar extortion case virtually",
     "The Exorcist: Martyrs | Official Trailer 2",
-    "Bucky and Sam Fight John Walker | The Falcon and the Winter Solder | Official Clip"
+    "Bucky and Sam Fight John Walker | The Falcon and the Winter Solder | Official Clip",
+    "Tony | Official Trailer | Premieres | 24th December | Watch on Zee 5",
+    "Hail Mary | Official Trailer | Kunchacko Boban, Suraj Venjaramoodu | Netflix India",
+    "Roadies Rebirth | Streaming Friday & Saturday 7 PM | JioHotstar",
+    "Feel-good vibes only | #MujhseDostiKaroge | #HrithikRoshan | #KareenaKapoor",
+    "KING: They Call Him King (Audio) | Shah Rukh Khan | Anirudh R, Diljit D, Heisenberg, Kumaar"
    ],
    "stories": [
     {
@@ -3640,16 +3645,16 @@
     "f318bfad8fc0c372",
     "804bc01be9aa55e9",
     "80eb76f02b636a54",
-    "105f01ec21d9b9b0"
+    "105f01ec21d9b9b0",
+    "508ff0e31ef081ce",
+    "e88d65e35b64cc92",
+    "eea553690e7216d4",
+    "73718ec6f837737c",
+    "13d1a4b612d662a7",
+    "0af0e4b9faba7081",
+    "56d4fa745396f5d4"
    ],
    "titles": [
-    "FBI Raid Defense Codes (December 2026)",
-    "OpenAI says it has solved another million-dollar math problem",
-    "The Fitbit Air never goes on sale, but there are still ways to save a few bucks",
-    "The Meta Quest 3S and $25 Meta Quest gift cards are back on sale again one last time",
-    "Gemini’s hands-free texting is broken for some Android users",
-    "Gemini’s computer use is now free on Mac",
-    "Chrome 159 for Googlebook brings 11 new features & improvements",
     "Google Fi says Super Network is now widely available for eligible Pixel phones",
     "Inspur-linked firms shipped $4 billion in servers to ByteDance after US blacklist, records show",
     "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
@@ -4042,126 +4047,16 @@
     "AI poses harder-to-predict risks for insurers in 2027",
     "Why the difference between Ethernet cable types and categories matter",
     "Apple's latest OS updates fix security flaw that 'may have been exploited'",
-    "What to know about an AI model that veered from directions to create an agent wedding"
+    "What to know about an AI model that veered from directions to create an agent wedding",
+    "Meta's $16.8 billion settlement spurs scramble to ensure money helps teens",
+    "Bungie Wants Destiny Players to Have a ‘Forever Home’ Beyond Destiny 2",
+    "Singapore appoints inspector to probe Megaspeed in Nvidia chip scandal",
+    "Nvidia scandal propels Congress to crack down on chip exports",
+    "Samsung unveils 2027 soundbar lineup ahead of CES",
+    "HP is nerfing battery life on some Chromebooks as it screens hardware for a dangerous flaw",
+    "Back up your Arc browser data now before tomorrow’s shutdown locks you out"
    ],
    "stories": [
-    {
-     "t": 1797745873.710775,
-     "k": [
-      "16c",
-      "battery",
-      "camera",
-      "compared",
-      "get",
-      "money",
-      "nothing",
-      "oppo",
-      "price",
-      "pro",
-      "reno",
-      "v80",
-      "vivo",
-      "you",
-      "your"
-     ]
-    },
-    {
-     "t": 1797745873.710786,
-     "k": [
-      "16c",
-      "999",
-      "compared",
-      "india",
-      "launched",
-      "nothing",
-      "oppo",
-      "phone",
-      "pro",
-      "reno",
-      "v80",
-      "vivo"
-     ]
-    },
-    {
-     "t": 1797768657.40144,
-     "k": [
-      "another",
-      "claims",
-      "mathematics",
-      "millennium",
-      "openai",
-      "prestigious",
-      "prize",
-      "problem",
-      "solved"
-     ]
-    },
-    {
-     "t": 1797768657.4014478,
-     "k": [
-      "claims",
-      "major",
-      "math",
-      "openai",
-      "problem",
-      "solved"
-     ]
-    },
-    {
-     "t": 1797776871.8914754,
-     "k": [
-      "approach",
-      "bank",
-      "box",
-      "breach",
-      "cyber",
-      "expert",
-      "flags",
-      "following",
-      "maharashtra",
-      "risks",
-      "tick"
-     ]
-    },
-    {
-     "t": 1797776871.891486,
-     "k": [
-      "bank",
-      "breach",
-      "calls",
-      "cyber",
-      "defences",
-      "driven",
-      "expert",
-      "maharashtra",
-      "stronger"
-     ]
-    },
-    {
-     "t": 1797779403.7436907,
-     "k": [
-      "allowed",
-      "cameras",
-      "can",
-      "cars",
-      "drivers",
-      "legally",
-      "record",
-      "they",
-      "uber",
-      "you"
-     ]
-    },
-    {
-     "t": 1797779403.7436993,
-     "k": [
-      "car",
-      "policies",
-      "recording",
-      "uber",
-      "understanding"
-     ]
-    },
     {
      "t": 1797779410.6959252,
      "k": [
@@ -5147,6 +5042,113 @@
       "veered",
       "virtual",
       "wedding"
+     ]
+    },
+    {
+     "t": 1797911595.8000128,
+     "k": [
+      "appoints",
+      "chip",
+      "inspector",
+      "megaspeed",
+      "nvidia",
+      "probe",
+      "scandal",
+      "singapore"
+     ]
+    },
+    {
+     "t": 1797911595.8000226,
+     "k": [
+      "appoints",
+      "chip",
+      "inspector",
+      "megaspeed",
+      "nvidia",
+      "probe",
+      "scandal",
+      "singapore"
+     ]
+    },
+    {
+     "t": 1797911611.6313086,
+     "k": [
+      "2027",
+      "ahead",
+      "ces",
+      "lineup",
+      "samsung",
+      "soundbar",
+      "unveils"
+     ]
+    },
+    {
+     "t": 1797911611.631316,
+     "k": [
+      "2027",
+      "announces",
+      "designs",
+      "lineup",
+      "modular",
+      "samsung",
+      "soundbar"
+     ]
+    },
+    {
+     "t": 1797911760.0775301,
+     "k": [
+      "battery",
+      "chromebooks",
+      "dangerous",
+      "flaw",
+      "hardware",
+      "life",
+      "nerfing",
+      "screens",
+      "some"
+     ]
+    },
+    {
+     "t": 1797911760.0775383,
+     "k": [
+      "battery",
+      "certain",
+      "chromebooks",
+      "defect",
+      "due",
+      "life",
+      "limits",
+      "manufacturing"
+     ]
+    },
+    {
+     "t": 1797911913.419758,
+     "k": [
+      "arc",
+      "back",
+      "before",
+      "browser",
+      "data",
+      "locks",
+      "shutdown",
+      "tomorrow",
+      "you",
+      "your"
+     ]
+    },
+    {
+     "t": 1797911913.4197664,
+     "k": [
+      "arc",
+      "arrives",
+      "back",
+      "browser",
+      "data",
+      "final",
+      "shutdown",
+      "today",
+      "urged",
+      "users"
      ]
     }
    ]
