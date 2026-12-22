@@ -3716,10 +3716,10 @@
     "7f388c1e3042e07f",
     "f5ab8471dd2ba96d",
     "5c515c4dcd43ba9e",
-    "3f4db20b6296d15f"
+    "3f4db20b6296d15f",
+    "4fcc5645f845a5a8"
    ],
    "titles": [
-    "Anthropic, OpenAI, and Meta say Russian firm used AI to lure foreign men to fight in Ukraine",
     "Zombie Castle Defense Codes (December 2026)",
     "Google brings Gemini feature tour to Android phones and renames Wear OS tiles to widgets",
     "Google’s new Lyria 4 lets you turn an audio sample into a full song",
@@ -4118,38 +4118,10 @@
     "Bike Crash Playground Codes (December 2026)",
     "Google is rolling out ‘Transitive Pairing’ to Android to make airplane entertainment less annoying",
     "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
-    "Google releases Antigravity app on Android and iPhone"
+    "Google releases Antigravity app on Android and iPhone",
+    "Android 18 could let apps open your phone’s built-in screen recorder"
    ],
    "stories": [
-    {
-     "t": 1797824956.1832755,
-     "k": [
-      "deepmind",
-      "former",
-      "outpaces",
-      "researcher",
-      "rise",
-      "risks",
-      "safeguards",
-      "safety",
-      "technology",
-      "warns"
-     ]
-    },
-    {
-     "t": 1797824956.1832848,
-     "k": [
-      "deepmind",
-      "fast",
-      "former",
-      "growing",
-      "researcher",
-      "risks",
-      "safety",
-      "too",
-      "warns"
-     ]
-    },
     {
      "t": 1797824971.941009,
      "k": [
@@ -5199,6 +5171,36 @@
       "target",
       "thefts"
      ]
+    },
+    {
+     "t": 1797946820.9135513,
+     "k": [
+      "android",
+      "apps",
+      "built",
+      "could",
+      "let",
+      "open",
+      "phone",
+      "recorder",
+      "screen",
+      "your"
+     ]
+    },
+    {
+     "t": 1797946820.9135594,
+     "k": [
+      "allow",
+      "android",
+      "apps",
+      "may",
+      "party",
+      "recorder",
+      "screen",
+      "system",
+      "third",
+      "trigger"
+     ]
     }
    ]
   },
@@ -5972,11 +5974,11 @@
     "1d837d766e792c2b",
     "4cd3a4e124581ed6",
     "883443645fff5142",
-    "71f3e7d90d061b68"
+    "71f3e7d90d061b68",
+    "1f02a273b934d52e",
+    "d5af2caf6fe7865f"
    ],
    "titles": [
-    "DC LIVE Squad updates, IPL Auction 2027: Full list of players bought by Delhi Capitals; slots remaining, purse left",
-    "DC LIVE Squad updates, IPL Auction 2027: Full list of players bought by Delhi Capitals; slots remaining, purse left",
     "Will MS Dhoni be at the IPL 2027 auction table in Goa?",
     "Will MS Dhoni be at the IPL 2027 auction table in Goa?",
     "LSG LIVE Squad updates, IPL Auction 2027: Full list of players bought by Lucknow Super Giants; slots remaining, purse left",
@@ -6374,7 +6376,9 @@
     "India vs Sri Lanka Live Score, 1st T20I — Toss and lineups to be confirmed at 6:30pm IST",
     "Former Namibia captain Yasmeen Khan debuts for SA as India bat",
     "India vs Sri Lanka, 1st T20I Live Updates: All eyes on whether Vaibhav Sooryavanshi takes Sanju Samson's place",
-    "Smriti Mandhana reclaims No. 1 spot in ICC Women's ODI batting rankings after South Africa series"
+    "Smriti Mandhana reclaims No. 1 spot in ICC Women's ODI batting rankings after South Africa series",
+    "Vaibhav Sooryavanshi makes home T20I debut as India bowl first",
+    "Cricket is slowly turning into a sixes game: Nikin Jose  reinventing on and off the field"
    ],
    "stories": [
     {
