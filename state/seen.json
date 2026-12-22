@@ -1199,15 +1199,15 @@
     "063306c2369ef017",
     "97fcb0b1cde89b98",
     "789afa181333bf18",
-    "ebbe4dfe03cc5753"
+    "ebbe4dfe03cc5753",
+    "a958db67753984c1",
+    "06bcfa3f0d8a394f",
+    "122ba2f000cece4e",
+    "a8006405ad41922f",
+    "b41ec876c8dd4a25",
+    "95dd6f7417e37e8c"
    ],
    "titles": [
-    "The Beginning [Tamil ] | Kantara | Rishab Shetty | Shine Shetty | Hombale Films",
-    "The Beginning [Hindi ] | Kantara | Rishab Shetty | Shine Shetty | Hombale Films",
-    "The Beginning [Malayalam] |  Kantara |Rishab Shetty | Kishore Kumar |Hombale Films",
-    "The Beginning [Kannada] | Kantara| Rishab Shetty  | Shine Shetty  | Hombale Films",
-    "The Beginning [Telugu] | Kantara | Rishab Shetty | Shine Shetty  | Hombale Films",
-    "Roadies Rebirth | Streaming Friday & Saturday 7 PM | JioHotstar",
     "Physical 100: Sweden | Official Teaser | Netflix",
     "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
     "Maa Behen: Kaari Kaari (Lyrical Video) | Madhuri, Triptii, Dharna | Neelkamal Singh | Akashdeep S",
@@ -1601,125 +1601,15 @@
     "'Doomsday' crosses Rs 450 crore; surpasses 'Endgame’ lifetime haul",
     "Mr. Beaufort Interrupts James and Ruby’s Moment | Maxton Hall Season 3 | Clip | Prime Video",
     "‘Project Hail Mary’: Read The Screenplay That Turned A Mission To Save Humanity Into An Intergalactic Buddy Comedy, And A Blockbuster",
-    "Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date"
+    "Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date",
+    "Ebenezer Worldwide Box Office: Johnny Depp’s Christmas Carol Defies Odds, Crosses The $150M Milestone",
+    "Theater Chains Celebrate As “Dunesday” Combo Shatters Weekend Records",
+    "Avengers Doomsday box office collection day 5: MCU film sees 74% drop on first Monday, crosses  ₹378 crore",
+    "Nora to record statement in Rs 200-crore Sukesh Chandrasekhar extortion case virtually",
+    "The Exorcist: Martyrs | Official Trailer 2",
+    "Bucky and Sam Fight John Walker | The Falcon and the Winter Solder | Official Clip"
    ],
    "stories": [
-    {
-     "t": 1797747406.9667804,
-     "k": [
-      "auditioning",
-      "before",
-      "but",
-      "can",
-      "denis",
-      "did",
-      "disney",
-      "dune",
-      "episode",
-      "euphoria",
-      "know",
-      "other",
-      "sent",
-      "things",
-      "villeneuve",
-      "zendaya"
-     ]
-    },
-    {
-     "t": 1797747406.9667895,
-     "k": [
-      "big",
-      "box",
-      "dune",
-      "following",
-      "franchise",
-      "journey",
-      "office",
-      "opens",
-      "part",
-      "sci",
-      "three",
-      "zendaya"
-     ]
-    },
-    {
-     "t": 1797748920.6554391,
-     "k": [
-      "adhik",
-      "adopts",
-      "ajith",
-      "announces",
-      "avatar",
-      "daredevil",
-      "first",
-      "kumar",
-      "look",
-      "ravichandran",
-      "release",
-      "rugged",
-      "window"
-     ]
-    },
-    {
-     "t": 1797748920.6554506,
-     "k": [
-      "2027",
-      "ajith",
-      "announced",
-      "daredevil",
-      "first",
-      "kumar",
-      "look",
-      "october",
-      "release",
-      "window"
-     ]
-    },
-    {
-     "t": 1797750606.2298121,
-     "k": [
-      "100",
-      "5th",
-      "balan",
-      "beats",
-      "club",
-      "crore",
-      "dirty",
-      "eetha",
-      "film",
-      "indian",
-      "kangana",
-      "kapoor",
-      "led",
-      "manikarnika",
-      "only",
-      "picture",
-      "ranaut",
-      "shraddha",
-      "vidya",
-      "woman"
-     ]
-    },
-    {
-     "t": 1797750606.229825,
-     "k": [
-      "100",
-      "5th",
-      "achieve",
-      "becomes",
-      "club",
-      "crore",
-      "eetha",
-      "enters",
-      "feat",
-      "film",
-      "indian",
-      "kapoor",
-      "led",
-      "shraddha",
-      "woman"
-     ]
-    },
     {
      "t": 1797752476.806898,
      "k": [
@@ -2909,6 +2799,95 @@
       "starrer",
       "streaming"
      ]
+    },
+    {
+     "t": 1797909006.5889282,
+     "k": [
+      "150m",
+      "box",
+      "carol",
+      "christmas",
+      "crosses",
+      "defies",
+      "depp",
+      "ebenezer",
+      "johnny",
+      "milestone",
+      "odds",
+      "office",
+      "worldwide"
+     ]
+    },
+    {
+     "t": 1797909006.5889373,
+     "k": [
+      "150",
+      "crosses",
+      "ebenezer",
+      "milestone",
+      "million",
+      "worldwide"
+     ]
+    },
+    {
+     "t": 1797909020.2243133,
+     "k": [
+      "378",
+      "avengers",
+      "box",
+      "collection",
+      "crore",
+      "crosses",
+      "day",
+      "doomsday",
+      "drop",
+      "film",
+      "first",
+      "mcu",
+      "monday",
+      "office",
+      "sees"
+     ]
+    },
+    {
+     "t": 1797909020.2243223,
+     "k": [
+      "378",
+      "avengers",
+      "box",
+      "collection",
+      "crore",
+      "crosses",
+      "doomsday",
+      "india",
+      "office"
+     ]
+    },
+    {
+     "t": 1797909067.5317283,
+     "k": [
+      "200",
+      "case",
+      "chandrasekhar",
+      "crore",
+      "extortion",
+      "nora",
+      "record",
+      "statement",
+      "sukesh",
+      "virtually"
+     ]
+    },
+    {
+     "t": 1797909067.5317366,
+     "k": [
+      "case",
+      "extortion",
+      "fatehi",
+      "nora",
+      "testify",
+      "virtually"
+     ]
     }
    ]
   },
@@ -3655,15 +3634,15 @@
     "272ad5be7c30ff22",
     "3c85a288c9e7f7dc",
     "e44907c327de5ed9",
-    "4b535f9964a98d3e"
+    "4b535f9964a98d3e",
+    "d30a9f2e5e42893a",
+    "1b722ac0085456c0",
+    "f318bfad8fc0c372",
+    "804bc01be9aa55e9",
+    "80eb76f02b636a54",
+    "105f01ec21d9b9b0"
    ],
    "titles": [
-    "Sky blue is the future of LG’s RGB LED TVs",
-    "LG debuts its next Micro RGB TV tech coming to CES 2027",
-    "Android 18 Beta features get server-side rollouts: Lockscreen app shortcuts, notification badges",
-    "Motorola plans foldable phone launch on January 6 at CES 2027",
-    "Genshin Impact Anastasya Tsaritsa Build and Teams",
-    "Android Canary 2612 factory images start appearing on Google’s servers (Updated)",
     "FBI Raid Defense Codes (December 2026)",
     "OpenAI says it has solved another million-dollar math problem",
     "The Fitbit Air never goes on sale, but there are still ways to save a few bucks",
@@ -4057,119 +4036,15 @@
     "Improve your Apple TV 4K experience by doing these simple things",
     "Matter of trust: Meta’s Muse AI agent tests India’s consent and payment rules",
     "Meta launches Muse Network, letting users' personal AI agents work together",
-    "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]"
+    "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]",
+    "FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents",
+    "Anthropic launches Claude 5.6 models with tighter safeguards",
+    "AI poses harder-to-predict risks for insurers in 2027",
+    "Why the difference between Ethernet cable types and categories matter",
+    "Apple's latest OS updates fix security flaw that 'may have been exploited'",
+    "What to know about an AI model that veered from directions to create an agent wedding"
    ],
    "stories": [
-    {
-     "t": 1797736627.9943984,
-     "k": [
-      "can",
-      "course",
-      "gta",
-      "make"
-     ]
-    },
-    {
-     "t": 1797736627.9944048,
-     "k": [
-      "can",
-      "claim",
-      "debate",
-      "epic",
-      "executives",
-      "games",
-      "gta",
-      "like",
-      "replicate",
-      "sparking"
-     ]
-    },
-    {
-     "t": 1797738399.9668815,
-     "k": [
-      "answer",
-      "ceo",
-      "displacement",
-      "higher",
-      "job",
-      "microsoft",
-      "mustafa",
-      "only",
-      "redistribution",
-      "suleyman",
-      "taxes",
-      "viable"
-     ]
-    },
-    {
-     "t": 1797738399.9668913,
-     "k": [
-      "basic",
-      "calls",
-      "ceo",
-      "displacement",
-      "higher",
-      "income",
-      "job",
-      "massive",
-      "microsoft",
-      "taxes",
-      "universal",
-      "warns"
-     ]
-    },
-    {
-     "t": 1797738421.0926273,
-     "k": [
-      "chips",
-      "microsoft",
-      "processing",
-      "sued",
-      "technology",
-      "used"
-     ]
-    },
-    {
-     "t": 1797738421.0926342,
-     "k": [
-      "chip",
-      "faces",
-      "lawsuit",
-      "microsoft",
-      "patent",
-      "processing",
-      "technology"
-     ]
-    },
-    {
-     "t": 1797738532.524587,
-     "k": [
-      "best",
-      "class",
-      "gemini",
-      "google",
-      "helium",
-      "high",
-      "intelligence",
-      "launches",
-      "touting",
-      "volume",
-      "workflows"
-     ]
-    },
-    {
-     "t": 1797738532.5245938,
-     "k": [
-      "efficiency",
-      "gemini",
-      "google",
-      "helium",
-      "high",
-      "launches",
-      "model",
-      "speed"
-     ]
-    },
     {
      "t": 1797745873.710775,
      "k": [
@@ -5170,6 +5045,108 @@
       "improvements",
       "system",
       "updates"
+     ]
+    },
+    {
+     "t": 1797909386.1483328,
+     "k": [
+      "anthropic",
+      "claude",
+      "launches",
+      "models",
+      "safeguards",
+      "tighter"
+     ]
+    },
+    {
+     "t": 1797909386.1483407,
+     "k": [
+      "anthropic",
+      "better",
+      "claude",
+      "coding",
+      "controls",
+      "features",
+      "models",
+      "professional",
+      "releases",
+      "safety"
+     ]
+    },
+    {
+     "t": 1797909403.576028,
+     "k": [
+      "between",
+      "cable",
+      "categories",
+      "difference",
+      "ethernet",
+      "matter",
+      "types"
+     ]
+    },
+    {
+     "t": 1797909403.5760355,
+     "k": [
+      "cable",
+      "categories",
+      "ethernet",
+      "types",
+      "understanding"
+     ]
+    },
+    {
+     "t": 1797909565.4909801,
+     "k": [
+      "apple",
+      "exploited",
+      "fix",
+      "flaw",
+      "latest",
+      "may",
+      "security",
+      "updates"
+     ]
+    },
+    {
+     "t": 1797909565.490988,
+     "k": [
+      "actively",
+      "apple",
+      "exploited",
+      "fix",
+      "flaw",
+      "ios",
+      "ipados",
+      "releases",
+      "security"
+     ]
+    },
+    {
+     "t": 1797909651.9779956,
+     "k": [
+      "agent",
+      "create",
+      "directions",
+      "know",
+      "model",
+      "veered",
+      "wedding"
+     ]
+    },
+    {
+     "t": 1797909651.9780037,
+     "k": [
+      "agents",
+      "create",
+      "experimental",
+      "off",
+      "openai",
+      "reports",
+      "task",
+      "veered",
+      "virtual",
+      "wedding"
      ]
     }
    ]
