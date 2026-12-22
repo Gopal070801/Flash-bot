@@ -1210,13 +1210,13 @@
     "806707c925c34c51",
     "31e1f44a3e0dd7f3",
     "33cf890b9648d4d3",
-    "43dc0826bfa74365"
+    "43dc0826bfa74365",
+    "1c8a47fa64364975",
+    "27cf4410d83415d1",
+    "f6e933e053f5fc85",
+    "6095b6cba5fec562"
    ],
    "titles": [
-    "Rang Barse (Film Version) | Bhai Tera Star Hai | Raghav Juyal | Amit T, Raghav C, Shilpa R, Kumaar",
-    "EXCLUSIVE: INSIDE Shah Rukh Khan's GRAND King bash for exhibitors: SRK screens 4 minutes of unseen footage, requests over 18,000 shows a day",
-    "CONFIRMED: Ajay Devgn-Akshay Kumar starrer Golmaal 5 trailer to be unveiled on December 18 in the presence of the ENTIRE star cast; here's what to expect at the GRAND launch event",
-    "‘Dune: Part Three’ Stars Anya Taylor-Joy, Timothée Chalamet & Zendaya Celebrate Theater Staff Ahead Of ‘Dunesday’",
     "Sex abuse charges refiled by prosecutors in New Mexico against Timothy Busfield",
     "Jamie Dornan Says Body Dysmorphia Has ‘Plagued Me’ for ‘My Whole Adult Life,’ But Now Realizes ‘It Doesn’t Matter’: ‘I’m Not Losing Out on Jobs for Being Too Skinny’ or ‘Too Fat’",
     "‘Her father is Shah Rukh Khan’: Ananya Panday says BFF Suhana Khan doesn't need her advice ahead of theatrical debut with King",
@@ -1612,7 +1612,11 @@
     "Hail Mary | Official Trailer | Kunchacko Boban, Suraj Venjaramoodu | Netflix India",
     "Roadies Rebirth | Streaming Friday & Saturday 7 PM | JioHotstar",
     "Feel-good vibes only | #MujhseDostiKaroge | #HrithikRoshan | #KareenaKapoor",
-    "KING: They Call Him King (Audio) | Shah Rukh Khan | Anirudh R, Diljit D, Heisenberg, Kumaar"
+    "KING: They Call Him King (Audio) | Shah Rukh Khan | Anirudh R, Diljit D, Heisenberg, Kumaar",
+    "Daddy Cool (King Version) (Audio) | Shah Rukh Khan | Sachin-Jigar, Arijit,Boney M,Shilpa,Kumaar",
+    "KING: Phambad (Audio) | Shah Rukh Khan | Sachin-Jigar,Nusrat FAK,Jyoti N,Divya K,Raja K,Kumaar",
+    "KING: Karo Swagat (Audio) | Shah Rukh Khan | Sachin-Jigar, Diljit D, Anirudh R, Kumaar, Heisenberg",
+    "KING: King Of Hearts (Audio) | Shah Rukh Khan | Sachin-Jigar, Emiway Bantai"
    ],
    "stories": [
     {
@@ -3652,22 +3656,22 @@
     "73718ec6f837737c",
     "13d1a4b612d662a7",
     "0af0e4b9faba7081",
-    "56d4fa745396f5d4"
+    "56d4fa745396f5d4",
+    "1d08c381c49b480b",
+    "ec48c28033a99858",
+    "9307d1323eb57948",
+    "51899092203be46d",
+    "53456defbf446181",
+    "04fa48a6563156d8",
+    "37a3b1449c80ea1e",
+    "0eb25838fefd1833",
+    "08c7eed0bb8094c4",
+    "1d1443ad36a5f00f",
+    "17566b917f0f2edf",
+    "aef7db83ddf69f37",
+    "c72e6985df0a93c0"
    ],
    "titles": [
-    "Google Fi says Super Network is now widely available for eligible Pixel phones",
-    "Inspur-linked firms shipped $4 billion in servers to ByteDance after US blacklist, records show",
-    "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
-    "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
-    "You can now edit your Bluesky posts",
-    "Someone put Android XR on an HTC Vive headset and I have a lot of questions",
-    "Spotify expands Audiobook Plus monthly limits with new 30-hour add-on",
-    "Roblox +1 Stand Evolution Codes (December 2026)",
-    "Android Canary 2612 rolling out with new Color filter",
-    "This $25 flashlight might be the ultimate stocking stuffer for EDC fans",
-    "Grimwilds Codes (December 2026)",
-    "Gemini desktop makes background automation free on Macs and adds new shortcut on Windows",
-    "YouTube spices up channels with new dynamic video banners",
     "New York Times enters AI content partnership with Google",
     "Australia says Big Tech failing to tackle AI-generated child sexual abuse material",
     "Which Android phones are most similar to the Motorola Signature 27?",
@@ -4054,135 +4058,22 @@
     "Nvidia scandal propels Congress to crack down on chip exports",
     "Samsung unveils 2027 soundbar lineup ahead of CES",
     "HP is nerfing battery life on some Chromebooks as it screens hardware for a dangerous flaw",
-    "Back up your Arc browser data now before tomorrow’s shutdown locks you out"
+    "Back up your Arc browser data now before tomorrow’s shutdown locks you out",
+    "AT&T, T-Mobile, and Verizon pick their first satellite partner to fight dead zones",
+    "Anthropic updates Claude's rules to better police AI",
+    "Samsung announces Exynos 2700: Here’s what the chip expected in the Galaxy S27 brings",
+    "Google Home now lets you create and refine automations by just describing what you want them to do",
+    "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+    "Epic Games bans the use of its game code and content for AI training",
+    "Ask Home now lets you talk to the Google Home app like it’s one of your smart devices",
+    "How the RAM crisis is destroying budget-friendly tech",
+    "Look out Mac mini: A Googlebook mini PC may be in development",
+    "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+    "Google fixes Gemini privacy flaw that could have exposed your chat titles to anyone watching",
+    "Some Samsung Galaxy phones are randomly playing music, and users can’t figure out why",
+    "Italy regulator probes Google and Microsoft over AI and Xbox gaming"
    ],
    "stories": [
-    {
-     "t": 1797779410.6959252,
-     "k": [
-      "here",
-      "older",
-      "parallel",
-      "pcs",
-      "port",
-      "used"
-     ]
-    },
-    {
-     "t": 1797779410.695932,
-     "k": [
-      "back",
-      "computing",
-      "legacy",
-      "look",
-      "parallel",
-      "port"
-     ]
-    },
-    {
-     "t": 1797781199.6735625,
-     "k": [
-      "icon",
-      "iphone",
-      "little",
-      "means",
-      "satellite",
-      "your"
-     ]
-    },
-    {
-     "t": 1797781199.6735704,
-     "k": [
-      "bar",
-      "icon",
-      "iphone",
-      "means",
-      "satellite",
-      "status",
-      "your"
-     ]
-    },
-    {
-     "t": 1797784820.1516159,
-     "k": [
-      "android",
-      "auto",
-      "broke",
-      "fixed",
-      "issue",
-      "samsung"
-     ]
-    },
-    {
-     "t": 1797784820.1516228,
-     "k": [
-      "android",
-      "auto",
-      "bug",
-      "connectivity",
-      "fixed",
-      "samsung"
-     ]
-    },
-    {
-     "t": 1797786610.6070375,
-     "k": [
-      "android",
-      "every",
-      "features",
-      "gmail",
-      "know",
-      "recent",
-      "should",
-      "user"
-     ]
-    },
-    {
-     "t": 1797786610.6070454,
-     "k": [
-      "android",
-      "code",
-      "features",
-      "gemini",
-      "gmail",
-      "including",
-      "recent",
-      "shortcuts",
-      "verification",
-      "writing"
-     ]
-    },
-    {
-     "t": 1797821254.9272506,
-     "k": [
-      "agents",
-      "called",
-      "daughter",
-      "down",
-      "experiment",
-      "get",
-      "married",
-      "model",
-      "openai",
-      "shuts",
-      "train"
-     ]
-    },
-    {
-     "t": 1797821254.9272573,
-     "k": [
-      "agents",
-      "child",
-      "experiment",
-      "get",
-      "halts",
-      "internal",
-      "married",
-      "model",
-      "openai",
-      "train"
-     ]
-    },
     {
      "t": 1797821261.379813,
      "k": [
@@ -5150,6 +5041,134 @@
       "urged",
       "users"
      ]
+    },
+    {
+     "t": 1797913248.8677356,
+     "k": [
+      "anthropic",
+      "better",
+      "claude",
+      "police",
+      "rules",
+      "updates"
+     ]
+    },
+    {
+     "t": 1797913248.867744,
+     "k": [
+      "actions",
+      "agent",
+      "anthropic",
+      "claude",
+      "manage",
+      "multi",
+      "rules",
+      "security",
+      "updates"
+     ]
+    },
+    {
+     "t": 1797913261.8582244,
+     "k": [
+      "amd",
+      "cards",
+      "graphics",
+      "hdmi",
+      "launches",
+      "linux",
+      "support"
+     ]
+    },
+    {
+     "t": 1797913261.8582318,
+     "k": [
+      "amd",
+      "apple",
+      "brings",
+      "chips",
+      "gpus",
+      "hdmi",
+      "kernel",
+      "linux",
+      "snapdragon",
+      "support",
+      "update"
+     ]
+    },
+    {
+     "t": 1797913330.6873116,
+     "k": [
+      "bans",
+      "code",
+      "content",
+      "epic",
+      "game",
+      "games",
+      "training",
+      "use"
+     ]
+    },
+    {
+     "t": 1797913330.6873183,
+     "k": [
+      "ban",
+      "content",
+      "epic",
+      "game",
+      "games",
+      "terms",
+      "training",
+      "updates"
+     ]
+    },
+    {
+     "t": 1797913472.3229973,
+     "k": [
+      "budget",
+      "crisis",
+      "destroying",
+      "friendly",
+      "ram",
+      "tech"
+     ]
+    },
+    {
+     "t": 1797913472.323004,
+     "k": [
+      "budget",
+      "driving",
+      "global",
+      "india",
+      "prices",
+      "ram",
+      "shortage",
+      "smartphones"
+     ]
+    },
+    {
+     "t": 1797913557.8325763,
+     "k": [
+      "gaming",
+      "google",
+      "italy",
+      "microsoft",
+      "probes",
+      "regulator",
+      "xbox"
+     ]
+    },
+    {
+     "t": 1797913557.832583,
+     "k": [
+      "changes",
+      "gaming",
+      "google",
+      "investigates",
+      "italy",
+      "microsoft",
+      "regulator",
+      "xbox"
+     ]
     }
    ]
   },
@@ -5906,10 +5925,10 @@
     "578510fbb6056e82",
     "c2bd8ef1e7e4d000",
     "06a6b08e85849c3d",
-    "f6219ec5170e70b8"
+    "f6219ec5170e70b8",
+    "9b861cc0141dd33e"
    ],
    "titles": [
-    "Liam Livingstone announces IPL retirement, just a month after being traded to CSK",
     "IPL Auction 2027 Live Updates: Overseas pacers, all-rounders in focus as 69 slots up for grabs in mini-auction",
     "IPL Auction 2027 LIVE Updates: Full list of sold, unsold players",
     "RCB LIVE Squad updates, IPL Auction 2027: Full list of players bought by Royal Challengers Bengaluru; slots left, purse remaining",
@@ -6308,41 +6327,10 @@
     "India eye another clean sweep as Harmanpreet continues purple patch",
     "Pooran appointed LSG captain",
     "South Africa vs India, 3rd Women’s ODI 2026 LIVE Streaming info — When, where to watch SA-W v IND-W?",
-    "Emotional tirade against Pakistan: Ramiz Raja says BCCI banning players for IPL retirement is a ‘natural fallout’"
+    "Emotional tirade against Pakistan: Ramiz Raja says BCCI banning players for IPL retirement is a ‘natural fallout’",
+    "He's the same as other batters: Sri Lanka captain Kusal Mendis downplays Vaibhav Sooryavanshi threat"
    ],
    "stories": [
-    {
-     "t": 1797673241.8347392,
-     "k": [
-      "haven",
-      "heard",
-      "him",
-      "ipl",
-      "jansen",
-      "kings",
-      "left",
-      "lurch",
-      "marco",
-      "ponting",
-      "punjab",
-      "reacts",
-      "retiring",
-      "ricky"
-     ]
-    },
-    {
-     "t": 1797673241.834749,
-     "k": [
-      "addresses",
-      "ipl",
-      "jansen",
-      "marco",
-      "ponting",
-      "retirement",
-      "ricky",
-      "sudden"
-     ]
-    },
     {
      "t": 1797685819.7920368,
      "k": [
@@ -7497,6 +7485,40 @@
       "ramiz",
       "reacts",
       "retiring"
+     ]
+    },
+    {
+     "t": 1797913706.7139072,
+     "k": [
+      "batters",
+      "captain",
+      "downplays",
+      "kusal",
+      "lanka",
+      "mendis",
+      "other",
+      "same",
+      "sooryavanshi",
+      "sri",
+      "threat",
+      "vaibhav"
+     ]
+    },
+    {
+     "t": 1797913706.7139156,
+     "k": [
+      "ahead",
+      "dismisses",
+      "kusal",
+      "lanka",
+      "mendis",
+      "series",
+      "skipper",
+      "sooryavanshi",
+      "sri",
+      "t20i",
+      "threat",
+      "vaibhav"
      ]
     }
    ]
