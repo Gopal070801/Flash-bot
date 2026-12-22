@@ -3720,11 +3720,11 @@
     "3f4db20b6296d15f",
     "4fcc5645f845a5a8",
     "c90590be49d44005",
-    "d3fd675675ad851c"
+    "d3fd675675ad851c",
+    "0bbec49c456e9149",
+    "9b2123d5a29c5c0e"
    ],
    "titles": [
-    "Google’s new Lyria 4 lets you turn an audio sample into a full song",
-    "Australia probes criminal links to cyberattacks, PM Albanese urges AI safeguards",
     "Fortnite Could Soon Be Playable in Your Browser, but There’s a Catch",
     "Watch Dogs Legion Could Make a Comeback in 2027 with a Packed Director’s Cut Edition",
     "NASA probe reveals a heliosphere structure we've never seen before",
@@ -4122,7 +4122,9 @@
     "Google releases Antigravity app on Android and iPhone",
     "Android 18 could let apps open your phone’s built-in screen recorder",
     "The Legend of Zelda Movie Trailer Released, Shows First Look at Live-Action Hyrule Castle",
-    "Google Pixel 10 drops to a record-low $499 on Amazon"
+    "Google Pixel 10 drops to a record-low $499 on Amazon",
+    "JBL Clip 4 returns to its record-low price with 50% off",
+    "Apple Watch SE 3 with cellular returns to its record-low $259"
    ],
    "stories": [
     {
@@ -5981,11 +5983,11 @@
     "1f02a273b934d52e",
     "d5af2caf6fe7865f",
     "d6a62e1aa91a76d1",
-    "44b78ec4caf144f6"
+    "44b78ec4caf144f6",
+    "d926e4b86f5e0008",
+    "61c601649b8c1c68"
    ],
    "titles": [
-    "LSG LIVE Squad updates, IPL Auction 2027: Full list of players bought by Lucknow Super Giants; slots remaining, purse left",
-    "LSG LIVE Squad updates, IPL Auction 2027: Full list of players bought by Lucknow Super Giants; slots remaining, purse left",
     "GT LIVE Squad updates, IPL Auction 2027: Full list of players bought by Gujarat Titans; slots remaining, purse left",
     "GT LIVE Squad updates, IPL Auction 2027: Full list of players bought by Gujarat Titans; slots remaining, purse left",
     "RR LIVE Squad updates, IPL Auction 2027: Full list of players bought by Rajasthan Royals; slots remaining, purse left",
@@ -6383,34 +6385,11 @@
     "Vaibhav Sooryavanshi makes home T20I debut as India bowl first",
     "Cricket is slowly turning into a sixes game: Nikin Jose  reinventing on and off the field",
     "Smriti Mandhana equals Meg Lanning record for most hundreds in Women’s ODI cricket",
-    "Indian sports wrap, December 22: Dhoni says India has potential on global gaming stage"
+    "Indian sports wrap, December 22: Dhoni says India has potential on global gaming stage",
+    "Abhishek Sharma smashes 32 runs in one over off Maheesh Theekshana",
+    "Smriti Mandhana draws level with Meg Lanning for most centuries in women's ODI history"
    ],
    "stories": [
-    {
-     "t": 1797700237.9029882,
-     "k": [
-      "ahmedabad",
-      "done",
-      "gill",
-      "kohli",
-      "show"
-     ]
-    },
-    {
-     "t": 1797700237.9029987,
-     "k": [
-      "centuries",
-      "gill",
-      "guide",
-      "india",
-      "kohli",
-      "lanka",
-      "odi",
-      "series",
-      "sri",
-      "win"
-     ]
-    },
     {
      "t": 1797700244.5406823,
      "k": [
@@ -7578,6 +7557,31 @@
       "record",
       "smriti",
       "women"
+     ]
+    },
+    {
+     "t": 1797954038.184734,
+     "k": [
+      "abhishek",
+      "maheesh",
+      "off",
+      "runs",
+      "sharma",
+      "smashes",
+      "theekshana"
+     ]
+    },
+    {
+     "t": 1797954038.1847432,
+     "k": [
+      "abhishek",
+      "against",
+      "lanka",
+      "runs",
+      "sharma",
+      "single",
+      "smashes",
+      "sri"
      ]
     }
    ]
