@@ -1251,11 +1251,11 @@
     "ae585b781fd09bff",
     "c7028434a42b82e9",
     "06d6027055953037",
-    "821814bfd45647ef"
+    "821814bfd45647ef",
+    "6d4ec3dcd5d20964",
+    "248d51f5d3d8d2b3"
    ],
    "titles": [
-    "Raising The Cannons | Sneak Peek | Netflix",
-    "Eetha box office collection day 13: Shraddha Kapoor's film crosses  ₹100 crore despite midweek dip, trails Chhaava and Stree 2",
     "Maatrubhumi box office collection day 13: Salman Khan film takes another blow midweek, earns just  ₹45 lakh and remains far from  ₹50 crore mark",
     "Untold: One Giant Upset | Sneak Peek | Netflix",
     "Dune 3 India Box Office Day 1 Advance Booking: 72.9K Sold Tickets, Only 31 Lakh Away From Surpassing Dune 2’s Opening Before FDFS!",
@@ -1653,59 +1653,11 @@
     "Avengers: Doomsday India Box Office Day 5: Crashes 74% From Sunday, Yet Surpasses Avengers: Endgame On Its First Monday!",
     "Vishnu Vishal recalls losing Rs 4.5 crore after trusting filmmaker",
     "Dulquer Salmaan and Satvika Veeravalli's Aakasamlo Oka Tara gets OTT release date on Netflix after  ₹80 crore box office run, glowing reviews",
-    "Athimanoharam Box Office Day 1 Advance Booking (2 Days To Go): Already At 57% Of Thudarum’s Opening Day Collection!"
+    "Athimanoharam Box Office Day 1 Advance Booking (2 Days To Go): Already At 57% Of Thudarum’s Opening Day Collection!",
+    "Ravinder Chandrasekar breaks silence after bail in Rs 8.84 crore fraud case",
+    "Eetha Box Office Day 18: Shraddha Kapoor Surpasses Crew & Gangubai Kathiawadi As 6th Most Profitable Female-Led Film Post-COVID!"
    ],
    "stories": [
-    {
-     "t": 1797828363.294951,
-     "k": [
-      "crosses",
-      "day",
-      "globally",
-      "khan",
-      "maatrubhumi",
-      "salman",
-      "starrer"
-     ]
-    },
-    {
-     "t": 1797828363.29496,
-     "k": [
-      "box",
-      "crore",
-      "crosses",
-      "day",
-      "khan",
-      "maatrubhumi",
-      "office",
-      "salman",
-      "starrer",
-      "worldwide"
-     ]
-    },
-    {
-     "t": 1797829802.9384303,
-     "k": [
-      "chaitanya",
-      "date",
-      "naga",
-      "ott",
-      "release",
-      "vrushakarma"
-     ]
-    },
-    {
-     "t": 1797829802.9384391,
-     "k": [
-      "announced",
-      "chaitanya",
-      "date",
-      "naga",
-      "ott",
-      "release",
-      "vrushakarma"
-     ]
-    },
     {
      "t": 1797829810.067928,
      "k": [
@@ -2889,6 +2841,70 @@
       "satvika",
       "tara",
       "veeravalli"
+     ]
+    },
+    {
+     "t": 1797937800.3143508,
+     "k": [
+      "bail",
+      "breaks",
+      "case",
+      "chandrasekar",
+      "crore",
+      "fraud",
+      "ravinder",
+      "silence"
+     ]
+    },
+    {
+     "t": 1797937800.3143601,
+     "k": [
+      "case",
+      "chandrasekar",
+      "denies",
+      "film",
+      "fraud",
+      "involvement",
+      "producer",
+      "ravinder"
+     ]
+    },
+    {
+     "t": 1797937805.8568637,
+     "k": [
+      "6th",
+      "box",
+      "covid",
+      "crew",
+      "day",
+      "eetha",
+      "female",
+      "film",
+      "gangubai",
+      "kapoor",
+      "kathiawadi",
+      "led",
+      "office",
+      "post",
+      "profitable",
+      "shraddha",
+      "surpasses"
+     ]
+    },
+    {
+     "t": 1797937805.856874,
+     "k": [
+      "6th",
+      "becomes",
+      "covid",
+      "eetha",
+      "female",
+      "film",
+      "kapoor",
+      "led",
+      "post",
+      "profitable",
+      "shraddha"
      ]
     }
    ]
