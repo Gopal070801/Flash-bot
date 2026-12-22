@@ -1194,14 +1194,14 @@
     "80030ed432f0bfe3",
     "41cdd50311f7d1fb",
     "c7250383c0f8f7e5",
-    "e1d3c211a995dd0a"
+    "e1d3c211a995dd0a",
+    "260e1fcca51437e4",
+    "063306c2369ef017",
+    "97fcb0b1cde89b98",
+    "789afa181333bf18",
+    "ebbe4dfe03cc5753"
    ],
    "titles": [
-    "The Beginning [Telugu] Out Now | Kantara | Rishab Shetty | Shine Shetty  | Hombale Films",
-    "The Beginning [Kannada] Out Now | Kantara| Rishab Shetty  | Shine Shetty  | Hombale Films",
-    "The Beginning [Malayalam] Out Now | Kantara |Rishab Shetty | Kishore Kumar |Hombale Films",
-    "The Beginning [Hindi ] Out Now | Kantara | Rishab Shetty | Shine Shetty | Hombale Films",
-    "The Beginning [Tamil ] Out Now | Kantara | Rishab Shetty | Shine Shetty | Hombale Films",
     "The Beginning [Tamil ] | Kantara | Rishab Shetty | Shine Shetty | Hombale Films",
     "The Beginning [Hindi ] | Kantara | Rishab Shetty | Shine Shetty | Hombale Films",
     "The Beginning [Malayalam] |  Kantara |Rishab Shetty | Kishore Kumar |Hombale Films",
@@ -1596,101 +1596,14 @@
     "Asif Ali Shine Tom Chacko and Bobby Kurian Feature in Kottayam Belt First Look",
     "Shraddha Kapoor Turns Producer With Rahul Mody Launches Laddoo Studios",
     "Lance James Henriksen, actor of 'Aliens', 'The Terminator' passes away at 86",
-    "Dune Part Three box office collection day 4: Timothée Chalamet and Zendaya film shows expected dip, collects  ₹2 crore"
+    "Dune Part Three box office collection day 4: Timothée Chalamet and Zendaya film shows expected dip, collects  ₹2 crore",
+    "Shah Rukh Khan's film gets first-ever 5:30 AM show",
+    "'Doomsday' crosses Rs 450 crore; surpasses 'Endgame’ lifetime haul",
+    "Mr. Beaufort Interrupts James and Ruby’s Moment | Maxton Hall Season 3 | Clip | Prime Video",
+    "‘Project Hail Mary’: Read The Screenplay That Turned A Mission To Save Humanity Into An Intergalactic Buddy Comedy, And A Blockbuster",
+    "Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date"
    ],
    "stories": [
-    {
-     "t": 1797747236.0267444,
-     "k": [
-      "500m",
-      "america",
-      "avengers",
-      "biggest",
-      "box",
-      "day",
-      "doomsday",
-      "history",
-      "makes",
-      "north",
-      "office",
-      "opening",
-      "past",
-      "storms",
-      "time",
-      "worldwide"
-     ]
-    },
-    {
-     "t": 1797747236.026754,
-     "k": [
-      "avengers",
-      "box",
-      "doomsday",
-      "historic",
-      "office",
-      "records",
-      "sets"
-     ]
-    },
-    {
-     "t": 1797747258.0339909,
-     "k": [
-      "actors",
-      "chalamet",
-      "davidson",
-      "duo",
-      "mob",
-      "parody",
-      "pete",
-      "rap",
-      "reunite",
-      "snl",
-      "timoth",
-      "variety",
-      "xan"
-     ]
-    },
-    {
-     "t": 1797747258.0340014,
-     "k": [
-      "actors",
-      "back",
-      "bring",
-      "chalamet",
-      "davidson",
-      "duo",
-      "mob",
-      "parody",
-      "pete",
-      "rap",
-      "snl",
-      "timoth",
-      "xan"
-     ]
-    },
-    {
-     "t": 1797747289.4299932,
-     "k": [
-      "bite",
-      "day",
-      "jumps",
-      "love",
-      "santhanam",
-      "starrer"
-     ]
-    },
-    {
-     "t": 1797747289.4300005,
-     "k": [
-      "bite",
-      "day",
-      "growth",
-      "love",
-      "massive",
-      "santhanam",
-      "sees"
-     ]
-    },
     {
      "t": 1797747406.9667804,
      "k": [
@@ -2912,6 +2825,90 @@
       "shine",
       "tom"
      ]
+    },
+    {
+     "t": 1797907237.8723543,
+     "k": [
+      "450",
+      "crore",
+      "crosses",
+      "doomsday",
+      "endgame",
+      "haul",
+      "lifetime",
+      "surpasses"
+     ]
+    },
+    {
+     "t": 1797907237.8723657,
+     "k": [
+      "450",
+      "avengers",
+      "crore",
+      "doomsday",
+      "haul",
+      "records",
+      "smashes"
+     ]
+    },
+    {
+     "t": 1797907376.396002,
+     "k": [
+      "blockbuster",
+      "buddy",
+      "comedy",
+      "hail",
+      "humanity",
+      "intergalactic",
+      "mary",
+      "mission",
+      "project",
+      "read",
+      "save",
+      "screenplay",
+      "turned"
+     ]
+    },
+    {
+     "t": 1797907376.3960118,
+     "k": [
+      "box",
+      "hail",
+      "mary",
+      "office",
+      "project",
+      "script",
+      "spotlight",
+      "success"
+     ]
+    },
+    {
+     "t": 1797907465.282427,
+     "k": [
+      "date",
+      "gets",
+      "hbo",
+      "max",
+      "pattinson",
+      "primetime",
+      "release",
+      "robert",
+      "streaming"
+     ]
+    },
+    {
+     "t": 1797907465.2824368,
+     "k": [
+      "date",
+      "gets",
+      "hbo",
+      "max",
+      "pattinson",
+      "primetime",
+      "robert",
+      "starrer",
+      "streaming"
+     ]
     }
    ]
   },
@@ -3649,18 +3646,18 @@
     "b273ee46865f1daa",
     "20ec032dfcadb5b1",
     "f4a5284c02b756eb",
-    "371a2e7b67912a5c"
+    "371a2e7b67912a5c",
+    "8bb38f537ffcc001",
+    "859a6ef5ca0c80cb",
+    "7238a75466f33de9",
+    "ac592b99bb36bdf5",
+    "28aa24c943076f34",
+    "272ad5be7c30ff22",
+    "3c85a288c9e7f7dc",
+    "e44907c327de5ed9",
+    "4b535f9964a98d3e"
    ],
    "titles": [
-    "Fujifilm issues warning as vibe-coded firmware goes viral",
-    "Samsung Galaxy Buds 4 drop to a record-low price on Amazon",
-    "Batman Arkham Shadow’s developer is back and better than ever, and Lumines Arise for Meta Quest is just the start",
-    "UK orders Meta to let rival AI agents on WhatsApp",
-    "Apple Watch’s planned listening features paused: What are Siri Recap and Live Rewind, and why are they delayed?",
-    "Save $60 on the Anker Prime Power Bank 20K, back at its record low",
-    "Apple Music introduces Selfie Sing",
-    "Apple begins Mac mini final assembly in Houston",
-    "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: report",
     "Sky blue is the future of LG’s RGB LED TVs",
     "LG debuts its next Micro RGB TV tech coming to CES 2027",
     "Android 18 Beta features get server-side rollouts: Lockscreen app shortcuts, notification badges",
@@ -4051,123 +4048,18 @@
     "Infinix INBOOK Air i3 launched in India with 13th Gen Intel Core i3 processor and 8GB RAM: check price, specifications",
     "Lava Shark 3 5G launched in India with 6,000mAh battery and 120Hz display: price, specifications",
     "CES 2027: What to expect from the world’s biggest tech expo?",
-    "SoundPEATS Air 5 Pro Plus hit a record low at 49% off"
+    "SoundPEATS Air 5 Pro Plus hit a record low at 49% off",
+    "HSR 4.8 Release Date and Time (Countdown Timer)",
+    "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+    "Anthropic opens Claude's safety training process, acknowledges limits in AI testing",
+    "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
+    "5 reasons you should start using a VPN",
+    "Improve your Apple TV 4K experience by doing these simple things",
+    "Matter of trust: Meta’s Muse AI agent tests India’s consent and payment rules",
+    "Meta launches Muse Network, letting users' personal AI agents work together",
+    "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]"
    ],
    "stories": [
-    {
-     "t": 1797735157.9788127,
-     "k": [
-      "can",
-      "clicks",
-      "delete",
-      "emails",
-      "few",
-      "icloud",
-      "mass",
-      "only",
-      "you",
-      "your"
-     ]
-    },
-    {
-     "t": 1797735157.9788196,
-     "k": [
-      "app",
-      "apple",
-      "delete",
-      "emails",
-      "icloud",
-      "lets",
-      "mail",
-      "mass",
-      "messages",
-      "senders",
-      "specific",
-      "users"
-     ]
-    },
-    {
-     "t": 1797736326.1654015,
-     "k": [
-      "cursor",
-      "keeps",
-      "macbook",
-      "moving",
-      "own",
-      "your"
-     ]
-    },
-    {
-     "t": 1797736326.1654093,
-     "k": [
-      "cursor",
-      "macbook",
-      "moving",
-      "own",
-      "steps",
-      "troubleshooting"
-     ]
-    },
-    {
-     "t": 1797736342.80496,
-     "k": [
-      "accidentally",
-      "android",
-      "apps",
-      "asleep",
-      "can",
-      "fall",
-      "playback",
-      "stop",
-      "these",
-      "video",
-      "you"
-     ]
-    },
-    {
-     "t": 1797736342.804967,
-     "k": [
-      "android",
-      "apps",
-      "asleep",
-      "automatically",
-      "fall",
-      "playback",
-      "stop",
-      "video",
-      "you"
-     ]
-    },
-    {
-     "t": 1797736484.056575,
-     "k": [
-      "children",
-      "considering",
-      "curbs",
-      "draft",
-      "finalised",
-      "guidelines",
-      "media",
-      "ncpcr",
-      "social",
-      "stakeholders"
-     ]
-    },
-    {
-     "t": 1797736484.056582,
-     "k": [
-      "children",
-      "draft",
-      "finalises",
-      "gaming",
-      "guidelines",
-      "india",
-      "media",
-      "ncpcr",
-      "regulate",
-      "social"
-     ]
-    },
     {
      "t": 1797736627.9943984,
      "k": [
@@ -5172,6 +5064,113 @@
       "infinix",
       "launched"
      ]
+    },
+    {
+     "t": 1797907630.5092034,
+     "k": [
+      "countdown",
+      "date",
+      "hsr",
+      "release",
+      "time",
+      "timer"
+     ]
+    },
+    {
+     "t": 1797907630.5092123,
+     "k": [
+      "collab",
+      "details",
+      "honkai",
+      "hsr",
+      "rail",
+      "release",
+      "star",
+      "update",
+      "zzz"
+     ]
+    },
+    {
+     "t": 1797907758.7583015,
+     "k": [
+      "agent",
+      "consent",
+      "india",
+      "matter",
+      "meta",
+      "muse",
+      "payment",
+      "rules",
+      "tests",
+      "trust"
+     ]
+    },
+    {
+     "t": 1797907758.7583117,
+     "k": [
+      "agent",
+      "india",
+      "launches",
+      "meta",
+      "muse",
+      "payment",
+      "privacy",
+      "questions",
+      "raising",
+      "regulatory"
+     ]
+    },
+    {
+     "t": 1797907805.1774309,
+     "k": [
+      "agents",
+      "launches",
+      "letting",
+      "meta",
+      "muse",
+      "network",
+      "personal",
+      "together",
+      "users",
+      "work"
+     ]
+    },
+    {
+     "t": 1797907805.1774392,
+     "k": [
+      "agent",
+      "collaboration",
+      "introduces",
+      "meta",
+      "muse",
+      "network"
+     ]
+    },
+    {
+     "t": 1797907942.925258,
+     "k": [
+      "2026",
+      "android",
+      "december",
+      "google",
+      "pairing",
+      "system",
+      "transitive",
+      "updates"
+     ]
+    },
+    {
+     "t": 1797907942.925268,
+     "k": [
+      "2026",
+      "android",
+      "connectivity",
+      "december",
+      "features",
+      "improvements",
+      "system",
+      "updates"
+     ]
     }
    ]
   },
@@ -5926,11 +5925,11 @@
     "5ecb2c7d4cb5ada4",
     "ef72a376e9788d8e",
     "578510fbb6056e82",
-    "c2bd8ef1e7e4d000"
+    "c2bd8ef1e7e4d000",
+    "06a6b08e85849c3d",
+    "f6219ec5170e70b8"
    ],
    "titles": [
-    "IPL 2027 auction: Updated list of players set to go under the hammer in Goa",
-    "IPL Auction 2027 Live Updates: 68 slots up for grabs in mini-auction; Check team-wise purse left",
     "Liam Livingstone announces IPL retirement, just a month after being traded to CSK",
     "IPL Auction 2027 Live Updates: Overseas pacers, all-rounders in focus as 69 slots up for grabs in mini-auction",
     "IPL Auction 2027 LIVE Updates: Full list of sold, unsold players",
@@ -6328,44 +6327,11 @@
     "Santner joins New Zealand squad for Melbourne, Patel heads to Super Smash",
     "Ben Stokes appointed Kolkata Knight Riders captain for IPL 2027",
     "India eye another clean sweep as Harmanpreet continues purple patch",
-    "Pooran appointed LSG captain"
+    "Pooran appointed LSG captain",
+    "South Africa vs India, 3rd Women’s ODI 2026 LIVE Streaming info — When, where to watch SA-W v IND-W?",
+    "Emotional tirade against Pakistan: Ramiz Raja says BCCI banning players for IPL retirement is a ‘natural fallout’"
    ],
    "stories": [
-    {
-     "t": 1797673232.5417314,
-     "k": [
-      "3rd",
-      "breaks",
-      "fifty",
-      "india",
-      "jadeja",
-      "kamindu",
-      "lanka",
-      "live",
-      "nissanka",
-      "odi",
-      "partnership",
-      "score",
-      "scores",
-      "snares",
-      "sri"
-     ]
-    },
-    {
-     "t": 1797673232.5417445,
-     "k": [
-      "3rd",
-      "fifty",
-      "india",
-      "lanka",
-      "nissanka",
-      "odi",
-      "pathum",
-      "progress",
-      "scores",
-      "sri"
-     ]
-    },
     {
      "t": 1797673241.8347392,
      "k": [
@@ -7520,6 +7486,38 @@
       "sweep",
       "third",
       "women"
+     ]
+    },
+    {
+     "t": 1797908120.7067313,
+     "k": [
+      "against",
+      "banning",
+      "bcci",
+      "emotional",
+      "fallout",
+      "ipl",
+      "natural",
+      "pakistan",
+      "players",
+      "raja",
+      "ramiz",
+      "retirement",
+      "tirade"
+     ]
+    },
+    {
+     "t": 1797908120.7067416,
+     "k": [
+      "action",
+      "against",
+      "bcci",
+      "ipl",
+      "players",
+      "raja",
+      "ramiz",
+      "reacts",
+      "retiring"
      ]
     }
    ]
