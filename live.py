@@ -33,11 +33,11 @@ def get(url):
     return r.json()
 
 
-def note(text):
+def note(text, fmt_html=False):
     print(text)
     if OWNER:
         try:
-            tg("sendMessage", chat_id=OWNER, text=text[:3900])
+            tg("sendMessage", chat_id=OWNER, text=text[:3900], **({"parse_mode": "HTML"} if fmt_html else {}))
         except Exception as e:
             print(e)
 
@@ -160,9 +160,16 @@ def main():
     found = {m["ev"]: m for m in evs}
     picks = [m for m in evs if m["ev"] in live or (wanted(m) and m["state"] == "in" and any(re.search(r"\d", s) for _, s in m["teams"]))]
     if DRY and not picks:  # test: koi bhi live match dikha do
-        picks = [m for m in evs if m["state"] == "in"][:1]
+        started = [m for m in evs if m["state"] == "in" and any(re.search(r"\d", s) for _, s in m["teams"])]
+        for m in started[:6]:  # aisa match dhundo jisme batters milte hon
+            picks = [m]
+            try:
+                if batters(get(SUMMARY.format(lg=m["lg"], ev=m["ev"]))):
+                    break
+            except Exception as ex:
+                print(ex)
         if not picks:
-            note("live dry-run: abhi duniya mein koi match live nahi mila")
+            note("live dry-run: abhi koi match aisa nahi jisme score shuru hua ho, thodi der baad chalao")
     for ev, rec in live.items():
         if ev not in found:
             picks.append({"ev": ev, "lg": rec["lg"], "gone": True})
@@ -181,7 +188,7 @@ def main():
         rec = live.get(ev)
         debug = f"batters nahi mile. error: {err or '-'} | keys: {list(summ)[:12]} | cards: {[c.get('headline') for c in summ.get('matchcards') or []]}"
         if DRY:
-            note("🧪 DRY LIVE\n" + render(m, bats) + ("" if bats else "\n\n" + debug))
+            note("🧪 DRY LIVE\n" + render(m, bats) + ("" if bats else "\n\n" + html.escape(debug)), True)
             continue
         if m["state"] == "post":
             if rec:

@@ -371,6 +371,10 @@ def fetch_source(src):
         for e in feedparser.parse(r.content).entries[:40]:
             pub = datetime(*e.published_parsed[:6], tzinfo=timezone.utc) if e.get("published_parsed") else None
             summ = BeautifulSoup(e.get("summary", ""), "html.parser").get_text(" ", strip=True)
+            now = datetime.now(timezone.utc)
+            if pub and pub > now:  # kuch feeds IST time ko GMT likhte hain
+                ist = pub - timedelta(hours=5, minutes=30)
+                pub = ist if ist <= now else now
             out.append({"title": e.get("title", "").strip(), "link": e.get("link", "").strip(), "summary": summ, "pub": pub,
                         "image": feed_image(e), "author": e.get("author", "")})
     elif src["type"] == "json":
