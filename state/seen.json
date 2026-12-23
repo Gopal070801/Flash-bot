@@ -1361,10 +1361,10 @@
     "e54ea4cdf7c5abd5",
     "6f56f7bd7374fcce",
     "46ec8af6348d3d38",
-    "f2431b2dfaa73617"
+    "f2431b2dfaa73617",
+    "03b3eca513461e26"
    ],
    "titles": [
-    "The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier",
     "Mona Singh: Women should be written as individuals, not just around their relationships with men",
     "South Indian stars with no lead release in 2026: Mahesh Babu, Kamal Haasan and others",
     "Amitabh Bachchan recalls meeting Lionel Messi, Cristiano Ronaldo, Neymar; says many Indians would be envious",
@@ -1763,37 +1763,10 @@
     "Clint Eastwood’s love story: Hollywood icon's final years with Christina Sandera",
     "Box Office: Shraddha Kapoor Hits 2000 Crore Milestone In Her Career With 1000 Crore Profit & 65% Success Ratio – Decoding Her ROI Journey!",
     "Avengers: Doomsday India Box Office Day 6: Knocks Down Avatar: The Way Of Water, Becomes Hollywood’s 2nd Highest-Grossing Film",
-    "The Trust documentary: King Charles and Idris Elba join viral trend"
+    "The Trust documentary: King Charles and Idris Elba join viral trend",
+    "Dune 3 Box Office: Becomes The Fastest Film In The Franchise To Cross $200 Million Worldwide!"
    ],
    "stories": [
-    {
-     "t": 1797916847.3780353,
-     "k": [
-      "cut",
-      "december",
-      "film",
-      "gets",
-      "kabali",
-      "rajinikanth",
-      "release",
-      "returns",
-      "shorter",
-      "starrer",
-      "theatres",
-      "years"
-     ]
-    },
-    {
-     "t": 1797916847.3780432,
-     "k": [
-      "cut",
-      "kabali",
-      "rajinikanth",
-      "release",
-      "shorter",
-      "theatres"
-     ]
-    },
     {
      "t": 1797916993.0420594,
      "k": [
@@ -2985,6 +2958,33 @@
       "netflix",
       "team",
       "trust"
+     ]
+    },
+    {
+     "t": 1798020616.237134,
+     "k": [
+      "200",
+      "becomes",
+      "box",
+      "cross",
+      "dune",
+      "fastest",
+      "film",
+      "franchise",
+      "million",
+      "office",
+      "worldwide"
+     ]
+    },
+    {
+     "t": 1798020616.2371442,
+     "k": [
+      "200",
+      "dune",
+      "globally",
+      "hits",
+      "milestone",
+      "million"
      ]
     }
    ]
@@ -6139,10 +6139,10 @@
     "e868ef28524cba1a",
     "b6daa71b2c3deef2",
     "d2094d76077ebe2f",
-    "689a2d90e66bdb5f"
+    "689a2d90e66bdb5f",
+    "cd4a41ffc5c07cb4"
    ],
    "titles": [
-    "Livingstone retires from IPL, signs multi-year deal with Karachi Kings",
     "IPL 2027 mini-auction: Ben Stokes, Shai Hope go to KKR; Nathan Smith to CSK",
     "Deepak Chahar sold to Lucknow Super Giants for Rs. 4 crore in IPL 2027 auction",
     "Deepak Chahar sold to Lucknow Super Giants for Rs. 4 crore in IPL 2027 auction",
@@ -6541,36 +6541,10 @@
     "Aditya Mittal-led group completes acquisition of Rajasthan Royals",
     "Rajasthan Royals officially change ownership as Aditya Mittal takes charge, Adar Poonawalla acquires 19% stake",
     "‘Only one way to stop them’: Pathan’s suggestion to limit Sooryavanshi-Abhishek onslaught",
-    "SA-W vs IND-W: Smriti Mandhana equals Meg Lanning’s record as India sweeps series in South Africa"
+    "SA-W vs IND-W: Smriti Mandhana equals Meg Lanning’s record as India sweeps series in South Africa",
+    "‘I don't want to be seen as someone who just played leagues’: Marco Jansen on choosing South Africa over IPL"
    ],
    "stories": [
-    {
-     "t": 1797745886.0332236,
-     "k": [
-      "azharuddin",
-      "class",
-      "different",
-      "mohammed",
-      "picks",
-      "sachin",
-      "sooryavanshi",
-      "tendulkar",
-      "vaibhav"
-     ]
-    },
-    {
-     "t": 1797745886.0332353,
-     "k": [
-      "azharuddin",
-      "backs",
-      "comparison",
-      "mohammed",
-      "sachin",
-      "sooryavanshi",
-      "tendulkar",
-      "vaibhav"
-     ]
-    },
     {
      "t": 1797754226.312592,
      "k": [
@@ -7729,6 +7703,39 @@
       "mittal",
       "rajasthan",
       "royals"
+     ]
+    },
+    {
+     "t": 1798020637.8530662,
+     "k": [
+      "africa",
+      "choosing",
+      "don",
+      "ipl",
+      "jansen",
+      "leagues",
+      "marco",
+      "played",
+      "seen",
+      "someone",
+      "south",
+      "want"
+     ]
+    },
+    {
+     "t": 1798020637.8530772,
+     "k": [
+      "africa",
+      "choose",
+      "contract",
+      "decision",
+      "explains",
+      "ipl",
+      "jansen",
+      "kings",
+      "marco",
+      "punjab",
+      "south"
      ]
     }
    ]
