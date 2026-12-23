@@ -1342,10 +1342,10 @@
     "b324f80f72d67763",
     "114538b5d9700cf9",
     "0c908b6aef38c113",
-    "442683dd5e3ecdc4"
+    "442683dd5e3ecdc4",
+    "8555a507579e3b1a"
    ],
    "titles": [
-    "King Overseas Box Office Pre-Sales: Gathers Momentum With Over 55K Tickets Booked For Premiere Shows & Opening Day",
     "Udta Teer | Official Trailer | Ayushmann Khurrana, Sara Ali Khan | Netflix India",
     "Axl Rose’s rep says ‘physical boundary was crossed’ by fan after viral altercation with singer",
     "Eetha Worldwide Box Office Day 13: Surpasses Munjya & Baaghi To Hit Next Global Milestones For Maddock Films & Shraddha Kapoor!",
@@ -1744,38 +1744,10 @@
     "Team #FamilyPack Shares Fun & Excitement with Vijayawada Media | Sree Vishnu | Sakkshi Mhadolkar",
     "Clint Eastwood Was the Last of the Hollywood Demigods",
     "Hollywood legend Clint Eastwood passes away at 96",
-    "Clint Eastwood Dies: Oscar-Winning Hollywood Icon Behind Dirty Harry, Spaghetti Westerns & The Directorial Masterpiece ‘Unforgiven’ Was 96"
+    "Clint Eastwood Dies: Oscar-Winning Hollywood Icon Behind Dirty Harry, Spaghetti Westerns & The Directorial Masterpiece ‘Unforgiven’ Was 96",
+    "Beparwah: Makers unveil Ahaan Panday’s character poster"
    ],
    "stories": [
-    {
-     "t": 1797909006.5889282,
-     "k": [
-      "150m",
-      "box",
-      "carol",
-      "christmas",
-      "crosses",
-      "defies",
-      "depp",
-      "ebenezer",
-      "johnny",
-      "milestone",
-      "odds",
-      "office",
-      "worldwide"
-     ]
-    },
-    {
-     "t": 1797909006.5889373,
-     "k": [
-      "150",
-      "crosses",
-      "ebenezer",
-      "milestone",
-      "million",
-      "worldwide"
-     ]
-    },
     {
      "t": 1797909020.2243133,
      "k": [
@@ -2966,6 +2938,30 @@
       "final",
       "juror",
       "reflecting"
+     ]
+    },
+    {
+     "t": 1798008006.6292117,
+     "k": [
+      "ahaan",
+      "beparwah",
+      "character",
+      "makers",
+      "panday",
+      "poster",
+      "unveil"
+     ]
+    },
+    {
+     "t": 1798008006.6292229,
+     "k": [
+      "ahaan",
+      "beparwah",
+      "character",
+      "first",
+      "panday",
+      "poster",
+      "released"
      ]
     }
    ]
@@ -6096,11 +6092,11 @@
     "69ee283b4e2535d2",
     "ad2cc5f452f4418c",
     "f0121dc39698647b",
-    "83511a5fd4b661ef"
+    "83511a5fd4b661ef",
+    "e868ef28524cba1a",
+    "e868ef28524cba1a"
    ],
    "titles": [
-    "Matheesha Pathirana becomes most expensive IPL auction buy, joins Mumbai Indians for Rs. 28 crore",
-    "KKR buy Ben Stokes for INR 14 crore at IPL auction",
     "Avesh Khan sold to Chennai Super Kings for Rs. 3.20 crore in IPL 2027 auction",
     "Avesh Khan sold to Chennai Super Kings for Rs. 3.20 crore in IPL 2027 auction",
     "Ben Stokes bags INR 14 crore as KKR beat RCB in intense bidding war at IPL 2027 auction",
@@ -6498,40 +6494,11 @@
     "‘Last six months really weird’: Varun Chakravarthy eyes World Cup redemption after injury-hit year, targets ODI return",
     "IPL ratifies new RCB and Royals ownership structure",
     "India's World Cup core takes shape as squad for Zimbabwe ODIs provides a glimpse into preferred XI",
-    "Amay Khurasiya wants State associations to step up financial education for youngsters amid IPL riches"
+    "Amay Khurasiya wants State associations to step up financial education for youngsters amid IPL riches",
+    "Aditya Mittal-led group completes acquisition of Rajasthan Royals",
+    "Aditya Mittal-led group completes acquisition of Rajasthan Royals"
    ],
    "stories": [
-    {
-     "t": 1797743847.0512354,
-     "k": [
-      "core",
-      "cup",
-      "gill",
-      "group",
-      "odis",
-      "playing",
-      "shubman",
-      "start",
-      "till",
-      "world",
-      "zeroed"
-     ]
-    },
-    {
-     "t": 1797743847.0512433,
-     "k": [
-      "2027",
-      "build",
-      "core",
-      "cup",
-      "group",
-      "india",
-      "odi",
-      "players",
-      "shortlists",
-      "world"
-     ]
-    },
     {
      "t": 1797745886.0332236,
      "k": [
@@ -7692,6 +7659,31 @@
       "state",
       "urges",
       "young"
+     ]
+    },
+    {
+     "t": 1798008035.3366575,
+     "k": [
+      "acquisition",
+      "aditya",
+      "completes",
+      "group",
+      "led",
+      "mittal",
+      "rajasthan",
+      "royals"
+     ]
+    },
+    {
+     "t": 1798008035.3366654,
+     "k": [
+      "acquires",
+      "aditya",
+      "group",
+      "led",
+      "mittal",
+      "rajasthan",
+      "royals"
      ]
     }
    ]
