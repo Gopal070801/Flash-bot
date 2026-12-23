@@ -148,8 +148,10 @@ def main():
         state = json.load(open(STATE, encoding="utf-8"))
     except Exception:
         state = {}
-    live = state.get("m") if isinstance(state.get("m"), dict) else {}
-    changed = not os.path.exists(STATE)
+    prev = state.get("m") if isinstance(state.get("m"), dict) else {}
+    # purane live.py ki entries (alag format) chhod do
+    live = {k: v for k, v in prev.items() if isinstance(v, dict) and v.get("lg") and v.get("msg")}
+    changed = not os.path.exists(STATE) or len(live) != len(prev)
     try:
         evs = list(events())
     except Exception as ex:
