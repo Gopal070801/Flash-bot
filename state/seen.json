@@ -1354,13 +1354,13 @@
     "09c1ef8c6a6a0707",
     "321f766c0dd5aa30",
     "800bf66b8b3ac5e9",
-    "b8ba6d73401b93b8"
+    "b8ba6d73401b93b8",
+    "e88dd65ff6366a7a",
+    "fdd7e69e07dd0d75",
+    "1ba4ef9595b59241",
+    "e54ea4cdf7c5abd5"
    ],
    "titles": [
-    "Nakhrewaalii: Betuka (Full Video) | Jasleen R,Vayu,Sharan | Jyoti Deshpande,Aanand L Rai,Himanshu S",
-    "Nakhrewaalii: Kona (Full Video) | Tushar J,Vayu,Vaibhav P | Jyoti Deshpande,Aanand L Rai,Himanshu S",
-    "Vrushakarma: Swag of Arjun (Film Version) Hindi | Naga Chaitanya, Meenakshi | B. Ajaneesh,Aniruddha",
-    "Rab Na Kare - Lyrical Audio | Bobby Deol, Kangana Ranaut | Babbu Maan | Vaada Raha",
     "Wanted: Dil Leke 8K Video Song | Salmaan Khan | Ayesha Takia | Shaan, Shreya Ghosal | Sajid-Wajid",
     "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
     "'Eetha' actor Akshay Kharodia opens up on playing Shraddha Kapoor's son",
@@ -1756,91 +1756,13 @@
     "Vrushakarma | Official Kannada Trailer | Naga Chaitanya, Meenakshi Chaudhary | Pre 25th Dec on Zee 5",
     "Vrushakarma | Official Telugu Trailer | Naga Chaitanya, Meenakshi Chaudhary | Pre 25th Dec on Zee 5",
     "Watch: Paparazzi Chant Qazi Winner Hai in Front of Salman Khan at Bigg Boss 20 Party",
-    "Birthday Special: Ahaan Pandayâs Beparwah To Release In March 2027"
+    "Birthday Special: Ahaan Pandayâs Beparwah To Release In March 2027",
+    "BREAKING: CBFC asks makers of Jumanji: Open World to mute ‘obscene’ words at six places; passes Dwayne Johnson starrer with U/A 16+ certificate",
+    "Madhuri Dixit moves Delhi High Court to protect personality rights, seeks safeguards for signature dance steps",
+    "Silaa teaser unveils Harshvardhan Rane's intense new role alongside Sadia Khateeb, watch",
+    "Clint Eastwood’s love story: Hollywood icon's final years with Christina Sandera"
    ],
    "stories": [
-    {
-     "t": 1797914639.25354,
-     "k": [
-      "abortion",
-      "britney",
-      "business",
-      "comes",
-      "details",
-      "justin",
-      "memoir",
-      "nobody",
-      "past",
-      "regrets",
-      "sharing",
-      "spears",
-      "support",
-      "timberlake"
-     ]
-    },
-    {
-     "t": 1797914639.2535503,
-     "k": [
-      "britney",
-      "business",
-      "details",
-      "justin",
-      "memoir",
-      "nobody",
-      "past",
-      "spears",
-      "supports",
-      "timberlake"
-     ]
-    },
-    {
-     "t": 1797914778.1070178,
-     "k": [
-      "exhausted",
-      "finds",
-      "franchise",
-      "future",
-      "liam",
-      "neeson",
-      "storyline",
-      "taken"
-     ]
-    },
-    {
-     "t": 1797914778.107028,
-     "k": [
-      "franchise",
-      "future",
-      "liam",
-      "neeson",
-      "opens",
-      "taken"
-     ]
-    },
-    {
-     "t": 1797914933.9874613,
-     "k": [
-      "casting",
-      "mohit",
-      "part",
-      "raina",
-      "ramayana",
-      "reacts",
-      "rumours"
-     ]
-    },
-    {
-     "t": 1797914933.98747,
-     "k": [
-      "cast",
-      "denies",
-      "joining",
-      "mohit",
-      "part",
-      "raina",
-      "ramayana"
-     ]
-    },
     {
      "t": 1797916739.680739,
      "k": [
@@ -2963,6 +2885,111 @@
       "panday",
       "release"
      ]
+    },
+    {
+     "t": 1798014656.989498,
+     "k": [
+      "asks",
+      "breaking",
+      "cbfc",
+      "certificate",
+      "dwayne",
+      "johnson",
+      "jumanji",
+      "makers",
+      "mute",
+      "obscene",
+      "open",
+      "passes",
+      "places",
+      "six",
+      "starrer",
+      "words",
+      "world"
+     ]
+    },
+    {
+     "t": 1798014656.9895074,
+     "k": [
+      "cbfc",
+      "clears",
+      "jumanji",
+      "open",
+      "rating",
+      "revealed",
+      "runtime",
+      "world"
+     ]
+    },
+    {
+     "t": 1798014669.215691,
+     "k": [
+      "court",
+      "dance",
+      "delhi",
+      "dixit",
+      "high",
+      "madhuri",
+      "moves",
+      "personality",
+      "protect",
+      "rights",
+      "safeguards",
+      "seeks",
+      "signature",
+      "steps"
+     ]
+    },
+    {
+     "t": 1798014669.2156997,
+     "k": [
+      "court",
+      "dance",
+      "delhi",
+      "dixit",
+      "files",
+      "high",
+      "madhuri",
+      "moves",
+      "personality",
+      "rights",
+      "safeguard",
+      "signature",
+      "suit"
+     ]
+    },
+    {
+     "t": 1798014736.3035371,
+     "k": [
+      "alongside",
+      "harshvardhan",
+      "intense",
+      "khateeb",
+      "rane",
+      "role",
+      "sadia",
+      "silaa",
+      "teaser",
+      "unveils",
+      "watch"
+     ]
+    },
+    {
+     "t": 1798014736.3035462,
+     "k": [
+      "action",
+      "harshvardhan",
+      "khateeb",
+      "kumar",
+      "omung",
+      "rane",
+      "romantic",
+      "sadia",
+      "silaa",
+      "star",
+      "teaser",
+      "thriller"
+     ]
     }
    ]
   },
@@ -3826,14 +3853,14 @@
     "2dad79f1716e9b71",
     "bf3e50f1f1193bd6",
     "743132a47e1e21fc",
-    "64fee2db3935cec9"
+    "64fee2db3935cec9",
+    "07914c1c1dd4bc5a",
+    "41b3ab61685673c8",
+    "a8d4970d52d631dc",
+    "a80d86d103431d0f",
+    "63ab7f35bc34b720"
    ],
    "titles": [
-    "Google Vids increases free monthly AI video limit from 4 to 25 for the holiday season",
-    "First look: Spotify is working on a cleaner settings page with customizable shortcuts",
-    "TikTok fined $2 billion by the EU over its 'addictive design'",
-    "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
-    "GTA VI had the biggest game launch in US history",
     "Sony ULT Wear headphones hit a new record low at $122 off",
     "Ring Spotlight Cam Plus is 53% off at a new record low",
     "Deals: All-time lows hit Google Fitbit Air and Fitbit Edge, Belkin 25W Pixel/Galaxy UltraCharge Dock $43, new Kindle, more",
@@ -4228,37 +4255,14 @@
     "Destroy Planets for Powers Codes (December 2026)",
     "Team Cherry Reveals Second Free Silksong Expansion ‘Steelslayer’, Coming in 2027",
     "Pixel’s Now Playing will now tell you how many times you’ve heard that track and artist",
-    "Gemini is ignoring some users’ preferred models and thinking levels"
+    "Gemini is ignoring some users’ preferred models and thinking levels",
+    "Samsung is working on Bixby App automations to let it use your apps for you",
+    "AI agents challenge online travel platforms with stronger trip planning, execution: Jefferies",
+    "Reverse Tower Defense Tier List – Best Units, Ranked",
+    "Nothing may have just teased its 2027 lineup: a small phone, laptop, smartwatch and a foldable",
+    "Nothing could launch a new smartphone under Rs 25,000 in India soon: here's what we know"
    ],
    "stories": [
-    {
-     "t": 1797913261.8582244,
-     "k": [
-      "amd",
-      "cards",
-      "graphics",
-      "hdmi",
-      "launches",
-      "linux",
-      "support"
-     ]
-    },
-    {
-     "t": 1797913261.8582318,
-     "k": [
-      "amd",
-      "apple",
-      "brings",
-      "chips",
-      "gpus",
-      "hdmi",
-      "kernel",
-      "linux",
-      "snapdragon",
-      "support",
-      "update"
-     ]
-    },
     {
      "t": 1797913330.6873116,
      "k": [
@@ -5306,6 +5310,33 @@
       "thinking",
       "user"
      ]
+    },
+    {
+     "t": 1798014806.1783354,
+     "k": [
+      "agents",
+      "challenge",
+      "execution",
+      "jefferies",
+      "online",
+      "planning",
+      "platforms",
+      "stronger",
+      "travel",
+      "trip"
+     ]
+    },
+    {
+     "t": 1798014806.178342,
+     "k": [
+      "agents",
+      "challenge",
+      "could",
+      "jefferies",
+      "online",
+      "platforms",
+      "travel"
+     ]
     }
    ]
   },
@@ -6107,10 +6138,10 @@
     "e868ef28524cba1a",
     "e868ef28524cba1a",
     "b6daa71b2c3deef2",
-    "d2094d76077ebe2f"
+    "d2094d76077ebe2f",
+    "689a2d90e66bdb5f"
    ],
    "titles": [
-    "Ben Stokes bags INR 14 crore as KKR beat RCB in intense bidding war at IPL 2027 auction",
     "Livingstone retires from IPL, signs multi-year deal with Karachi Kings",
     "IPL 2027 mini-auction: Ben Stokes, Shai Hope go to KKR; Nathan Smith to CSK",
     "Deepak Chahar sold to Lucknow Super Giants for Rs. 4 crore in IPL 2027 auction",
@@ -6509,7 +6540,8 @@
     "Aditya Mittal-led group completes acquisition of Rajasthan Royals",
     "Aditya Mittal-led group completes acquisition of Rajasthan Royals",
     "Rajasthan Royals officially change ownership as Aditya Mittal takes charge, Adar Poonawalla acquires 19% stake",
-    "‘Only one way to stop them’: Pathan’s suggestion to limit Sooryavanshi-Abhishek onslaught"
+    "‘Only one way to stop them’: Pathan’s suggestion to limit Sooryavanshi-Abhishek onslaught",
+    "SA-W vs IND-W: Smriti Mandhana equals Meg Lanning’s record as India sweeps series in South Africa"
    ],
    "stories": [
     {
