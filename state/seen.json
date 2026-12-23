@@ -1281,15 +1281,15 @@
     "7e1b0ede6ccdc5c9",
     "af53c50002bcaab7",
     "ef88325038df8c19",
-    "a0c72ddf6227a733"
+    "a0c72ddf6227a733",
+    "42239f87538e268d",
+    "9b950fc34cd4d762",
+    "60a5522a72253da7",
+    "b3ef5d0f71d0e702",
+    "99ec3cbec9bb9b2f",
+    "4a68fc53972073ec"
    ],
    "titles": [
-    "Mr. Irrelevant | Final Trailer (2026 Movie) - David Corenswet, Isabel May",
-    "NFL Christmas Gameday 2026 | Official Trailer | Netflix",
-    "ENE Repeat | Official Trailer | Tharun Bhascker | Vishwak Sen | Vivek Sagar | Netflix India",
-    "Idupu Kayitham Worldwide Box Office Day 5: Overtakes Alias Rukmini, Inches Closer To Surpass Ravi Teja’s 2026 Flop",
-    "Avengers: Doomsday India Box Office Day 1 Advance Booking: Already Becomes 10th Biggest Opening In India With 24 Hours Left For Release!",
-    "Yeto Ka Naay - Official Teaser | Hombale Films | Sarang Sanjeev Sathaye | Vijay Kiragandur | Feb 5",
     "Avengers: Doomsday China Box Office: Robert Downey Jr’s Epic Smashes Zootopia 2’s Post-Covid Pre-sales Record",
     "Namit Malhotra's Ramayana | Promo | Nitesh Tiwari, Ranbir Kapoor, Sai Pallavi, Yash | JioHotstar",
     "#AreReAre kuch ho gaya koi na pehchaana | #DilToPagalHai | #ShahRukhKhan | #MadhuriDixit",
@@ -1683,44 +1683,15 @@
     "SRK's 'King' advance booking crosses Rs 55 crore",
     "Domestic Box Office Hits $10 Billion for First Time Since COVID",
     "'Avengers: Doomsday' crosses USD 1 BILLION mark at worldwide box office",
-    "The Debut | Official Clip | A24"
+    "The Debut | Official Clip | A24",
+    "“Thirsty for more?” | Home Alone | Clip | Prime Video",
+    "In Oscar-Shortlisted ‘Listen,’ A Sound Recordist Captures The Astonishing Beauty Of Nature",
+    "Chris Evans Is a Level Four Naughty Lister | Red One | Clip | Prime Video",
+    "Werwulf Worldwide Box Office: Here’s How Much It Needs To Beat Obsession & Become 2026’s Biggest Horror Hit?",
+    "Jumanji: Open World North America Box Office: Can It Break Into The Top 5 Biggest Domestic Debuts Of 2026?",
+    "Al Michaels Was There - Official Trailer | Prime Video"
    ],
    "stories": [
-    {
-     "t": 1797831602.9588299,
-     "k": [
-      "bookings",
-      "breaking",
-      "creates",
-      "earliest",
-      "gaiety",
-      "galaxy",
-      "general",
-      "history",
-      "khan",
-      "king",
-      "open",
-      "public",
-      "rukh",
-      "shah",
-      "show",
-      "world"
-     ]
-    },
-    {
-     "t": 1797831602.9588404,
-     "k": [
-      "gaiety",
-      "galaxy",
-      "khan",
-      "king",
-      "record",
-      "rukh",
-      "sets",
-      "shah",
-      "show"
-     ]
-    },
     {
      "t": 1797831610.9058003,
      "k": [
@@ -2923,6 +2894,35 @@
       "since",
       "time"
      ]
+    },
+    {
+     "t": 1797995413.5547557,
+     "k": [
+      "astonishing",
+      "beauty",
+      "captures",
+      "listen",
+      "nature",
+      "oscar",
+      "recordist",
+      "shortlisted",
+      "sound"
+     ]
+    },
+    {
+     "t": 1797995413.554767,
+     "k": [
+      "documentary",
+      "ears",
+      "explores",
+      "listen",
+      "nature",
+      "oscar",
+      "recordist",
+      "shortlisted",
+      "sound",
+      "through"
+     ]
     }
    ]
   },
@@ -3722,19 +3722,19 @@
     "63e5c561ca415a18",
     "e493ff82c876b0be",
     "521a5247c9d54796",
-    "9a53edc7164efc00"
+    "9a53edc7164efc00",
+    "8814331b444aff31",
+    "670f1eb420ea0cdb",
+    "3dfd69b1f2a92262",
+    "29fcc28216d8f416",
+    "ede105f62b4e4728",
+    "d814a6cad8a4fff1",
+    "e6615693a1aa4784",
+    "17308d4c212a4b00",
+    "092b55f68e73ca73",
+    "51c6ab65aca755b0"
    ],
    "titles": [
-    "Tesla wins preliminary approval to deploy assisted driving in the EU",
-    "Gemini for Mac gets Messages, Mail, & other Apple integrations as computer use goes free",
-    "Here's how you can give your old Mac mini a new purpose as a home server",
-    "McDonaldisation of creativity in the age of artificial intelligence",
-    "Bose QuietComfort Earbuds fall to $119, their lowest price in months",
-    "Analyst Predicts 2027 Will Mark the End of Xbox as We Know It",
-    "Meta’s Muse AI comes to India via app and WhatsApp",
-    "Viral test claims GPT-6.3 Astra can guess your phone’s PIN just by watching you type",
-    "Siri AI makes the HomePod Mini 2 smarter but slower",
-    "Meta rolls out 'first phase' of new safety features following its multibillion-dollar legal settlement",
     "Pixel Watch 5 LTE hits a record low with $170 off",
     "Nothing Ear 3a are back to $69, matching their record low",
     "Apple Home Collection available starting today",
@@ -4124,125 +4124,19 @@
     "Pixel Now Playing app rolling out ‘Tap to explore this song’",
     "In rising resale markets, unpaid phone loans emerge as unexpected risk",
     "One UI 9's best privacy feature is buried where almost no one will find it",
-    "Google Home received an update in time for Christmas: Here's what's different"
+    "Google Home received an update in time for Christmas: Here's what's different",
+    "Why it's important to regularly clean your Fitbit",
+    "Galaxy S27 cases provide the latest piece to Samsung’s flagship puzzle",
+    "Too many devices on your Wi-Fi? The eero Pro 7 is 25% off",
+    "Garmin Instinct 3 Solar plunges to a new low with $200 off",
+    "Google and GM launch a new Gemini-powered in-car assistant with offline support",
+    "Chromecast with Google TV users say their devices keep forgetting volume control preferences",
+    "HSR Ellen Joe Build: Teams, Light Cones, and Relics",
+    "Mathematicians challenge OpenAI to show its receipts",
+    "X users are reporting issues with media playback (Update: Working again)",
+    "Xbox service is ‘back to normal’ after this morning’s outage"
    ],
    "stories": [
-    {
-     "t": 1797826790.741733,
-     "k": [
-      "chip",
-      "export",
-      "nvidia",
-      "passes",
-      "restrictions",
-      "scandal",
-      "senate",
-      "wake"
-     ]
-    },
-    {
-     "t": 1797826790.7417397,
-     "k": [
-      "bills",
-      "chip",
-      "controls",
-      "export",
-      "passes",
-      "senate",
-      "three",
-      "tighten"
-     ]
-    },
-    {
-     "t": 1797832018.6825638,
-     "k": [
-      "android",
-      "chat",
-      "could",
-      "feel",
-      "floating",
-      "gemini",
-      "like",
-      "overlay",
-      "proper",
-      "soon"
-     ]
-    },
-    {
-     "t": 1797832018.6825712,
-     "k": [
-      "android",
-      "chat",
-      "floating",
-      "gemini",
-      "google",
-      "overlay",
-      "redesign",
-      "thread",
-      "working"
-     ]
-    },
-    {
-     "t": 1797833953.1878738,
-     "k": [
-      "12r",
-      "coloros",
-      "december",
-      "get",
-      "nord",
-      "oneplus",
-      "oppo",
-      "phones",
-      "rollout",
-      "select",
-      "update"
-     ]
-    },
-    {
-     "t": 1797833953.1878822,
-     "k": [
-      "begins",
-      "coloros",
-      "devices",
-      "india",
-      "oneplus",
-      "oppo",
-      "rollout"
-     ]
-    },
-    {
-     "t": 1797835401.3814807,
-     "k": [
-      "backfires",
-      "christmas",
-      "fans",
-      "games",
-      "killing",
-      "nostalgia",
-      "physical",
-      "playstation",
-      "post",
-      "remind",
-      "sony"
-     ]
-    },
-    {
-     "t": 1797835401.3814917,
-     "k": [
-      "backlash",
-      "christmas",
-      "deletes",
-      "disc",
-      "following",
-      "germany",
-      "media",
-      "physical",
-      "plans",
-      "playstation",
-      "post",
-      "social"
-     ]
-    },
     {
      "t": 1797835409.568307,
      "k": [
@@ -5211,6 +5105,101 @@
       "responses",
       "santa"
      ]
+    },
+    {
+     "t": 1797995786.8934839,
+     "k": [
+      "chromecast",
+      "control",
+      "devices",
+      "forgetting",
+      "google",
+      "keep",
+      "preferences",
+      "users",
+      "volume"
+     ]
+    },
+    {
+     "t": 1797995786.8934946,
+     "k": [
+      "bug",
+      "chromecast",
+      "control",
+      "google",
+      "reported",
+      "volume"
+     ]
+    },
+    {
+     "t": 1797995801.4486427,
+     "k": [
+      "challenge",
+      "mathematicians",
+      "openai",
+      "receipts",
+      "show"
+     ]
+    },
+    {
+     "t": 1797995801.4486518,
+     "k": [
+      "anthropic",
+      "breakthroughs",
+      "challenge",
+      "math",
+      "mathematicians",
+      "openai"
+     ]
+    },
+    {
+     "t": 1797995936.1557548,
+     "k": [
+      "again",
+      "issues",
+      "media",
+      "playback",
+      "reporting",
+      "update",
+      "users",
+      "working"
+     ]
+    },
+    {
+     "t": 1797995936.1557631,
+     "k": [
+      "affecting",
+      "brief",
+      "experiences",
+      "media",
+      "outage",
+      "playback",
+      "thousands",
+      "users"
+     ]
+    },
+    {
+     "t": 1797996072.8828719,
+     "k": [
+      "back",
+      "morning",
+      "normal",
+      "outage",
+      "service",
+      "xbox"
+     ]
+    },
+    {
+     "t": 1797996072.8828797,
+     "k": [
+      "back",
+      "global",
+      "major",
+      "normal",
+      "outage",
+      "service",
+      "xbox"
+     ]
     }
    ]
   },
@@ -5999,10 +5988,10 @@
     "dabf0b58c2ee23ff",
     "41fe4f4c494f6b5c",
     "815bab37d4e2df29",
-    "57a4b15a21cbdf8b"
+    "57a4b15a21cbdf8b",
+    "f9252120ffdc5b4c"
    ],
    "titles": [
-    "IPL unveils new emblem ahead of landmark 20th season in 2027",
     "Chennai Super Kings signs Nathan Smith for Rs. 2 crore in IPL 2027 auction",
     "Chennai Super Kings signs Nathan Smith for Rs. 2 crore in IPL 2027 auction",
     "Ben Stokes sold to Kolkata Knight Riders for Rs. 14 crore in IPL 2027 auction",
@@ -6401,7 +6390,8 @@
     "India vs. Sri Lanka first T20I: Axar, top-order fire Men in Blue to a 1-0 lead",
     "The IPL is at an inflexion point, but better seats are welcome",
     "Abhishek, Vaibhav blitz after Axar’s four-for seals India’s win",
-    "GT has created a great atmosphere and culture for the team to thrive: Shaan Mehta"
+    "GT has created a great atmosphere and culture for the team to thrive: Shaan Mehta",
+    "Abhishek Sharma, Vaibhav Sooryavanshi usher in new era of PowerPlay dominance for India vs Sri Lanka"
    ],
    "stories": [
     {
