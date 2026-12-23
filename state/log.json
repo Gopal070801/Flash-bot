@@ -56,7 +56,7 @@
   }
  },
  "src_fail": {
-  "https://ssc.gov.in/api/general-website/portal/notice-boards?page=1&limit=30&contentType=notice-boards&key=createdAt&order=DESC&isAttachment=true&language=english&attributes=id%2Cheadline%2CexamId%2CcontentType%2CredirectUrl%2CstartDate%2CendDate%2Clanguage%2CcreatedAt": 236,
+  "https://ssc.gov.in/api/general-website/portal/notice-boards?page=1&limit=30&contentType=notice-boards&key=createdAt&order=DESC&isAttachment=true&language=english&attributes=id%2Cheadline%2CexamId%2CcontentType%2CredirectUrl%2CstartDate%2CendDate%2Clanguage%2CcreatedAt": 237,
   "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3": 0,
   "https://www.thehindu.com/education/feeder/default.rss": 0,
   "https://www.youtube.com/@yrf": 0,
@@ -96,7 +96,7 @@
   "https://timesofindia.indiatimes.com/rssfeeds/4719161.cms": 0,
   "https://beebom.com/feed/": 0,
   "https://www.theverge.com/rss/index.xml": 0,
-  "https://www.engadget.com/rss.xml": 0,
+  "https://www.engadget.com/rss.xml": 1,
   "https://9to5google.com/feed/": 0,
   "https://www.androidauthority.com/feed/": 0,
   "https://www.apple.com/newsroom/rss-feed.rss": 0,
