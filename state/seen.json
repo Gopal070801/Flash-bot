@@ -5990,13 +5990,13 @@
     "2299d23386952211",
     "c52c75d5e09b1714",
     "678717655ebf1385",
-    "da34703ab41d679e"
+    "da34703ab41d679e",
+    "9345f46db42af2ea",
+    "dabf0b58c2ee23ff",
+    "41fe4f4c494f6b5c",
+    "815bab37d4e2df29"
    ],
    "titles": [
-    "SRH LIVE Squad updates, IPL Auction 2027: Full list of players bought by Sunrisers Hyderabad; slots remaining, purse left",
-    "SRH LIVE Squad updates, IPL Auction 2027: Full list of players bought by Sunrisers Hyderabad; slots remaining, purse left",
-    "IPL 2027: Retro jerseys, home-and-away kits mooted for 20th season",
-    "IPL teams to sport retro jerseys to mark 20 years",
     "IPL unveils new emblem ahead of landmark 20th season in 2027",
     "IPL unveils new emblem ahead of landmark 20th season in 2027",
     "Chennai Super Kings signs Nathan Smith for Rs. 2 crore in IPL 2027 auction",
@@ -6392,105 +6392,13 @@
     "Mandhana and Shafali's epic centuries power India to 378",
     "‘Life-changing money for half the time’: Multan Sultans owner questions ECB's IPL-PSL policy",
     "Axar, Abhishek, Kishan help India cruise to 1-0 lead",
-    "IND vs SL, 1st T20I report: Abhishek ensures India canters to a win after Axar’s career-best haul"
+    "IND vs SL, 1st T20I report: Abhishek ensures India canters to a win after Axar’s career-best haul",
+    "Mandhana, Shafali's hit centuries as India complete 3-0 clean sweep of South Africa",
+    "India vs. Sri Lanka first T20I: Axar, top-order fire Men in Blue to a 1-0 lead",
+    "The IPL is at an inflexion point, but better seats are welcome",
+    "Abhishek, Vaibhav blitz after Axar’s four-for seals India’s win"
    ],
    "stories": [
-    {
-     "t": 1797730802.3864672,
-     "k": [
-      "2027",
-      "confirms",
-      "contention",
-      "cup",
-      "gill",
-      "miss",
-      "odi",
-      "only",
-      "players",
-      "regulars",
-      "series",
-      "shubman",
-      "test",
-      "world",
-      "zimbabwe"
-     ]
-    },
-    {
-     "t": 1797730802.3864763,
-     "k": [
-      "gill",
-      "miss",
-      "odi",
-      "regulars",
-      "series",
-      "shubman",
-      "test",
-      "zimbabwe"
-     ]
-    },
-    {
-     "t": 1797735210.62876,
-     "k": [
-      "2nd",
-      "continues",
-      "cruises",
-      "harmanpreet",
-      "ind",
-      "india",
-      "odi",
-      "patch",
-      "purple",
-      "series",
-      "win"
-     ]
-    },
-    {
-     "t": 1797735210.628777,
-     "k": [
-      "africa",
-      "against",
-      "dominant",
-      "india",
-      "odi",
-      "seal",
-      "series",
-      "south",
-      "win",
-      "women"
-     ]
-    },
-    {
-     "t": 1797736726.1296053,
-     "k": [
-      "2026",
-      "aca",
-      "backs",
-      "chief",
-      "contract",
-      "every",
-      "expired",
-      "had",
-      "ipl",
-      "leave",
-      "marsh",
-      "mitchell",
-      "november",
-      "psl",
-      "right"
-     ]
-    },
-    {
-     "t": 1797736726.1296158,
-     "k": [
-      "aca",
-      "defends",
-      "ipl",
-      "marsh",
-      "mitchell",
-      "move",
-      "psl"
-     ]
-    },
     {
      "t": 1797740284.6792161,
      "k": [
@@ -7592,6 +7500,93 @@
       "lanka",
       "sri",
       "t20i"
+     ]
+    },
+    {
+     "t": 1797989989.1904705,
+     "k": [
+      "africa",
+      "centuries",
+      "clean",
+      "complete",
+      "hit",
+      "india",
+      "mandhana",
+      "shafali",
+      "south",
+      "sweep"
+     ]
+    },
+    {
+     "t": 1797989989.1904824,
+     "k": [
+      "africa",
+      "centuries",
+      "hit",
+      "india",
+      "mandhana",
+      "shafali",
+      "south",
+      "sweep"
+     ]
+    },
+    {
+     "t": 1797989995.9416177,
+     "k": [
+      "axar",
+      "blue",
+      "fire",
+      "first",
+      "india",
+      "lanka",
+      "lead",
+      "men",
+      "order",
+      "sri",
+      "t20i",
+      "top"
+     ]
+    },
+    {
+     "t": 1797989995.9416296,
+     "k": [
+      "beat",
+      "first",
+      "india",
+      "lanka",
+      "lead",
+      "series",
+      "sri",
+      "t20i",
+      "take"
+     ]
+    },
+    {
+     "t": 1797990050.6829898,
+     "k": [
+      "abhishek",
+      "axar",
+      "blitz",
+      "four",
+      "india",
+      "seals",
+      "vaibhav",
+      "win"
+     ]
+    },
+    {
+     "t": 1797990050.6830044,
+     "k": [
+      "against",
+      "axar",
+      "india",
+      "lanka",
+      "openers",
+      "patel",
+      "seal",
+      "sri",
+      "t20i",
+      "win"
      ]
     }
    ]
