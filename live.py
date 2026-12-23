@@ -1,238 +1,213 @@
 #!/usr/bin/env python3
-"""Live scorecard: ESPNcricinfo live-scores RSS (score line) + match page (current batters, need/trail status).
-Ek match = ek Telegram message (pin hota hai), har run pe edit. Sirf India (men's international) + IPL.
-Women's, U19, India A, domestic, doosri leagues: nahi."""
-import os, re, json, time, html
-from datetime import datetime, timezone, timedelta
-import xml.etree.ElementTree as ET
+"""Live scorecard: India (men) + IPL. ESPN public JSON (unofficial). Match shuru hone par ek message, har run pe edit."""
+import os, re, json, html, time
 import requests
 
-IST = timezone(timedelta(hours=5, minutes=30))
 E = os.environ.get
 TOKEN, OWNER = E("TELEGRAM_BOT_TOKEN", ""), E("OWNER_ID", "")
 DRY = E("DRY_RUN", "false").lower() == "true"
-FEED = "https://www.espncricinfo.com/rss/livescores.xml"
-H = {"User-Agent": "Mozilla/5.0 (compatible; TGAutoPoster/2.0)", "Accept-Language": "en"}
+H = {"User-Agent": "Mozilla/5.0", "Accept": "application/json"}
+HEADER = "https://site.web.api.espn.com/apis/personalized/v2/scoreboard/header?sport=cricket&region=in&tz=Asia/Calcutta"
+SUMMARY = "https://site.web.api.espn.com/apis/site/v2/sports/cricket/{lg}/summary?event={ev}&lang=en&region=in"
 STATE = "state/live.json"
-IPL = {"chennai super kings", "delhi capitals", "gujarat titans", "kolkata knight riders", "lucknow super giants", "mumbai indians",
-       "punjab kings", "rajasthan royals", "royal challengers bengaluru", "royal challengers bangalore", "sunrisers hyderabad"}
-BAD_RE = re.compile(r"\bwomen\b|\bwomens\b|\bwomen's\b|\(w\)|\bu-?\d{2}\b|\bunder[- ]?\d{2}\b|\bemerging\b|\blegends\b|\bmasters\b|\bacademy\b", re.I)
-END_RE = re.compile(r"\b(won by|win by|wins by|match drawn|match tied|no result|abandoned|won the match|won via)\b", re.I)
+IPL = {"Chennai Super Kings", "Delhi Capitals", "Gujarat Titans", "Kolkata Knight Riders", "Lucknow Super Giants",
+       "Mumbai Indians", "Punjab Kings", "Rajasthan Royals", "Royal Challengers Bengaluru", "Sunrisers Hyderabad"}
+BAND = re.compile(r"women|under-?19|\bu-?19\b|legends|masters|blind", re.I)
 
 
 def tg(method, **p):
     for _ in range(3):
         r = requests.post(f"https://api.telegram.org/bot{TOKEN}/{method}", json=p, timeout=30)
         if r.status_code == 429:
-            time.sleep(min(int(r.json().get("parameters", {}).get("retry_after", 5)) + 1, 30))
+            time.sleep(min(int(r.json().get("parameters", {}).get("retry_after", 5)) + 1, 60))
             continue
         if not r.ok:
-            raise RuntimeError(f"{method} {r.status_code}: {r.text[:160]}")
+            raise RuntimeError(f"Telegram {method} {r.status_code}: {r.text[:200]}")
         return r.json()["result"]
-    raise RuntimeError("429 baar baar")
+    raise RuntimeError("Telegram 429")
 
 
-def load():
-    try:
-        return json.load(open(STATE, encoding="utf-8"))
-    except Exception:
-        return {"m": {}}
-
-
-def save(st):
-    os.makedirs("state", exist_ok=True)
-    json.dump(st, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-
-
-def clean(s):
-    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
-
-
-def fetch():
-    r = requests.get(FEED, headers=H, timeout=25)
+def get(url):
+    r = requests.get(url, headers=H, timeout=30)
     r.raise_for_status()
-    root = ET.fromstring(r.content)
-    out = []
-    for it in root.iter("item"):
-        g = lambda k: (it.findtext(k) or "").strip()
-        out.append({"title": clean(g("title")), "desc": clean(g("description")), "link": g("link")})
+    return r.json()
+
+
+def note(text):
+    print(text)
+    if OWNER:
+        try:
+            tg("sendMessage", chat_id=OWNER, text=text[:3900])
+        except Exception as e:
+            print(e)
+
+
+def events():
+    for sp in get(HEADER).get("sports", []):
+        for lg in sp.get("leagues", []):
+            for ev in lg.get("events", []):
+                st = ev.get("fullStatus") or {}
+                yield {"ev": str(ev.get("id")), "lg": str(lg.get("id")), "league": lg.get("name", ""),
+                       "desc": ev.get("description") or ev.get("title") or "",
+                       "state": (st.get("type") or {}).get("state") or str(ev.get("status") or ""),
+                       "status": ev.get("summary") or st.get("summary") or "",
+                       "teams": [(c.get("displayName") or c.get("name") or "", str(c.get("score") or "")) for c in ev.get("competitors", [])]}
+
+
+def from_summary(j, ev, lg):
+    """Header list se match hat gaya ho toh summary se hi haal nikalo."""
+    head = j.get("header") or {}
+    comp = (head.get("competitions") or [{}])[0]
+    st = comp.get("status") or {}
+    return {"ev": ev, "lg": lg, "league": (head.get("league") or {}).get("name", ""), "desc": head.get("description") or "",
+            "state": (st.get("type") or {}).get("state", ""), "status": st.get("summary") or "",
+            "teams": [((c.get("team") or {}).get("displayName", ""), str(c.get("score") or "")) for c in comp.get("competitors", [])]}
+
+
+def wanted(m):
+    names = [t[0] for t in m["teams"]]
+    if BAND.search(m["league"] + " " + m["desc"] + " " + " ".join(names)):
+        return False
+    return "India" in names or (len(names) == 2 and all(n in IPL for n in names))
+
+
+def num(x):
+    try:
+        return int(float(x))
+    except Exception:
+        return 0
+
+
+def flat_stats(o, out):
+    if isinstance(o, dict):
+        if "name" in o and ("value" in o or "displayValue" in o):
+            out.setdefault(o["name"], o.get("value", o.get("displayValue")))
+        for v in o.values():
+            flat_stats(v, out)
+    elif isinstance(o, list):
+        for v in o:
+            flat_stats(v, out)
     return out
 
 
-def sides(title):
-    parts = re.split(r"\s+v(?:s|\.)?\s+", title, maxsplit=1)
-    return parts if len(parts) == 2 else [title]
+def batters(j):
+    """Current not-out batters: pehle matchcards, warna rosters."""
+    cards = [c for c in j.get("matchcards") or [] if str(c.get("headline", "")).lower() == "batting"]
+    if cards:
+        card = max(cards, key=lambda c: num(c.get("inningsNumber")))
+        out = [(p.get("playerName", ""), num(p.get("runs")), num(p.get("ballsFaced")))
+               for p in card.get("playerDetails") or []
+               if str(p.get("dismissal", "")).strip().lower() in ("not out", "batting")]
+        if out:
+            return out[-2:]
+    rows = []
+    for team in j.get("rosters") or []:
+        for p in team.get("roster") or []:
+            for ls in p.get("linescores") or []:
+                s = flat_stats(ls, {})
+                if num(s.get("batted")) and "ballsFaced" in s:
+                    a = p.get("athlete") or {}
+                    rows.append((num(ls.get("period")), num(s.get("outs")), a.get("displayName") or a.get("shortName") or "",
+                                 num(s.get("runs")), num(s.get("ballsFaced"))))
+    if not rows:
+        return []
+    last = max(r[0] for r in rows)
+    return [(n, rn, b) for per, outs, n, rn, b in rows if per == last and not outs][-2:]
 
 
-def team(side):
-    side = side.replace("*", " ").strip()
-    return re.split(r"\s+(?=\d)|\s*\(", side, maxsplit=1)[0].strip().lower()
-
-
-def wanted(title):
-    """India (men's senior) ya IPL vs IPL. Baaki sab (women, U19, A, domestic, T20 leagues) nahi."""
-    if BAD_RE.search(title):
-        return False
-    t = [team(s) for s in sides(title)]
-    if len(t) != 2:
-        return False
-    return "india" in t or (t[0] in IPL and t[1] in IPL)
-
-
-# ---------- match page se batters + status ----------
-def walk(o, key):
-    if isinstance(o, dict):
-        for k, v in o.items():
-            if k == key:
-                yield v
-            yield from walk(v, key)
-    elif isinstance(o, list):
-        for x in o:
-            yield from walk(x, key)
-
-
-def scorecard_url(link):
-    m = re.match(r"(https?://www\.espncricinfo\.com/series/[^/]+/[^/]+)/", link or "")
-    return m.group(1) + "/full-scorecard" if m else None
-
-
-def detail(link):
-    """{'status': str, 'batters': [(name, runs, balls)]} ya {} agar page parse na ho."""
-    url = scorecard_url(link)
-    if not url:
-        return {}
-    r = requests.get(url, headers=H, timeout=25)
-    r.raise_for_status()
-    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', r.text, re.S)
-    if not m:
-        return {}
-    d = json.loads(m.group(1))
-    status = next((clean(v) for v in walk(d, "statusText") if isinstance(v, str) and v.strip()), "")
-    inns = next((l for l in walk(d, "innings") if isinstance(l, list) and l and isinstance(l[0], dict) and "inningBatsmen" in l[0]), [])
-    batters = []
-    for inn in reversed(inns):
-        now_in = [b for b in (inn.get("inningBatsmen") or []) if b.get("isNotOut") is True and b.get("runs") is not None]
-        if now_in:
-            for b in now_in[:2]:
-                p = b.get("player") or {}
-                nm = p.get("battingName") or p.get("name") or p.get("longName") or "Batter"
-                batters.append((nm, b.get("runs"), b.get("balls")))
-            break
-    return {"status": status, "batters": batters}
-
-
-def render(m, tags, det, final=False):
-    now = datetime.now(IST).strftime("%I:%M %p").lstrip("0")
-    lines = ["🏁 <b>FINAL SCORE</b>" if final else "🟢 <b>LIVE SCORE</b>", ""]
-    for s in sides(m["title"]):
-        bat = "*" in s
-        s = html.escape(re.sub(r"\s+", " ", s.replace("*", " ")).strip())
-        lines.append(f"<b>{'🏏 ' if bat and not final else '▪️ '}{s}</b>")
-    if det.get("batters") and not final:
-        lines += ["", "<b>👥 At the crease</b>"]
-        for nm, runs, balls in det["batters"]:
-            lines.append(f"<b>• {html.escape(str(nm))}  {runs}*" + (f" ({balls})" if balls is not None else "") + "</b>")
-    status = det.get("status") or ""
-    if not status:
-        d = m["desc"]
-        if d and d.lower() != m["title"].lower() and len(d) < 220:
-            status = d.replace(m["title"], "").strip(" -–|:")
-    if status and status.lower() != m["title"].lower():
-        lines += ["", f"<b>🎯 {html.escape(status)}</b>"]
-    lines += ["", f"<b>⏱ Updated {now} IST</b>"]
-    if m["link"]:
-        lines.append(f'<b>📊 <a href="{html.escape(m["link"], quote=True)}">Full scorecard</a></b>')
-    if tags:
-        lines.append(html.escape(" ".join(tags)))
+def render(m, bats, final=False):
+    e = html.escape
+    lines = [f"{'🏁 <b>FINAL' if final else '🟢 <b>LIVE'} · {e(m['league'])}</b>"]
+    if m["desc"]:
+        lines.append(f"<b>{e(m['desc'])}</b>")
+    lines.append("")
+    lines += [f"🏏 <b>{e(n)}: {e(s or 'yet to bat')}</b>" for n, s in m["teams"]]
+    if bats and not final and "innings break" not in m["status"].lower():
+        lines += [""] + [f"<b>▫️ {e(n)} {r}* ({b})</b>" for n, r, b in bats]
+    if m["status"]:
+        lines += ["", f"<b>{e(m['status'])}</b>"]
+    lines += ["", "#CrickyFlash #Cricket"]
     return "\n".join(lines)
 
 
-def send_new(chat, text):
-    return tg("sendMessage", chat_id=chat, text=text, parse_mode="HTML", link_preview_options={"is_disabled": True})["message_id"]
+def quiet(method, **p):
+    try:
+        return tg(method, **p)
+    except Exception as ex:
+        if "not modified" not in str(ex):
+            print(ex)
 
 
 def main():
     cfg = json.load(open("channels.json", encoding="utf-8"))
-    chans = [c for c in cfg["channels"] if c.get("enabled") and (c.get("live") or {}).get("enabled")]
-    if not chans:
-        print("koi channel live-enabled nahi")
+    ch = next((c for c in cfg["channels"] if (c.get("live") or {}).get("enabled")), None)
+    if not ch:
         return
-    st, changed = load(), False
-    allm = fetch()
-    matches = [m for m in allm if m["title"] and wanted(m["title"])]
-    print(f"feed {len(allm)} matches, allowed {len(matches)}")
-    keys = set()
-    for ch in chans:
-        chat, tags = ch["chat_id"], ch.get("hashtags", [])[:2] + ["#LiveScore"]
-        live_cfg = ch.get("live") or {}
-        for m in matches:
-            key = f"{ch['id']}|{m['link'] or m['title'][:40]}"
-            keys.add(key)
-            rec = st["m"].get(key)
-            final = bool(END_RE.search(m["title"] + " " + m["desc"]))
-            if rec and rec.get("done"):
+    chat, pin = ch["chat_id"], ch["live"].get("pin")
+    try:
+        state = json.load(open(STATE, encoding="utf-8"))
+    except Exception:
+        state = {}
+    live = state.get("m") if isinstance(state.get("m"), dict) else {}
+    changed = not os.path.exists(STATE)
+    try:
+        evs = list(events())
+    except Exception as ex:
+        note(f"⚠️ live score: ESPN list fail: {str(ex)[:200]}") if DRY else print(ex)
+        return
+    found = {m["ev"]: m for m in evs}
+    picks = [m for m in evs if m["ev"] in live or (wanted(m) and m["state"] == "in" and any(re.search(r"\d", s) for _, s in m["teams"]))]
+    if DRY and not picks:  # test: koi bhi live match dikha do
+        picks = [m for m in evs if m["state"] == "in"][:1]
+        if not picks:
+            note("live dry-run: abhi duniya mein koi match live nahi mila")
+    for ev, rec in live.items():
+        if ev not in found:
+            picks.append({"ev": ev, "lg": rec["lg"], "gone": True})
+    for m in picks:
+        ev = m["ev"]
+        summ, err = {}, ""
+        try:
+            summ = get(SUMMARY.format(lg=m["lg"], ev=ev))
+        except Exception as ex:
+            err = str(ex)[:200]
+        if m.get("gone"):
+            if not summ:
                 continue
-            if not rec and final:  # jo match live dekha hi nahi, uska result yahan nahi
-                st["m"][key] = {"id": 0, "t": time.time(), "done": True}
+            m = from_summary(summ, ev, m["lg"])
+        bats = batters(summ) if summ else []
+        rec = live.get(ev)
+        debug = f"batters nahi mile. error: {err or '-'} | keys: {list(summ)[:12]} | cards: {[c.get('headline') for c in summ.get('matchcards') or []]}"
+        if DRY:
+            note("🧪 DRY LIVE\n" + render(m, bats) + ("" if bats else "\n\n" + debug))
+            continue
+        if m["state"] == "post":
+            if rec:
+                text = render(m, bats, final=True)
+                quiet("editMessageText", chat_id=chat, message_id=rec["msg"], text=text, parse_mode="HTML")
+                if pin:
+                    quiet("unpinChatMessage", chat_id=chat, message_id=rec["msg"])
+                quiet("sendMessage", chat_id=chat, text=text, parse_mode="HTML")
+                del live[ev]
                 changed = True
-                continue
-            try:
-                det = detail(m["link"])
-            except Exception as e:
-                print("detail fail:", type(e).__name__, str(e)[:120])
-                det = {}
-            text = render(m, tags, det, final)
-            if DRY:
-                tg("sendMessage", chat_id=OWNER, text="🧪 DRY LIVE\n\n" + text, parse_mode="HTML", link_preview_options={"is_disabled": True})
-                continue
-            if not rec:
-                mid = send_new(chat, text)
-                rec = st["m"][key] = {"id": mid, "t": time.time(), "done": False}
-                changed = True
-                if live_cfg.get("pin", True):
-                    try:
-                        tg("pinChatMessage", chat_id=chat, message_id=mid, disable_notification=True)
-                    except Exception as e:
-                        print("pin fail (bot ko Pin Messages permission do):", str(e)[:120])
-            else:
-                try:
-                    tg("editMessageText", chat_id=chat, message_id=rec["id"], text=text, parse_mode="HTML",
-                       link_preview_options={"is_disabled": True})
-                except RuntimeError as e:
-                    if "not modified" in str(e):
-                        pass
-                    elif "not found" in str(e).lower() or "can't be edited" in str(e).lower():
-                        rec["id"] = send_new(chat, text)
-                        changed = True
-                    else:
-                        print("edit fail:", e)
-            if final:
-                rec["done"] = True
-                changed = True
-                if live_cfg.get("pin", True):
-                    try:
-                        tg("unpinChatMessage", chat_id=chat, message_id=rec["id"])
-                    except Exception as e:
-                        print("unpin fail:", str(e)[:120])
-                try:
-                    send_new(chat, text)  # naya message = notification
-                except Exception as e:
-                    print("final msg fail:", e)
-    for k, rec in list(st["m"].items()):
-        age = time.time() - rec.get("t", 0)
-        if age > 4 * 86400:
-            del st["m"][k]
+            continue
+        if not rec:
+            r = tg("sendMessage", chat_id=chat, text=render(m, bats), parse_mode="HTML")
+            rec = live[ev] = {"lg": m["lg"], "msg": r["message_id"]}
             changed = True
-        elif k not in keys and not rec.get("done") and age > 20 * 3600:
-            rec["done"] = True
+            if pin:
+                quiet("pinChatMessage", chat_id=chat, message_id=r["message_id"], disable_notification=True)
+        else:
+            quiet("editMessageText", chat_id=chat, message_id=rec["msg"], text=render(m, bats), parse_mode="HTML")
+        if not bats and not rec.get("warned"):
+            rec["warned"] = True
             changed = True
+            note(f"⚠️ live: {debug}")
     if changed and not DRY:
-        save(st)
+        os.makedirs("state", exist_ok=True)
+        with open(STATE, "w", encoding="utf-8") as f:
+            json.dump({"m": live}, f)
 
 
 if __name__ == "__main__":
-    try:
-        main()
-    except Exception as e:
-        print("live fail:", type(e).__name__, str(e)[:300])
-        raise SystemExit(0)
+    main()

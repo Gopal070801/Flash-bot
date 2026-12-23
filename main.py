@@ -12,8 +12,10 @@ E = os.environ.get
 TOKEN, OWNER = E("TELEGRAM_BOT_TOKEN", ""), E("OWNER_ID", "")
 GEMINI_KEY, GROQ_KEY = E("GEMINI_API_KEY", ""), E("GROQ_API_KEY", "")
 DRY = E("DRY_RUN", "false").lower() == "true"
-MODELS = [m for m in dict.fromkeys([E("MODEL_NAME", "").strip(), "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]) if m]
-GROQ_MODEL = E("GROQ_MODEL") or "llama-3.3-70b-versatile"
+MODELS = [m for m in dict.fromkeys([E("MODEL_NAME", "").strip(), "gemini-3.5-flash-lite", "gemini-3.1-flash-lite",
+                                    "gemini-3.8-flash", "gemini-2.5-flash-lite"]) if m]
+GROQ_DEAD = {"llama-3.3-70b-versatile", "llama-3.1-8b-instant", "qwen/qwen3.6-27b"}
+GROQ_MODELS = [m for m in dict.fromkeys([E("GROQ_MODEL", "").strip(), "openai/gpt-oss-120b", "openai/gpt-oss-20b"]) if m and m not in GROQ_DEAD]
 LLM_RUN_CAP, LLM_DAY_CAP = int(E("LLM_RUN_CAP") or 48), int(E("LLM_DAILY_CAP") or 520)
 H = {"User-Agent": "Mozilla/5.0 (compatible; TGAutoPoster/2.0)"}
 LIM = {"flash": 280, "standard": 600, "detailed": 1000}
@@ -58,14 +60,15 @@ def pick_lang(ch, it, text):
     return "hinglish" if letters and deva / len(letters) > 0.2 else "english"
 STYLE = {
     "news": ("notification|result|admit_card|answer_key|date_change|news|explainer", """- key_points: max 4, only NEW information. Never repeat what is already in summary or important_dates; leave empty if nothing new.
-- facts: STATS only, max 4 {label,value} (e.g. Vacancies, Candidates, Cut-off, Pass %), and only numbers printed in the article; otherwise leave empty.
+- Write dates ONLY inside important_dates, not in headline/summary/key_points.
+- facts: only for notification/result/answer_key, STATS only, max 4 {label,value} (e.g. Vacancies, Candidates, Cut-off, Pass %), and only numbers printed in the article; otherwise leave empty.
 - HYPE: big, widely-followed developments (record numbers, major results, large vacancy counts) are worth posting.
 - quote: only for a statement by a named official/minister; otherwise empty."""),
     "filmy": ("news|release_update|ott|box_office|casting|explainer", """CHANNEL STYLE (film/series/game/OTT news, Indian audience):
 - Cover movies, web series, cast/casting, shooting/production updates, release dates (theatre and OTT), box office and upcoming-film discussion.
-- HYPE and STATS ARE wanted: record-breaking numbers, big opening/day-wise collections, most-viewed trailer/teaser numbers, milestones, viral/trending moments, big announcements. For these put the key numbers in facts (label like Opening day, Day 3, Total, Views, Screens, Record), max 4, exactly as printed in the article.
+- Big moments (records, collections, most-viewed, milestones) are worth posting; write the key number in the summary. Use facts ONLY for a box_office story with several figures (Day 1, Day 2, Total...), max 4, exactly as printed.
 - OFFICIAL POSTERS, first-look posters, motion posters, title reveals, character posters and release-date announcements ARE in scope (not promotional): depth=flash, headline names the film/series and what was revealed.
-- facts: keep the post natural, NOT a data sheet. Otherwise default is NO facts (empty list); for non-stats news at most 2 facts, only when they ARE the news: OTT platform, Collection, Budget, Rating, or Cast/Director only when the story is about casting, a new cast member or a director change. Never repeat anything already in the headline or summary.
+- facts: empty for every category except box_office.
 - quote: a star/director/producer statement that is the news -> use quote (exact words).
 - important_dates: only a release or OTT-premiere date that the story is about, at most 1. No event dates, past dates, or dates already given in the summary; otherwise empty.
 - RUMOURS about films/series/casting/sequels are ALLOWED: set unconfirmed=true. Do NOT write the words 'rumour' or 'unconfirmed' in the post (a hashtag is added automatically); just attribute it naturally ('reportedly' / 'reports ke mutabiq') and never state it as a confirmed fact. Official announcements: unconfirmed=false.
@@ -76,17 +79,17 @@ STYLE = {
     "cricket": ("match|ipl|auction|squad|injury|record|news|explainer", """CHANNEL STYLE (IPL and Indian cricket news, Indian audience):
 - Scope: IPL (all franchises, auction, retention, trades, squads, matches) and the Indian national teams (men, women, U19) incl. their players, BCCI decisions, series and results.
 - IPL auction/retention/trade stories are IN scope even when they are about uncapped domestic players. skip=true for: stories about domestic tournaments themselves (Ranji Trophy, Syed Mushtaq Ali, Vijay Hazare, Duleep, state teams), international cricket that does not involve India or the IPL, fantasy/Dream11 tips, match predictions, betting, personal-life gossip, rumours and speculation.
-- HYPE and STATS ARE wanted: records, milestones, centuries/five-wicket hauls, big chases, auction record prices, career numbers. For these put the key numbers in facts (label like Runs, Balls, Strike rate, Wickets, Economy, Average, Price, Record), max 4, exactly as printed.
-- facts: otherwise keep the post natural (empty list or max 2, only when they are the news). Never add labels like Team, Player, Result, Venue or Match; put results and performers in the summary instead. Keep scores exactly as written.
+- Records, milestones, big hauls and chases are worth posting; write the key numbers in the summary. Use facts ONLY for auction stories with several player prices, max 4.
+- Never add labels like Team, Player, Result, Venue or Match; put results and performers in the summary. Keep scores exactly as written.
 - quote: a player/coach/captain/BCCI statement that is the news -> use quote (exact words).
 - important_dates: only an upcoming match/auction/series date the story announces; otherwise empty.
 - Match reports: result and key performers only. depth: flash or standard."""),
     "tech": ("launch|news|update|explainer", """CHANNEL STYLE (consumer tech news, Indian audience):
 - Scope: phones/tablets/laptops/wearables, AI tools and models, apps and software features (WhatsApp, Instagram, YouTube, Google, Android, iOS, Windows), telecom (Jio, Airtel, Vi, 5G, satellite internet, TRAI/DoT rules), cybersecurity incidents or scams that affect ordinary users, chips and gaming hardware.
 - Prefer news relevant to India or globally major. skip=true for: US-only offers/carrier plans/store openings, startup funding, valuations, stock or earnings news, layoffs, B2B/enterprise IT deals.
-- For AI/app/software/telecom news: facts = [] unless a price or date is the point; the summary explains in simple words what changed and why it matters to users.
+- For everything that is not a device launch: facts = []; the summary explains in simple words what changed and why it matters to users.
 - facts: for phone/tablet/laptop/wearable launches give up to 12 {label,value} in this order: Display (size, panel, refresh rate), Processor, RAM/Storage, Camera (rear + front), Battery (capacity + charging watts), OS, Weight (and thickness), Build (IP rating), Price (India), Availability. NEVER skip a spec the article states: go through this list one by one and include every item that is present. Values short (<=90 chars), copied faithfully from the article.
-- HYPE and STATS ARE wanted: record sales, user milestones (e.g. 1 billion users), benchmark scores, market-share numbers, big viral features. Put key numbers in facts (label like Users, Sales, Score, Share), max 4, exactly as printed.
+- Record sales, user milestones and big viral features are worth posting; write the number in the summary.
 - quote: a CEO/executive/official statement that is the news -> use quote (exact words).
 - Rumours/leaks/'tipped'/'expected' items: skip=true unless it is an official company announcement.
 - Deal lists, discount/sale roundups, buying guides, reviews, comparisons, promotional content: skip=true.
@@ -101,7 +104,8 @@ STRICT RULES:
 - Never copy more than 10 consecutive words from the article. Rewrite in your own words. (Only quote.text is allowed to be copied, see below.)
 - quote: DEFAULT IS EMPTY. Most posts must have NO quote. Use one only when a named person's direct statement is itself the main news (a decision, announcement, controversy, strong reaction). If a named person (player, actor, official, CEO, minister) made such a statement, copy its most important part EXACTLY as printed in the article: same words, same language, ONE continuous excerpt of 4-40 words, no ellipsis, no paraphrase, no merging of two quotes. Put the speaker name in quote.speaker. Do not repeat its words in summary/key_points. Otherwise quote = {{"speaker":"","text":""}}.
 - summary: if it has more than 2 sentences, split it into short paragraphs separated by a blank line (\\n\\n). key_points: each one short line.
-- Write dates ONLY inside important_dates (or facts, if the style asks for facts). Do NOT put dates in headline/summary/key_points.
+- Numbers that matter to the story (price, collection, score, vacancies) belong INSIDE the summary sentences. facts and important_dates are OPTIONAL and usually EMPTY; never fill them just because the schema has them, and never put there a minor number the story is not about.
+- quote_is_main: true ONLY if the news itself is what that person said (without the statement there is no story). Otherwise false and leave quote empty.
 - Language: {lang}. Write the whole post (headline, summary, key_points, labels) in this language only; keep names, titles and technical terms as they appear in the article.
 - skip=true if the item is rumour/speculation, off-topic, vague, clickbait or promotional.
 - depth: "flash" = tiny update (summary <=250 chars, no key_points); "standard" = normal news (summary <=500 chars);
@@ -109,7 +113,7 @@ STRICT RULES:
 - category: one of {cats}
 - confidence: 0 to 1, how sure you are that everything is supported by the article.
 {style}
-JSON schema: {{"skip":false,"skip_reason":"","category":"","depth":"","headline":"","summary":"","key_points":[],"important_dates":[{{"label":"","date":""}}],"facts":[{{"label":"","value":""}}],"quote":{{"speaker":"","text":""}},"unconfirmed":false,"confidence":0.0}}"""
+JSON schema: {{"skip":false,"skip_reason":"","category":"","depth":"","headline":"","summary":"","key_points":[],"important_dates":[{{"label":"","date":""}}],"facts":[{{"label":"","value":""}}],"quote":{{"speaker":"","text":""}},"quote_is_main":false,"unconfirmed":false,"confidence":0.0}}"""
 
 seen, log, CH = {}, {}, ""
 llm_calls = 0
@@ -219,7 +223,7 @@ def send_post(chat, text, image=None, preview=None, doc=None, doc_text=None, fna
                       link_preview_options={"url": image, "show_above_text": True, "prefer_large_media": True})
         except Exception as e:
             print("image send fail, text-only fallback:", e)
-    opts = {"url": preview, "show_above_text": True, "prefer_large_media": True} if preview else {"is_disabled": True}
+    opts = {"url": preview, "show_above_text": False, "prefer_large_media": True} if preview else {"is_disabled": True}
     return tg("sendMessage", chat_id=chat, text=text, parse_mode="HTML", link_preview_options=opts)
 
 
@@ -478,7 +482,7 @@ def keep(it, ch, now):
     must = src.get("must_keywords")
     if must and not has_kw(blob, must):
         return False
-    if src.get("kind") == "song" and old_song(it, now):
+    if src.get("kind") in ("trailer", "song") and (old_song(it, now) or VIDEO_BLOCK.search(it["title"])):
         return False
     if it["pub"] and now - it["pub"] > timedelta(hours=24 * 14 if DRY else src.get("max_age_hours") or ch["schedule"].get("max_age_hours", 48)):
         return False
@@ -551,40 +555,46 @@ def llm(system, user):
     d["count"] += 1
     time.sleep(4)
     errs = []
-    if GEMINI_KEY:
-        for m in MODELS:
-            try:
-                r = requests.post(
-                    f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
-                    headers={"x-goog-api-key": GEMINI_KEY, "Content-Type": "application/json"},
-                    json={"systemInstruction": {"parts": [{"text": system}]},
-                          "contents": [{"role": "user", "parts": [{"text": user}]}],
-                          "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}},
-                    timeout=90)
-                if r.status_code != 200:
+    for rnd in range(2):
+        if rnd:
+            if not any(x in e for e in errs for x in (":503", ":429", "Timeout", ":500")):
+                break
+            time.sleep(20)  # overload ho toh ek baar aur
+        if GEMINI_KEY:
+            for m in MODELS:
+                try:
+                    r = requests.post(
+                        f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
+                        headers={"x-goog-api-key": GEMINI_KEY, "Content-Type": "application/json"},
+                        json={"systemInstruction": {"parts": [{"text": system}]},
+                              "contents": [{"role": "user", "parts": [{"text": user}]}],
+                              "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}},
+                        timeout=60)
+                    if r.status_code != 200:
+                        errs.append(f"{m}:{r.status_code}")
+                        continue
+                    j = parse_json(r.json()["candidates"][0]["content"]["parts"][0]["text"])
+                    if j:
+                        return j, m
+                    errs.append(f"{m}:badjson")
+                except Exception as e:
+                    errs.append(f"{m}:{type(e).__name__}")
+        if GROQ_KEY:
+            for m in GROQ_MODELS:
+                try:
+                    r = requests.post("https://api.groq.com/openai/v1/chat/completions",
+                                      headers={"Authorization": f"Bearer {GROQ_KEY}"},
+                                      json={"model": m, "temperature": 0.2, "response_format": {"type": "json_object"},
+                                            "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]},
+                                      timeout=60)
+                    if r.status_code == 200:
+                        j = parse_json(r.json()["choices"][0]["message"]["content"])
+                        if j:
+                            return j, m
                     errs.append(f"{m}:{r.status_code}")
-                    continue
-                j = parse_json(r.json()["candidates"][0]["content"]["parts"][0]["text"])
-                if j:
-                    return j, m
-                errs.append(f"{m}:badjson")
-            except Exception as e:
-                errs.append(f"{m}:{type(e).__name__}")
-    if GROQ_KEY:
-        try:
-            r = requests.post("https://api.groq.com/openai/v1/chat/completions",
-                              headers={"Authorization": f"Bearer {GROQ_KEY}"},
-                              json={"model": GROQ_MODEL, "temperature": 0.2, "response_format": {"type": "json_object"},
-                                    "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]},
-                              timeout=90)
-            if r.status_code == 200:
-                j = parse_json(r.json()["choices"][0]["message"]["content"])
-                if j:
-                    return j, "groq"
-            errs.append(f"groq:{r.status_code}")
-        except Exception as e:
-            errs.append(f"groq:{type(e).__name__}")
-    return None, ", ".join(errs) or "koi LLM key set nahi"
+                except Exception as e:
+                    errs.append(f"{m}:{type(e).__name__}")
+    return None, ", ".join(dict.fromkeys(errs)) or "koi LLM key set nahi"
 
 
 # ---------- verification ----------
@@ -715,6 +725,73 @@ def check_quote(j, text):
     if not any(w in _flat(text) for w in _flat(sp).split() if len(w) > 2):
         return None
     return qt, sp[:60]
+
+
+SPEECH_RE = re.compile(r"\b(says?|said|slams?|reveals?|opens up|reacts?|responds?|breaks silence|confirms?|claims?|hits back|believes|feels|warns?|admits?|recalls?|praises?|defends?|explains?|calls?|statement|interview)\b|[‘“\"]|कहा|बोले|बोलीं|बताया|बयान", re.I)
+VIDEO_BLOCK = re.compile(r"\b(scenes?|clips?|full (?:video|song|movie)|jukebox|best of|years of|anniversary|throwback|recreat\w*|iconic|memorable|remember\w*|birthday|mashup|compilation|comedy)\b", re.I)
+DATE_IN_TEXT = re.compile(r"\b(\d{1,2}(?:st|nd|rd|th)?\s+(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*|(?:january|february|march|april|may|june|july|august|september|october|november|december)\s+\d{1,2})\b", re.I)
+
+
+def gate_facts(style, cat, facts, blob):
+    """Facts block sirf wahan jahan numbers hi khabar hain."""
+    if style == "tech":
+        core = {canon(l) for l, _ in facts} & {"display", "processor", "ram", "camera", "battery"}
+        return facts if cat == "launch" and len(core) >= 3 else []
+    allow = {"filmy": {"box_office"}, "cricket": {"auction"}, "news": {"notification", "result", "answer_key"}}
+    if cat not in allow.get(style, set()):
+        return []
+    have = num_set(blob)
+    return [(l, v) for l, v in facts if not (num_set(v) and num_set(v) <= have) and v.lower() not in blob.lower()][:4]
+
+
+def gate_dates(style, cat, dates, summ):
+    if style == "news":
+        return dates
+    if cat not in {"filmy": {"release_update", "ott"}, "tech": {"launch"}, "cricket": {"match", "auction"}}.get(style, set()):
+        return []
+    have = {x.lower() for x in DATE_IN_TEXT.findall(summ)}
+    return [] if have else dates[:1]
+
+
+def quote_allowed(j, quote, title, head):
+    if not quote or j.get("quote_is_main") is not True:
+        return None
+    both = title + " " + head
+    named = any(w.lower() in both.lower() for w in quote[1].split() if len(w) > 2)
+    return quote if named and SPEECH_RE.search(both) else None
+
+
+def drop_old_videos(cands):
+    """YouTube uploads naye hote hain par content purana ho sakta hai: LLM se ek batch check (cache ke saath)."""
+    cache = log.setdefault("vid", {})
+    todo = [it for it in cands if it["src"].get("kind") in ("trailer", "song") and sid(it) not in cache]
+    todo.sort(key=lambda i: -(i["pub"].timestamp() if i["pub"] else 0))
+    todo = todo[:25]
+    if todo:
+        lines = "\n".join(f"{n}. [{it['src']['kind']}] {it['title'][:140]} || {it['summary'][:180]}" for n, it in enumerate(todo, 1))
+        system = ("You filter YouTube uploads for a NEW-movies channel. Today is " + datetime.now(IST).strftime("%d %B %Y") +
+                  ". Put a number in 'drop' if the video belongs to a film, series or song that released more than 6 months ago "
+                  "(you recognise it, or title/description shows it), or is re-packaged old content (scene, clip, compilation, old song re-upload), "
+                  "or is a song that is not from a film/series. Keep trailers, teasers, posters and songs of upcoming or just-released titles; "
+                  "a title you do not recognise with no sign of age is new. Return ONLY JSON: {\"drop\":[numbers]}")
+        j, info = llm(system, lines)
+        if j is None or not isinstance(j.get("drop"), list):
+            print("video age check fail:", info)
+        else:
+            drop = {int(x) for x in j["drop"] if str(x).isdigit()}
+            for n, it in enumerate(todo, 1):
+                cache[sid(it)] = "old" if n in drop else "new"
+            for k in list(cache)[:-1500]:
+                del cache[k]
+    out = []
+    for it in cands:
+        if it["src"].get("kind") not in ("trailer", "song"):
+            out.append(it)
+        elif cache.get(sid(it)) == "new":
+            out.append(it)
+        elif cache.get(sid(it)) == "old" and not DRY:
+            mark_seen(it)
+    return out  # jo check nahi hua wo agle run mein
 
 
 def old_song(it, now):
@@ -858,7 +935,7 @@ def build_post(it, ch):
             lab, val = str(f["label"]).strip()[:30], str(f["value"]).strip()[:90]
             if fact_ok(val, tl, tn, tnorm):
                 facts.append((lab, val))
-    if style == "tech" and not titleonly:
+    if style == "tech" and not titleonly and cat == "launch":
         facts = [f for f in spec_fill(text, facts) if fact_ok(f[1], tl, tn, tnorm)]
     head, summ = str(j.get("headline", "")).strip(), str(j.get("summary", "")).strip()
     pts = [str(p).strip() for p in (j.get("key_points") or []) if str(p).strip()]
@@ -870,7 +947,11 @@ def build_post(it, ch):
         return "skip", "exclude keyword output mein", {}
     if copied(blob, text):
         return "skip", "article se copy", {}
-    quote = check_quote(j, text) if not titleonly and depth != "flash" else None
+    if any(not date_ok(d, tl, tn) for d in DATE_IN_TEXT.findall(blob)):
+        return "skip", "summary ki date article mein nahi", {}
+    facts = gate_facts(style, cat, facts, blob)
+    dates = gate_dates(style, cat, dates, summ)
+    quote = quote_allowed(j, check_quote(j, text), it["title"], head) if not titleonly and depth != "flash" else None
     img = it.get("image") if ch.get("image_mode") == "og" and ok_img(it.get("image", "")) else None
     unc = bool(j.get("unconfirmed")) and ch.get("style") == "filmy"
     if ch.get("style") == "filmy" and img and POSTER_STRICT.search(it["title"]):
@@ -924,7 +1005,15 @@ def run_channel(ch):
         t, k = i["title"], i["src"].get("kind")
         return (2 if (k == "trailer" or POSTER_RE.search(t)) else 1 if k == "song" else 0) + (2 if HYPE_RE.search(t) else 0)
 
-    cands.sort(key=lambda i: (i["src"].get("tier", 3), -prio(i), -(i["pub"] or now).timestamp()))
+    cands = drop_old_videos(cands)
+    if ch.get("strict_official", True):
+        cands.sort(key=lambda i: (i["src"].get("tier", 3), -prio(i), -(i["pub"] or now).timestamp()))
+    else:  # taazi khabar pehle (2 ghante ke slab), slab ke andar trailer/hype upar
+        def fresh(i):
+            p = i["pub"] or now - timedelta(hours=3)
+            return (int(max(0, (now - p).total_seconds()) // 7200), -prio(i), -p.timestamp())
+        cands.sort(key=fresh)
+    fails, ages = 0, []
     posted, limit, run_titles, run_stories, blocked, skips = 0, (4 if DRY else int(ch.get("max_per_run", 5))), [], [], "", 0
     last0 = cl.get("last", 0)
     t_start, next_ok = time.time(), 0.0
@@ -968,9 +1057,15 @@ def run_channel(ch):
         if status != "llmfail":
             run_titles.append(it["title"])
         if status == "llmfail":
-            if res != "LLM cap":
+            if res == "LLM cap":
+                break
+            fails += 1
+            if fails >= 2:  # lagataar 2 fail tabhi alert
                 notify(f"⚠️ {cid}: LLM fail: {res}")
-            break
+                break
+            time.sleep(15)
+            continue
+        fails = 0
         if status == "skip":
             skips += 1
             if DRY:
@@ -1001,7 +1096,10 @@ def run_channel(ch):
             save("state/seen.json", seen)
             save("state/log.json", log)
         posted += 1
-    return f"items {len(items)}, naye {len(cands)}, post {posted}, llm-skip {skips}" + (f", ruka: {blocked}" if blocked else "")
+        if it["pub"]:
+            ages.append(int((datetime.now(timezone.utc) - it["pub"]).total_seconds() // 60))
+    late = f" (khabar {min(ages)}-{max(ages)} min purani)" if ages else ""
+    return f"items {len(items)}, naye {len(cands)}, post {posted}{late}, llm-skip {skips}" + (f", ruka: {blocked}" if blocked else "")
 
 
 def main():

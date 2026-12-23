@@ -1,5 +1,5 @@
 {
-  "run_report": false,
+  "run_report": true,
   "channels": [
     {
       "id": "sscflash",
@@ -168,13 +168,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -203,7 +198,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "T-Series",
@@ -216,13 +212,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -251,7 +242,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "Netflix India",
@@ -264,13 +256,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -299,7 +286,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "Prime Video IN",
@@ -312,13 +300,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -347,7 +330,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "Marvel",
@@ -360,13 +344,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -395,7 +374,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "Dharma Productions",
@@ -408,13 +388,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -443,7 +418,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "Maddock Films",
@@ -456,13 +432,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -491,7 +462,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "ZEE5",
@@ -504,13 +476,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -539,7 +506,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "Sony Pictures",
@@ -552,13 +520,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -587,7 +550,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "A24",
@@ -600,13 +564,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -635,7 +594,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "SonyLIV",
@@ -648,13 +608,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -683,7 +638,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "Tips Official",
@@ -696,13 +652,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -731,7 +682,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "Universal Pictures",
@@ -744,13 +696,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -779,7 +726,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "Netflix",
@@ -792,13 +740,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -827,7 +770,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "Prime Video",
@@ -840,13 +784,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -875,7 +814,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "JioHotstar",
@@ -888,13 +828,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -923,7 +858,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "Warner Bros",
@@ -936,13 +872,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -971,7 +902,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "Paramount Pictures",
@@ -984,13 +916,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -1019,7 +946,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "Lionsgate",
@@ -1032,13 +960,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -1067,7 +990,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "Zee Studios",
@@ -1080,13 +1004,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -1115,7 +1034,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "Jio Studios",
@@ -1128,13 +1048,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -1163,7 +1078,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "Pen Studios",
@@ -1176,13 +1092,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -1211,7 +1122,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "Excel Entertainment",
@@ -1224,13 +1136,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -1259,7 +1166,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "Hombale Films",
@@ -1272,13 +1180,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -1307,7 +1210,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "Mythri Movie Makers",
@@ -1320,13 +1224,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -1355,7 +1254,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "Sun Pictures",
@@ -1368,13 +1268,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -1403,7 +1298,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "Lyca Productions",
@@ -1416,13 +1312,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -1451,7 +1342,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "Red Chillies",
@@ -1464,13 +1356,8 @@
           "include_keywords": [
             "trailer",
             "teaser",
-            "promo",
-            "clip",
-            "sneak peek",
             "glimpse",
             "first look",
-            "tv spot",
-            "scene",
             "poster",
             "motion poster",
             "title reveal",
@@ -1499,7 +1386,8 @@
             "recap",
             "livestream",
             "live stream"
-          ]
+          ],
+          "max_age_hours": 18
         },
         {
           "name": "T-Series Songs",
@@ -1509,7 +1397,7 @@
           "kind": "song",
           "tier": 2,
           "trust": "official",
-          "max_age_hours": 24,
+          "max_age_hours": 18,
           "include_keywords": [
             "song",
             "video song",
@@ -1592,7 +1480,7 @@
           "kind": "song",
           "tier": 2,
           "trust": "official",
-          "max_age_hours": 24,
+          "max_age_hours": 18,
           "include_keywords": [
             "song",
             "video song",
@@ -1675,7 +1563,7 @@
           "kind": "song",
           "tier": 2,
           "trust": "official",
-          "max_age_hours": 24,
+          "max_age_hours": 18,
           "include_keywords": [
             "song",
             "video song",
@@ -1758,7 +1646,7 @@
           "kind": "song",
           "tier": 2,
           "trust": "official",
-          "max_age_hours": 24,
+          "max_age_hours": 18,
           "include_keywords": [
             "song",
             "video song",
@@ -1841,7 +1729,7 @@
           "kind": "song",
           "tier": 2,
           "trust": "official",
-          "max_age_hours": 24,
+          "max_age_hours": 18,
           "include_keywords": [
             "song",
             "video song",
@@ -1994,13 +1882,13 @@
         "net worth"
       ],
       "schedule": {
-        "posts_per_day": 32,
+        "posts_per_day": 40,
         "active_hours_ist": [
           8,
           23
         ],
         "min_gap_minutes": 12,
-        "max_age_hours": 36
+        "max_age_hours": 10
       },
       "urgent_override": false,
       "image_mode": "og",
@@ -2028,11 +1916,11 @@
         "song": 5
       },
       "show_source": false,
-      "max_per_run": 6,
-      "run_budget_min": 8,
+      "max_per_run": 4,
+      "run_budget_min": 4,
       "post_gap_sec": [
-        45,
-        180
+        30,
+        90
       ],
       "hype_override": true,
       "urgent_max": 5
@@ -2237,89 +2125,6 @@
           ]
         },
         {
-          "name": "ET Tech",
-          "type": "rss",
-          "url": "https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms",
-          "tier": 2,
-          "trust": "media",
-          "include_keywords": [
-            "launch",
-            "launched",
-            "unveil",
-            "price",
-            "specs",
-            "specification",
-            "smartphone",
-            "phone",
-            "laptop",
-            "tablet",
-            "smartwatch",
-            "earbuds",
-            "iPhone",
-            "iPad",
-            "MacBook",
-            "Galaxy",
-            "Pixel",
-            "OnePlus",
-            "Redmi",
-            "Xiaomi",
-            "Realme",
-            "Vivo",
-            "iQOO",
-            "Oppo",
-            "Nothing",
-            "Motorola",
-            "Snapdragon",
-            "MediaTek",
-            "Nvidia",
-            "Apple",
-            "Samsung",
-            "Google",
-            "Microsoft",
-            "Meta",
-            "WhatsApp",
-            "Instagram",
-            "YouTube",
-            "Android",
-            "iOS",
-            "Windows",
-            "AI",
-            "ChatGPT",
-            "OpenAI",
-            "Gemini",
-            "Claude",
-            "chatbot",
-            "app",
-            "update",
-            "feature",
-            "Jio",
-            "Airtel",
-            "Vodafone",
-            "5G",
-            "6G",
-            "satellite",
-            "Starlink",
-            "TRAI",
-            "DoT",
-            "SIM",
-            "UPI",
-            "cyber",
-            "hack",
-            "breach",
-            "scam",
-            "privacy",
-            "chip",
-            "semiconductor",
-            "console",
-            "PlayStation",
-            "Xbox",
-            "Nintendo",
-            "gaming",
-            "smart TV",
-            "Wi-Fi"
-          ]
-        },
-        {
           "name": "Beebom",
           "type": "rss",
           "url": "https://beebom.com/feed/",
@@ -2421,13 +2226,13 @@
         "giveaway"
       ],
       "schedule": {
-        "posts_per_day": 24,
+        "posts_per_day": 30,
         "active_hours_ist": [
           8,
           23
         ],
         "min_gap_minutes": 12,
-        "max_age_hours": 36
+        "max_age_hours": 14
       },
       "urgent_override": false,
       "image_mode": "og",
@@ -2461,11 +2266,11 @@
       "llm_run_cap": 12,
       "llm_day_cap": 110,
       "show_source": false,
-      "max_per_run": 6,
-      "run_budget_min": 8,
+      "max_per_run": 4,
+      "run_budget_min": 4,
       "post_gap_sec": [
-        45,
-        180
+        30,
+        90
       ],
       "hype_override": true,
       "urgent_max": 5
@@ -2588,7 +2393,7 @@
           23
         ],
         "min_gap_minutes": 12,
-        "max_age_hours": 24
+        "max_age_hours": 10
       },
       "urgent_override": false,
       "image_mode": "og",
@@ -2616,11 +2421,11 @@
       "llm_run_cap": 12,
       "llm_day_cap": 110,
       "show_source": false,
-      "max_per_run": 6,
-      "run_budget_min": 8,
+      "max_per_run": 4,
+      "run_budget_min": 4,
       "post_gap_sec": [
-        45,
-        180
+        30,
+        90
       ],
       "hype_override": true,
       "urgent_max": 5,
