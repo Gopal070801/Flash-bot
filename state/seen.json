@@ -1388,14 +1388,14 @@
     "2549420a46699f03",
     "12ea70f1baa84622",
     "871a839f6fcb547b",
-    "313133bcfca47325"
+    "313133bcfca47325",
+    "f835e2cf917673f3",
+    "4e31b38b99802a3b",
+    "edbe5628c5aea999",
+    "4a6ca6d7d5547351",
+    "354341d7ddc127a1"
    ],
    "titles": [
-    "Hungama's BrandLoreIQ brings a new micro drama led storytelling approach to brand communication, turning briefs into Stories in 24 Hours. Takes it to Screens and brings virality via Share too",
-    "Gunmaaster G9 Box Office (Closing Collection): Wraps Up Its Run As Emraan Hashmi’s 2nd Highest-Grossing Film Post-COVID!",
-    "Yamada Yoji’s ‘Tokyo Taxi,’ Ken Watanabe’s ‘Samurai Vengeance’ Set for Record Japan Foundation U.K. Film Tour (EXCLUSIVE)",
-    "Vrushakarma Box Office: Naga Chaitanya’s Film Surpasses Akhil Akkineni’s Lenin In India",
-    "Udta Teer OTT release: Ayushmann Khurrana and Sara Ali Khan's spy comedy arrives on Netflix after collecting  ₹50 crore",
     "Eetha Worldwide Box Office: Shraddha Kapoor’s Film Needs 32 Crore Globally To Hit Next 3 Milestones In Line!",
     "Makers of SRK's 'King' introduce Suhana's avatar with motion poster: 'Watch her be ruthless'",
     "'Avengers: Doomsday' grosses Rs 232 crore; sets Hollywood records in India",
@@ -1790,123 +1790,14 @@
     "Sayani Gupta backs Naseeruddin Shah over his remarks on Aditya Dhar's Dhurandhar, calls him ‘the last of the spine’",
     "In a RAREST OF RARE move, Maratha Mandir to screen FIVE shows a day of King, DDLJ and Avengers: Doomsday; Hollywood biggie’s 8 am show could be the EARLIEST in the cinema hall’s history",
     "King Movie Review and Release Live Updates",
-    "'Love Bite' BO day 6 vs 'Train': Who leads?"
+    "'Love Bite' BO day 6 vs 'Train': Who leads?",
+    "Mohammed Zeeshan Ayyub says Bollywood's Excel-sheet approach is killing originality in films and shows, questions the obsession with algorithms",
+    "King review and release live updates: Shah Rukh Khan and Suhana Khan arrive in theatres together for first time",
+    "Taylor Sheridan Refunded Jennifer Lawrence for an Acting Class as a Teen Because She Was Already ‘Perfect’ and ‘Going to Have an Academy Award in 5 Years’",
+    "Kartik Aaryan and Sreeleela’s film to get first glimpse with Love & War: Report",
+    "Lisa Mishra on Call Me Bae season 2, women's joy being dismissed as frivolous and the growing threat of AI deepfakes | Interview"
    ],
    "stories": [
-    {
-     "t": 1797993613.109996,
-     "k": [
-      "advance",
-      "booking",
-      "crore",
-      "crosses",
-      "king",
-      "srk"
-     ]
-    },
-    {
-     "t": 1797993613.110007,
-     "k": [
-      "advance",
-      "booking",
-      "crore",
-      "crosses",
-      "king",
-      "srk"
-     ]
-    },
-    {
-     "t": 1797993618.805585,
-     "k": [
-      "billion",
-      "box",
-      "covid",
-      "domestic",
-      "first",
-      "hits",
-      "office",
-      "since",
-      "time"
-     ]
-    },
-    {
-     "t": 1797993618.805595,
-     "k": [
-      "2019",
-      "billion",
-      "box",
-      "crosses",
-      "domestic",
-      "first",
-      "milestone",
-      "office",
-      "since",
-      "time"
-     ]
-    },
-    {
-     "t": 1797995413.5547557,
-     "k": [
-      "astonishing",
-      "beauty",
-      "captures",
-      "listen",
-      "nature",
-      "oscar",
-      "recordist",
-      "shortlisted",
-      "sound"
-     ]
-    },
-    {
-     "t": 1797995413.554767,
-     "k": [
-      "documentary",
-      "ears",
-      "explores",
-      "listen",
-      "nature",
-      "oscar",
-      "recordist",
-      "shortlisted",
-      "sound",
-      "through"
-     ]
-    },
-    {
-     "t": 1797997217.583615,
-     "k": [
-      "2nd",
-      "47m",
-      "box",
-      "brand",
-      "cross",
-      "day",
-      "doomsday",
-      "fastest",
-      "monday",
-      "office",
-      "posts",
-      "record",
-      "ties"
-     ]
-    },
-    {
-     "t": 1797997217.5836272,
-     "k": [
-      "avengers",
-      "billion",
-      "box",
-      "days",
-      "doomsday",
-      "milestone",
-      "office",
-      "past",
-      "six",
-      "smashes",
-      "worldwide"
-     ]
-    },
     {
      "t": 1797997224.4200218,
      "k": [
@@ -2971,6 +2862,143 @@
       "train",
       "update"
      ]
+    },
+    {
+     "t": 1798085411.1836507,
+     "k": [
+      "algorithms",
+      "approach",
+      "ayyub",
+      "bollywood",
+      "excel",
+      "films",
+      "killing",
+      "mohammed",
+      "obsession",
+      "originality",
+      "questions",
+      "sheet",
+      "shows",
+      "zeeshan"
+     ]
+    },
+    {
+     "t": 1798085411.18366,
+     "k": [
+      "algorithms",
+      "ayyub",
+      "bollywood",
+      "criticizes",
+      "excel",
+      "mohammed",
+      "obsession",
+      "sheets",
+      "zeeshan"
+     ]
+    },
+    {
+     "t": 1798085428.0688763,
+     "k": [
+      "academy",
+      "acting",
+      "already",
+      "award",
+      "because",
+      "class",
+      "going",
+      "jennifer",
+      "lawrence",
+      "perfect",
+      "refunded",
+      "she",
+      "sheridan",
+      "taylor",
+      "teen",
+      "years"
+     ]
+    },
+    {
+     "t": 1798085428.0688858,
+     "k": [
+      "jennifer",
+      "lawrence",
+      "money",
+      "once",
+      "quality",
+      "refused",
+      "sheridan",
+      "spotting",
+      "star",
+      "take",
+      "taylor",
+      "teen"
+     ]
+    },
+    {
+     "t": 1798085475.4306278,
+     "k": [
+      "aaryan",
+      "film",
+      "first",
+      "get",
+      "glimpse",
+      "kartik",
+      "love",
+      "report",
+      "sreeleela",
+      "war"
+     ]
+    },
+    {
+     "t": 1798085475.430637,
+     "k": [
+      "2027",
+      "aaryan",
+      "film",
+      "january",
+      "kartik",
+      "love",
+      "release",
+      "report",
+      "sreeleela",
+      "teaser",
+      "war"
+     ]
+    },
+    {
+     "t": 1798085529.8367577,
+     "k": [
+      "bae",
+      "being",
+      "call",
+      "deepfakes",
+      "dismissed",
+      "frivolous",
+      "growing",
+      "interview",
+      "joy",
+      "lisa",
+      "mishra",
+      "season",
+      "threat",
+      "women"
+     ]
+    },
+    {
+     "t": 1798085529.8367662,
+     "k": [
+      "adult",
+      "bae",
+      "call",
+      "content",
+      "joy",
+      "lisa",
+      "mishra",
+      "season",
+      "talks",
+      "women",
+      "young"
+     ]
     }
    ]
   },
@@ -3870,21 +3898,21 @@
     "5b596307f56f37c4",
     "0ea7fda83ff74a43",
     "57dfb3160acb1eca",
-    "5a60c7fa03d4b99e"
+    "5a60c7fa03d4b99e",
+    "0cd7339acfdb030c",
+    "789937a12545036b",
+    "b129654d07b21623",
+    "8de46268ab8abd75",
+    "624d13f7478dd6f3",
+    "ff4753a7c55b8701",
+    "58a0b4319e3cc1f7",
+    "81b36459bac153bc",
+    "5998c93a595b856c",
+    "a6ac4b5e82d30953",
+    "ce1228b72eb80bd1",
+    "c59995c46f287200"
    ],
    "titles": [
-    "I’ve tested many Switch 2 controllers, and these are the best",
-    "Spotify is preparing an Early access page for trying experimental features",
-    "What we learned from Howard Lutnick's Senate testimony on NVIDIA",
-    "Best Steam Winter Sale 2026 Deals: PC Games to Buy This Holiday Season",
-    "Google will soon let parents and schools block AI in search",
-    "Samsung Galaxy Watch flagged 94% of moderate-to-severe sleep apnea cases in study",
-    "Faraday Future is selling its EV business to focus on 'Physical AI'",
-    "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-    "Spotify’s custom app icons are taking shape, and here’s how you’ll access them",
-    "When Do You Get the Snap Gun in GTA 6?",
-    "You can now speed up or slow down Gemini Live’s voice on Android, iOS",
-    "U.S. State Department takes some systems offline following 'potential security incident,' internal memo shows",
     "Five takeaways from US commerce chief Howard Lutnick's Senate hearing on Nvidia, chips",
     "Where is Rafa in GTA 6 Child’s Play Mission?",
     "Redmi Pad 2 Pro, Pad 2 Pro 5G prices hiked in India again, this time by up to Rs 2,000",
@@ -4272,62 +4300,21 @@
     "Give your new TV better sound with $100 off the TCL Q65H soundbar",
     "That AI wearable you don't like just got worse (again)",
     "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-    "Garmin’s AMOLED Forerunner 265 running watch is 33% off"
+    "Garmin’s AMOLED Forerunner 265 running watch is 33% off",
+    "This $99 'phone' comes with six apps and lets you vibe code the rest",
+    "2026, shipped",
+    "Save $75 on Oakley Meta Vanguard smart glasses for runs and rides",
+    "This $249 smart ring does everything I need, complete with Google Health Connect and no subscription",
+    "Handy tech tips that will get you through TSA faster this holiday season",
+    "Deadlock’s New Christmas Items Are Absolute Chaos, and It’s Exactly What the Game Needs",
+    "SoundPEATS Cove Pro drop to $19.99 with LDAC and a 95-hour battery",
+    "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
+    "Claude is refusing to do a ton of math now",
+    "Werwulf is Robert Eggers’ nastiest nightmare yet",
+    "Fortnite Snipe for Animals Codes (December 2026)",
+    "Save $50 on Bose Sport Open Earbuds for your New Year workouts"
    ],
    "stories": [
-    {
-     "t": 1797993981.284145,
-     "k": [
-      "app",
-      "explore",
-      "pixel",
-      "playing",
-      "rolling",
-      "song",
-      "tap"
-     ]
-    },
-    {
-     "t": 1797993981.2841544,
-     "k": [
-      "app",
-      "explorer",
-      "feature",
-      "gets",
-      "google",
-      "pixel",
-      "playing",
-      "track"
-     ]
-    },
-    {
-     "t": 1797994058.651074,
-     "k": [
-      "emerge",
-      "loans",
-      "markets",
-      "phone",
-      "resale",
-      "rising",
-      "risk",
-      "unexpected",
-      "unpaid"
-     ]
-    },
-    {
-     "t": 1797994058.6510828,
-     "k": [
-      "buyers",
-      "hand",
-      "india",
-      "loans",
-      "phone",
-      "pose",
-      "risks",
-      "second",
-      "unpaid"
-     ]
-    },
     {
      "t": 1797994202.1030772,
      "k": [
@@ -5357,6 +5344,56 @@
       "reports",
       "safety",
       "warn"
+     ]
+    },
+    {
+     "t": 1798085616.0529876,
+     "k": [
+      "apps",
+      "code",
+      "comes",
+      "lets",
+      "phone",
+      "rest",
+      "six",
+      "vibe",
+      "you"
+     ]
+    },
+    {
+     "t": 1798085616.0529943,
+     "k": [
+      "apps",
+      "code",
+      "device",
+      "launched",
+      "lets",
+      "own",
+      "phone",
+      "violet",
+      "you",
+      "your"
+     ]
+    },
+    {
+     "t": 1798085668.5670712,
+     "k": [
+      "claude",
+      "math",
+      "refusing",
+      "ton"
+     ]
+    },
+    {
+     "t": 1798085668.567078,
+     "k": [
+      "anthropic",
+      "backlash",
+      "claude",
+      "face",
+      "math",
+      "models",
+      "restrictions"
      ]
     }
    ]
