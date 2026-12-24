@@ -1451,11 +1451,11 @@
     "a9227d7f5599f458",
     "3c2f485947934172",
     "7a3101e73a4bbc41",
-    "f150f9eba2a49066"
+    "f150f9eba2a49066",
+    "62a5cf49dc0faac7",
+    "004e0db99646575a"
    ],
    "titles": [
-    "Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest",
-    "Avengers India Box Office Day 3 Advance Sales, Morning Occupancy & Prediction: Hits Another 50+ Crore Day With Pre-Sales Entering Top 5 Saturdays Already!",
     "Dune 3 India Box Office Day 1: Tripling Dune 2’s Opening Day, Timothee Chalamet & Robert Pattinson Deliver 4th Biggest Opener Of 2026!",
     "Avengers: Doomsday Day 2 Collection: Things Are Beginning to Look Bleak For The Heroes",
     "Dune: Part Three Day 1 Box Office Collection: Paul Atreides Locks Horns With Avengers: Doomsday.",
@@ -1853,35 +1853,11 @@
     "King ending explained: Shah Rukh Khan film ends with shock cameo in post-credits scene, sets up an unexpected sequel",
     "Priyanka Chopra, Will Ferrell, Zac Efron-starrer Judgment Day gets March 2027 release date, first look out",
     "Dune 3 North America Box Office: Misses The $100M Mark Despite Scoring 2026’s 6th Biggest Tuesday!",
-    "Athimanoharam Box Office Day 1 Morning Occupancy: Off To A Fantastic Start, Surpassing Drishyam 3 & Thudarum!"
+    "Athimanoharam Box Office Day 1 Morning Occupancy: Off To A Fantastic Start, Surpassing Drishyam 3 & Thudarum!",
+    "Billu: Khudaya Khair 8K Video Song | Shah Rukh Khan | Irfan Khan, Lara Dutta | Pritam | Gulzaar",
+    "The Hunger Games: Sunrise On The Reaping North America Box Office: Eyes MCU’s First-Ever Film, Iron Man’s $315M+ Domestic Run!"
    ],
    "stories": [
-    {
-     "t": 1798080115.5014021,
-     "k": [
-      "abhinav",
-      "breaks",
-      "conspiracy",
-      "mollywood",
-      "silence",
-      "theories",
-      "times"
-     ]
-    },
-    {
-     "t": 1798080115.501411,
-     "k": [
-      "abhinav",
-      "behind",
-      "characters",
-      "clarifies",
-      "inspiration",
-      "mollywood",
-      "nayak",
-      "sundar",
-      "times"
-     ]
-    },
     {
      "t": 1798080183.9913116,
      "k": [
@@ -3104,6 +3080,41 @@
       "surpass",
       "thudarum"
      ]
+    },
+    {
+     "t": 1798107000.0708594,
+     "k": [
+      "315m",
+      "america",
+      "box",
+      "domestic",
+      "ever",
+      "eyes",
+      "film",
+      "first",
+      "games",
+      "hunger",
+      "iron",
+      "man",
+      "mcu",
+      "north",
+      "office",
+      "reaping",
+      "run",
+      "sunrise"
+     ]
+    },
+    {
+     "t": 1798107000.0708687,
+     "k": [
+      "box",
+      "games",
+      "hunger",
+      "office",
+      "reaping",
+      "sunrise",
+      "update"
+     ]
     }
    ]
   },
@@ -4042,10 +4053,10 @@
     "8921d9d00217f933",
     "8f6d032a81930774",
     "8f55394f35fb953c",
-    "e271e91e6efd1843"
+    "e271e91e6efd1843",
+    "a96ee46c8c3f1499"
    ],
    "titles": [
-    "Meta Quest headsets are getting more 3D movies from Peacock",
     "LinkedIn teams up with Spotify so you can tag books and podcasts that have influenced you",
     "Some Samsung Galaxy phones are crashing when users try to install apps from the Play Store",
     "Retroid Pocket Flip 3 is officially coming ‘soon,’ and here’s a first look",
@@ -4444,32 +4455,10 @@
     "Tesla makes its first Cybercab delivery to an external customer",
     "Nothing Phone (4c) India launch set for December 28, official teaser reveals new design",
     "T-Mobile’s own app is warning some customers against switching to its new T-Mix plans",
-    "T-Mobile confirms its app advises against T-Mix if it thinks you’re already on the best plan"
+    "T-Mobile confirms its app advises against T-Mix if it thinks you’re already on the best plan",
+    "Survey says Google Messages’ potential inbox fix might not go far enough for your needs"
    ],
    "stories": [
-    {
-     "t": 1797996072.8828719,
-     "k": [
-      "back",
-      "morning",
-      "normal",
-      "outage",
-      "service",
-      "xbox"
-     ]
-    },
-    {
-     "t": 1797996072.8828797,
-     "k": [
-      "back",
-      "global",
-      "major",
-      "normal",
-      "outage",
-      "service",
-      "xbox"
-     ]
-    },
     {
      "t": 1797997726.7588446,
      "k": [
@@ -5531,6 +5520,36 @@
       "launch",
       "nothing",
       "phone"
+     ]
+    },
+    {
+     "t": 1798107012.2153282,
+     "k": [
+      "enough",
+      "far",
+      "fix",
+      "google",
+      "inbox",
+      "messages",
+      "might",
+      "needs",
+      "potential",
+      "survey",
+      "your"
+     ]
+    },
+    {
+     "t": 1798107012.2153358,
+     "k": [
+      "categorization",
+      "feature",
+      "feedback",
+      "google",
+      "inbox",
+      "messages",
+      "reveals",
+      "survey",
+      "user"
      ]
     }
    ]
