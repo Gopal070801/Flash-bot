@@ -1435,11 +1435,11 @@
     "b268bf97dc7c0d65",
     "2d76f43b9137ee7f",
     "fc8ceb385898114a",
-    "cfcdb1e432f332f5"
+    "cfcdb1e432f332f5",
+    "aa2672ba22daf285",
+    "3af62ac8c8e134de"
    ],
    "titles": [
-    "Skydance Sets ‘Halo’ Feature & ‘Warcraft’ Series In Deal With Xbox; Kilter Films To Produce TV Show",
-    "Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show",
     "Actress Geneviève Bujold passes away at 84",
     "Amitabh Bachchan receives fresh death threat via Nagpur Court email",
     "Athimanoharam Box Office: Mohanlal Beats Thudarum Record With BookMyShow Hourly Pre-Sales A Week Before Release!",
@@ -1837,46 +1837,11 @@
     "Prabhas Allu Arjun Jr NTR and Nagarjuna Entrust Prestigious Films to Non-Telugu Directors",
     "Rashmika Mandanna Recounts Painful Injury: âI Was Crying in Painâ",
     "Cannes Chief Thierry Frémaux Pays Tribute to Clint Eastwood: ‘His Body of Work Is Inseparable From His Presence, His Face, His Physicality’",
-    "Sandeep Reddy Vanga Takes a Sly Swipe at âOscar-Worthyâ Rejection Theatrics in Cryptic Post"
+    "Sandeep Reddy Vanga Takes a Sly Swipe at âOscar-Worthyâ Rejection Theatrics in Cryptic Post",
+    "Heated Rivalry Season 2 first look: Hudson Williams and Connor Storrie return as Shane and Ilya navigate smutty romance beyond the hockey rink",
+    "Avengers: Doomsday Box Office: Fastest Film Ever To Cross $450M In North America, Dethrones Toy Story 5 To Become 2026’s 3rd Biggest Grosser Worldwide!"
    ],
    "stories": [
-    {
-     "t": 1798014669.215691,
-     "k": [
-      "court",
-      "dance",
-      "delhi",
-      "dixit",
-      "high",
-      "madhuri",
-      "moves",
-      "personality",
-      "protect",
-      "rights",
-      "safeguards",
-      "seeks",
-      "signature",
-      "steps"
-     ]
-    },
-    {
-     "t": 1798014669.2156997,
-     "k": [
-      "court",
-      "dance",
-      "delhi",
-      "dixit",
-      "files",
-      "high",
-      "madhuri",
-      "moves",
-      "personality",
-      "rights",
-      "safeguard",
-      "signature",
-      "suit"
-     ]
-    },
     {
      "t": 1798014736.3035371,
      "k": [
@@ -3066,6 +3031,45 @@
       "sandeep",
       "theatrics",
       "vanga"
+     ]
+    },
+    {
+     "t": 1798093534.8565443,
+     "k": [
+      "beyond",
+      "connor",
+      "first",
+      "heated",
+      "hockey",
+      "hudson",
+      "ilya",
+      "look",
+      "navigate",
+      "return",
+      "rink",
+      "rivalry",
+      "romance",
+      "season",
+      "shane",
+      "smutty",
+      "storrie",
+      "williams"
+     ]
+    },
+    {
+     "t": 1798093534.8565538,
+     "k": [
+      "connor",
+      "drops",
+      "first",
+      "heated",
+      "hudson",
+      "look",
+      "return",
+      "rivalry",
+      "season",
+      "storrie",
+      "williams"
      ]
     }
    ]
