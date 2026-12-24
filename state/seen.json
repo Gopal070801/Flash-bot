@@ -1432,12 +1432,12 @@
     "0a6bfda319177edd",
     "729e4ba6c158d21b",
     "9cea4f6f26ae4a1b",
-    "b268bf97dc7c0d65"
+    "b268bf97dc7c0d65",
+    "2d76f43b9137ee7f",
+    "fc8ceb385898114a",
+    "cfcdb1e432f332f5"
    ],
    "titles": [
-    "Dil Aaj Kal - Lyrical Audio | Ram Sampath | Tanuj Virwani, Aditya Seal | Purani Jeans",
-    "KISS members Paul Stanley and Gene Simmons’s sons reveal how supportive their fathers are of their band",
-    "Chiranjeevi says he isn't so petty as to oppose love as he recalls daughter Sreeja Konidela's elopement",
     "Skydance Sets ‘Halo’ Feature & ‘Warcraft’ Series In Deal With Xbox; Kilter Films To Produce TV Show",
     "Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show",
     "Actress Geneviève Bujold passes away at 84",
@@ -1834,100 +1834,12 @@
     "Robert Carradine’s Family Reaches Settlement in Wrongful Death Lawsuit",
     "Jonathan Majors ‘Can’t Wait to Support’ and Watch ‘Avengers: Doomsday’ Despite Marvel Firing Him as Kang: ‘I’d Like to See How They Put It All Together’",
     "The Night Clint Eastwood Saved The Oscars From Charlton Heston (Video)",
-    "Prabhas Allu Arjun Jr NTR and Nagarjuna Entrust Prestigious Films to Non-Telugu Directors"
+    "Prabhas Allu Arjun Jr NTR and Nagarjuna Entrust Prestigious Films to Non-Telugu Directors",
+    "Rashmika Mandanna Recounts Painful Injury: âI Was Crying in Painâ",
+    "Cannes Chief Thierry Frémaux Pays Tribute to Clint Eastwood: ‘His Body of Work Is Inseparable From His Presence, His Face, His Physicality’",
+    "Sandeep Reddy Vanga Takes a Sly Swipe at âOscar-Worthyâ Rejection Theatrics in Cryptic Post"
    ],
    "stories": [
-    {
-     "t": 1798013432.1449625,
-     "k": [
-      "bigg",
-      "boss",
-      "chant",
-      "front",
-      "hai",
-      "khan",
-      "paparazzi",
-      "party",
-      "qazi",
-      "salman",
-      "watch",
-      "winner"
-     ]
-    },
-    {
-     "t": 1798013432.1449733,
-     "k": [
-      "bigg",
-      "boss",
-      "chant",
-      "front",
-      "khan",
-      "name",
-      "paparazzi",
-      "party",
-      "qazi",
-      "salman"
-     ]
-    },
-    {
-     "t": 1798013520.4373565,
-     "k": [
-      "2027",
-      "ahaan",
-      "beparwah",
-      "birthday",
-      "march",
-      "panday",
-      "release",
-      "special"
-     ]
-    },
-    {
-     "t": 1798013520.4373653,
-     "k": [
-      "ahaan",
-      "beparwah",
-      "date",
-      "gets",
-      "panday",
-      "release"
-     ]
-    },
-    {
-     "t": 1798014656.989498,
-     "k": [
-      "asks",
-      "breaking",
-      "cbfc",
-      "certificate",
-      "dwayne",
-      "johnson",
-      "jumanji",
-      "makers",
-      "mute",
-      "obscene",
-      "open",
-      "passes",
-      "places",
-      "six",
-      "starrer",
-      "words",
-      "world"
-     ]
-    },
-    {
-     "t": 1798014656.9895074,
-     "k": [
-      "cbfc",
-      "clears",
-      "jumanji",
-      "open",
-      "rating",
-      "revealed",
-      "runtime",
-      "world"
-     ]
-    },
     {
      "t": 1798014669.215691,
      "k": [
@@ -3067,6 +2979,93 @@
       "prabhas",
       "team",
       "telugu"
+     ]
+    },
+    {
+     "t": 1798092714.9298353,
+     "k": [
+      "crying",
+      "injury",
+      "mandanna",
+      "pain",
+      "painful",
+      "rashmika",
+      "recounts"
+     ]
+    },
+    {
+     "t": 1798092714.9298441,
+     "k": [
+      "back",
+      "during",
+      "injury",
+      "mandanna",
+      "mysaa",
+      "opens",
+      "rashmika",
+      "severe",
+      "shoot"
+     ]
+    },
+    {
+     "t": 1798092721.2846127,
+     "k": [
+      "body",
+      "cannes",
+      "chief",
+      "clint",
+      "eastwood",
+      "face",
+      "inseparable",
+      "maux",
+      "pays",
+      "physicality",
+      "presence",
+      "thierry",
+      "tribute",
+      "work"
+     ]
+    },
+    {
+     "t": 1798092721.284621,
+     "k": [
+      "cannes",
+      "chief",
+      "clint",
+      "eastwood",
+      "maux",
+      "pays",
+      "thierry",
+      "tribute"
+     ]
+    },
+    {
+     "t": 1798092796.1600266,
+     "k": [
+      "cryptic",
+      "oscar",
+      "post",
+      "reddy",
+      "rejection",
+      "sandeep",
+      "sly",
+      "swipe",
+      "takes",
+      "theatrics",
+      "vanga",
+      "worthy"
+     ]
+    },
+    {
+     "t": 1798092796.1600351,
+     "k": [
+      "actors",
+      "criticizes",
+      "reddy",
+      "rejection",
+      "sandeep",
+      "theatrics",
+      "vanga"
      ]
     }
    ]
