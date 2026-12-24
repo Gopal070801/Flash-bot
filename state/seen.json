@@ -1376,14 +1376,14 @@
     "de2aa53cec914918",
     "6670417d4739ee2d",
     "2fa77d05c4f0ed08",
-    "e123e6359a2c234a"
+    "e123e6359a2c234a",
+    "7ff83feee9765e26",
+    "0e96ad974cd01dd9",
+    "f9d8323ca1afb950",
+    "3e760a8a87a3c4ad",
+    "8e675ef1a266fb91"
    ],
    "titles": [
-    "'Maatrubhumi' box office collection day 14 vs 'Eetha'",
-    "Avengers: Doomsday China Box Office: Crashes 64% On Day 2 Despite Scoring 2nd Biggest Post-COVID Thursday For CBMs",
-    "Irandu Vaanam Box Office: Can Mamitha Baiju’s 5th Film Of 2026 Push Her Worldwide Total Beyond 1000 Crore?",
-    "Maxton Hall starring Harriet Herbig-Matten and Damian Hardung draws 60 million viewers, emerges as Prime Video's biggest non-English original series",
-    "Goldy Dhillon claims responsibility for firing outside Guru Randhawa’s Punjab residence in viral Instagram story; threatens singer and Prem Dhillon",
     "Rewind 2026: GenZ, original stories drive surge as Hollywood box office touches $10 billion for first time in years",
     "Idupu Kayitham Box Office: How Much More Does It Need To Beat Court & Become Priyadarshi’s Highest Grosser In India?",
     "Avengers: Doomsday India Box Office Day 1: Becomes Hollywood’s 3rd Highest-Grossing Film Of 2026 In A Single Day!",
@@ -1778,114 +1778,14 @@
     "Kevin Feige Reveals ‘Avengers: Secret Wars’ Is “The End Of Our Multiverse Saga”",
     "King North America Box Office Advance Sales (Final): Shah Rukh Khan Already Delivers 9th Biggest All-Time Bollywood Opener In The USA With Pre-Sales!",
     "SRK, Salman, Akshay, R Madhavan and more arrive for Anil Kapoor's 70th birthday bash - Pics",
-    "The Hunger Games: Sunrise On The Reaping Worldwide Box Office: Set To Surpass Tom Cruise’s Mission: Impossible – The Final Reckoning!"
+    "The Hunger Games: Sunrise On The Reaping Worldwide Box Office: Set To Surpass Tom Cruise’s Mission: Impossible – The Final Reckoning!",
+    "Vrushakarma Worldwide Box Office: Surpasses Lifetime Of Venkatesh Daggubati’s Aadarsha Kutumbam House No. 47",
+    "'it’s absolutely not normal': Vijay on Rashmika’s underwater shoot",
+    "King release: SRK fans flock to Gaiety Galaxy - WATCH",
+    "King Early Twitter Reviews: Fans praise action and performances",
+    "‘Heated Rivalry’ Movie ‘A Kingfisher Christmas’ Wraps Production"
    ],
    "stories": [
-    {
-     "t": 1797918483.690506,
-     "k": [
-      "ali",
-      "asif",
-      "belt",
-      "brothers",
-      "explores",
-      "film",
-      "four",
-      "kottayam",
-      "realistic",
-      "story"
-     ]
-    },
-    {
-     "t": 1797918483.6905138,
-     "k": [
-      "ali",
-      "asif",
-      "belt",
-      "family",
-      "jis",
-      "joy",
-      "kottayam",
-      "team",
-      "thriller"
-     ]
-    },
-    {
-     "t": 1797919858.0266397,
-     "k": [
-      "advance",
-      "ahead",
-      "bookings",
-      "break",
-      "christmas",
-      "crore",
-      "jawan",
-      "khan",
-      "nears",
-      "pathaan",
-      "records",
-      "release",
-      "rukh",
-      "shah",
-      "starrer",
-      "yet"
-     ]
-    },
-    {
-     "t": 1797919858.026649,
-     "k": [
-      "advance",
-      "ahead",
-      "bookings",
-      "christmas",
-      "crore",
-      "khan",
-      "king",
-      "nears",
-      "release",
-      "rukh",
-      "shah"
-     ]
-    },
-    {
-     "t": 1797929335.6055777,
-     "k": [
-      "10th",
-      "1st",
-      "advance",
-      "another",
-      "avengers",
-      "biggest",
-      "booking",
-      "box",
-      "but",
-      "day",
-      "digit",
-      "doomsday",
-      "double",
-      "india",
-      "list",
-      "office",
-      "prediction",
-      "spot",
-      "tricky",
-      "tuesday"
-     ]
-    },
-    {
-     "t": 1797929335.6055875,
-     "k": [
-      "advance",
-      "avengers",
-      "booking",
-      "box",
-      "day",
-      "doomsday",
-      "india",
-      "office",
-      "update"
-     ]
-    },
     {
      "t": 1797929346.642635,
      "k": [
@@ -3004,6 +2904,79 @@
       "shah",
       "usa"
      ]
+    },
+    {
+     "t": 1798081888.9033408,
+     "k": [
+      "absolutely",
+      "normal",
+      "rashmika",
+      "shoot",
+      "underwater",
+      "vijay"
+     ]
+    },
+    {
+     "t": 1798081888.9033513,
+     "k": [
+      "normal",
+      "rashmika",
+      "shoot",
+      "underwater",
+      "vijay"
+     ]
+    },
+    {
+     "t": 1798081899.5378401,
+     "k": [
+      "action",
+      "early",
+      "fans",
+      "king",
+      "performances",
+      "praise",
+      "reviews",
+      "twitter"
+     ]
+    },
+    {
+     "t": 1798081899.5378492,
+     "k": [
+      "early",
+      "khan",
+      "king",
+      "praise",
+      "reviews",
+      "rukh",
+      "shah",
+      "starrer",
+      "twitter"
+     ]
+    },
+    {
+     "t": 1798081983.250433,
+     "k": [
+      "christmas",
+      "heated",
+      "kingfisher",
+      "movie",
+      "production",
+      "rivalry",
+      "wraps"
+     ]
+    },
+    {
+     "t": 1798081983.2504427,
+     "k": [
+      "christmas",
+      "filming",
+      "heated",
+      "holiday",
+      "kingfisher",
+      "rivalry",
+      "special",
+      "wraps"
+     ]
     }
    ]
   },
@@ -3884,16 +3857,16 @@
     "0239f3753a056e34",
     "ee3f7a09553d801b",
     "5acf281f96962a34",
-    "4b44b5619d3a0460"
+    "4b44b5619d3a0460",
+    "638160ed4179f1b7",
+    "84f4f1ec75211b6b",
+    "1a0b7cf999231257",
+    "fdd644942bf33301",
+    "846bb042a96a4045",
+    "eb93ebaffec89295",
+    "df394f0e8b9e952c"
    ],
    "titles": [
-    "PoE 2 Kabali Clan Relic Guide — Ancient Vow Quest",
-    "Dreame drops out of CES 2027 amid signs of financial trouble",
-    "Path of Exile 2 Classes Tier List (December 2026)",
-    "All Anime Pixel Legends Team Ups",
-    "Cash App operator Block Inc. fined nearly $1B for 'willfully' ignoring money laundering policies",
-    "Googlebooks get an experimental Linux app store with over 100 apps ready to install",
-    "Googlebook ‘Better Together’ updates improve Android Notification Sync, Cast My Apps",
     "Samsung Wallet is giving select users $20 just for tapping to pay twice",
     "NYC passes bill limiting Amazon's control over delivery drivers",
     "Googlebooks are getting a new Apps Lab for running Linux apps",
@@ -4286,111 +4259,16 @@
     "LG is updating the webOS home screen for 2027",
     "Motorola’s recently released MA2 wireless Android Auto adapter is already discounted",
     "Feel the bass for $90 less with Skullcandy Crusher 540 Active",
-    "Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet & foldable support, more"
+    "Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet & foldable support, more",
+    "Nvidia CEO reiterates call for U.S. chip exports",
+    "India’s mainline smartphone retailers eye 2027 downturn",
+    "Gemini users report a strange voice change when setting alarms",
+    "Marvel Rivals December 24 Patch Notes: New Winter Costumes, Christmas Event, and More",
+    "Gemini and Claude are chipping away at ChatGPT’s lead",
+    "Netflix just dropped an action-packed trailer for season two of 3 Body Problem",
+    "Samsung Wallet is working on a glass-like redesign with a new search button"
    ],
    "stories": [
-    {
-     "t": 1797915160.2255437,
-     "k": [
-      "android",
-      "antigravity",
-      "app",
-      "google",
-      "ios",
-      "mobile",
-      "rolls"
-     ]
-    },
-    {
-     "t": 1797915160.2255514,
-     "k": [
-      "android",
-      "antigravity",
-      "app",
-      "google",
-      "ios",
-      "launches"
-     ]
-    },
-    {
-     "t": 1797915227.9643087,
-     "k": [
-      "chief",
-      "existing",
-      "first",
-      "focus",
-      "galaxy",
-      "mobile",
-      "owners",
-      "samsung",
-      "wants"
-     ]
-    },
-    {
-     "t": 1797915227.964317,
-     "k": [
-      "current",
-      "division",
-      "focused",
-      "galaxy",
-      "head",
-      "mobile",
-      "outlines",
-      "samsung",
-      "strategy",
-      "users"
-     ]
-    },
-    {
-     "t": 1797915333.014934,
-     "k": [
-      "airpods",
-      "changed",
-      "ios",
-      "ways",
-      "your"
-     ]
-    },
-    {
-     "t": 1797915333.014943,
-     "k": [
-      "airpods",
-      "brings",
-      "custom",
-      "features",
-      "integration",
-      "ios",
-      "siri",
-      "update"
-     ]
-    },
-    {
-     "t": 1797917216.4843655,
-     "k": [
-      "airplane",
-      "android",
-      "annoying",
-      "entertainment",
-      "google",
-      "less",
-      "make",
-      "pairing",
-      "rolling",
-      "transitive"
-     ]
-    },
-    {
-     "t": 1797917216.4843721,
-     "k": [
-      "audio",
-      "easier",
-      "flight",
-      "google",
-      "introduces",
-      "pairing",
-      "transitive"
-     ]
-    },
     {
      "t": 1797917226.6197424,
      "k": [
@@ -5372,6 +5250,112 @@
       "released",
       "support",
       "tablet"
+     ]
+    },
+    {
+     "t": 1798082036.9087768,
+     "k": [
+      "alarms",
+      "change",
+      "gemini",
+      "report",
+      "setting",
+      "strange",
+      "users",
+      "voice"
+     ]
+    },
+    {
+     "t": 1798082036.908786,
+     "k": [
+      "alarms",
+      "change",
+      "gemini",
+      "notice",
+      "setting",
+      "strange",
+      "users",
+      "voice"
+     ]
+    },
+    {
+     "t": 1798082042.7477977,
+     "k": [
+      "christmas",
+      "costumes",
+      "december",
+      "event",
+      "marvel",
+      "notes",
+      "patch",
+      "rivals",
+      "winter"
+     ]
+    },
+    {
+     "t": 1798082042.747807,
+     "k": [
+      "brings",
+      "bug",
+      "christmas",
+      "december",
+      "event",
+      "fixes",
+      "marvel",
+      "rivals",
+      "skins",
+      "update",
+      "winter"
+     ]
+    },
+    {
+     "t": 1798082104.1083367,
+     "k": [
+      "away",
+      "chatgpt",
+      "chipping",
+      "claude",
+      "gemini",
+      "lead"
+     ]
+    },
+    {
+     "t": 1798082104.1083453,
+     "k": [
+      "away",
+      "chatgpt",
+      "chip",
+      "claude",
+      "gemini",
+      "globally",
+      "lead",
+      "traffic"
+     ]
+    },
+    {
+     "t": 1798082188.322247,
+     "k": [
+      "button",
+      "glass",
+      "like",
+      "redesign",
+      "samsung",
+      "search",
+      "wallet",
+      "working"
+     ]
+    },
+    {
+     "t": 1798082188.3222556,
+     "k": [
+      "button",
+      "glass",
+      "preparing",
+      "redesign",
+      "samsung",
+      "search",
+      "style",
+      "wallet"
      ]
     }
    ]
