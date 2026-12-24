@@ -4064,14 +4064,14 @@
     "7f53d8f6303e6a7d",
     "d353bcd0c7611ee3",
     "cf46db0ee3d6fa35",
-    "ec3aab4dd015bcde"
+    "ec3aab4dd015bcde",
+    "c37208a9b7add189",
+    "729138e20388f82c",
+    "92a56d26999c14c8",
+    "2df79a713ebd4c56",
+    "1dcd369ee3925960"
    ],
    "titles": [
-    "Fitbit Edge hits a record low with $30 off Google’s new tracker",
-    "Baseus BC2s LDAC clip-on earbuds hit a record low at 45% off",
-    "Save $22 on Belkin’s Qi2.2 3-in-1 charging station at its record low",
-    "Linux app support fixes one of the Googlebooks’ biggest problems",
-    "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
     "6 tech gifts for the dad who has everything",
     "ChatGPT’s Skydive voice control is now on Windows",
     "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
@@ -4466,127 +4466,14 @@
     "Don’t Trust Your Friends Codes (December 2026)",
     "Anime Incursions Codes (December 2026)",
     "The FCC is retroactively banning ‘DJI white-label’ products",
-    "The night sky is not your server farm"
+    "The night sky is not your server farm",
+    "Meta smart glasses could face Dutch ban over privacy backlash",
+    "CERT-In issues high-severity warning for Apple users: iPhones, iPads, Macs and Apple watches at risk",
+    "Lenovo is developing a pocket-sized Windows 11 computer with a foldable screen and a weight under 449 grams",
+    "Google Pixel 11 series prices hiked by up to  ₹15,000 in India: Check new rates from January 1",
+    "GIGABYTE launches anime-inspired AORUS ARI motherboards and RTX 5060 graphics card in India"
    ],
    "stories": [
-    {
-     "t": 1797999613.0453641,
-     "k": [
-      "battery",
-      "car",
-      "digital",
-      "key",
-      "level",
-      "may",
-      "range",
-      "reveal",
-      "samsung",
-      "soon",
-      "wallet",
-      "your"
-     ]
-    },
-    {
-     "t": 1797999613.0453703,
-     "k": [
-      "car",
-      "digital",
-      "feature",
-      "keys",
-      "samsung",
-      "status",
-      "vehicle",
-      "wallet",
-      "working"
-     ]
-    },
-    {
-     "t": 1797999770.453922,
-     "k": [
-      "affected",
-      "confirms",
-      "face",
-      "features",
-      "games",
-      "live",
-      "microsoft",
-      "online",
-      "outage",
-      "players",
-      "problems",
-      "sign",
-      "xbox"
-     ]
-    },
-    {
-     "t": 1797999770.453928,
-     "k": [
-      "affecting",
-      "confirms",
-      "features",
-      "ins",
-      "live",
-      "microsoft",
-      "online",
-      "outage",
-      "sign",
-      "xbox"
-     ]
-    },
-    {
-     "t": 1797999931.3758407,
-     "k": [
-      "content",
-      "india",
-      "meta",
-      "ministry",
-      "officials",
-      "summons",
-      "takedowns"
-     ]
-    },
-    {
-     "t": 1797999931.3758466,
-     "k": [
-      "content",
-      "india",
-      "massive",
-      "meta",
-      "ministry",
-      "officials",
-      "summons",
-      "surge",
-      "takedowns"
-     ]
-    },
-    {
-     "t": 1798001266.399637,
-     "k": [
-      "cashify",
-      "devices",
-      "five",
-      "old",
-      "refurbished",
-      "sales",
-      "smartphone",
-      "year"
-     ]
-    },
-    {
-     "t": 1798001266.399646,
-     "k": [
-      "2026",
-      "cashify",
-      "india",
-      "models",
-      "older",
-      "phones",
-      "refurbished",
-      "report",
-      "see",
-      "surge"
-     ]
-    },
     {
      "t": 1798001272.8814142,
      "k": [
@@ -5556,6 +5443,123 @@
       "game",
       "stance"
      ]
+    },
+    {
+     "t": 1798115126.277397,
+     "k": [
+      "backlash",
+      "ban",
+      "could",
+      "dutch",
+      "face",
+      "glasses",
+      "meta",
+      "privacy",
+      "smart"
+     ]
+    },
+    {
+     "t": 1798115126.2774074,
+     "k": [
+      "ban",
+      "dutch",
+      "face",
+      "glasses",
+      "meta",
+      "potential",
+      "privacy",
+      "sales",
+      "scrutiny",
+      "smart"
+     ]
+    },
+    {
+     "t": 1798115134.4682379,
+     "k": [
+      "apple",
+      "cert",
+      "high",
+      "ipads",
+      "iphones",
+      "issues",
+      "macs",
+      "risk",
+      "severity",
+      "users",
+      "warning",
+      "watches"
+     ]
+    },
+    {
+     "t": 1798115134.468247,
+     "k": [
+      "apple",
+      "cert",
+      "flaws",
+      "high",
+      "security",
+      "severity",
+      "users",
+      "warns"
+     ]
+    },
+    {
+     "t": 1798115200.7174854,
+     "k": [
+      "000",
+      "check",
+      "google",
+      "hiked",
+      "india",
+      "january",
+      "pixel",
+      "prices",
+      "rates",
+      "series"
+     ]
+    },
+    {
+     "t": 1798115200.7174954,
+     "k": [
+      "000",
+      "google",
+      "increase",
+      "india",
+      "january",
+      "pixel",
+      "prices",
+      "series"
+     ]
+    },
+    {
+     "t": 1798115231.9357457,
+     "k": [
+      "5060",
+      "anime",
+      "aorus",
+      "ari",
+      "card",
+      "gigabyte",
+      "graphics",
+      "india",
+      "inspired",
+      "launches",
+      "motherboards",
+      "rtx"
+     ]
+    },
+    {
+     "t": 1798115231.9357538,
+     "k": [
+      "anime",
+      "aorus",
+      "ari",
+      "gigabyte",
+      "hardware",
+      "india",
+      "launches",
+      "themed"
+     ]
     }
    ]
   },
@@ -6377,11 +6381,11 @@
     "cf4f637b9d69750e",
     "a3da12a5b9d4ae85",
     "e263054b459eddeb",
-    "8c2e3717f84f0a0a"
+    "8c2e3717f84f0a0a",
+    "8303ea46fb232772",
+    "68da1f080f016194"
    ],
    "titles": [
-    "IND vs SL Live Score, 2nd ODI: Sri Lanka opts to bowl against India; Siraj, Sundar including in Playing XI",
-    "India ask South Africa to field, hand Prema Rawat her ODI debut",
     "KKR CEO Venky Mysore provides Ben Stokes captaincy update for IPL 2027",
     "KKR CEO Venky Mysore provides Ben Stokes captaincy update for IPL 2027",
     "Why will Matheesha Pathirana earn only Rs. 18 crore despite Mumbai Indians’ Rs. 28 crore bid at IPL 2027 auction?",
@@ -6779,73 +6783,11 @@
     "PSL 2027: Former IPL-winning captain David Warner reportedly joins Pindiz in Pakistan Super League",
     "Graeme Smith calls for accountability after players quit IPL for lucrative PSL deals: ‘Integrity of contracts needs to come back’",
     "Ricky Ponting questions Cricket Australia contracts amid lucrative PSL, IPL deals for Aussie stars",
-    "Sharda Ugra: How Dharamsala and Mumbai offer a lesson on history, heritage"
+    "Sharda Ugra: How Dharamsala and Mumbai offer a lesson on history, heritage",
+    "Vaibhav Sooryavanshi sets sight on Virat Kohli's ODI world record, picks Sachin Tendulkar as dream opening partner",
+    "India vs Sri Lanka, 2nd T20I Live: Hosts eye series win in Cuttack"
    ],
    "stories": [
-    {
-     "t": 1797828508.3381662,
-     "k": [
-      "100",
-      "ashwin",
-      "between",
-      "captain",
-      "centuries",
-      "close",
-      "finish",
-      "former",
-      "get",
-      "india",
-      "international",
-      "kohli",
-      "ravichandran",
-      "really",
-      "tons",
-      "virat"
-     ]
-    },
-    {
-     "t": 1797828508.3381925,
-     "k": [
-      "ashwin",
-      "career",
-      "centuries",
-      "finish",
-      "international",
-      "kohli",
-      "predicts",
-      "ravichandran",
-      "virat"
-     ]
-    },
-    {
-     "t": 1797835603.1378784,
-     "k": [
-      "1383",
-      "contract",
-      "development",
-      "head",
-      "offered",
-      "payne",
-      "psl",
-      "reacts",
-      "reportedly",
-      "tim",
-      "travis"
-     ]
-    },
-    {
-     "t": 1797835603.137888,
-     "k": [
-      "bans",
-      "bcci",
-      "ipl",
-      "jumping",
-      "lifetime",
-      "players",
-      "psl",
-      "warns"
-     ]
-    },
     {
      "t": 1797837104.053126,
      "k": [
@@ -7992,6 +7934,72 @@
       "psl",
       "questions",
       "ricky"
+     ]
+    },
+    {
+     "t": 1798115280.2584398,
+     "k": [
+      "dream",
+      "kohli",
+      "odi",
+      "opening",
+      "partner",
+      "picks",
+      "record",
+      "sachin",
+      "sets",
+      "sight",
+      "sooryavanshi",
+      "tendulkar",
+      "vaibhav",
+      "virat",
+      "world"
+     ]
+    },
+    {
+     "t": 1798115280.2584496,
+     "k": [
+      "dream",
+      "eyes",
+      "kohli",
+      "names",
+      "odi",
+      "partners",
+      "record",
+      "sooryavanshi",
+      "vaibhav",
+      "virat"
+     ]
+    },
+    {
+     "t": 1798115286.0612297,
+     "k": [
+      "2nd",
+      "cuttack",
+      "eye",
+      "hosts",
+      "india",
+      "lanka",
+      "live",
+      "series",
+      "sri",
+      "t20i",
+      "win"
+     ]
+    },
+    {
+     "t": 1798115286.0612392,
+     "k": [
+      "2nd",
+      "aim",
+      "cuttack",
+      "hosts",
+      "india",
+      "lanka",
+      "seal",
+      "series",
+      "sri",
+      "t20i"
      ]
     }
    ]
