@@ -3932,10 +3932,10 @@
     "62f1b00a39d4179b",
     "2b0df17972c3aad8",
     "a1dbed7f6802678b",
-    "26de90c7cdddbdf8"
+    "26de90c7cdddbdf8",
+    "604e05bf47df7c35"
    ],
    "titles": [
-    "Anthropic rolls out dictation tool for desktop, expands language support",
     "Nvidia proposes revenue sharing terms of new business model: Bloomberg News",
     "Garmin Forerunner 70 drops to a new low with $55 off",
     "Anthropic adds live translation and more voice controls to its AI chatbot",
@@ -4334,37 +4334,10 @@
     "Travis Scott’s GTA 6 Music Video Released, Packed with References Fans Will Recognize",
     "OpenAI says employee action contributed to experimental AI agents’ goals, including wedding plans",
     "South Korea power company data breach exposes 460 documents, including confidential military blueprints",
-    "AI copyright battles head into 2027 with key court rulings looming"
+    "AI copyright battles head into 2027 with key court rulings looming",
+    "Wobble Speed 5G announced in India with Dimensity 6300, 64MP camera and 6,000mAh battery under Rs 20,000"
    ],
    "stories": [
-    {
-     "t": 1797994281.4610808,
-     "k": [
-      "christmas",
-      "different",
-      "google",
-      "here",
-      "home",
-      "received",
-      "time",
-      "update"
-     ]
-    },
-    {
-     "t": 1797994281.4610903,
-     "k": [
-      "concise",
-      "features",
-      "fresh",
-      "gemini",
-      "gets",
-      "google",
-      "home",
-      "including",
-      "responses",
-      "santa"
-     ]
-    },
     {
      "t": 1797995786.8934839,
      "k": [
@@ -5420,6 +5393,34 @@
       "own",
       "pursue",
       "reports"
+     ]
+    },
+    {
+     "t": 1798089016.35919,
+     "k": [
+      "000",
+      "000mah",
+      "6300",
+      "64mp",
+      "announced",
+      "battery",
+      "camera",
+      "dimensity",
+      "india",
+      "speed",
+      "under",
+      "wobble"
+     ]
+    },
+    {
+     "t": 1798089016.3592043,
+     "k": [
+      "000mah",
+      "announced",
+      "battery",
+      "india",
+      "speed",
+      "wobble"
      ]
     }
    ]
