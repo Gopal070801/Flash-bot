@@ -4057,10 +4057,10 @@
     "8f55394f35fb953c",
     "e271e91e6efd1843",
     "a96ee46c8c3f1499",
-    "59aa7564c36372f1"
+    "59aa7564c36372f1",
+    "b166276218ae2eda"
    ],
    "titles": [
-    "Some Samsung Galaxy phones are crashing when users try to install apps from the Play Store",
     "Retroid Pocket Flip 3 is officially coming ‘soon,’ and here’s a first look",
     "Crypto in 2026: From a $6.3 billion Binance hack to Bitcoin’s fall",
     "Block is fined nearly $1 billion for allowing Cash App to become 'a fast lane for dirty money'",
@@ -4459,39 +4459,10 @@
     "T-Mobile’s own app is warning some customers against switching to its new T-Mix plans",
     "T-Mobile confirms its app advises against T-Mix if it thinks you’re already on the best plan",
     "Survey says Google Messages’ potential inbox fix might not go far enough for your needs",
-    "OpenAI resumes testing model that wrote poetry and held a wedding"
+    "OpenAI resumes testing model that wrote poetry and held a wedding",
+    "Capcom Draws the Line on AI Use in Video Games, President Confirms"
    ],
    "stories": [
-    {
-     "t": 1797999606.5758276,
-     "k": [
-      "aura",
-      "design",
-      "edition",
-      "india",
-      "january",
-      "launch",
-      "note",
-      "redmi",
-      "revealed"
-     ]
-    },
-    {
-     "t": 1797999606.5758338,
-     "k": [
-      "aura",
-      "design",
-      "edition",
-      "india",
-      "january",
-      "launch",
-      "leather",
-      "note",
-      "redmi",
-      "set",
-      "vegan"
-     ]
-    },
     {
      "t": 1797999613.0453641,
      "k": [
@@ -5555,6 +5526,29 @@
       "resumes",
       "security",
       "testing"
+     ]
+    },
+    {
+     "t": 1798110612.0149264,
+     "k": [
+      "capcom",
+      "confirms",
+      "draws",
+      "games",
+      "line",
+      "president",
+      "use",
+      "video"
+     ]
+    },
+    {
+     "t": 1798110612.0149343,
+     "k": [
+      "capcom",
+      "clarifies",
+      "development",
+      "game",
+      "stance"
      ]
     }
    ]
