@@ -4076,10 +4076,10 @@
     "cb7abed354f4bdb0",
     "7b6a2727435335d8",
     "0de2e59128035907",
-    "0f393fedeb192562"
+    "0f393fedeb192562",
+    "3fa2b7084ac8b631"
    ],
    "titles": [
-    "JBL Live Pro 2 noise canceling earbuds are $90 off in Blue",
     "7 tech gifts for mom that are anything but boring",
     "Android 18 could make it easier to see which system apps work together",
     "SpaceX will attempt a Starship double catch again this weekend",
@@ -4478,37 +4478,10 @@
     "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
     "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
     "Nintendo to Make PUX Corporation a Subsidiary to Strengthen Game Development",
-    "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns"
+    "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+    "The popular tablets that are losing software support in 2027"
    ],
    "stories": [
-    {
-     "t": 1798001336.497243,
-     "k": [
-      "agent",
-      "bans",
-      "epic",
-      "fortnite",
-      "games",
-      "matches",
-      "players",
-      "warns"
-     ]
-    },
-    {
-     "t": 1798001336.4972506,
-     "k": [
-      "agents",
-      "bans",
-      "epic",
-      "fortnite",
-      "games",
-      "leads",
-      "matches",
-      "players",
-      "using",
-      "warns"
-     ]
-    },
     {
      "t": 1798001484.161536,
      "k": [
@@ -5565,6 +5538,27 @@
       "website",
       "would"
      ]
+    },
+    {
+     "t": 1798119620.1803062,
+     "k": [
+      "2027",
+      "losing",
+      "popular",
+      "software",
+      "support",
+      "tablets"
+     ]
+    },
+    {
+     "t": 1798119620.180315,
+     "k": [
+      "2027",
+      "losing",
+      "software",
+      "support",
+      "tablets"
+     ]
     }
    ]
   },
@@ -6391,11 +6385,11 @@
     "68da1f080f016194",
     "04354a1d81ca2f50",
     "e500a17de939be88",
-    "d6f769d617e300ca"
+    "d6f769d617e300ca",
+    "c84ed5781b6cf1c7",
+    "1376cfdd60376557"
    ],
    "titles": [
-    "Why will Matheesha Pathirana earn only Rs. 18 crore despite Mumbai Indians’ Rs. 28 crore bid at IPL 2027 auction?",
-    "Top five most expensive buys in IPL auction",
     "Top five most expensive buys in IPL auction",
     "Sri Lanka bowl in bid to clinch series; India include Siraj and Washington",
     "IPL 2027 auction: Who is Vikalp Tiwari, 17-year-old Chattisgarh batter bought by Rajasthan Royals?",
@@ -6793,37 +6787,11 @@
     "India vs Sri Lanka, 2nd T20I Live: Hosts eye series win in Cuttack",
     "From Barabanki to Raipur: Palak’s journey to the India U-19 crest",
     "India vs Sri Lanka Live Score, 2nd T20I: SL wins toss and opts to bowl against IND; playing XIs",
-    "India completes 2000 matches in international cricket"
+    "India completes 2000 matches in international cricket",
+    "Sri Lanka bowl, make three changes against unchanged India",
+    "How tennis-ball cricket paved the way for Maharashtra pacer Vivek Shelar's IPL contract"
    ],
    "stories": [
-    {
-     "t": 1797840625.1166801,
-     "k": [
-      "akram",
-      "clarke",
-      "gavaskar",
-      "ipl",
-      "michael",
-      "power",
-      "psl",
-      "sunil",
-      "tussle",
-      "wasim"
-     ]
-    },
-    {
-     "t": 1797840625.1166897,
-     "k": [
-      "cricket",
-      "ipl",
-      "legends",
-      "officials",
-      "overlap",
-      "psl",
-      "reactions",
-      "scheduling"
-     ]
-    },
     {
      "t": 1797842945.026078,
      "k": [
@@ -8001,6 +7969,36 @@
       "matches",
       "milestone",
       "reaches"
+     ]
+    },
+    {
+     "t": 1798119634.7710013,
+     "k": [
+      "ball",
+      "contract",
+      "cricket",
+      "ipl",
+      "maharashtra",
+      "pacer",
+      "paved",
+      "shelar",
+      "tennis",
+      "vivek",
+      "way"
+     ]
+    },
+    {
+     "t": 1798119634.7710106,
+     "k": [
+      "capitals",
+      "contract",
+      "delhi",
+      "earns",
+      "impressive",
+      "ispl",
+      "performance",
+      "shelar",
+      "vivek"
      ]
     }
    ]
