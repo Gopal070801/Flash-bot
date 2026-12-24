@@ -4038,11 +4038,11 @@
     "29abc42a68a7ba8b",
     "27c527386432a5db",
     "ec51c7a21a06a2b5",
-    "bdd37097483c64e4"
+    "bdd37097483c64e4",
+    "8921d9d00217f933",
+    "8f6d032a81930774"
    ],
    "titles": [
-    "Samsung’s 25W Galaxy Magnet Wireless Charger is $15 off",
-    "Spotify will let you stream imported audio files on other devices",
     "Beats Studio Pro are half off on Amazon, now $151 off",
     "Sony LinkBuds Clip open earbuds drop back to $148, saving you $82",
     "Meta Quest headsets are getting more 3D movies from Peacock",
@@ -4440,56 +4440,11 @@
     "Goku Arrives in GTA 6 as Take-Two’s DMCA Fails to Stop Unofficial PC Port",
     "Nothing to launch Phone 4c for under ₹25K buyers in India on Dec 28",
     "India’s smartphone market forecast to decline 4% in 2027",
-    "Redmi Watch 6 Lite to launch in India on January 5"
+    "Redmi Watch 6 Lite to launch in India on January 5",
+    "Tesla makes its first Cybercab delivery to an external customer",
+    "Nothing Phone (4c) India launch set for December 28, official teaser reveals new design"
    ],
    "stories": [
-    {
-     "t": 1797995801.4486427,
-     "k": [
-      "challenge",
-      "mathematicians",
-      "openai",
-      "receipts",
-      "show"
-     ]
-    },
-    {
-     "t": 1797995801.4486518,
-     "k": [
-      "anthropic",
-      "breakthroughs",
-      "challenge",
-      "math",
-      "mathematicians",
-      "openai"
-     ]
-    },
-    {
-     "t": 1797995936.1557548,
-     "k": [
-      "again",
-      "issues",
-      "media",
-      "playback",
-      "reporting",
-      "update",
-      "users",
-      "working"
-     ]
-    },
-    {
-     "t": 1797995936.1557631,
-     "k": [
-      "affecting",
-      "brief",
-      "experiences",
-      "media",
-      "outage",
-      "playback",
-      "thousands",
-      "users"
-     ]
-    },
     {
      "t": 1797996072.8828719,
      "k": [
@@ -5525,6 +5480,55 @@
       "q1000j",
       "samsung",
       "soundbar"
+     ]
+    },
+    {
+     "t": 1798105220.4210796,
+     "k": [
+      "customer",
+      "cybercab",
+      "delivery",
+      "external",
+      "first",
+      "makes",
+      "tesla"
+     ]
+    },
+    {
+     "t": 1798105220.4210892,
+     "k": [
+      "customer",
+      "cybercab",
+      "delivers",
+      "first",
+      "private",
+      "tesla"
+     ]
+    },
+    {
+     "t": 1798105228.478739,
+     "k": [
+      "december",
+      "design",
+      "india",
+      "launch",
+      "nothing",
+      "official",
+      "phone",
+      "reveals",
+      "set",
+      "teaser"
+     ]
+    },
+    {
+     "t": 1798105228.478747,
+     "k": [
+      "confirmed",
+      "december",
+      "india",
+      "launch",
+      "nothing",
+      "phone"
      ]
     }
    ]
