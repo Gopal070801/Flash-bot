@@ -4084,11 +4084,11 @@
     "f8bb075939bfb7d0",
     "a765ba28d5e45f27",
     "b543c165d0228558",
-    "4261faa82607b614"
+    "4261faa82607b614",
+    "04bcf2f8c2f4baa6",
+    "855a5c609e88c32b"
    ],
    "titles": [
-    "Google introduces Gemini Helium, the faster and more efficient model replacing Hydrogen",
-    "Last-minute tech gifts that will still arrive in time for Christmas",
     "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
     "Motorola’s Razr Flex 27 stars in its best real-life images yet",
     "Samsung skipped Flex Mode on the Galaxy Z Fold 8, but this unofficial app brings it back",
@@ -4486,36 +4486,11 @@
     "GTA 6’s Unofficial VODKA PC Port Taken Down Following Major Update",
     "13 Days to Escape Codes (December 2026)",
     "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-    "Samsung's new mobile chief says he will put existing Galaxy users first"
+    "Samsung's new mobile chief says he will put existing Galaxy users first",
+    "Singapore plans charges against Megaspeed",
+    "IT Ministry publishes ‘online safety’ consultation paper mooting VPN registration, WhatsApp interoperability"
    ],
    "stories": [
-    {
-     "t": 1798001556.1722248,
-     "k": [
-      "agentic",
-      "appliances",
-      "ceo",
-      "naming",
-      "products",
-      "roh",
-      "samsung",
-      "teases",
-      "tvs",
-      "without"
-     ]
-    },
-    {
-     "t": 1798001556.1722336,
-     "k": [
-      "agentic",
-      "appliances",
-      "ceo",
-      "home",
-      "samsung",
-      "teases",
-      "tvs"
-     ]
-    },
     {
      "t": 1798003085.6956718,
      "k": [
@@ -5566,6 +5541,39 @@
       "samsung",
       "users",
       "won"
+     ]
+    },
+    {
+     "t": 1798129534.2600951,
+     "k": [
+      "consultation",
+      "interoperability",
+      "ministry",
+      "mooting",
+      "online",
+      "paper",
+      "publishes",
+      "registration",
+      "safety",
+      "vpn",
+      "whatsapp"
+     ]
+    },
+    {
+     "t": 1798129534.2601075,
+     "k": [
+      "consultation",
+      "interoperability",
+      "ministry",
+      "online",
+      "paper",
+      "proposing",
+      "registration",
+      "releases",
+      "safety",
+      "user",
+      "vpn",
+      "whatsapp"
      ]
     }
    ]
