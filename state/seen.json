@@ -4071,12 +4071,12 @@
     "2df79a713ebd4c56",
     "1dcd369ee3925960",
     "db470453db61112c",
-    "ee648ce0942bf243"
+    "ee648ce0942bf243",
+    "ef080b5efb9135a8",
+    "cb7abed354f4bdb0",
+    "7b6a2727435335d8"
    ],
    "titles": [
-    "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
-    "OnePlus 16R may be how the rest of the world meets China’s OnePlus Turbo 7 Pro",
-    "Samsung prepares fresh Galaxy Store warnings for apps from unverified developers",
     "Possible Samsung Galaxy S27 FE evidence surfaces, but details are still a mystery",
     "Gemini is sometimes telling kids the truth about Santa",
     "JBL Live Pro 2 noise canceling earbuds are $90 off in Blue",
@@ -4473,39 +4473,12 @@
     "Google Pixel 11 series prices hiked by up to  ₹15,000 in India: Check new rates from January 1",
     "GIGABYTE launches anime-inspired AORUS ARI motherboards and RTX 5060 graphics card in India",
     "Vivo reportedly developing a smartphone with a 15,000mAh battery for 2027",
-    "Meta ordered to stop selling smart glasses in the Netherlands"
+    "Meta ordered to stop selling smart glasses in the Netherlands",
+    "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+    "The Netherlands bans sales of Meta's smart glasses over privacy concerns"
    ],
    "stories": [
-    {
-     "t": 1798001272.8814142,
-     "k": [
-      "among",
-      "app",
-      "buy",
-      "esims",
-      "jio",
-      "let",
-      "partners",
-      "travel",
-      "users",
-      "verizon",
-      "whatsapp"
-     ]
-    },
-    {
-     "t": 1798001272.8814223,
-     "k": [
-      "app",
-      "buy",
-      "esims",
-      "jio",
-      "let",
-      "partner",
-      "travel",
-      "users",
-      "whatsapp"
-     ]
-    },
     {
      "t": 1798001336.497243,
      "k": [
@@ -5562,6 +5535,34 @@
       "launches",
       "themed"
      ]
+    },
+    {
+     "t": 1798117814.5003645,
+     "k": [
+      "answers",
+      "away",
+      "drive",
+      "employees",
+      "knew",
+      "meta",
+      "might",
+      "publishers",
+      "traffic"
+     ]
+    },
+    {
+     "t": 1798117814.5003738,
+     "k": [
+      "feared",
+      "meta",
+      "models",
+      "publishers",
+      "reduce",
+      "staff",
+      "traffic",
+      "website",
+      "would"
+     ]
     }
    ]
   },
@@ -6386,10 +6387,10 @@
     "8c2e3717f84f0a0a",
     "8303ea46fb232772",
     "68da1f080f016194",
-    "04354a1d81ca2f50"
+    "04354a1d81ca2f50",
+    "e500a17de939be88"
    ],
    "titles": [
-    "KKR CEO Venky Mysore provides Ben Stokes captaincy update for IPL 2027",
     "Why will Matheesha Pathirana earn only Rs. 18 crore despite Mumbai Indians’ Rs. 28 crore bid at IPL 2027 auction?",
     "Why will Matheesha Pathirana earn only Rs. 18 crore despite Mumbai Indians’ Rs. 28 crore bid at IPL 2027 auction?",
     "Top five most expensive buys in IPL auction",
@@ -6788,7 +6789,8 @@
     "Sharda Ugra: How Dharamsala and Mumbai offer a lesson on history, heritage",
     "Vaibhav Sooryavanshi sets sight on Virat Kohli's ODI world record, picks Sachin Tendulkar as dream opening partner",
     "India vs Sri Lanka, 2nd T20I Live: Hosts eye series win in Cuttack",
-    "From Barabanki to Raipur: Palak’s journey to the India U-19 crest"
+    "From Barabanki to Raipur: Palak’s journey to the India U-19 crest",
+    "India vs Sri Lanka Live Score, 2nd T20I: SL wins toss and opts to bowl against IND; playing XIs"
    ],
    "stories": [
     {
