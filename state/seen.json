@@ -4081,11 +4081,11 @@
     "8772bf0f87a32772",
     "dd87d41dc2fa5cdd",
     "05701b9b64965ebf",
-    "bc9179f798e43f57"
+    "bc9179f798e43f57",
+    "d7754ea8f6ff9589",
+    "1e5cb20fc266c769"
    ],
    "titles": [
-    "Google Pixel Tablet 2’s stylus and keyboard were clearly almost finished when they were killed [Gallery]",
-    "Galaxy S26 Ultra long-term look: The year Samsung settled [Video]",
     "Android 18 could give gamers control over thumbstick sensitivity and deadzones",
     "Tribit StormBox Micro 3 drops under $50, matching its lowest price",
     "WhatsApp rolls out SIM binding in India, warns users about service deactivation",
@@ -4483,38 +4483,11 @@
     "This custom ROM wants to make everyday Android apps work better on E-Ink screens",
     "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
     "4 downsides of using solar thermal energy you should know about",
-    "Pebble smartwatch reboot gets a major update with ‘Find My Phone,’ dark mode, more"
+    "Pebble smartwatch reboot gets a major update with ‘Find My Phone,’ dark mode, more",
+    "Meta faces €10 million penalty as Dutch court bans smart glasses after women secretly filmed",
+    "Drop An Egg To The Core Codes (December 2026)"
    ],
    "stories": [
-    {
-     "t": 1798013609.0060902,
-     "k": [
-      "against",
-      "another",
-      "back",
-      "changes",
-      "desktop",
-      "mobile",
-      "pushing",
-      "users",
-      "wave",
-      "yet",
-      "youtube"
-     ]
-    },
-    {
-     "t": 1798013609.0060995,
-     "k": [
-      "complaints",
-      "desktop",
-      "interface",
-      "mobile",
-      "spark",
-      "updates",
-      "user",
-      "youtube"
-     ]
-    },
     {
      "t": 1798013629.3081424,
      "k": [
@@ -5569,6 +5542,38 @@
       "pebbleos",
       "phone",
       "update"
+     ]
+    },
+    {
+     "t": 1798171809.9989727,
+     "k": [
+      "bans",
+      "court",
+      "dutch",
+      "faces",
+      "filmed",
+      "glasses",
+      "meta",
+      "million",
+      "penalty",
+      "secretly",
+      "smart",
+      "women"
+     ]
+    },
+    {
+     "t": 1798171809.9989827,
+     "k": [
+      "bans",
+      "concerns",
+      "court",
+      "dutch",
+      "glasses",
+      "meta",
+      "privacy",
+      "recordings",
+      "smart",
+      "unauthorised"
      ]
     }
    ]
