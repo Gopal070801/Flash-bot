@@ -4053,10 +4053,10 @@
     "d61186da2bad4cfe",
     "055832e21c0c85a6",
     "5a25621b8d39056f",
-    "ed5fc07015b3aff9"
+    "ed5fc07015b3aff9",
+    "8d1b35609aeacc05"
    ],
    "titles": [
-    "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
     "Google’s Pixel Buds 2a are back to their lowest price at $99",
     "Bose QuietComfort Headphones are $192 off in Sandstone",
     "When is having two built-in drives better than one for your PC?",
@@ -4455,37 +4455,10 @@
     "South Korea's customs agency reports AI-linked data breach, 860,000 travellers potentially affected",
     "Buying a New Gaming PC This Holiday? Check If It’ll Run GTA 6 First Using This Tool",
     "Indias digital governance offers lessons for Global South, AI next frontier: Gates Foundation",
-    "GTA 6 Christmas House Locations and Collectibles"
+    "GTA 6 Christmas House Locations and Collectibles",
+    "Just got a Pixel or Galaxy phone for Christmas? Do these 7 things first"
    ],
    "stories": [
-    {
-     "t": 1798017015.879856,
-     "k": [
-      "android",
-      "app",
-      "assistant",
-      "free",
-      "gets",
-      "kindle",
-      "reading",
-      "recaps",
-      "spoiler"
-     ]
-    },
-    {
-     "t": 1798017015.8798656,
-     "k": [
-      "amazon",
-      "android",
-      "app",
-      "ask",
-      "book",
-      "features",
-      "gains",
-      "kindle",
-      "recaps"
-     ]
-    },
     {
      "t": 1798080262.6922612,
      "k": [
@@ -5553,6 +5526,32 @@
       "india",
       "report",
       "success"
+     ]
+    },
+    {
+     "t": 1798193413.552226,
+     "k": [
+      "christmas",
+      "first",
+      "galaxy",
+      "got",
+      "phone",
+      "pixel",
+      "these",
+      "things"
+     ]
+    },
+    {
+     "t": 1798193413.5522366,
+     "k": [
+      "first",
+      "galaxy",
+      "got",
+      "phone",
+      "pixel",
+      "setup",
+      "steps",
+      "these"
      ]
     }
    ]
