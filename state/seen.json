@@ -4070,10 +4070,10 @@
     "c1091c55604d60f6",
     "9a17eaae52611346",
     "eed303663640fe0c",
-    "57741d804cda0840"
+    "57741d804cda0840",
+    "9e94f4c89e09c4cf"
    ],
    "titles": [
-    "Arlo’s Essential Indoor Camera 2K is 84% off, now under $13",
     "Motorola Signature 27 is a fantastic flagship, but I fear for its future without carriers",
     "iPhone screen protectors work perfectly on the Honor Magic 9 Pro Max, and that’s hilariously amazing",
     "Sony WH-CH520 headphones drop to $28.99 in a 59% price cut",
@@ -4472,35 +4472,10 @@
     "Jensen Huang and the dark side of the founder myth",
     "₹55,000 cr lost to cybercrime in 5 years: Ashwini Vaishnaw seeks public views on deepfakes, online safety; what he said",
     "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-    "5 ways Apple's accessibility features have updated with iOS 27"
+    "5 ways Apple's accessibility features have updated with iOS 27",
+    "You install or try these apps on your new Android smartphone"
    ],
    "stories": [
-    {
-     "t": 1798082036.9087768,
-     "k": [
-      "alarms",
-      "change",
-      "gemini",
-      "report",
-      "setting",
-      "strange",
-      "users",
-      "voice"
-     ]
-    },
-    {
-     "t": 1798082036.908786,
-     "k": [
-      "alarms",
-      "change",
-      "gemini",
-      "notice",
-      "setting",
-      "strange",
-      "users",
-      "voice"
-     ]
-    },
     {
      "t": 1798082042.7477977,
      "k": [
@@ -5571,6 +5546,29 @@
       "major",
       "powered",
       "updates"
+     ]
+    },
+    {
+     "t": 1798206013.7660272,
+     "k": [
+      "android",
+      "apps",
+      "install",
+      "smartphone",
+      "these",
+      "try",
+      "you",
+      "your"
+     ]
+    },
+    {
+     "t": 1798206013.7660372,
+     "k": [
+      "android",
+      "apps",
+      "essential",
+      "set",
+      "smartphone"
      ]
     }
    ]
