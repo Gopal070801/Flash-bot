@@ -1542,10 +1542,10 @@
     "cd4dd4400b7492ed",
     "d3d4ef143e1ebc8e",
     "0ea97b77cdde5a4a",
-    "74adfb758d329cea"
+    "74adfb758d329cea",
+    "7bbc610ee5e933a1"
    ],
    "titles": [
-    "MYSAA Trailer (Hindi) | Rashmika | Rawindra Pulle | Jakes Bejoy | UnFormula Films",
     "Jeetendra questions Ramayana's box office success: Rs 800 crore mein hit hai?",
     "#FamilyPack First Single Announcement | Sree Vishnu | Sakkshi Mhadolkar | Ram Abbaraju | Dec 22nd",
     "Jeetendra questions how Ranbir Kapoor and Yash's Ramayana can be a hit after earning ‘only  ₹1,000 crore against a budget of  ₹2000 crore’",
@@ -1944,7 +1944,8 @@
     "'King' box office collection day 2 (LIVE)",
     "King box office collection day 2 (updated live): Shah Rukh Khan film crosses  ₹60 crore as Christmas holiday boosts momentum; beats Alpha's lifetime",
     "Ram Gopal Varma wonders if ‘biggest of the biggest’ learned anything from Dhurandhar, takes dig at filmmakers who turn stars into unknown characters",
-    "Irandu Vaanam Twitter reviews: Vishnu Vishal and Mamitha Baiju film gets overwhelming love from audience, is called one of the year's best Tamil films"
+    "Irandu Vaanam Twitter reviews: Vishnu Vishal and Mamitha Baiju film gets overwhelming love from audience, is called one of the year's best Tamil films",
+    "Dalip Tahil says Naseeruddin Shah is experiencing ‘senior actors' nostalgia dilemma’ amid Dhurandhar row"
    ],
    "stories": [
     {
@@ -4050,10 +4051,10 @@
     "38e7ff0af229d595",
     "e2505e4851eb7a6b",
     "d61186da2bad4cfe",
-    "055832e21c0c85a6"
+    "055832e21c0c85a6",
+    "5a25621b8d39056f"
    ],
    "titles": [
-    "Chuck Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
     "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
     "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
     "Google’s Pixel Buds 2a are back to their lowest price at $99",
@@ -4452,36 +4453,10 @@
     "Thrift Off Codes (December 2026)",
     "AI to change IT services business models, create bigger opportunities for India: Anand Mahindra",
     "South Korea's customs agency reports AI-linked data breach, 860,000 travellers potentially affected",
-    "Buying a New Gaming PC This Holiday? Check If It’ll Run GTA 6 First Using This Tool"
+    "Buying a New Gaming PC This Holiday? Check If It’ll Run GTA 6 First Using This Tool",
+    "Indias digital governance offers lessons for Global South, AI next frontier: Gates Foundation"
    ],
    "stories": [
-    {
-     "t": 1798014806.1783354,
-     "k": [
-      "agents",
-      "challenge",
-      "execution",
-      "jefferies",
-      "online",
-      "planning",
-      "platforms",
-      "stronger",
-      "travel",
-      "trip"
-     ]
-    },
-    {
-     "t": 1798014806.178342,
-     "k": [
-      "agents",
-      "challenge",
-      "could",
-      "jefferies",
-      "online",
-      "platforms",
-      "travel"
-     ]
-    },
     {
      "t": 1798017015.879856,
      "k": [
@@ -5549,6 +5524,35 @@
       "south",
       "travellers"
      ]
+    },
+    {
+     "t": 1798191597.4366405,
+     "k": [
+      "digital",
+      "foundation",
+      "frontier",
+      "gates",
+      "global",
+      "governance",
+      "indias",
+      "lessons",
+      "next",
+      "offers",
+      "south"
+     ]
+    },
+    {
+     "t": 1798191597.436648,
+     "k": [
+      "digital",
+      "foundation",
+      "gates",
+      "governance",
+      "highlights",
+      "india",
+      "report",
+      "success"
+     ]
     }
    ]
   },
@@ -6400,10 +6404,10 @@
     "205a915071ccd7ab",
     "35eedafbbcd23133",
     "5ab93910db67131e",
-    "76f2a4c5b1d3a1ff"
+    "76f2a4c5b1d3a1ff",
+    "614d39f0586f36b6"
    ],
    "titles": [
-    "Delhi boy Siddharth Joon becomes the most expensive uncapped player in IPL history",
     "Who is Dan Lawrence, English all-rounder bought by Kolkata Knight Riders for Rs. 9 crore at IPL 2027 auction?",
     "Who is Dan Lawrence, English all-rounder bought by Kolkata Knight Riders for Rs. 9 crore at IPL 2027 auction?",
     "Who is Sonny Baker, England pacer signed by Delhi Capitals for Rs. 24 crore?",
@@ -6802,35 +6806,10 @@
     "IND vs SL, 3rd ODI: Sri Lanka bowling coach rues missed chances after losing series to India",
     "IND-W vs SA-W T20I series: India looks to fine-tune combinations, carry winning momentum",
     "Sunil Gavaskar stands by Shreyas Iyer as India captain struggles for runs: ‘Deserve the odd few lean innings’",
-    "IND vs SL T20I series: Aim is to keep building on what we’ve done well this year, says Ishan Kishan"
+    "IND vs SL T20I series: Aim is to keep building on what we’ve done well this year, says Ishan Kishan",
+    "IND-W vs SA-W: India looks to fine-tune combinations ahead of inaugural Women’s Champions Trophy"
    ],
    "stories": [
-    {
-     "t": 1797917302.6659079,
-     "k": [
-      "ahead",
-      "australia",
-      "border",
-      "fitness",
-      "gavaskar",
-      "spinners",
-      "sweat",
-      "trophy"
-     ]
-    },
-    {
-     "t": 1797917302.665916,
-     "k": [
-      "ahead",
-      "australia",
-      "bowling",
-      "crisis",
-      "faces",
-      "india",
-      "spin",
-      "tour"
-     ]
-    },
     {
      "t": 1797921831.7129462,
      "k": [
@@ -8008,6 +7987,37 @@
       "shreyas",
       "struggles",
       "sunil"
+     ]
+    },
+    {
+     "t": 1798191612.6457853,
+     "k": [
+      "ahead",
+      "champions",
+      "combinations",
+      "fine",
+      "inaugural",
+      "ind",
+      "india",
+      "looks",
+      "trophy",
+      "tune",
+      "women"
+     ]
+    },
+    {
+     "t": 1798191612.6457927,
+     "k": [
+      "ahead",
+      "aims",
+      "champions",
+      "combinations",
+      "ind",
+      "india",
+      "series",
+      "t20i",
+      "test",
+      "trophy"
      ]
     }
    ]
