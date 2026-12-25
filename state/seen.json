@@ -6427,12 +6427,12 @@
     "3878766b1e68e29f",
     "0fbf971b5f89d7a1",
     "65cf8c089e08c81e",
-    "e20b23b1cb158ee4"
+    "e20b23b1cb158ee4",
+    "6f98d9bbcd149a26",
+    "585b0c4af4591b24",
+    "c23f71d98152be01"
    ],
    "titles": [
-    "Who is Samant Jakhar, uncapped player bought by Chennai Super Kings for Rs. 5.20 crore at IPL 2027 auction?",
-    "Rohit Sharma falls for 179, misses out on fourth double century",
-    "Delhi Premier League show propels Siddharth Joon to IPL high as 20-year-old creates record",
     "Delhi Premier League show propels Siddharth Joon to IPL high as 20-year-old creates record",
     "IPL 2027 auction: Uncapped Siddharth Joon lands record ₹19.75 crore signing with LSG",
     "Who is Nahid Rana? Bangladesh fast bowler sold to Rajasthan Royals for Rs. 15 crore at IPL 2027 auction",
@@ -6829,70 +6829,12 @@
     "South Africa bank on T20I pedigree to challenge strong India",
     "India is adapting to Ishan Kishan's new reality",
     "Jadeja hopes to realise his dream of playing for India",
-    "How Daniel Vettori’s simple advice is helping Shivang Kumar build on his IPL success"
+    "How Daniel Vettori’s simple advice is helping Shivang Kumar build on his IPL success",
+    "IPL will just go from strength to strength: DC co-owner Parth Jindal",
+    "PSL deals are like retirement packages: DC owner Parth Jindal",
+    "India look to carry ODI momentum into T20 series"
    ],
    "stories": [
-    {
-     "t": 1797943224.0899978,
-     "k": [
-      "attempt",
-      "bbl",
-      "century",
-      "chase",
-      "fastest",
-      "fraser",
-      "history",
-      "jake",
-      "mcgurk",
-      "record",
-      "reveals",
-      "scripts",
-      "sooryavanshi",
-      "vaibhav"
-     ]
-    },
-    {
-     "t": 1797943224.0900078,
-     "k": [
-      "ball",
-      "bbl",
-      "century",
-      "fastest",
-      "fraser",
-      "hundred",
-      "jake",
-      "mcgurk",
-      "smashes"
-     ]
-    },
-    {
-     "t": 1797948634.3118382,
-     "k": [
-      "cricket",
-      "equals",
-      "hundreds",
-      "lanning",
-      "mandhana",
-      "meg",
-      "odi",
-      "record",
-      "smriti",
-      "women"
-     ]
-    },
-    {
-     "t": 1797948634.3118474,
-     "k": [
-      "cricket",
-      "equals",
-      "hundreds",
-      "mandhana",
-      "odi",
-      "record",
-      "smriti",
-      "women"
-     ]
-    },
     {
      "t": 1797954038.184734,
      "k": [
@@ -8040,6 +7982,53 @@
       "spinner",
       "sunrisers",
       "vettori"
+     ]
+    },
+    {
+     "t": 1798211419.7148929,
+     "k": [
+      "ipl",
+      "jindal",
+      "owner",
+      "parth",
+      "strength"
+     ]
+    },
+    {
+     "t": 1798211419.714902,
+     "k": [
+      "commitments",
+      "growth",
+      "ipl",
+      "jindal",
+      "parth",
+      "player"
+     ]
+    },
+    {
+     "t": 1798211461.3827202,
+     "k": [
+      "carry",
+      "india",
+      "look",
+      "momentum",
+      "odi",
+      "series",
+      "t20"
+     ]
+    },
+    {
+     "t": 1798211461.3827298,
+     "k": [
+      "africa",
+      "eyes",
+      "indian",
+      "series",
+      "south",
+      "success",
+      "t20",
+      "team",
+      "women"
      ]
     }
    ]
