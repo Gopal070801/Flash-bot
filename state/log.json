@@ -9,9 +9,9 @@
   },
   "filmyflash": {
    "day": "2026-12-25",
-   "count": 36,
+   "count": 40,
    "urgent": 2,
-   "last": 1798185376.5349557,
+   "last": 1798187264.6448088,
    "kinds": {
     "trailer": 1,
     "song": 1
@@ -26,24 +26,24 @@
   },
   "iplflash": {
    "day": "2026-12-25",
-   "count": 7,
+   "count": 9,
    "urgent": 0,
    "kinds": {},
-   "last": 1798186061.436552
+   "last": 1798187318.42101
   }
  },
  "llm": {
   "day": "2026-12-25",
-  "count": 89,
+  "count": 97,
   "warned": false,
   "by": {
    "filmyflash": {
     "day": "2026-12-25",
-    "count": 63
+    "count": 69
    },
    "iplflash": {
     "day": "2026-12-25",
-    "count": 11
+    "count": 13
    },
    "techflash": {
     "day": "2026-12-25",
@@ -56,7 +56,7 @@
   }
  },
  "src_fail": {
-  "https://ssc.gov.in/api/general-website/portal/notice-boards?page=1&limit=30&contentType=notice-boards&key=createdAt&order=DESC&isAttachment=true&language=english&attributes=id%2Cheadline%2CexamId%2CcontentType%2CredirectUrl%2CstartDate%2CendDate%2Clanguage%2CcreatedAt": 343,
+  "https://ssc.gov.in/api/general-website/portal/notice-boards?page=1&limit=30&contentType=notice-boards&key=createdAt&order=DESC&isAttachment=true&language=english&attributes=id%2Cheadline%2CexamId%2CcontentType%2CredirectUrl%2CstartDate%2CendDate%2Clanguage%2CcreatedAt": 344,
   "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3": 0,
   "https://www.thehindu.com/education/feeder/default.rss": 0,
   "https://www.youtube.com/@yrf": 0,
