@@ -6407,14 +6407,14 @@
     "01feabb1f0e87ef2",
     "9d53f4e424532c2b",
     "ab683a582124ba83",
-    "8412d55feef40bdb"
+    "8412d55feef40bdb",
+    "3b11ff301e9cfdc0",
+    "225595b16a95e6ae",
+    "a5d7c14ae9fe2603",
+    "7cf0615225d28fba",
+    "8c1dbadc4c64c101"
    ],
    "titles": [
-    "Prashant Veer returns to CSK after taking a 98% pay cut in IPL 2027 auction",
-    "Prashant Veer returns to CSK after taking a 98% pay cut in IPL 2027 auction",
-    "IPL 2027: Ben Stokes’ experience and character will add value to KKR, says Ryan ten Doeschate",
-    "‘A connection for life’: Tushar Deshpande reunites with CSK at IPL auction",
-    "IND vs SL second ODI: Sri Lanka opts to bowl against India",
     "Mohammed Siraj makes his way back into the playing XI for the second ODI as he replaces Arshdeep Singh",
     "IPL 2027 auction: List of sold, unsold players",
     "No such thing as ‘retirement from IPL’, players who withdrew won't be allowed in other leagues with Indian owners involvement: BCCI",
@@ -6809,122 +6809,14 @@
     "Jasprit Bumrah begins training for Border-Gavaskar Trophy in Ahmedabad",
     "India vs Sri Lanka 2nd T20I: SL win toss, opt to bowl",
     "IND vs SL, 2nd T20I: Ishan Kishan suffers back spasms, to remain off the field in second innings",
-    "Ishan Kishan breaks record for most T20I runs in a calendar year"
+    "Ishan Kishan breaks record for most T20I runs in a calendar year",
+    "Ganguly backs Baker, Beardman to fill Starc void at Delhi Capitals",
+    "Nahid Rana has both pace and accuracy; knew he would be expensive: Sangakkara",
+    "Kishan's 82 leads India to yet another series win",
+    "Ishan Kishan, Arshdeep Singh hand India series win",
+    "IND vs SL, 2nd T20I: Ishan Kishan scripts impressive win for India"
    ],
    "stories": [
-    {
-     "t": 1797860439.3600872,
-     "k": [
-      "capitals",
-      "captaincy",
-      "days",
-      "decisionwas",
-      "delhi",
-      "ipl",
-      "opens",
-      "rahul",
-      "reveals",
-      "taken",
-      "want",
-      "win"
-     ]
-    },
-    {
-     "t": 1797860439.360098,
-     "k": [
-      "capitals",
-      "captain",
-      "delhi",
-      "named",
-      "rahul"
-     ]
-    },
-    {
-     "t": 1797862235.765935,
-     "k": [
-      "chance",
-      "count",
-      "ind",
-      "india",
-      "lanka",
-      "make",
-      "move",
-      "sooryavanshi",
-      "t20is"
-     ]
-    },
-    {
-     "t": 1797862235.7659473,
-     "k": [
-      "gear",
-      "ind",
-      "india",
-      "lanka",
-      "match",
-      "series",
-      "sri",
-      "starting",
-      "t20i",
-      "three",
-      "tuesday"
-     ]
-    },
-    {
-     "t": 1797864037.1958034,
-     "k": [
-      "2027",
-      "ben",
-      "captain",
-      "ipl",
-      "kkr",
-      "named",
-      "stokes"
-     ]
-    },
-    {
-     "t": 1797864037.1958127,
-     "k": [
-      "ben",
-      "captain",
-      "ipl",
-      "knight",
-      "kolkata",
-      "named",
-      "riders",
-      "stokes"
-     ]
-    },
-    {
-     "t": 1797864045.7626207,
-     "k": [
-      "1st",
-      "against",
-      "backs",
-      "deliver",
-      "ind",
-      "india",
-      "kusal",
-      "mendis",
-      "side",
-      "t20i",
-      "young"
-     ]
-    },
-    {
-     "t": 1797864045.7626305,
-     "k": [
-      "confident",
-      "ind",
-      "kusal",
-      "lankan",
-      "mendis",
-      "series",
-      "squad",
-      "sri",
-      "t20i",
-      "young"
-     ]
-    },
     {
      "t": 1797869447.8566887,
      "k": [
@@ -8017,6 +7909,117 @@
       "runs",
       "t20i",
       "year"
+     ]
+    },
+    {
+     "t": 1798162781.2916079,
+     "k": [
+      "backs",
+      "baker",
+      "beardman",
+      "capitals",
+      "delhi",
+      "fill",
+      "ganguly",
+      "starc",
+      "void"
+     ]
+    },
+    {
+     "t": 1798162781.291618,
+     "k": [
+      "baker",
+      "beardman",
+      "capitals",
+      "delhi",
+      "heavily",
+      "invested",
+      "mahli",
+      "mitchell",
+      "replace",
+      "sonny",
+      "starc"
+     ]
+    },
+    {
+     "t": 1798162787.6515803,
+     "k": [
+      "accuracy",
+      "both",
+      "expensive",
+      "knew",
+      "nahid",
+      "pace",
+      "rana",
+      "sangakkara",
+      "would"
+     ]
+    },
+    {
+     "t": 1798162787.6515896,
+     "k": [
+      "auction",
+      "crore",
+      "ipl",
+      "nahid",
+      "rajasthan",
+      "rana",
+      "royals",
+      "signed"
+     ]
+    },
+    {
+     "t": 1798162847.2953188,
+     "k": [
+      "arshdeep",
+      "hand",
+      "india",
+      "ishan",
+      "kishan",
+      "series",
+      "singh",
+      "win"
+     ]
+    },
+    {
+     "t": 1798162847.2953258,
+     "k": [
+      "arshdeep",
+      "hand",
+      "india",
+      "ishan",
+      "kishan",
+      "series",
+      "singh",
+      "win"
+     ]
+    },
+    {
+     "t": 1798162903.389429,
+     "k": [
+      "2nd",
+      "impressive",
+      "ind",
+      "india",
+      "ishan",
+      "kishan",
+      "scripts",
+      "t20i",
+      "win"
+     ]
+    },
+    {
+     "t": 1798162903.3894365,
+     "k": [
+      "2nd",
+      "ind",
+      "india",
+      "ishan",
+      "kishan",
+      "seals",
+      "series",
+      "stars",
+      "t20i"
      ]
     }
    ]
