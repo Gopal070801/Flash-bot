@@ -1497,10 +1497,10 @@
     "05b3044bb1e943b7",
     "b14a57d65959a4a4",
     "711e838f8498dceb",
-    "70f69290f94cfa9d"
+    "70f69290f94cfa9d",
+    "c97f6706399ef9f8"
    ],
    "titles": [
-    "Denis Villeneuve Says ‘Dune 3’ Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It’s ‘An Extension of Human Creativity, That’s OK’",
     "Dil #LeGayi le gayi 🤭 | #DilToPagalHai | #KarismaKapoor | #Dance",
     "'Golmaal 5' trailer launch: Johnny Lever keeps smiling despite producer ignoring his handshake",
     "Abhishek Bachchan turns bodyguard at 'King' event",
@@ -1899,40 +1899,10 @@
     "Gemma Chan On The “Very Relevant” ‘Josephine’, ‘Hello & Paris’ & Thoughts On The ‘Crazy Rich Asians’ Series",
     "âœHe Doesnât Care About Lifeâ- Joe Russo Breaks Silence On The Shocking Deaths In Avengers Doomsday",
     "MEGA EXCLUSIVE: Siddharth Anand gears up for a \"New King Experience; decides to edit Shah Rukh Khan starrer by 15 minutes",
-    "Clint Eastwood: The Hollywood Gunslinger Who Found A Home In Tamil Cinema"
+    "Clint Eastwood: The Hollywood Gunslinger Who Found A Home In Tamil Cinema",
+    "Tahil calls Shah’s reaction a “nostalgia dilemma”"
    ],
    "stories": [
-    {
-     "t": 1798090245.3159025,
-     "k": [
-      "amid",
-      "avengers",
-      "bros",
-      "casting",
-      "criticism",
-      "defend",
-      "doctor",
-      "doom",
-      "doomsday",
-      "downey",
-      "russo"
-     ]
-    },
-    {
-     "t": 1798090245.315914,
-     "k": [
-      "avengers",
-      "brothers",
-      "casting",
-      "defend",
-      "doctor",
-      "doom",
-      "doomsday",
-      "downey",
-      "robert",
-      "russo"
-     ]
-    },
     {
      "t": 1798090251.198595,
      "k": [
@@ -3106,6 +3076,29 @@
       "siddharth",
       "trim"
      ]
+    },
+    {
+     "t": 1798173604.1280975,
+     "k": [
+      "calls",
+      "dilemma",
+      "nostalgia",
+      "reaction",
+      "shah",
+      "tahil"
+     ]
+    },
+    {
+     "t": 1798173604.1281087,
+     "k": [
+      "dalip",
+      "dhurandhar",
+      "naseeruddin",
+      "remarks",
+      "responds",
+      "shah",
+      "tahil"
+     ]
     }
    ]
   },
@@ -4085,10 +4078,10 @@
     "bc9179f798e43f57",
     "d7754ea8f6ff9589",
     "1e5cb20fc266c769",
-    "af8e95c85ba816a6"
+    "af8e95c85ba816a6",
+    "df980f46537176a6"
    ],
    "titles": [
-    "Tribit StormBox Micro 3 drops under $50, matching its lowest price",
     "WhatsApp rolls out SIM binding in India, warns users about service deactivation",
     "Some Nest Thermostats are firing up the heat when asked to turn it down",
     "ChatGPT's voice mode can see now too",
@@ -4487,37 +4480,10 @@
     "Pebble smartwatch reboot gets a major update with ‘Find My Phone,’ dark mode, more",
     "Meta faces €10 million penalty as Dutch court bans smart glasses after women secretly filmed",
     "Drop An Egg To The Core Codes (December 2026)",
-    "The Bleak Codes (December 2026)"
+    "The Bleak Codes (December 2026)",
+    "Govt says AI creating new job opportunities; no data maintained on AI-related job losses"
    ],
    "stories": [
-    {
-     "t": 1798013629.3081424,
-     "k": [
-      "2027",
-      "cherry",
-      "coming",
-      "expansion",
-      "free",
-      "reveals",
-      "second",
-      "silksong",
-      "steelslayer",
-      "team"
-     ]
-    },
-    {
-     "t": 1798013629.3081653,
-     "k": [
-      "announces",
-      "cherry",
-      "expansion",
-      "free",
-      "second",
-      "silksong",
-      "steelslayer",
-      "team"
-     ]
-    },
     {
      "t": 1798013656.909808,
      "k": [
@@ -5576,6 +5542,33 @@
       "recordings",
       "smart",
       "unauthorised"
+     ]
+    },
+    {
+     "t": 1798173616.7557838,
+     "k": [
+      "creating",
+      "data",
+      "govt",
+      "job",
+      "losses",
+      "maintained",
+      "opportunities",
+      "related"
+     ]
+    },
+    {
+     "t": 1798173616.7557933,
+     "k": [
+      "data",
+      "govt",
+      "hirer",
+      "job",
+      "losses",
+      "net",
+      "remains",
+      "sector",
+      "tech"
      ]
     }
    ]
