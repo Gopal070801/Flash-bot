@@ -4241,10 +4241,10 @@
     "5d8b237b06d03f4d",
     "15d8378c6d850342",
     "fd42dad1d182bd4a",
-    "936edaf250633ede"
+    "936edaf250633ede",
+    "618864b3a7239ca0"
    ],
    "titles": [
-    "Samsung’s Android XR glasses with a display could launch in October 2027",
     "Android 18 reveals how it will let you use your controller as a mouse cursor",
     "Motorola Razr Flex 27 US pricing leaks, and it’s $100 cheaper than Z Fold 8",
     "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
@@ -4643,38 +4643,10 @@
     "The pros and cons of using smart heaters to warm up your home",
     "Your 2027 phone may have refurbished parts thanks to a cost-cutting trick",
     "Using ChatGPT in CarPlay is great, but there are some limitations",
-    "Avoid this costly mistake when buying an external SSD"
+    "Avoid this costly mistake when buying an external SSD",
+    "You should 100% change these Android settings right now [Video]"
    ],
    "stories": [
-    {
-     "t": 1798085616.0529876,
-     "k": [
-      "apps",
-      "code",
-      "comes",
-      "lets",
-      "phone",
-      "rest",
-      "six",
-      "vibe",
-      "you"
-     ]
-    },
-    {
-     "t": 1798085616.0529943,
-     "k": [
-      "apps",
-      "code",
-      "device",
-      "launched",
-      "lets",
-      "own",
-      "phone",
-      "violet",
-      "you",
-      "your"
-     ]
-    },
     {
      "t": 1798085668.5670712,
      "k": [
@@ -5749,6 +5721,33 @@
       "mind",
       "ssd",
       "things"
+     ]
+    },
+    {
+     "t": 1798305022.3225417,
+     "k": [
+      "100",
+      "android",
+      "change",
+      "right",
+      "settings",
+      "should",
+      "these",
+      "video",
+      "you"
+     ]
+    },
+    {
+     "t": 1798305022.3225522,
+     "k": [
+      "android",
+      "check",
+      "enable",
+      "essential",
+      "right",
+      "settings",
+      "should",
+      "you"
      ]
     }
    ]
