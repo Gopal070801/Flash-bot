@@ -6476,10 +6476,10 @@
     "d3941d8a98466f25",
     "0392bf6d8c997183",
     "ce3788c2d6bf7fd5",
-    "312c468d883dbcc5"
+    "312c468d883dbcc5",
+    "965622ff33da68c3"
    ],
    "titles": [
-    "IPL 2027 auction: Why did franchises spend ₹35 crore on two uncapped Indian players?",
     "IND-W vs SA-W, 1st ODI: Harmanpreet Kaur scores her ninth century in one-day internationals",
     "IPL 2027 min-auction: Bailapudi Yeswanth sold to SRH from ₹15.25 crore after ₹30 lakh base price",
     "IPL 2027 auction — Akash Ambani explains Mumbai Indians’ record-breaking Rs. 28 crore Matheesha Pathirana bid",
@@ -6878,43 +6878,10 @@
     "Youngsters like Sonny Baker, Mahli Beardman still want to make their name in IPL: Parth Jindal",
     "Jofra Archer shuts down Islamabad United rumours, says RR retention takes him out of IPL-PSL debate",
     "Finding unpolished gems: how IPL scouting works",
-    "Rohit Sharma, Virat Kohli’s 2026: A year of runs, records, retribution and a loud message to selectors"
+    "Rohit Sharma, Virat Kohli’s 2026: A year of runs, records, retribution and a loud message to selectors",
+    "Michael Clarke rings alarm bell for Australia ahead of India tour, citing their batting woes against spin"
    ],
    "stories": [
-    {
-     "t": 1797959450.5264468,
-     "k": [
-      "1st",
-      "abhishek",
-      "axar",
-      "best",
-      "canters",
-      "career",
-      "ensures",
-      "haul",
-      "ind",
-      "india",
-      "report",
-      "t20i",
-      "win"
-     ]
-    },
-    {
-     "t": 1797959450.5264573,
-     "k": [
-      "1st",
-      "abhishek",
-      "axar",
-      "batting",
-      "behind",
-      "bowling",
-      "defeats",
-      "india",
-      "lanka",
-      "sri",
-      "t20i"
-     ]
-    },
     {
      "t": 1797989989.1904705,
      "k": [
@@ -8087,6 +8054,41 @@
       "strong",
       "virat",
       "world"
+     ]
+    },
+    {
+     "t": 1798260129.9742692,
+     "k": [
+      "against",
+      "ahead",
+      "alarm",
+      "australia",
+      "batting",
+      "bell",
+      "citing",
+      "clarke",
+      "india",
+      "michael",
+      "rings",
+      "spin",
+      "tour",
+      "woes"
+     ]
+    },
+    {
+     "t": 1798260129.9742787,
+     "k": [
+      "against",
+      "ahead",
+      "australia",
+      "batting",
+      "clarke",
+      "india",
+      "michael",
+      "spin",
+      "struggles",
+      "tour",
+      "warns"
      ]
     }
    ]
