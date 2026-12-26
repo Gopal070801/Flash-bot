@@ -4219,11 +4219,11 @@
     "06bd2236224f25b5",
     "eda19dbf21b4fa0f",
     "588894669ce23ab8",
-    "b53fef626f0302ad"
+    "b53fef626f0302ad",
+    "fdcd5f70b1838e14",
+    "0950c337de0b73f1"
    ],
    "titles": [
-    "Elizabeth Holmes seeks to overturn her conviction, claiming prosecutors suppressed evidence",
-    "Foldable phones finally went mainstream in 2026",
     "Konami Suffers Major Data Breach Affecting Over 2 Million Accounts on Its Japan Online Store",
     "Bike Engine Codes (December 2026)",
     "Realme 17 Ultra could be a rebranded OnePlus Turbo 7 Pro in India, hints tipster",
@@ -4621,33 +4621,11 @@
     "Banks face race to build AI-powered interfaces as 57% of customers open to third-party financial agents: McKinsey",
     "Aadhaar, PAN, UPI leaks: How Nagpur tech firm’s NEXIVAULT works—and can it keep your data safe?",
     "Europe finally builds world-class EVs — but will Americans pay the price?",
-    "One company says Congress just gave it a green light for deep-sea mining"
+    "One company says Congress just gave it a green light for deep-sea mining",
+    "Vivo V80 FE price, specifications: From 7,000mAh battery to ZEISS cameras, all specs you should know",
+    "Which smart glasses have the best battery life?"
    ],
    "stories": [
-    {
-     "t": 1798082104.1083367,
-     "k": [
-      "away",
-      "chatgpt",
-      "chipping",
-      "claude",
-      "gemini",
-      "lead"
-     ]
-    },
-    {
-     "t": 1798082104.1083453,
-     "k": [
-      "away",
-      "chatgpt",
-      "chip",
-      "claude",
-      "gemini",
-      "globally",
-      "lead",
-      "traffic"
-     ]
-    },
     {
      "t": 1798082188.322247,
      "k": [
@@ -5722,6 +5700,38 @@
       "report",
       "retail",
       "shift"
+     ]
+    },
+    {
+     "t": 1798292419.288105,
+     "k": [
+      "000mah",
+      "battery",
+      "cameras",
+      "know",
+      "price",
+      "should",
+      "specifications",
+      "specs",
+      "v80",
+      "vivo",
+      "you",
+      "zeiss"
+     ]
+    },
+    {
+     "t": 1798292419.288116,
+     "k": [
+      "000mah",
+      "battery",
+      "cameras",
+      "india",
+      "launched",
+      "price",
+      "specs",
+      "v80",
+      "vivo",
+      "zeiss"
      ]
     }
    ]
