@@ -1651,10 +1651,10 @@
     "250591dcb37332e1",
     "4a03eda8bd5397f7",
     "b0eac63dc2b6ca1c",
-    "581180b5cb72d083"
+    "581180b5cb72d083",
+    "76db5bfbdb2652f4"
    ],
    "titles": [
-    "Avengers: Doomsday China Box Office: Crashes On Monday After Scoring 2nd Biggest IMAX Opening Weekend Of All Time!",
     "Liam Neeson Says ‘Taken 4’ Won’t Happen Because ‘We’ve Exhausted the Storyline’ — Unless It Involves His ‘Grandchild’ Being Kidnapped",
     "Actor Tom Holland says test-screenings led to 'horrendous' edits of 'Spider-Man: Brand New Day'",
     "Chinese movie-goers still hoping to see 'Dune' after Dalai Lama costume clash",
@@ -2053,40 +2053,10 @@
     "Namrata Shirodkar, daughter Sitara seek blessings at Tirumala temple",
     "Mamitha Baiju says success has not changed her as a person",
     "Birthday Special: Salman Khan’s SVC63 to unveil its title glimpse on December 27, makers also set to announce release date",
-    "Avengers: Doomsday India Box Office Day 9: Records 51% Jump, Scores Hollywood’s Biggest-Ever 2nd Friday!"
+    "Avengers: Doomsday India Box Office Day 9: Records 51% Jump, Scores Hollywood’s Biggest-Ever 2nd Friday!",
+    "King Worldwide Box Office Day 2: Less Than 4 Crore Away From Bollywood’s Top 10 Grossers Of 2026, Already In Overseas Top 4!"
    ],
    "stories": [
-    {
-     "t": 1798197011.369477,
-     "k": [
-      "avengers",
-      "biggest",
-      "box",
-      "day",
-      "doomsday",
-      "ever",
-      "hollywood",
-      "india",
-      "office",
-      "opening",
-      "scores",
-      "week"
-     ]
-    },
-    {
-     "t": 1798197011.3694878,
-     "k": [
-      "avengers",
-      "box",
-      "day",
-      "doomsday",
-      "hollywood",
-      "india",
-      "office",
-      "record",
-      "sets"
-     ]
-    },
     {
      "t": 1798202408.7312565,
      "k": [
@@ -3214,6 +3184,37 @@
       "svc63",
       "title"
      ]
+    },
+    {
+     "t": 1798293322.9791195,
+     "k": [
+      "2026",
+      "already",
+      "away",
+      "bollywood",
+      "box",
+      "crore",
+      "day",
+      "grossers",
+      "king",
+      "less",
+      "office",
+      "overseas",
+      "top",
+      "worldwide"
+     ]
+    },
+    {
+     "t": 1798293322.9791284,
+     "k": [
+      "box",
+      "day",
+      "king",
+      "milestone",
+      "office",
+      "update",
+      "worldwide"
+     ]
     }
    ]
   },
@@ -4221,10 +4222,10 @@
     "588894669ce23ab8",
     "b53fef626f0302ad",
     "fdcd5f70b1838e14",
-    "0950c337de0b73f1"
+    "0950c337de0b73f1",
+    "ef3114ec8c6cd329"
    ],
    "titles": [
-    "Konami Suffers Major Data Breach Affecting Over 2 Million Accounts on Its Japan Online Store",
     "Bike Engine Codes (December 2026)",
     "Realme 17 Ultra could be a rebranded OnePlus Turbo 7 Pro in India, hints tipster",
     "Anthropic expands Claude safeguards, to block pretraining research",
@@ -4623,7 +4624,8 @@
     "Europe finally builds world-class EVs — but will Americans pay the price?",
     "One company says Congress just gave it a green light for deep-sea mining",
     "Vivo V80 FE price, specifications: From 7,000mAh battery to ZEISS cameras, all specs you should know",
-    "Which smart glasses have the best battery life?"
+    "Which smart glasses have the best battery life?",
+    "New laws were supposed to stop spam calls, so why are you getting more of them?"
    ],
    "stories": [
     {
