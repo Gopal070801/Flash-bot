@@ -4242,11 +4242,11 @@
     "15d8378c6d850342",
     "fd42dad1d182bd4a",
     "936edaf250633ede",
-    "618864b3a7239ca0"
+    "618864b3a7239ca0",
+    "f8b3d07981782d86",
+    "1ba1237af129bcd4"
    ],
    "titles": [
-    "Android 18 reveals how it will let you use your controller as a mouse cursor",
-    "Motorola Razr Flex 27 US pricing leaks, and it’s $100 cheaper than Z Fold 8",
     "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
     "Holiday gift pick: Lenovo Googlebook 15 laptop with Gemini and a 3K OLED screen",
     "Android 18’s Easter egg logo is a ‘coming soon’ placeholder in Beta 2",
@@ -4644,30 +4644,11 @@
     "Your 2027 phone may have refurbished parts thanks to a cost-cutting trick",
     "Using ChatGPT in CarPlay is great, but there are some limitations",
     "Avoid this costly mistake when buying an external SSD",
-    "You should 100% change these Android settings right now [Video]"
+    "You should 100% change these Android settings right now [Video]",
+    "Meta’s €259 ( ₹25,768) smart glasses banned in the Netherlands: Why has a court called them a privacy risk?",
+    "Protect your phone's SIM card in only a few simple steps"
    ],
    "stories": [
-    {
-     "t": 1798085668.5670712,
-     "k": [
-      "claude",
-      "math",
-      "refusing",
-      "ton"
-     ]
-    },
-    {
-     "t": 1798085668.567078,
-     "k": [
-      "anthropic",
-      "backlash",
-      "claude",
-      "face",
-      "math",
-      "models",
-      "restrictions"
-     ]
-    },
     {
      "t": 1798087448.2711942,
      "k": [
@@ -5748,6 +5729,35 @@
       "settings",
       "should",
       "you"
+     ]
+    },
+    {
+     "t": 1798305912.6775444,
+     "k": [
+      "259",
+      "768",
+      "banned",
+      "called",
+      "court",
+      "glasses",
+      "meta",
+      "netherlands",
+      "privacy",
+      "risk",
+      "smart",
+      "them"
+     ]
+    },
+    {
+     "t": 1798305912.6775534,
+     "k": [
+      "banned",
+      "concerns",
+      "glasses",
+      "meta",
+      "netherlands",
+      "privacy",
+      "smart"
      ]
     }
    ]
