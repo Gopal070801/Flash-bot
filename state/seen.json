@@ -1615,10 +1615,10 @@
     "722fc20d73bca03e",
     "9591fdd692182154",
     "a140dbe69034f4a4",
-    "e16ab776fb4f4ae8"
+    "e16ab776fb4f4ae8",
+    "e59d2ae73a824118"
    ],
    "titles": [
-    "Dune Part Three box office collection day 4: Timothée Chalamet and Zendaya film shows expected dip, collects  ₹2 crore",
     "Shah Rukh Khan's film gets first-ever 5:30 AM show",
     "'Doomsday' crosses Rs 450 crore; surpasses 'Endgame’ lifetime haul",
     "Mr. Beaufort Interrupts James and Ruby’s Moment | Maxton Hall Season 3 | Clip | Prime Video",
@@ -2017,32 +2017,10 @@
     "Akshay Kumar tops Bollywood’s brand associations in 2026, followed by Shah Rukh Khan and Amitabh Bachchan",
     "Dhanush and Sai Pallavi reportedly reuniting for Aanand L Rai’s film",
     "'Ramayana: Rise of a Legend' announces Japan release",
-    "What to do when a 'shameless cash grab' is actually well made: A guide for OG fans on navigating the Harry Potter reboot"
+    "What to do when a 'shameless cash grab' is actually well made: A guide for OG fans on navigating the Harry Potter reboot",
+    "Naseeruddin Shah says ‘Jaane Bhi Do Yaaro’ Mahabharat scene could get you ‘lynched’ today"
    ],
    "stories": [
-    {
-     "t": 1798176339.6641102,
-     "k": [
-      "emotional",
-      "gets",
-      "jiiva",
-      "performance",
-      "praises",
-      "review",
-      "thagappan"
-     ]
-    },
-    {
-     "t": 1798176339.6641207,
-     "k": [
-      "emotional",
-      "jiiva",
-      "performance",
-      "praise",
-      "receives",
-      "thagappan"
-     ]
-    },
     {
      "t": 1798179004.3292882,
      "k": [
@@ -3143,6 +3121,35 @@
       "release",
       "rise",
       "sets"
+     ]
+    },
+    {
+     "t": 1798271704.1473002,
+     "k": [
+      "bhi",
+      "could",
+      "get",
+      "jaane",
+      "lynched",
+      "mahabharat",
+      "naseeruddin",
+      "scene",
+      "shah",
+      "today",
+      "yaaro",
+      "you"
+     ]
+    },
+    {
+     "t": 1798271704.147309,
+     "k": [
+      "bhi",
+      "jaane",
+      "mahabharat",
+      "naseeruddin",
+      "scene",
+      "shah",
+      "yaaro"
      ]
     }
    ]
