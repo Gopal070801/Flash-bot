@@ -4232,11 +4232,11 @@
     "074481e92b74fa24",
     "95b34ca1536478ae",
     "71976a9185252891",
-    "1570de4d9a54e7c0"
+    "1570de4d9a54e7c0",
+    "bd93660976efa72e",
+    "f83e562e46286e2f"
    ],
    "titles": [
-    "Vivo Y32 5G launched in India with 8,000mAh battery, IP69 rating: check price, specifications",
-    "Machlator lets you play Mac games on Android without emulation, including Cyberpunk 2077",
     "Binance Blockchain Week 2026: Industry leaders chart course for digital finance's next chapter in Bangkok",
     "Best Anime Pixel Defense PvP Units",
     "Pumpkin Playground Codes (December 2026)",
@@ -4634,35 +4634,11 @@
     "6 changes coming to Android phones in 2027",
     "Think twice before letting your phone or laptop batteries fully discharge",
     "7 types of home appliances you can power with a 3000 watt-hour solar generator",
-    "Why your USB ports stop working after your PC wakes from sleep"
+    "Why your USB ports stop working after your PC wakes from sleep",
+    "Firefox is more secure and private than Chrome with these 8 tweaks",
+    "The most helpful updates in Windows 11's December patch"
    ],
    "stories": [
-    {
-     "t": 1798083853.9618485,
-     "k": [
-      "art",
-      "cover",
-      "fullscreen",
-      "library",
-      "music",
-      "pinning",
-      "rolling",
-      "youtube"
-     ]
-    },
-    {
-     "t": 1798083853.961857,
-     "k": [
-      "art",
-      "cover",
-      "fullscreen",
-      "gets",
-      "library",
-      "music",
-      "pinning",
-      "youtube"
-     ]
-    },
     {
      "t": 1798083864.3380501,
      "k": [
@@ -5746,6 +5722,33 @@
       "letting",
       "phone",
       "your"
+     ]
+    },
+    {
+     "t": 1798298725.75746,
+     "k": [
+      "december",
+      "helpful",
+      "patch",
+      "updates",
+      "windows"
+     ]
+    },
+    {
+     "t": 1798298725.7574692,
+     "k": [
+      "brings",
+      "changes",
+      "copilot",
+      "december",
+      "explorer",
+      "faster",
+      "file",
+      "key",
+      "patch",
+      "search",
+      "upgrades",
+      "windows"
      ]
     }
    ]
