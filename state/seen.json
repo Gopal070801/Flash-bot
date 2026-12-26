@@ -1631,16 +1631,16 @@
     "54932a8dc62085b4",
     "4f4678ec20088939",
     "710647d3aa5a36af",
-    "c480aa9af0e2e067"
+    "c480aa9af0e2e067",
+    "5057e4e169d641ca",
+    "1b871f9611b9a6cf",
+    "df04df0bf6dfbd0a",
+    "607830c5dad5723c",
+    "ace0f8ef0e24fa6c",
+    "482ee168008e6215",
+    "99749cf0813c8996"
    ],
    "titles": [
-    "KING: They Call Him King (Audio) | Shah Rukh Khan | Anirudh R, Diljit D, Heisenberg, Kumaar",
-    "Daddy Cool (King Version) (Audio) | Shah Rukh Khan | Sachin-Jigar, Arijit,Boney M,Shilpa,Kumaar",
-    "KING: Phambad (Audio) | Shah Rukh Khan | Sachin-Jigar,Nusrat FAK,Jyoti N,Divya K,Raja K,Kumaar",
-    "KING: Karo Swagat (Audio) | Shah Rukh Khan | Sachin-Jigar, Diljit D, Anirudh R, Kumaar, Heisenberg",
-    "KING: King Of Hearts (Audio) | Shah Rukh Khan | Sachin-Jigar, Emiway Bantai",
-    "Highest-Grossing Hollywood Films At The Indian Box Office",
-    "Jamie Dornan Says Ian McKellen Whispered ‘You Are Aragorn’ to Him on ‘Lord of the Rings: The Hunt for Gollum’ Set: ‘He’s Got a Beautiful Way About Him’",
     "Britney Spears regrets sharing details of abortion in memoir, comes out in support of ex Justin Timberlake; says their past is nobody's business",
     "Dipika Kakar says she is feeling better after 3 days in hospital due to severe infection; reveals she had sleepless nights, couldn't even walk",
     "Sreenath Bhasi's luxury car crashes into divider",
@@ -2033,92 +2033,16 @@
     "SCOOP: Aryan Khan conceptualized and co-directed his King cameo with Siddharth Anand and Shah Rukh Khan",
     "Dada Box Office Collection Day 2: Crashes By 57% On Christmas Day, Likely To Wrap Up Below 50 Crore Net",
     "Goddess Durga scene removed from Shah Rukh Khan's King after row, director Siddharth Anand says 'didn't want to hurt sentiments'",
-    "Prarthana Sandeep calls ‘Athimanoharam’ a dream come true"
+    "Prarthana Sandeep calls ‘Athimanoharam’ a dream come true",
+    "Dune 3 North America Box Office: Where Does It Stand After Opening Week In Comparison To Dune 2?",
+    "A Christopher Nolan epic, a misunderstood Tom Cruise classic, Obsession and more: The 10 best international films of 2026",
+    "‘King’: Shah Rukh Khan’s film to remove controversial Durga Puja scene after legal row",
+    "Simran Returns As A Lead With Mary and Sons R Madhavan Unveils First Glimpse",
+    "Shah Rukh Khan and Suhana Khan Extend Christmas Wishes to Fans",
+    "Pradeep Ranganathan Announces Nikitha A Six-Director Film Headlined By Mamitha Baiju",
+    "Goodbye 2026: Tollywood Films That Worked Well at Box Office"
    ],
    "stories": [
-    {
-     "t": 1798184433.1646469,
-     "k": [
-      "bicycle",
-      "dulquer",
-      "enjoy",
-      "hegde",
-      "pooja",
-      "poster",
-      "ride",
-      "salmaan",
-      "sri"
-     ]
-    },
-    {
-     "t": 1798184433.1646576,
-     "k": [
-      "christmas",
-      "dulquer",
-      "featured",
-      "hegde",
-      "pooja",
-      "poster",
-      "salmaan",
-      "sri"
-     ]
-    },
-    {
-     "t": 1798184439.410648,
-     "k": [
-      "2026",
-      "baiju",
-      "best",
-      "call",
-      "fans",
-      "film",
-      "irandu",
-      "mamitha",
-      "vaanam",
-      "vishal",
-      "vishnu"
-     ]
-    },
-    {
-     "t": 1798184439.4106562,
-     "k": [
-      "audience",
-      "irandu",
-      "positive",
-      "receives",
-      "reception",
-      "vaanam"
-     ]
-    },
-    {
-     "t": 1798185375.9165606,
-     "k": [
-      "500",
-      "ambitious",
-      "cancelled",
-      "chopra",
-      "citadel",
-      "ends",
-      "gamble",
-      "madden",
-      "million",
-      "priyanka",
-      "richard",
-      "seasons",
-      "series",
-      "spy"
-     ]
-    },
-    {
-     "t": 1798185375.91657,
-     "k": [
-      "cancels",
-      "citadel",
-      "prime",
-      "seasons",
-      "video"
-     ]
-    },
     {
      "t": 1798187100.0233572,
      "k": [
@@ -3183,6 +3107,95 @@
       "office",
       "opens",
       "strong"
+     ]
+    },
+    {
+     "t": 1798281608.951161,
+     "k": [
+      "controversial",
+      "durga",
+      "film",
+      "khan",
+      "king",
+      "legal",
+      "puja",
+      "remove",
+      "row",
+      "rukh",
+      "scene",
+      "shah"
+     ]
+    },
+    {
+     "t": 1798281608.9511821,
+     "k": [
+      "alter",
+      "durga",
+      "khan",
+      "king",
+      "legal",
+      "notice",
+      "puja",
+      "rukh",
+      "scene",
+      "shah"
+     ]
+    },
+    {
+     "t": 1798281615.0624042,
+     "k": [
+      "first",
+      "glimpse",
+      "lead",
+      "madhavan",
+      "mary",
+      "returns",
+      "simran",
+      "sons",
+      "unveils"
+     ]
+    },
+    {
+     "t": 1798281615.0624118,
+     "k": [
+      "first",
+      "glimpse",
+      "lead",
+      "madhavan",
+      "mary",
+      "returns",
+      "simran",
+      "sons",
+      "unveiled"
+     ]
+    },
+    {
+     "t": 1798281701.5669167,
+     "k": [
+      "announces",
+      "baiju",
+      "director",
+      "film",
+      "headlined",
+      "mamitha",
+      "nikitha",
+      "pradeep",
+      "ranganathan",
+      "six"
+     ]
+    },
+    {
+     "t": 1798281701.566925,
+     "k": [
+      "announces",
+      "baiju",
+      "headlined",
+      "mamitha",
+      "nikitha",
+      "pradeep",
+      "production",
+      "ranganathan",
+      "venture"
      ]
     }
    ]
