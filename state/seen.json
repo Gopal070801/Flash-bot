@@ -4392,10 +4392,10 @@
     "de244288839a8a18",
     "466b60e6d11ec7ab",
     "7c3859b2ebca341d",
-    "39ebe498434c53fd"
+    "39ebe498434c53fd",
+    "4c74c199244cd3c8"
    ],
    "titles": [
-    "Why you should never buy a video doorbell without two-factor authentication",
     "These Android apps can stop video playback when you accidentally fall asleep",
     "How your phone's photos reveal your location through metadata",
     "Draft guidelines on social media curbs for children finalised after considering all stakeholders, says NCPCR",
@@ -4794,38 +4794,10 @@
     "Android XR is more than just headsets and glasses",
     "Android’s 2026 wasn’t all bad, as easy as it is to feel that way",
     "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-    "Claude Or ChatGPT? Here's why you should actually use both"
+    "Claude Or ChatGPT? Here's why you should actually use both",
+    "The effortless way to turn your Google Photos into stickers on Android"
    ],
    "stories": [
-    {
-     "t": 1798115126.277397,
-     "k": [
-      "backlash",
-      "ban",
-      "could",
-      "dutch",
-      "face",
-      "glasses",
-      "meta",
-      "privacy",
-      "smart"
-     ]
-    },
-    {
-     "t": 1798115126.2774074,
-     "k": [
-      "ban",
-      "dutch",
-      "face",
-      "glasses",
-      "meta",
-      "potential",
-      "privacy",
-      "sales",
-      "scrutiny",
-      "smart"
-     ]
-    },
     {
      "t": 1798115134.4682379,
      "k": [
@@ -5905,6 +5877,33 @@
       "claude",
       "loyalty",
       "using"
+     ]
+    },
+    {
+     "t": 1798382404.48788,
+     "k": [
+      "android",
+      "effortless",
+      "google",
+      "photos",
+      "stickers",
+      "turn",
+      "way",
+      "your"
+     ]
+    },
+    {
+     "t": 1798382404.4878874,
+     "k": [
+      "adds",
+      "android",
+      "creation",
+      "feature",
+      "google",
+      "ios",
+      "photos",
+      "sticker",
+      "users"
      ]
     }
    ]
