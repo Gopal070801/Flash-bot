@@ -6644,10 +6644,10 @@
     "3b27246cfaa3f339",
     "b4b3a20c373e49e1",
     "13e1da130de2b69b",
-    "3dc5f15fcde6c956"
+    "3dc5f15fcde6c956",
+    "766a7171f3384723"
    ],
    "titles": [
-    "RR full squad after IPL 2027 auction: Nahid Rana joins Archer and Shami as Rajasthan assemble formidable pace attack",
     "Rajasthan Royals squad, IPL 2027 Auction: List of players bought, retained, and more",
     "Harmanpreet Kaur century puts India 1-0 up",
     "RCB full squad after IPL 2027 Auction: Tom Curran top purchase for reigning champions",
@@ -7046,39 +7046,10 @@
     "India vs. Sri Lanka third T20I: Men in Blue look to end the year in style",
     "Gambhir is world’s best white-ball coach: Irfan Pathan",
     "SAW vs INDW 1st T20I: Shafali powers India to five-wicket win in series opener",
-    "Shafali Verma, Richa Ghosh power India to 1-0"
+    "Shafali Verma, Richa Ghosh power India to 1-0",
+    "IND-W vs SA-W: Shafali guides India to five-wicket win against South Africa in first T20I"
    ],
    "stories": [
-    {
-     "t": 1798033212.8707314,
-     "k": [
-      "africa",
-      "champions",
-      "crucial",
-      "india",
-      "preparations",
-      "series",
-      "smriti",
-      "south",
-      "t20i",
-      "trophy"
-     ]
-    },
-    {
-     "t": 1798033212.870741,
-     "k": [
-      "champions",
-      "india",
-      "mandhana",
-      "prep",
-      "series",
-      "smriti",
-      "t20i",
-      "trophy",
-      "vital",
-      "women"
-     ]
-    },
     {
      "t": 1798035031.564841,
      "k": [
@@ -8274,6 +8245,40 @@
       "verma",
       "wickets",
       "women"
+     ]
+    },
+    {
+     "t": 1798337396.9655745,
+     "k": [
+      "africa",
+      "against",
+      "first",
+      "five",
+      "guides",
+      "ind",
+      "india",
+      "shafali",
+      "south",
+      "t20i",
+      "wicket",
+      "win"
+     ]
+    },
+    {
+     "t": 1798337396.9655852,
+     "k": [
+      "africa",
+      "against",
+      "first",
+      "five",
+      "india",
+      "leads",
+      "shafali",
+      "south",
+      "t20i",
+      "verma",
+      "wicket",
+      "win"
      ]
     }
    ]
