@@ -1749,10 +1749,10 @@
     "7d6a107b79a38f88",
     "32b76b61394f001b",
     "6824160cf6f64ecd",
-    "289c59d4d4c69772"
+    "289c59d4d4c69772",
+    "527b3036b4df694c"
    ],
    "titles": [
-    "Vrushakarma | Official Hindi Trailer | Naga Chaitanya, Meenakshi Chaudhary | Pre 25th Dec on Zee 5",
     "Vrushakarma | Official Kannada Trailer | Naga Chaitanya, Meenakshi Chaudhary | Pre 25th Dec on Zee 5",
     "Vrushakarma | Official Telugu Trailer | Naga Chaitanya, Meenakshi Chaudhary | Pre 25th Dec on Zee 5",
     "Watch: Paparazzi Chant Qazi Winner Hai in Front of Salman Khan at Bigg Boss 20 Party",
@@ -2151,35 +2151,10 @@
     "Mr Irrelevant North America Box Office: David Corenswet’s Christmas Release Outperforms The Iron Claw & The Smashing Machine’s Opening Day!",
     "Shah Rukh Khan's 'King' box office collection Day 4 [LIVE]",
     "King Day 3 Box Office: Shah Rukh Khanâs Action Thriller Inches Towards Rs 300 Crore Worldwide",
-    "King Box Office Day 4 Morning Occupancy: Shah Rukh Khan Is Ready For Another 100+ Crore Day Globally – Eyes 45+ Crore Sunday In India!"
+    "King Box Office Day 4 Morning Occupancy: Shah Rukh Khan Is Ready For Another 100+ Crore Day Globally – Eyes 45+ Crore Sunday In India!",
+    "Dune 3 India Box Office Day 9: Surpasses Avengers Endgame Encore To Become 7th Highest Hollywood Grosser Of 2026!"
    ],
    "stories": [
-    {
-     "t": 1798285211.6224618,
-     "k": [
-      "61st",
-      "big",
-      "birthday",
-      "bring",
-      "reveal",
-      "salman",
-      "svc63"
-     ]
-    },
-    {
-     "t": 1798285211.6224713,
-     "k": [
-      "61st",
-      "birthday",
-      "brings",
-      "glimpse",
-      "khan",
-      "poster",
-      "salman",
-      "svc63",
-      "title"
-     ]
-    },
     {
      "t": 1798287020.1984398,
      "k": [
@@ -3330,6 +3305,39 @@
       "mob",
       "speaks",
       "virat"
+     ]
+    },
+    {
+     "t": 1798369803.263063,
+     "k": [
+      "2026",
+      "7th",
+      "avengers",
+      "become",
+      "box",
+      "day",
+      "dune",
+      "encore",
+      "endgame",
+      "grosser",
+      "highest",
+      "hollywood",
+      "india",
+      "office",
+      "surpasses"
+     ]
+    },
+    {
+     "t": 1798369803.2630734,
+     "k": [
+      "box",
+      "crore",
+      "day",
+      "dune",
+      "india",
+      "mark",
+      "office",
+      "surpasses"
      ]
     }
    ]
