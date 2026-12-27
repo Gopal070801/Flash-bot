@@ -1756,10 +1756,10 @@
     "79a9d5da4b15d357",
     "b974ee3efe0cb869",
     "a1912bcb5f0b4310",
-    "a9b3f16adda5cd01"
+    "a9b3f16adda5cd01",
+    "d7bbdbd92d7e5de8"
    ],
    "titles": [
-    "Silaa teaser unveils Harshvardhan Rane's intense new role alongside Sadia Khateeb, watch",
     "Clint Eastwood’s love story: Hollywood icon's final years with Christina Sandera",
     "Box Office: Shraddha Kapoor Hits 2000 Crore Milestone In Her Career With 1000 Crore Profit & 65% Success Ratio – Decoding Her ROI Journey!",
     "Avengers: Doomsday India Box Office Day 6: Knocks Down Avatar: The Way Of Water, Becomes Hollywood’s 2nd Highest-Grossing Film",
@@ -2158,42 +2158,10 @@
     "Salman & Sohail's Ultimate Dance Vibes! 🔥 #viralvideo #dancevideo #bollywoodsongs",
     "King Worldwide Box Office: Shah Rukh Khan Surpasses Lifetime Total Of Aamir Khan, & Salman Khan’s Last Theatrical Releases!",
     "Eetha Box Office: Shraddha Kapoor’s Musical Biggie Is Still Dancing To Good Numbers – Hits 50 Crore Net Profit!",
-    "Eetha Worldwide Box Office Day 23: 4th Highest-Grossing Maddock Film Post-COVID – Shraddha Kapoor Ties With Rashmika Mandanna For Queen’s Throne!"
+    "Eetha Worldwide Box Office Day 23: 4th Highest-Grossing Maddock Film Post-COVID – Shraddha Kapoor Ties With Rashmika Mandanna For Queen’s Throne!",
+    "Disney Becomes First Studio In 2026 To Cross $6 Billion At Global Box Office"
    ],
    "stories": [
-    {
-     "t": 1798287020.1984398,
-     "k": [
-      "announce",
-      "birthday",
-      "date",
-      "december",
-      "glimpse",
-      "khan",
-      "makers",
-      "release",
-      "salman",
-      "set",
-      "special",
-      "svc63",
-      "title",
-      "unveil"
-     ]
-    },
-    {
-     "t": 1798287020.198452,
-     "k": [
-      "date",
-      "december",
-      "glimpse",
-      "khan",
-      "release",
-      "reveal",
-      "salman",
-      "svc63",
-      "title"
-     ]
-    },
     {
      "t": 1798293322.9791195,
      "k": [
@@ -3344,6 +3312,34 @@
       "mark",
       "office",
       "surpasses"
+     ]
+    },
+    {
+     "t": 1798386009.5854838,
+     "k": [
+      "2026",
+      "becomes",
+      "billion",
+      "box",
+      "cross",
+      "disney",
+      "first",
+      "global",
+      "office",
+      "studio"
+     ]
+    },
+    {
+     "t": 1798386009.585501,
+     "k": [
+      "2026",
+      "avengers",
+      "billion",
+      "crosses",
+      "disney",
+      "doomsday",
+      "globally",
+      "led"
      ]
     }
    ]
