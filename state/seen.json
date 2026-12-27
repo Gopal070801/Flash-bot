@@ -1740,13 +1740,13 @@
     "25b69c4eae603d86",
     "f709692e8b658387",
     "7da0763e78d8ce13",
-    "deac2d2efeeb0b15"
+    "deac2d2efeeb0b15",
+    "9a2478e11e9832d7",
+    "d4768cf4cfaf96d0",
+    "06c24f06a6ac3eb7",
+    "aecd12e42d6f013d"
    ],
    "titles": [
-    "Hollywood legend Clint Eastwood passes away at 96",
-    "Clint Eastwood Dies: Oscar-Winning Hollywood Icon Behind Dirty Harry, Spaghetti Westerns & The Directorial Masterpiece ‘Unforgiven’ Was 96",
-    "Beparwah: Makers unveil Ahaan Panday’s character poster",
-    "Ahaan Panday goes from lover boy to bloodied rugged fighter in new Beparwah poster",
     "Prabhas Hits 86 Kilos for Sandeep Vangaâs Spirit New Look Goes Viral",
     "King Box Office Day 1 Advance Booking (1 Day To Go): Crosses The 21 Crore Gross Mark, Enters Shah Rukh Khan’s Top 3 Opening Day Pre-Sales",
     "Makkal Kaavalan Worldwide Box Office: Surpasses Nayanthara’s Hi’s Lifetime Collection!",
@@ -2142,123 +2142,13 @@
     "Avengers Doomsday India Box Office Day 10: Post-Christmas Impact Pushes The MCU Biggie Closer To The 500 Crore Club – Franchise Hits 1100 Crore!",
     "'Ramayana' actress Sai Pallavi attends family deity's temple festival",
     "Salman Khan unveils powerful Monster Title Glimpse on his birthday; confirms May 27, 2027 release date",
-    "Irandu Vaanam Box Office Day 2: Mamitha Baiju & Vishnu Vishal’s Small Film Turns Into A Big Surprise With 106% Jump"
+    "Irandu Vaanam Box Office Day 2: Mamitha Baiju & Vishnu Vishal’s Small Film Turns Into A Big Surprise With 106% Jump",
+    "King Box Office Day 3: Shah Rukh Khan Doesn’t Even Need A Sunday – Already Enters Top 5 Opening Weekends Of 2026!",
+    "'Monster' teaser: Salman Khan treats fans on birthday with violent avatar and 'Kalyug hai' dialogue",
+    "‘Maaraani’ song from Sai Durgha Tej’s ‘Sambarala Yeti Gattu’ out",
+    "Kohli and Anushka Sharma's Karnataka family holiday turns SCARY as fans stop car"
    ],
    "stories": [
-    {
-     "t": 1798281615.0624042,
-     "k": [
-      "first",
-      "glimpse",
-      "lead",
-      "madhavan",
-      "mary",
-      "returns",
-      "simran",
-      "sons",
-      "unveils"
-     ]
-    },
-    {
-     "t": 1798281615.0624118,
-     "k": [
-      "first",
-      "glimpse",
-      "lead",
-      "madhavan",
-      "mary",
-      "returns",
-      "simran",
-      "sons",
-      "unveiled"
-     ]
-    },
-    {
-     "t": 1798281701.5669167,
-     "k": [
-      "announces",
-      "baiju",
-      "director",
-      "film",
-      "headlined",
-      "mamitha",
-      "nikitha",
-      "pradeep",
-      "ranganathan",
-      "six"
-     ]
-    },
-    {
-     "t": 1798281701.566925,
-     "k": [
-      "announces",
-      "baiju",
-      "headlined",
-      "mamitha",
-      "nikitha",
-      "pradeep",
-      "production",
-      "ranganathan",
-      "venture"
-     ]
-    },
-    {
-     "t": 1798282517.4542654,
-     "k": [
-      "executed",
-      "good",
-      "majethia",
-      "need",
-      "script",
-      "stars",
-      "too",
-      "well"
-     ]
-    },
-    {
-     "t": 1798282517.4542754,
-     "k": [
-      "box",
-      "majethia",
-      "office",
-      "power",
-      "star",
-      "uncertainty"
-     ]
-    },
-    {
-     "t": 1798283405.5716171,
-     "k": [
-      "ben",
-      "celebrate",
-      "christmas",
-      "dinesh",
-      "family",
-      "headbands",
-      "join",
-      "kriti",
-      "nupur",
-      "reindeer",
-      "sanon",
-      "stebin",
-      "they",
-      "twin",
-      "vijan"
-     ]
-    },
-    {
-     "t": 1798283405.5716267,
-     "k": [
-      "collaborate",
-      "dinesh",
-      "film",
-      "horror",
-      "kriti",
-      "reportedly",
-      "sanon",
-      "vijan"
-     ]
-    },
     {
      "t": 1798285211.6224618,
      "k": [
@@ -3311,6 +3201,130 @@
       "sai",
       "temple",
       "visits"
+     ]
+    },
+    {
+     "t": 1798364405.2573926,
+     "k": [
+      "2026",
+      "already",
+      "box",
+      "day",
+      "doesn",
+      "enters",
+      "even",
+      "khan",
+      "king",
+      "need",
+      "office",
+      "opening",
+      "rukh",
+      "shah",
+      "sunday",
+      "top",
+      "weekends"
+     ]
+    },
+    {
+     "t": 1798364405.257406,
+     "k": [
+      "2026",
+      "box",
+      "day",
+      "enters",
+      "khan",
+      "king",
+      "office",
+      "opening",
+      "rukh",
+      "shah",
+      "top",
+      "weekends"
+     ]
+    },
+    {
+     "t": 1798364411.1374917,
+     "k": [
+      "avatar",
+      "birthday",
+      "dialogue",
+      "fans",
+      "hai",
+      "kalyug",
+      "khan",
+      "monster",
+      "salman",
+      "teaser",
+      "treats",
+      "violent"
+     ]
+    },
+    {
+     "t": 1798364411.1375027,
+     "k": [
+      "birthday",
+      "khan",
+      "monster",
+      "released",
+      "salman",
+      "teaser"
+     ]
+    },
+    {
+     "t": 1798364457.1136866,
+     "k": [
+      "durgha",
+      "gattu",
+      "maaraani",
+      "sai",
+      "sambarala",
+      "song",
+      "tej",
+      "yeti"
+     ]
+    },
+    {
+     "t": 1798364457.1136987,
+     "k": [
+      "durgha",
+      "first",
+      "gattu",
+      "maaraani",
+      "released",
+      "sai",
+      "sambarala",
+      "single",
+      "tej",
+      "yeti"
+     ]
+    },
+    {
+     "t": 1798364490.4495416,
+     "k": [
+      "anushka",
+      "car",
+      "family",
+      "fans",
+      "holiday",
+      "karnataka",
+      "kohli",
+      "scary",
+      "sharma",
+      "stop",
+      "turns"
+     ]
+    },
+    {
+     "t": 1798364490.4495554,
+     "k": [
+      "car",
+      "family",
+      "fans",
+      "karnataka",
+      "kohli",
+      "mob",
+      "speaks",
+      "virat"
      ]
     }
    ]
