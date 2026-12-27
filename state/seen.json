@@ -1701,10 +1701,10 @@
     "ff0f70e93812c707",
     "3cd4c2af038c33e9",
     "97abead183dd47b3",
-    "4e837c41c796ea21"
+    "4e837c41c796ea21",
+    "cf5df07fa5350412"
    ],
    "titles": [
-    "'He barely said a word, and you couldn't look at anybody else': Arnold Schwarzenegger, Steven Spielberg and others remember Clint Eastwood",
     "Clint Eastwood's politics were as ambiguous as his heroes' morals, Hollywood icon praised Trump but also supported same-sex marriage",
     "Clint Eastwood: How Mammootty paid homage to the Hollywood legend",
     "Chris Hemsworth Reflects On Playing Thor Amid ‘Avengers: Doomsday’s Box Office Success: “It Has Been An Absolute Honor And A Privilege”",
@@ -2103,39 +2103,10 @@
     "Salman Khan’s ‘Monster’ to clash with Akshay Kumar’s ‘Samuk’?",
     "Ram Charan may team up with Nag Ashwin after Sukumar’s ‘RC17’",
     "S. Ve. Shekher's wife Uma Maheswari passes away at 66",
-    "Nick Cannon called out for 'Raising the Cannons’ by ‘Supernanny’ star Jo Frost"
+    "Nick Cannon called out for 'Raising the Cannons’ by ‘Supernanny’ star Jo Frost",
+    "Athimanoharam Worldwide Box Office: Beats Dulquer Salmaan’s I’m Game To Become 8th Highest Mollywood Grosser Of 2026!"
    ],
    "stories": [
-    {
-     "t": 1798269921.009386,
-     "k": [
-      "2026",
-      "akshay",
-      "amitabh",
-      "associations",
-      "bachchan",
-      "bollywood",
-      "brand",
-      "followed",
-      "khan",
-      "kumar",
-      "rukh",
-      "shah",
-      "tops"
-     ]
-    },
-    {
-     "t": 1798269921.0094047,
-     "k": [
-      "2026",
-      "akshay",
-      "bollywood",
-      "brand",
-      "endorsements",
-      "kumar",
-      "leads"
-     ]
-    },
     {
      "t": 1798270915.417997,
      "k": [
@@ -3260,6 +3231,42 @@
       "netflix",
       "raising",
       "series"
+     ]
+    },
+    {
+     "t": 1798350898.6370554,
+     "k": [
+      "2026",
+      "8th",
+      "athimanoharam",
+      "beats",
+      "become",
+      "box",
+      "dulquer",
+      "game",
+      "grosser",
+      "highest",
+      "mollywood",
+      "office",
+      "salmaan",
+      "worldwide"
+     ]
+    },
+    {
+     "t": 1798350898.637067,
+     "k": [
+      "athimanoharam",
+      "beats",
+      "box",
+      "dulquer",
+      "enter",
+      "film",
+      "mohanlal",
+      "office",
+      "salmaan",
+      "starrer",
+      "top",
+      "worldwide"
      ]
     }
    ]
@@ -6702,10 +6709,10 @@
     "13e1da130de2b69b",
     "3dc5f15fcde6c956",
     "766a7171f3384723",
-    "f33c15748369ca89"
+    "f33c15748369ca89",
+    "2f86c38adc4aec3d"
    ],
    "titles": [
-    "Harmanpreet Kaur century puts India 1-0 up",
     "RCB full squad after IPL 2027 Auction: Tom Curran top purchase for reigning champions",
     "How Sonny Baker became the IPL's highest-paid Englishman",
     "IPL mini auction: Pathirana, Siddharth fetch record bids; Baker strikes it rich",
@@ -7104,37 +7111,10 @@
     "SAW vs INDW 1st T20I: Shafali powers India to five-wicket win in series opener",
     "Shafali Verma, Richa Ghosh power India to 1-0",
     "IND-W vs SA-W: Shafali guides India to five-wicket win against South Africa in first T20I",
-    "Shafali becomes first batter to reach 1000 runs in a calendar year in women’s T20Is"
+    "Shafali becomes first batter to reach 1000 runs in a calendar year in women’s T20Is",
+    "Shafali Verma first to score 1,000 T20I runs in a calendar year after match-winning 61 against South Africa"
    ],
    "stories": [
-    {
-     "t": 1798037732.7532775,
-     "k": [
-      "champion",
-      "dominant",
-      "ind",
-      "india",
-      "puts",
-      "show",
-      "world",
-      "worthy"
-     ]
-    },
-    {
-     "t": 1798037732.75329,
-     "k": [
-      "africa",
-      "against",
-      "dominant",
-      "india",
-      "odi",
-      "secure",
-      "series",
-      "south",
-      "sweep",
-      "women"
-     ]
-    },
     {
      "t": 1798084023.8832605,
      "k": [
@@ -8334,6 +8314,41 @@
       "shafali",
       "t20i",
       "verma"
+     ]
+    },
+    {
+     "t": 1798350917.8344932,
+     "k": [
+      "000",
+      "africa",
+      "against",
+      "calendar",
+      "first",
+      "match",
+      "runs",
+      "score",
+      "shafali",
+      "south",
+      "t20i",
+      "verma",
+      "winning",
+      "year"
+     ]
+    },
+    {
+     "t": 1798350917.8345027,
+     "k": [
+      "000",
+      "becomes",
+      "calendar",
+      "first",
+      "runs",
+      "score",
+      "shafali",
+      "t20i",
+      "verma",
+      "woman",
+      "year"
      ]
     }
    ]
