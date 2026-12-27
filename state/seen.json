@@ -4388,10 +4388,10 @@
     "13d97235e4463c23",
     "029bd768df295bca",
     "d7d4123c5e8658f7",
-    "b239d38cf1c2f13e"
+    "b239d38cf1c2f13e",
+    "de244288839a8a18"
    ],
    "titles": [
-    "You can mass-delete all of your iCloud emails in only a few clicks",
     "You can measure your yard with Google Maps - here's how",
     "What to do if your MacBook cursor keeps moving on its own",
     "6 Windows security settings you should check immediately",
@@ -4790,34 +4790,10 @@
     "How China’s EVs became an existential threat to the US",
     "Walmart adds Google Pay in apps following tap-to-pay rollout in stores",
     "WhatsApp quantum safe messaging: Could future hackers break into your private chats? Here’s Meta’s plan",
-    "The hidden Android feature for when you're overwhelmed with notifications"
+    "The hidden Android feature for when you're overwhelmed with notifications",
+    "Android XR is more than just headsets and glasses"
    ],
    "stories": [
-    {
-     "t": 1798109725.7856567,
-     "k": [
-      "held",
-      "model",
-      "openai",
-      "poetry",
-      "resumes",
-      "testing",
-      "wedding",
-      "wrote"
-     ]
-    },
-    {
-     "t": 1798109725.7856667,
-     "k": [
-      "eim",
-      "incident",
-      "model",
-      "openai",
-      "resumes",
-      "security",
-      "testing"
-     ]
-    },
     {
      "t": 1798110612.0149264,
      "k": [
@@ -5902,6 +5878,28 @@
       "rolls",
       "threats",
       "whatsapp"
+     ]
+    },
+    {
+     "t": 1798379713.4228554,
+     "k": [
+      "android",
+      "glasses",
+      "headsets"
+     ]
+    },
+    {
+     "t": 1798379713.422864,
+     "k": [
+      "android",
+      "audio",
+      "frames",
+      "glasses",
+      "google",
+      "headsets",
+      "platform",
+      "powers",
+      "wired"
      ]
     }
    ]
