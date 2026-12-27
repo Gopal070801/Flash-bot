@@ -1757,10 +1757,10 @@
     "b974ee3efe0cb869",
     "a1912bcb5f0b4310",
     "a9b3f16adda5cd01",
-    "d7bbdbd92d7e5de8"
+    "d7bbdbd92d7e5de8",
+    "a069c789748ae5a0"
    ],
    "titles": [
-    "Clint Eastwood’s love story: Hollywood icon's final years with Christina Sandera",
     "Box Office: Shraddha Kapoor Hits 2000 Crore Milestone In Her Career With 1000 Crore Profit & 65% Success Ratio – Decoding Her ROI Journey!",
     "Avengers: Doomsday India Box Office Day 6: Knocks Down Avatar: The Way Of Water, Becomes Hollywood’s 2nd Highest-Grossing Film",
     "The Trust documentary: King Charles and Idris Elba join viral trend",
@@ -2159,7 +2159,8 @@
     "King Worldwide Box Office: Shah Rukh Khan Surpasses Lifetime Total Of Aamir Khan, & Salman Khan’s Last Theatrical Releases!",
     "Eetha Box Office: Shraddha Kapoor’s Musical Biggie Is Still Dancing To Good Numbers – Hits 50 Crore Net Profit!",
     "Eetha Worldwide Box Office Day 23: 4th Highest-Grossing Maddock Film Post-COVID – Shraddha Kapoor Ties With Rashmika Mandanna For Queen’s Throne!",
-    "Disney Becomes First Studio In 2026 To Cross $6 Billion At Global Box Office"
+    "Disney Becomes First Studio In 2026 To Cross $6 Billion At Global Box Office",
+    "Avengers Doomsday box office collection day 11: Marvel film holds ground despite competition from King, nears  ₹500 crore mark"
    ],
    "stories": [
     {
@@ -4396,10 +4397,10 @@
     "d74f3a96d29208ee",
     "24e69a718f08f605",
     "9839b4a754d8f320",
-    "6f379ffa044f23de"
+    "6f379ffa044f23de",
+    "01c978aa40c0f755"
    ],
    "titles": [
-    "Our favorite Installer things of 2026",
     "Higher-income households account for 46% of AI spending, while lower- and middle-income users catch up: Report",
     "Microsoft sued over technology used in AI processing chips",
     "Google launches Gemini Helium, touting “best-in-class intelligence” for high volume workflows",
@@ -4798,37 +4799,10 @@
     "Elon Musk reveals Grok 4.8 upgrade and new 3.6T AI model, says training will take around 20 days",
     "Why your phone's camera picks up the flicker of LED lights",
     "Claude may seem a little meaner than ChatGPT, but it's for your own good",
-    "What is NAS used for and is it worth having in your home?"
+    "What is NAS used for and is it worth having in your home?",
+    "Can iOS 27.3 accurately guess your age based on your health habits?"
    ],
    "stories": [
-    {
-     "t": 1798117814.5003645,
-     "k": [
-      "answers",
-      "away",
-      "drive",
-      "employees",
-      "knew",
-      "meta",
-      "might",
-      "publishers",
-      "traffic"
-     ]
-    },
-    {
-     "t": 1798117814.5003738,
-     "k": [
-      "feared",
-      "meta",
-      "models",
-      "publishers",
-      "reduce",
-      "staff",
-      "traffic",
-      "website",
-      "would"
-     ]
-    },
     {
      "t": 1798119620.1803062,
      "k": [
@@ -5892,6 +5866,34 @@
       "claude",
       "friendliness",
       "prioritizes"
+     ]
+    },
+    {
+     "t": 1798390500.456208,
+     "k": [
+      "accurately",
+      "age",
+      "based",
+      "can",
+      "guess",
+      "habits",
+      "health",
+      "ios",
+      "your"
+     ]
+    },
+    {
+     "t": 1798390500.456216,
+     "k": [
+      "age",
+      "apple",
+      "bodily",
+      "chronological",
+      "compares",
+      "feature",
+      "health",
+      "ios",
+      "your"
      ]
     }
    ]
