@@ -6642,11 +6642,11 @@
     "f90f0bcd747ca80a",
     "54ab53321f0dd47e",
     "3b27246cfaa3f339",
-    "b4b3a20c373e49e1"
+    "b4b3a20c373e49e1",
+    "13e1da130de2b69b",
+    "3dc5f15fcde6c956"
    ],
    "titles": [
-    "IPL 2027 auction — Which state had the most players sold?",
-    "IPL 2027 auction — Which state had the most players sold?",
     "RR full squad after IPL 2027 auction: Nahid Rana joins Archer and Shami as Rajasthan assemble formidable pace attack",
     "Rajasthan Royals squad, IPL 2027 Auction: List of players bought, retained, and more",
     "Harmanpreet Kaur century puts India 1-0 up",
@@ -7044,42 +7044,11 @@
     "Ghosh becomes second-youngest Indian woman to 100 T20Is in series-opener in Benoni",
     "India-W vs South Africa-W Live Score, 1st T20I: IND wins the toss and opts to field against SA",
     "India vs. Sri Lanka third T20I: Men in Blue look to end the year in style",
-    "Gambhir is world’s best white-ball coach: Irfan Pathan"
+    "Gambhir is world’s best white-ball coach: Irfan Pathan",
+    "SAW vs INDW 1st T20I: Shafali powers India to five-wicket win in series opener",
+    "Shafali Verma, Richa Ghosh power India to 1-0"
    ],
    "stories": [
-    {
-     "t": 1798020637.8530662,
-     "k": [
-      "africa",
-      "choosing",
-      "don",
-      "ipl",
-      "jansen",
-      "leagues",
-      "marco",
-      "played",
-      "seen",
-      "someone",
-      "south",
-      "want"
-     ]
-    },
-    {
-     "t": 1798020637.8530772,
-     "k": [
-      "africa",
-      "choose",
-      "contract",
-      "decision",
-      "explains",
-      "ipl",
-      "jansen",
-      "kings",
-      "marco",
-      "punjab",
-      "south"
-     ]
-    },
     {
      "t": 1798033212.8707314,
      "k": [
@@ -8271,6 +8240,40 @@
       "t20i",
       "toss",
       "wins"
+     ]
+    },
+    {
+     "t": 1798335590.5361059,
+     "k": [
+      "1st",
+      "five",
+      "india",
+      "indw",
+      "opener",
+      "powers",
+      "saw",
+      "series",
+      "shafali",
+      "t20i",
+      "wicket",
+      "win"
+     ]
+    },
+    {
+     "t": 1798335590.5361152,
+     "k": [
+      "africa",
+      "beat",
+      "five",
+      "india",
+      "opener",
+      "shafali",
+      "south",
+      "stars",
+      "t20i",
+      "verma",
+      "wickets",
+      "women"
      ]
     }
    ]
