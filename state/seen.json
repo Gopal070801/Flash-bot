@@ -4378,11 +4378,11 @@
     "15d09e7ebea7312d",
     "3e92249cd36eca3d",
     "6ee4a27d4f9a8fd9",
-    "57a8c85ceb019c9b"
+    "57a8c85ceb019c9b",
+    "13d97235e4463c23",
+    "029bd768df295bca"
    ],
    "titles": [
-    "The keyboard settings you should be using on your Apple TV 4K for faster typing",
-    "How AI solved a 200-year-old art mystery in less than 30 minutes",
     "Everything on your PS5 you can (and can't) store on a USB external drive",
     "4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button",
     "You can mass-delete all of your iCloud emails in only a few clicks",
@@ -4780,35 +4780,11 @@
     "The risks of using old lithium-ion batteries you should know about",
     "5 Safari alternatives for those looking to ditch Apple's web browser",
     "How Brick is supposed to help stop you from doomscrolling",
-    "Discounts on Apple products: Vijay Sales offers for premium iPhones and MacBooks; check no-cost EMI options and more"
+    "Discounts on Apple products: Vijay Sales offers for premium iPhones and MacBooks; check no-cost EMI options and more",
+    "How China’s EVs became an existential threat to the US",
+    "Walmart adds Google Pay in apps following tap-to-pay rollout in stores"
    ],
    "stories": [
-    {
-     "t": 1798105228.478739,
-     "k": [
-      "december",
-      "design",
-      "india",
-      "launch",
-      "nothing",
-      "official",
-      "phone",
-      "reveals",
-      "set",
-      "teaser"
-     ]
-    },
-    {
-     "t": 1798105228.478747,
-     "k": [
-      "confirmed",
-      "december",
-      "india",
-      "launch",
-      "nothing",
-      "phone"
-     ]
-    },
     {
      "t": 1798107012.2153282,
      "k": [
@@ -5893,6 +5869,27 @@
       "reduce",
       "screen",
       "time"
+     ]
+    },
+    {
+     "t": 1798373409.0430737,
+     "k": [
+      "became",
+      "china",
+      "evs",
+      "existential",
+      "threat"
+     ]
+    },
+    {
+     "t": 1798373409.0430818,
+     "k": [
+      "became",
+      "china",
+      "electric",
+      "global",
+      "leader",
+      "vehicles"
      ]
     }
    ]
