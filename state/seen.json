@@ -4400,11 +4400,11 @@
     "6f379ffa044f23de",
     "01c978aa40c0f755",
     "9d15ee3cacdda022",
-    "41890581a28a991e"
+    "41890581a28a991e",
+    "ea5a25283ed28448",
+    "89ae188782d949d9"
    ],
    "titles": [
-    "Google launches Gemini Helium, touting “best-in-class intelligence” for high volume workflows",
-    "Anthropic offers $100 million in grants to help prove hundreds of biology 'conjectures'",
     "Ride Storm Codes (December 2026)",
     "Vivo V80 FE, Oppo Reno 16c or Nothing 4a Pro: What do you get for your money? Price, camera and battery compared",
     "AI disruption could turn Indian IT firms into global AI deployment partners: Report",
@@ -4802,42 +4802,11 @@
     "What is NAS used for and is it worth having in your home?",
     "Can iOS 27.3 accurately guess your age based on your health habits?",
     "5 iOS 27 upgrades for older iPhones that make updating worth it",
-    "Vodafone UK suffers cyber attack just before Christmas: What happened to customer data and who is affected?"
+    "Vodafone UK suffers cyber attack just before Christmas: What happened to customer data and who is affected?",
+    "YouTube's new messaging feature can doxx you if you don't change this one setting",
+    "The electronics you can (and can't) clean with isopropyl alcohol"
    ],
    "stories": [
-    {
-     "t": 1798129534.2600951,
-     "k": [
-      "consultation",
-      "interoperability",
-      "ministry",
-      "mooting",
-      "online",
-      "paper",
-      "publishes",
-      "registration",
-      "safety",
-      "vpn",
-      "whatsapp"
-     ]
-    },
-    {
-     "t": 1798129534.2601075,
-     "k": [
-      "consultation",
-      "interoperability",
-      "ministry",
-      "online",
-      "paper",
-      "proposing",
-      "registration",
-      "releases",
-      "safety",
-      "user",
-      "vpn",
-      "whatsapp"
-     ]
-    },
     {
      "t": 1798166627.2230787,
      "k": [
@@ -5895,6 +5864,32 @@
       "data",
       "hit",
       "vodafone"
+     ]
+    },
+    {
+     "t": 1798392338.337092,
+     "k": [
+      "can",
+      "change",
+      "don",
+      "doxx",
+      "feature",
+      "messaging",
+      "setting",
+      "you",
+      "youtube"
+     ]
+    },
+    {
+     "t": 1798392338.337105,
+     "k": [
+      "can",
+      "expose",
+      "feature",
+      "identity",
+      "messaging",
+      "your",
+      "youtube"
      ]
     }
    ]
