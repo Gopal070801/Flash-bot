@@ -1667,19 +1667,19 @@
     "c5465480e8aa87f2",
     "3c063e6bf906433c",
     "31bdf1413328a7ff",
-    "b56f004ef22d8309"
+    "b56f004ef22d8309",
+    "c69cb714313ba976",
+    "b9abfc76c4afa1e3",
+    "132fc9bc87c80d88",
+    "023c013ee926e725",
+    "2b3441d6ac578214",
+    "b73e201ed903af3f",
+    "98dd6c5d87593971",
+    "279792fa01d985f6",
+    "cb4805fa74c42f96",
+    "4bedab9ff36182fe"
    ],
    "titles": [
-    "Avengers: Doomsday India Box Office Day 6 Advance Booking & Prediction: Another Double-Digit Day, But 10th Spot On Biggest 1st Tuesday List Is Tricky!",
-    "Avengers Doomsday worldwide box office collection: Marvel film races past historic $977 million global, leaves Dune Part Three in the dust",
-    "Avengers: Doomsday India Box Office Day 5: Crashes 74% From Sunday, Yet Surpasses Avengers: Endgame On Its First Monday!",
-    "Vishnu Vishal recalls losing Rs 4.5 crore after trusting filmmaker",
-    "Dulquer Salmaan and Satvika Veeravalli's Aakasamlo Oka Tara gets OTT release date on Netflix after  ₹80 crore box office run, glowing reviews",
-    "Athimanoharam Box Office Day 1 Advance Booking (2 Days To Go): Already At 57% Of Thudarum’s Opening Day Collection!",
-    "Ravinder Chandrasekar breaks silence after bail in Rs 8.84 crore fraud case",
-    "Eetha Box Office Day 18: Shraddha Kapoor Surpasses Crew & Gangubai Kathiawadi As 6th Most Profitable Female-Led Film Post-COVID!",
-    "King North America Box Office Advance Booking Day 1: Shah Rukh Khan Surpasses Opening Day Pre-Sales Of All His Post-COVID Releases In USA!",
-    "King Roars At The Box Office In Advance Bookings",
     "SRK's 'King' advance booking crosses Rs 55 crore",
     "Domestic Box Office Hits $10 Billion for First Time Since COVID",
     "'Avengers: Doomsday' crosses USD 1 BILLION mark at worldwide box office",
@@ -2069,109 +2069,19 @@
     "Did Siddharth Anand convince Aryan Khan to surprise Shah Rukh Khan in 'King'?",
     "Emma Watson reveals she has earned her master’s degree",
     "'Irandu Vaanam' BO day 2: Film jumps 106.6%",
-    "'King' crosses Rs 256 crore worldwide amid controversy"
+    "'King' crosses Rs 256 crore worldwide amid controversy",
+    "'Dhurandhar' composer praises scale of Mohanlal's 'Operation Ganga'",
+    "Janhvi Kapoor's playfully ambitious Christmas wish has the best reaction from Shikhar Pahariya",
+    "Lewis, Jacob and Timothee feature on Kardashian's Gingerbread House",
+    "Spider-Man, Thanos, Wolverine to return in 'Avengers: Secret Wars'?",
+    "Laxman Utekar recalls working with Shah Rukh Khan in 'Dear Zindagi'",
+    "'Athimanoharam' BO day 3: Mohanlal's film trails 'Drishyam 3'",
+    "Police beef up security at Salman's home for birthday- WATCH",
+    "'Monster': Salman Khan's first look unveiled - WATCH",
+    "'Avengers: Doomsday' crosses Rs 550 crore amid 'King' clash",
+    "Jamie Dornan Had Dinner With Robert Pattinson Before ‘Fifty Shades of Grey’ Was Released and Asked Him: ‘Why Didn’t You Just Do It?’"
    ],
    "stories": [
-    {
-     "t": 1798252914.7249296,
-     "k": [
-      "actor",
-      "away",
-      "grossman",
-      "jaws",
-      "passes",
-      "ted"
-     ]
-    },
-    {
-     "t": 1798252914.724937,
-     "k": [
-      "actor",
-      "away",
-      "grossman",
-      "jaws",
-      "passes",
-      "stuntman",
-      "ted"
-     ]
-    },
-    {
-     "t": 1798253717.5331113,
-     "k": [
-      "avengers",
-      "box",
-      "collection",
-      "day",
-      "doomsday",
-      "dune",
-      "office",
-      "part",
-      "three"
-     ]
-    },
-    {
-     "t": 1798253717.5331213,
-     "k": [
-      "avengers",
-      "box",
-      "doomsday",
-      "dune",
-      "office",
-      "part",
-      "three",
-      "update"
-     ]
-    },
-    {
-     "t": 1798253728.2885325,
-     "k": [
-      "athimanoharam",
-      "collection",
-      "day",
-      "film",
-      "matches",
-      "thudarum"
-     ]
-    },
-    {
-     "t": 1798253728.288541,
-     "k": [
-      "athimanoharam",
-      "box",
-      "collections",
-      "day",
-      "match",
-      "office",
-      "thudarum"
-     ]
-    },
-    {
-     "t": 1798253766.1741722,
-     "k": [
-      "did",
-      "family",
-      "gave",
-      "harry",
-      "hbo",
-      "potter",
-      "right",
-      "rowling",
-      "series",
-      "time"
-     ]
-    },
-    {
-     "t": 1798253766.1741822,
-     "k": [
-      "cast",
-      "harry",
-      "hbo",
-      "potter",
-      "praises",
-      "rowling",
-      "series"
-     ]
-    },
     {
      "t": 1798254592.3780093,
      "k": [
@@ -3211,6 +3121,110 @@
       "king",
       "worldwide"
      ]
+    },
+    {
+     "t": 1798340476.866663,
+     "k": [
+      "composer",
+      "dhurandhar",
+      "ganga",
+      "mohanlal",
+      "operation",
+      "praises",
+      "scale"
+     ]
+    },
+    {
+     "t": 1798340476.8666718,
+     "k": [
+      "composer",
+      "ganga",
+      "mohanlal",
+      "operation",
+      "praises",
+      "scale",
+      "starrer"
+     ]
+    },
+    {
+     "t": 1798340506.657746,
+     "k": [
+      "beef",
+      "birthday",
+      "home",
+      "police",
+      "salman",
+      "security",
+      "watch"
+     ]
+    },
+    {
+     "t": 1798340506.6577544,
+     "k": [
+      "birthday",
+      "increased",
+      "khan",
+      "residence",
+      "salman",
+      "security"
+     ]
+    },
+    {
+     "t": 1798340540.2482846,
+     "k": [
+      "first",
+      "khan",
+      "look",
+      "monster",
+      "salman",
+      "unveiled",
+      "watch"
+     ]
+    },
+    {
+     "t": 1798340540.2482939,
+     "k": [
+      "first",
+      "khan",
+      "look",
+      "monster",
+      "revealed",
+      "salman"
+     ]
+    },
+    {
+     "t": 1798340603.3010514,
+     "k": [
+      "asked",
+      "before",
+      "didn",
+      "dinner",
+      "dornan",
+      "fifty",
+      "grey",
+      "had",
+      "him",
+      "jamie",
+      "pattinson",
+      "released",
+      "robert",
+      "shades",
+      "you"
+     ]
+    },
+    {
+     "t": 1798340603.3010623,
+     "k": [
+      "chats",
+      "dornan",
+      "fifty",
+      "grey",
+      "jamie",
+      "opens",
+      "pattinson",
+      "robert",
+      "shades"
+     ]
     }
    ]
   },
@@ -4244,14 +4258,14 @@
     "211cad9f071bc17f",
     "6afca99fa0240a58",
     "a2713d91342c7c3d",
-    "0b4e9cd4cb4ff162"
+    "0b4e9cd4cb4ff162",
+    "fc3cad5c262e94e9",
+    "9b49c633a90b4fcd",
+    "15d09e7ebea7312d",
+    "3e92249cd36eca3d",
+    "6ee4a27d4f9a8fd9"
    ],
    "titles": [
-    "Anthropics Claude adds voice support in Tamil, Telugu, Marathi, Kannada and Urdu",
-    "India seeks affordable, indigenous cybersecurity solutions for enterprises, MSMEs",
-    "What do the different lines mean on Google Maps?",
-    "These Chromebooks will stop getting updates in 2027",
-    "You can turn your old DVD player into a media center using Raspberry Pi",
     "How big is Tesla's Supercharger network (and can any EV use it)?",
     "The keyboard settings you should be using on your Apple TV 4K for faster typing",
     "How AI solved a 200-year-old art mystery in less than 30 minutes",
@@ -4646,56 +4660,14 @@
     "5 of the most valuable vintage gadgets ever sold",
     "What is the most powerful handheld PC in 2026?",
     "The 5 coolest new iOS 27 features that came out in 2026",
-    "Anime Slayers Codes (December 2026)"
+    "Anime Slayers Codes (December 2026)",
+    "These older iPad models are less likely to update in 2027",
+    "Microsoft Edge has a built-in feature that can read your articles out loud",
+    "The risks of using old lithium-ion batteries you should know about",
+    "5 Safari alternatives for those looking to ditch Apple's web browser",
+    "How Brick is supposed to help stop you from doomscrolling"
    ],
    "stories": [
-    {
-     "t": 1798098969.2341456,
-     "k": [
-      "adds",
-      "audio",
-      "below",
-      "channel",
-      "q1000j",
-      "samsung",
-      "soundbar",
-      "unveiled"
-     ]
-    },
-    {
-     "t": 1798098969.2341533,
-     "k": [
-      "announced",
-      "audio",
-      "channel",
-      "q1000j",
-      "samsung",
-      "soundbar"
-     ]
-    },
-    {
-     "t": 1798105220.4210796,
-     "k": [
-      "customer",
-      "cybercab",
-      "delivery",
-      "external",
-      "first",
-      "makes",
-      "tesla"
-     ]
-    },
-    {
-     "t": 1798105220.4210892,
-     "k": [
-      "customer",
-      "cybercab",
-      "delivers",
-      "first",
-      "private",
-      "tesla"
-     ]
-    },
     {
      "t": 1798105228.478739,
      "k": [
@@ -5753,6 +5725,59 @@
       "releases",
       "sony",
       "updates"
+     ]
+    },
+    {
+     "t": 1798340655.5057142,
+     "k": [
+      "articles",
+      "built",
+      "can",
+      "edge",
+      "feature",
+      "loud",
+      "microsoft",
+      "read",
+      "your"
+     ]
+    },
+    {
+     "t": 1798340655.5057225,
+     "k": [
+      "aloud",
+      "articles",
+      "edge",
+      "feature",
+      "lets",
+      "listen",
+      "microsoft",
+      "read",
+      "web",
+      "you"
+     ]
+    },
+    {
+     "t": 1798340670.748383,
+     "k": [
+      "brick",
+      "doomscrolling",
+      "help",
+      "stop",
+      "supposed",
+      "you"
+     ]
+    },
+    {
+     "t": 1798340670.7483933,
+     "k": [
+      "brick",
+      "device",
+      "helps",
+      "phone",
+      "physical",
+      "reduce",
+      "screen",
+      "time"
      ]
     }
    ]
