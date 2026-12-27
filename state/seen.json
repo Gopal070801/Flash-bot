@@ -4394,10 +4394,10 @@
     "201a54575d213f0c",
     "da024ddfac8bdf46",
     "d74f3a96d29208ee",
-    "24e69a718f08f605"
+    "24e69a718f08f605",
+    "9839b4a754d8f320"
    ],
    "titles": [
-    "Higher taxes, redistribution only viable answer to AI job displacement: Microsoft AI CEO Mustafa Suleyman",
     "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
     "Our favorite Installer things of 2026",
     "Higher-income households account for 46% of AI spending, while lower- and middle-income users catch up: Report",
@@ -4796,39 +4796,10 @@
     "What you need to know about selling solar power back to the grid",
     "5 iPhone Calendar pro tips to truly organize your life",
     "Elon Musk reveals Grok 4.8 upgrade and new 3.6T AI model, says training will take around 20 days",
-    "Why your phone's camera picks up the flicker of LED lights"
+    "Why your phone's camera picks up the flicker of LED lights",
+    "Claude may seem a little meaner than ChatGPT, but it's for your own good"
    ],
    "stories": [
-    {
-     "t": 1798115231.9357457,
-     "k": [
-      "5060",
-      "anime",
-      "aorus",
-      "ari",
-      "card",
-      "gigabyte",
-      "graphics",
-      "india",
-      "inspired",
-      "launches",
-      "motherboards",
-      "rtx"
-     ]
-    },
-    {
-     "t": 1798115231.9357538,
-     "k": [
-      "anime",
-      "aorus",
-      "ari",
-      "gigabyte",
-      "hardware",
-      "india",
-      "launches",
-      "themed"
-     ]
-    },
     {
      "t": 1798117814.5003645,
      "k": [
@@ -5895,6 +5866,31 @@
       "led",
       "phone",
       "your"
+     ]
+    },
+    {
+     "t": 1798388720.9317153,
+     "k": [
+      "but",
+      "chatgpt",
+      "claude",
+      "good",
+      "little",
+      "may",
+      "meaner",
+      "own",
+      "seem",
+      "your"
+     ]
+    },
+    {
+     "t": 1798388720.931727,
+     "k": [
+      "accuracy",
+      "anthropic",
+      "claude",
+      "friendliness",
+      "prioritizes"
      ]
     }
    ]
