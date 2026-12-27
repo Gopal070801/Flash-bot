@@ -4394,12 +4394,12 @@
     "7c3859b2ebca341d",
     "39ebe498434c53fd",
     "4c74c199244cd3c8",
-    "d72db66c7c501751"
+    "d72db66c7c501751",
+    "201a54575d213f0c",
+    "da024ddfac8bdf46",
+    "d74f3a96d29208ee"
    ],
    "titles": [
-    "How your phone's photos reveal your location through metadata",
-    "Draft guidelines on social media curbs for children finalised after considering all stakeholders, says NCPCR",
-    "The Verge’s 2026 holiday gift guide for kids",
     "Of course AI can’t make GTA VI",
     "Higher taxes, redistribution only viable answer to AI job displacement: Microsoft AI CEO Mustafa Suleyman",
     "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
@@ -4796,39 +4796,12 @@
     "The latest Yoto Mini is my kid’s favorite (and only) gadget",
     "Claude Or ChatGPT? Here's why you should actually use both",
     "The effortless way to turn your Google Photos into stickers on Android",
-    "6 iPhone apps for managing your money like a pro"
+    "6 iPhone apps for managing your money like a pro",
+    "What you need to know about selling solar power back to the grid",
+    "5 iPhone Calendar pro tips to truly organize your life",
+    "Elon Musk reveals Grok 4.8 upgrade and new 3.6T AI model, says training will take around 20 days"
    ],
    "stories": [
-    {
-     "t": 1798115134.4682379,
-     "k": [
-      "apple",
-      "cert",
-      "high",
-      "ipads",
-      "iphones",
-      "issues",
-      "macs",
-      "risk",
-      "severity",
-      "users",
-      "warning",
-      "watches"
-     ]
-    },
-    {
-     "t": 1798115134.468247,
-     "k": [
-      "apple",
-      "cert",
-      "flaws",
-      "high",
-      "security",
-      "severity",
-      "users",
-      "warns"
-     ]
-    },
     {
      "t": 1798115200.7174854,
      "k": [
@@ -5905,6 +5878,30 @@
       "photos",
       "sticker",
       "users"
+     ]
+    },
+    {
+     "t": 1798385106.9952607,
+     "k": [
+      "calendar",
+      "iphone",
+      "life",
+      "organize",
+      "pro",
+      "tips",
+      "truly",
+      "your"
+     ]
+    },
+    {
+     "t": 1798385106.9952693,
+     "k": [
+      "calendar",
+      "iphone",
+      "organize",
+      "schedule",
+      "tips",
+      "your"
      ]
     }
    ]
