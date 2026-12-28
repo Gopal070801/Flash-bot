@@ -4609,11 +4609,11 @@
     "a4ac496916a93f97",
     "2abc69571e455e37",
     "51a5849da662c71e",
-    "7d57c9a036bd2ee1"
+    "7d57c9a036bd2ee1",
+    "4f7f464f5d13be22",
+    "220cb51fd7799504"
    ],
    "titles": [
-    "Galaxy Watch 7 LTE and the original Watch Ultra are now getting One UI 9 with Wear OS 7",
-    "Singapore appoints inspector to investigate Megaspeed amid alleged chip diversion to China",
     "Calamity Codes (December 2026)",
     "Lava Shark 3 5G launched with Unisoc T8200 chip, 6,000mAh battery and Android 16: Check price",
     "OpenAI’s internal AI went rogue to write poetry, raise a ‘daughter’ model, and throw a wedding",
@@ -5011,36 +5011,11 @@
     "Apple may hike iPhone prices in India by up to Rs 20,000; iPhone 17 could cost Rs 1.15 lakh, claims tipster",
     "The features that will make you want to keep your older Samsung Galaxy phones",
     "Motorola teases new wide foldable for India hinting at January 7 debut; CES unveiling on Jan 6",
-    "In 2026 social media companies really started losing in court"
+    "In 2026 social media companies really started losing in court",
+    "Escape from Tarkov Hits New All-Time Steam Peak Following Season 2 Launch",
+    "Gang of Dragon Reached Alpha After Four Years of Development Before Studio Closure"
    ],
    "stories": [
-    {
-     "t": 1798305022.3225417,
-     "k": [
-      "100",
-      "android",
-      "change",
-      "right",
-      "settings",
-      "should",
-      "these",
-      "video",
-      "you"
-     ]
-    },
-    {
-     "t": 1798305022.3225522,
-     "k": [
-      "android",
-      "check",
-      "enable",
-      "essential",
-      "right",
-      "settings",
-      "should",
-      "you"
-     ]
-    },
     {
      "t": 1798305912.6775444,
      "k": [
@@ -6080,6 +6055,33 @@
       "safety",
       "setbacks",
       "social"
+     ]
+    },
+    {
+     "t": 1798465208.1963198,
+     "k": [
+      "escape",
+      "following",
+      "hits",
+      "launch",
+      "peak",
+      "season",
+      "steam",
+      "tarkov",
+      "time"
+     ]
+    },
+    {
+     "t": 1798465208.1963284,
+     "k": [
+      "escape",
+      "player",
+      "record",
+      "season",
+      "sets",
+      "steam",
+      "tarkov",
+      "update"
      ]
     }
    ]
