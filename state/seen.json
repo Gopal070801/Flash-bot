@@ -4515,11 +4515,11 @@
     "efdf1d63968e8dfc",
     "de4674fe9ca0aa57",
     "601178dde9a0be85",
-    "334d7438675330cc"
+    "334d7438675330cc",
+    "a3c26972406ad0b0",
+    "589c92d8e25fcea5"
    ],
    "titles": [
-    "Samsung reportedly aims to launch Android XR glasses with a display in October 2027",
-    "Which automakers are planning to use CarPlay Ultra?",
     "Tesla's Cybertruck is winding down in production but gearing up in the used market",
     "Why iOS is hiding an invisible watermark in your AI-edited photos",
     "Googlebook ‘Apps Lab’ adds Linux app support that’s even better than Chromebook",
@@ -4917,64 +4917,11 @@
     "Your Gmail inbox will soon stop pulling in mail from other accounts",
     "Samsung data breach: How hackers used a vendor to steal 1,600 employee phone numbers and 145 names",
     "Google rolls out Gemini safeguards to curb cryptography risks",
-    "Call of Duty’s Annual Release Streak Nearly Ended with Black Ops 7, Insider Claims"
+    "Call of Duty’s Annual Release Streak Nearly Ended with Black Ops 7, Insider Claims",
+    "OPPO Reno 17 F launched in Indonesia with Dimensity 7360 Max, 50MP cameras, and 7,000mAh battery",
+    "Megaspeed charged by Singapore prosecutors in case linked to Nvidia"
    ],
    "stories": [
-    {
-     "t": 1798191597.4366405,
-     "k": [
-      "digital",
-      "foundation",
-      "frontier",
-      "gates",
-      "global",
-      "governance",
-      "indias",
-      "lessons",
-      "next",
-      "offers",
-      "south"
-     ]
-    },
-    {
-     "t": 1798191597.436648,
-     "k": [
-      "digital",
-      "foundation",
-      "gates",
-      "governance",
-      "highlights",
-      "india",
-      "report",
-      "success"
-     ]
-    },
-    {
-     "t": 1798193413.552226,
-     "k": [
-      "christmas",
-      "first",
-      "galaxy",
-      "got",
-      "phone",
-      "pixel",
-      "these",
-      "things"
-     ]
-    },
-    {
-     "t": 1798193413.5522366,
-     "k": [
-      "first",
-      "galaxy",
-      "got",
-      "phone",
-      "pixel",
-      "setup",
-      "steps",
-      "these"
-     ]
-    },
     {
      "t": 1798197918.391684,
      "k": [
@@ -5979,6 +5926,60 @@
       "prevent",
       "risks",
       "safeguards"
+     ]
+    },
+    {
+     "t": 1798438206.002219,
+     "k": [
+      "000mah",
+      "50mp",
+      "7360",
+      "battery",
+      "cameras",
+      "dimensity",
+      "indonesia",
+      "launched",
+      "max",
+      "oppo",
+      "reno"
+     ]
+    },
+    {
+     "t": 1798438206.0022297,
+     "k": [
+      "000mah",
+      "50mp",
+      "battery",
+      "cameras",
+      "launched",
+      "oppo",
+      "reno"
+     ]
+    },
+    {
+     "t": 1798438212.402785,
+     "k": [
+      "case",
+      "charged",
+      "linked",
+      "megaspeed",
+      "nvidia",
+      "prosecutors",
+      "singapore"
+     ]
+    },
+    {
+     "t": 1798438212.4027934,
+     "k": [
+      "charge",
+      "chips",
+      "linked",
+      "megaspeed",
+      "nvidia",
+      "prosecutors",
+      "server",
+      "singapore",
+      "transfers"
      ]
     }
    ]
