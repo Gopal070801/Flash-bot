@@ -1785,13 +1785,13 @@
     "0d85d109cd466c58",
     "93e1c056b4a2e016",
     "113a13f47d0b2762",
-    "c0d16c212b2262b0"
+    "c0d16c212b2262b0",
+    "dff89a922efc7b9d",
+    "7673761a678e24af",
+    "bd3875bcd40ce801",
+    "c5c4d38c5fd0b668"
    ],
    "titles": [
-    "In a RAREST OF RARE move, Maratha Mandir to screen FIVE shows a day of King, DDLJ and Avengers: Doomsday; Hollywood biggie’s 8 am show could be the EARLIEST in the cinema hall’s history",
-    "King Movie Review and Release Live Updates",
-    "'Love Bite' BO day 6 vs 'Train': Who leads?",
-    "Mohammed Zeeshan Ayyub says Bollywood's Excel-sheet approach is killing originality in films and shows, questions the obsession with algorithms",
     "King review and release live updates: Shah Rukh Khan and Suhana Khan arrive in theatres together for first time",
     "Taylor Sheridan Refunded Jennifer Lawrence for an Acting Class as a Teen Because She Was Already ‘Perfect’ and ‘Going to Have an Academy Award in 5 Years’",
     "Kartik Aaryan and Sreeleela’s film to get first glimpse with Love & War: Report",
@@ -2187,130 +2187,13 @@
     "Team 'Varanasi' promises a film 'beyond anything you can imagine'",
     "David Krumholtz Doesn’t Plan To “Stop Acting,” Considering Getting Therapist License To Be “More In Service”",
     "Tiakola concert stampede kills 21, injures 31",
-    "Jack Black Says Inde Navarrette Should Win the Best Actress Oscar for Her ‘Terrifying’ ‘Obsession’ Performance: ‘She Is the Engine of That Movie’"
+    "Jack Black Says Inde Navarrette Should Win the Best Actress Oscar for Her ‘Terrifying’ ‘Obsession’ Performance: ‘She Is the Engine of That Movie’",
+    "Michael Johnston “Felt Crazy” Working With Brendan Fraser As Fan Of ‘The Mummy’, Forgot His Lines",
+    "Exclusive| Director Apoorva Lakhia on the failure of Maatrubhumi: It’s a lesson one learns to live with",
+    "Exclusive| Huma Qureshi: Initially being called unconventional was wonderful, labels are restrictive",
+    "Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’"
    ],
    "stories": [
-    {
-     "t": 1798341456.5700145,
-     "k": [
-      "brand",
-      "day",
-      "eve",
-      "forgotten",
-      "island",
-      "man",
-      "specials",
-      "spider",
-      "stream",
-      "year"
-     ]
-    },
-    {
-     "t": 1798341456.5700228,
-     "k": [
-      "brand",
-      "day",
-      "eve",
-      "man",
-      "specials",
-      "spider",
-      "stream",
-      "year"
-     ]
-    },
-    {
-     "t": 1798341551.5563128,
-     "k": [
-      "composer",
-      "create",
-      "day",
-      "eggers",
-      "instruments",
-      "juliet",
-      "medieval",
-      "night",
-      "otherworldly",
-      "robert",
-      "romeo",
-      "sound",
-      "teaming",
-      "using",
-      "werwulf"
-     ]
-    },
-    {
-     "t": 1798341551.5563216,
-     "k": [
-      "carolan",
-      "composer",
-      "crafted",
-      "dark",
-      "eggers",
-      "medieval",
-      "robert",
-      "robin",
-      "sound",
-      "werwulf"
-     ]
-    },
-    {
-     "t": 1798341919.5576987,
-     "k": [
-      "2000",
-      "crore",
-      "date",
-      "film",
-      "guns",
-      "japan",
-      "kapoor",
-      "locks",
-      "mark",
-      "phase",
-      "ramayana",
-      "ranbir",
-      "release",
-      "second",
-      "yash"
-     ]
-    },
-    {
-     "t": 1798341919.5577083,
-     "k": [
-      "2000",
-      "aims",
-      "crore",
-      "date",
-      "japan",
-      "locks",
-      "milestone",
-      "ramayana",
-      "release"
-     ]
-    },
-    {
-     "t": 1798341925.6900187,
-     "k": [
-      "2026",
-      "biggest",
-      "breakout",
-      "stars"
-     ]
-    },
-    {
-     "t": 1798341925.6900258,
-     "k": [
-      "2026",
-      "breakthrough",
-      "deadline",
-      "highlights",
-      "including",
-      "inde",
-      "jaafar",
-      "jackson",
-      "navarrette",
-      "stars"
-     ]
-    },
     {
      "t": 1798342899.3088264,
      "k": [
@@ -3383,6 +3266,124 @@
       "jack",
       "navarrette",
       "oscar"
+     ]
+    },
+    {
+     "t": 1798430355.3558185,
+     "k": [
+      "brendan",
+      "crazy",
+      "fan",
+      "felt",
+      "forgot",
+      "fraser",
+      "johnston",
+      "lines",
+      "michael",
+      "mummy",
+      "working"
+     ]
+    },
+    {
+     "t": 1798430355.3558283,
+     "k": [
+      "book",
+      "brendan",
+      "dead",
+      "experience",
+      "fraser",
+      "johnston",
+      "michael",
+      "mummy",
+      "shares",
+      "working"
+     ]
+    },
+    {
+     "t": 1798430362.6790009,
+     "k": [
+      "apoorva",
+      "director",
+      "exclusive",
+      "failure",
+      "lakhia",
+      "learns",
+      "lesson",
+      "live",
+      "maatrubhumi"
+     ]
+    },
+    {
+     "t": 1798430362.6790087,
+     "k": [
+      "apoorva",
+      "director",
+      "failure",
+      "lakhia",
+      "maatrubhumi",
+      "opens"
+     ]
+    },
+    {
+     "t": 1798430415.2829387,
+     "k": [
+      "being",
+      "called",
+      "exclusive",
+      "huma",
+      "initially",
+      "labels",
+      "qureshi",
+      "restrictive",
+      "unconventional",
+      "wonderful"
+     ]
+    },
+    {
+     "t": 1798430415.2829468,
+     "k": [
+      "banner",
+      "busy",
+      "choices",
+      "film",
+      "huma",
+      "production",
+      "qureshi",
+      "reflects",
+      "year"
+     ]
+    },
+    {
+     "t": 1798430487.1536438,
+     "k": [
+      "degree",
+      "dream",
+      "earns",
+      "emma",
+      "experience",
+      "harry",
+      "master",
+      "oxford",
+      "potter",
+      "premieres",
+      "series",
+      "watson"
+     ]
+    },
+    {
+     "t": 1798430487.1536527,
+     "k": [
+      "degree",
+      "earns",
+      "emma",
+      "harry",
+      "master",
+      "oxford",
+      "potter",
+      "premieres",
+      "reboot",
+      "series",
+      "watson"
      ]
     }
    ]
@@ -4467,11 +4468,11 @@
     "e3f30c080104fc07",
     "993e55551c01578e",
     "bcc8e8ccb3a29518",
-    "17b414d9d50b8fcd"
+    "17b414d9d50b8fcd",
+    "0b1fb4303b4b0f19",
+    "efdf1d63968e8dfc"
    ],
    "titles": [
-    "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-    "5 important Microsoft 365 security settings you should set up",
     "This website sells Apple products you can't buy from Apple itself",
     "How you can give your old Apple Watch a new purpose around your home",
     "8 popular '90s gadgets you can still experience today",
@@ -4869,37 +4870,11 @@
     "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
     "Doja Cat Accuses Square Enix of “Scamming” Her, Only to Discover She Was Phished",
     "Samsung’s code just gave us a clearer picture of the Galaxy Z Fold 9’s S Pen plans",
-    "How nations were hacked in 2026"
+    "How nations were hacked in 2026",
+    "Nothing Phone (4c) listed on Flipkart ahead of India launch",
+    "Your Gmail inbox will soon stop pulling in mail from other accounts"
    ],
    "stories": [
-    {
-     "t": 1798185968.791463,
-     "k": [
-      "anand",
-      "bigger",
-      "business",
-      "change",
-      "create",
-      "india",
-      "mahindra",
-      "models",
-      "opportunities",
-      "services"
-     ]
-    },
-    {
-     "t": 1798185968.791473,
-     "k": [
-      "anand",
-      "bigger",
-      "create",
-      "india",
-      "mahindra",
-      "opportunities",
-      "services",
-      "transform"
-     ]
-    },
     {
      "t": 1798185978.742712,
      "k": [
@@ -5944,6 +5919,30 @@
       "models",
       "used",
       "vulnerabilities"
+     ]
+    },
+    {
+     "t": 1798430548.6882467,
+     "k": [
+      "ahead",
+      "flipkart",
+      "india",
+      "launch",
+      "listed",
+      "nothing",
+      "phone"
+     ]
+    },
+    {
+     "t": 1798430548.688253,
+     "k": [
+      "ahead",
+      "appears",
+      "debut",
+      "flipkart",
+      "nothing",
+      "official",
+      "phone"
      ]
     }
    ]
