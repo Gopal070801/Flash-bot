@@ -6795,13 +6795,13 @@
     "9034544f2066d9f0",
     "de4ef9a04e248b45",
     "d5212fa5a0a7c924",
-    "abfa8f6094cdc170"
+    "abfa8f6094cdc170",
+    "ef12f16cf1a97f77",
+    "b746ca23b6553aa3",
+    "cb938f27f4b513cc",
+    "ee16b2961cf1a1e9"
    ],
    "titles": [
-    "What was the total money spent at IPL 2027 auction?",
-    "What was the total money spent at IPL 2027 auction?",
-    "Dry spell of sporting ties ends as Bangladesh cricketers set to return to IPL",
-    "Punjab Kings squad for IPL 2027: PBKS add Trent Boult to fill the vacancy left by Marco Jansen and Arshdeep Singh",
     "Rohit 179 makes it 1-1 after India survive Wellalage scare",
     "Rohit Sharma: Enjoying my game since losing captaincy",
     "IND v SL, 2nd ODI: Rohit’s 179 lights up Chinnaswamy as India draws level",
@@ -7197,40 +7197,13 @@
     "Vaibhav Sooryavanshi scores third international fifty in India vs Sri Lanka third T20I",
     "Vaibhav Sooryavanshi only behind Yuvraj Singh, smashes second most runs by Indian in single men's T20I over",
     "India vs Sri Lanka third T20I sets record for most sixes in a T20I match",
-    "Axar Patel breaks record for most wickets by a spinner in T20Is in a calendar year"
+    "Axar Patel breaks record for most wickets by a spinner in T20Is in a calendar year",
+    "India vs Sri Lanka third T20I: Men in Blue cap memorable 2026 with a clean sweep",
+    "Sooryavanshi pips Shanaka as India survive Sixer Shower and whitewash Sri Lanka",
+    "IND vs SL, 3rd T20I: Sooryavanshi, Shreyas, Tilak fifties help India extend winning run with scrappy victory",
+    "Vaibhav Sooryavanshi dazzles, Shreyas Iyer finds runs as India seal T20I series 3-0 against Sri Lanka"
    ],
    "stories": [
-    {
-     "t": 1798115286.0612297,
-     "k": [
-      "2nd",
-      "cuttack",
-      "eye",
-      "hosts",
-      "india",
-      "lanka",
-      "live",
-      "series",
-      "sri",
-      "t20i",
-      "win"
-     ]
-    },
-    {
-     "t": 1798115286.0612392,
-     "k": [
-      "2nd",
-      "aim",
-      "cuttack",
-      "hosts",
-      "india",
-      "lanka",
-      "seal",
-      "series",
-      "sri",
-      "t20i"
-     ]
-    },
     {
      "t": 1798118718.4791787,
      "k": [
@@ -8406,6 +8379,36 @@
       "t20i",
       "wickets",
       "year"
+     ]
+    },
+    {
+     "t": 1798421977.368708,
+     "k": [
+      "2026",
+      "blue",
+      "cap",
+      "clean",
+      "india",
+      "lanka",
+      "memorable",
+      "men",
+      "sri",
+      "sweep",
+      "t20i",
+      "third"
+     ]
+    },
+    {
+     "t": 1798421977.3687162,
+     "k": [
+      "against",
+      "india",
+      "lanka",
+      "seal",
+      "series",
+      "sri",
+      "sweep",
+      "t20i"
      ]
     }
    ]
