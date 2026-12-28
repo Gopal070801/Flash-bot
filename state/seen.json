@@ -1838,11 +1838,11 @@
     "330031252951a4c6",
     "2cd1fea8175ab8a7",
     "8c8b146ac6eba9be",
-    "3814abe63edeb754"
+    "3814abe63edeb754",
+    "ed482d89920f8313",
+    "a71026eb3fad46d6"
    ],
    "titles": [
-    "South Korea opens door to royalties for AI-assisted K-pop",
-    "Bruce Willis can no longer say Die Hard's ‘yippee-ki-yay’ line, wife makes revelation amid dementia battle",
     "Aryan Khan to make acting debut with dad Shah Rukh Khan?",
     "Anand Mahindra shares tribute for Clint Eastwood and reveals what the actor taught him",
     "Juhi Chawla calls Prime Minister Modi ‘Narendra Bhai’, says his leadership makes her proud of India",
@@ -2240,42 +2240,11 @@
     "'Raaka': Siri Hanumanthu reveals how she joined Allu Arjun, Atlee film",
     "‘Every propaganda film would make  ₹1,000 crore’: Ram Gopal Varma slams those crediting Dhurandhar's blockbuster success to political loyalty",
     "Avengers: Doomsday India Box Office Day 11: A Solid 2nd Sunday With 0% Drop From 2nd Saturday – Only 30.28 Crore Away From Final Milestone!",
-    "Dune 3 India Box Office Day 10: Timothee Chalamet & Zendaya’s Threequel Might Wrap Its Run Crossing The 50 Crore Mark!"
+    "Dune 3 India Box Office Day 10: Timothee Chalamet & Zendaya’s Threequel Might Wrap Its Run Crossing The 50 Crore Mark!",
+    "Jumanji: Open World Box Office: Crosses The $100M Mark Worldwide, Clocks Record Debut Overseas For The Franchise",
+    "Taapsee Pannu And Sakshi Tanwar Are A Quirky Cop Duo In Baawri Trailer"
    ],
    "stories": [
-    {
-     "t": 1798369803.263063,
-     "k": [
-      "2026",
-      "7th",
-      "avengers",
-      "become",
-      "box",
-      "day",
-      "dune",
-      "encore",
-      "endgame",
-      "grosser",
-      "highest",
-      "hollywood",
-      "india",
-      "office",
-      "surpasses"
-     ]
-    },
-    {
-     "t": 1798369803.2630734,
-     "k": [
-      "box",
-      "crore",
-      "day",
-      "dune",
-      "india",
-      "mark",
-      "office",
-      "surpasses"
-     ]
-    },
     {
      "t": 1798386009.5854838,
      "k": [
@@ -3458,6 +3427,37 @@
       "success",
       "varma"
      ]
+    },
+    {
+     "t": 1798455318.7620566,
+     "k": [
+      "100m",
+      "box",
+      "clocks",
+      "crosses",
+      "debut",
+      "franchise",
+      "jumanji",
+      "mark",
+      "office",
+      "open",
+      "overseas",
+      "record",
+      "world",
+      "worldwide"
+     ]
+    },
+    {
+     "t": 1798455318.7620656,
+     "k": [
+      "100",
+      "crosses",
+      "globally",
+      "jumanji",
+      "million",
+      "open",
+      "world"
+     ]
     }
    ]
   },
@@ -4561,10 +4561,10 @@
     "982b53a1f62bd7c5",
     "b994668b578a1fa8",
     "74b2956806ac5ee1",
-    "6849281ccb8ed4d3"
+    "6849281ccb8ed4d3",
+    "d1ff8deb4155bca9"
    ],
    "titles": [
-    "OpenAI halts AI experiment after agents begin pursuing own goals",
     "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
     "5 signs you need to replace your home security camera",
     "5 underrated Xbox Series X features you'll want to use",
@@ -4963,33 +4963,10 @@
     "Peanuts Native now lets you turn over 500 Switch games into unofficial Android ports",
     "Pokemon Winds and Waves Gameplay Leaks Reveal New Battle Gimmicks, Type Combos, and More",
     "AI chatbots give up sound medical advice when patients push back, study finds",
-    "Rabbit R1 ends free AI features, and owners now need a $20 monthly plan or their own API key"
+    "Rabbit R1 ends free AI features, and owners now need a $20 monthly plan or their own API key",
+    "‘No Claude’ licence hits Anthropic: Ant Group’s AI arm, Chinese tech firms block US lab from models and code"
    ],
    "stories": [
-    {
-     "t": 1798205149.06528,
-     "k": [
-      "accessibility",
-      "apple",
-      "features",
-      "ios",
-      "updated",
-      "ways"
-     ]
-    },
-    {
-     "t": 1798205149.0652883,
-     "k": [
-      "accessibility",
-      "apple",
-      "brings",
-      "intelligence",
-      "ios",
-      "major",
-      "powered",
-      "updates"
-     ]
-    },
     {
      "t": 1798206013.7660272,
      "k": [
@@ -6020,6 +5997,39 @@
       "sound",
       "study",
       "users"
+     ]
+    },
+    {
+     "t": 1798455329.5366724,
+     "k": [
+      "ant",
+      "anthropic",
+      "arm",
+      "block",
+      "chinese",
+      "claude",
+      "code",
+      "firms",
+      "group",
+      "hits",
+      "lab",
+      "licence",
+      "models",
+      "tech"
+     ]
+    },
+    {
+     "t": 1798455329.5366807,
+     "k": [
+      "anthropic",
+      "block",
+      "chinese",
+      "claude",
+      "firms",
+      "labs",
+      "licence",
+      "tech",
+      "using"
      ]
     }
    ]
