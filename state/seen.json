@@ -4575,11 +4575,11 @@
     "e10952da53b12197",
     "5dc38c04bfcc4fe7",
     "cbb868858d058c4f",
-    "c940175a3c8ac98a"
+    "c940175a3c8ac98a",
+    "8f1404a9677b5077",
+    "681cc80721be52d8"
    ],
    "titles": [
-    "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
-    "Samsung Galaxy phones could soon get a ‘Hey ChatGPT’ wake word",
     "Gemini’s floating overlay on Android could soon feel more like a proper chat",
     "Another Country Bans GTA 6 over Violence and Adult Theme, Following Iraq",
     "Motorola Signature 27 isn’t available via carriers, GrapheneOS team says it’s for the best",
@@ -4977,41 +4977,11 @@
     "2,355 GPS spoofing incidents reported by 6 UK airlines across Europe; is Russia behind the disruption?",
     "Unofficial GTA 6 PC Port Returns as ‘Vodka Continued’ After Original Project Shut Down",
     "Soulja Boy Is Making His Own GTA 6-Style Game with AI, and It’s Coming Soon",
-    "Roblox Calamity Tier List – Best Clans and Techniques"
+    "Roblox Calamity Tier List – Best Clans and Techniques",
+    "Lawnchair’s big new update brings foldable support, Material 3 Expressive, and more",
+    "Vivo Y32 5G launched in India with 8,000mAh battery, 120Hz display: Check price and specifications"
    ],
    "stories": [
-    {
-     "t": 1798292419.288105,
-     "k": [
-      "000mah",
-      "battery",
-      "cameras",
-      "know",
-      "price",
-      "should",
-      "specifications",
-      "specs",
-      "v80",
-      "vivo",
-      "you",
-      "zeiss"
-     ]
-    },
-    {
-     "t": 1798292419.288116,
-     "k": [
-      "000mah",
-      "battery",
-      "cameras",
-      "india",
-      "launched",
-      "price",
-      "specs",
-      "v80",
-      "vivo",
-      "zeiss"
-     ]
-    },
     {
      "t": 1798295103.530705,
      "k": [
@@ -6045,6 +6015,36 @@
       "unofficial",
       "vodka"
      ]
+    },
+    {
+     "t": 1798459031.268236,
+     "k": [
+      "000mah",
+      "120hz",
+      "battery",
+      "check",
+      "display",
+      "india",
+      "launched",
+      "price",
+      "specifications",
+      "vivo",
+      "y32"
+     ]
+    },
+    {
+     "t": 1798459031.2682462,
+     "k": [
+      "000",
+      "120",
+      "battery",
+      "display",
+      "india",
+      "launched",
+      "mah",
+      "vivo",
+      "y32"
+     ]
     }
    ]
   },
@@ -6963,10 +6963,10 @@
     "fb7bed62bf86e4bc",
     "b29b0b139e2b5e01",
     "834282ec5962cfae",
-    "3d667df0165a4c63"
+    "3d667df0165a4c63",
+    "dfa98907b7e99385"
    ],
    "titles": [
-    "IND vs SA, 1st Women’s ODI: Harmanpreet’s ton powers India’s 80-run victory in Paarl",
     "IPL auction: A day to remember for Prasad, Rathod and Himateja",
     "IPL auction: Prasad, Yash Rathod, Himateja gear up for big stage after maiden contracts",
     "IPL auction: Prasad, Yash Rathod, Himateja gear up for big stage after maiden contracts",
@@ -7365,7 +7365,8 @@
     "Six on shortlist for Melbourne Renegades sale, 'high likelihood' of IPL ownership",
     "Kapil Dev on Kohli incident: Fans should respect privacy, but players also have responsibility to inform government",
     "After Kohli's Kabini trip is marred, Kapil Dev urges fans to give players 'time and space to breathe'",
-    "He doesn't care who you are: Sri Lanka all-rounder Dasun Shanaka reveals what makes Vaibhav Sooryavanshi such a fearless batter"
+    "He doesn't care who you are: Sri Lanka all-rounder Dasun Shanaka reveals what makes Vaibhav Sooryavanshi such a fearless batter",
+    "Men's T20I XI of 2026: Abhishek Sharma, Ishan Kishan, Jasprit Bumrah and Arshdeep Singh make the cut"
    ],
    "stories": [
     {
