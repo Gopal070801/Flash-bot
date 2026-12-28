@@ -4622,13 +4622,13 @@
     "99058d673113cf14",
     "70f77d6685b8cce5",
     "423bfc485cbed608",
-    "15b7a4e9afcab762"
+    "15b7a4e9afcab762",
+    "d86b5a5fa6b804aa",
+    "64c11c067fd039bc",
+    "1a434cb547e1c0d1",
+    "406837a0669f3fa1"
    ],
    "titles": [
-    "CES 2027: What to expect from the world’s biggest tech expo?",
-    "SoundPEATS Air 5 Pro Plus hit a record low at 49% off",
-    "HSR 4.8 Release Date and Time (Countdown Timer)",
-    "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
     "Anthropic opens Claude's safety training process, acknowledges limits in AI testing",
     "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
     "5 reasons you should start using a VPN",
@@ -5024,38 +5024,13 @@
     "Android’s file picker redesign also adds full-screen previews for PDFs, photos, and videos",
     "PlayStation UK’s Advice to Throw Your PS5 Box Gets Fact-Checked over Refunds",
     "CM Naidu unveils AI Living Labs to boost tech skills, innovation in Andhra",
-    "Trump refuses to sign tougher AI export control bill — but will let it become law"
+    "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "One of 2014’s Scariest Sci-Fi Horror Games Free on Epic Games Ahead of Sequel",
+    "Springer Nature’s websites have been offline for days after a cyberattack",
+    "7 things you can do with your iPhone while it's locked",
+    "Nothing Phone (4c) goes official with just 4GB of RAM, headphone jack for $250"
    ],
    "stories": [
-    {
-     "t": 1798340655.5057142,
-     "k": [
-      "articles",
-      "built",
-      "can",
-      "edge",
-      "feature",
-      "loud",
-      "microsoft",
-      "read",
-      "your"
-     ]
-    },
-    {
-     "t": 1798340655.5057225,
-     "k": [
-      "aloud",
-      "articles",
-      "edge",
-      "feature",
-      "lets",
-      "listen",
-      "microsoft",
-      "read",
-      "web",
-      "you"
-     ]
-    },
     {
      "t": 1798340670.748383,
      "k": [
@@ -6092,6 +6067,35 @@
       "pradesh",
       "unveils"
      ]
+    },
+    {
+     "t": 1798473354.0114546,
+     "k": [
+      "250",
+      "4gb",
+      "goes",
+      "headphone",
+      "jack",
+      "nothing",
+      "official",
+      "phone",
+      "ram"
+     ]
+    },
+    {
+     "t": 1798473354.0114665,
+     "k": [
+      "4gb",
+      "999",
+      "headphone",
+      "india",
+      "inr",
+      "jack",
+      "launched",
+      "nothing",
+      "phone",
+      "ram"
+     ]
     }
    ]
   },
@@ -7016,11 +7020,11 @@
     "8fade108d4ae2725",
     "1d54ab2b943373c2",
     "d489ff9838d743b6",
-    "c757766dfecd06fe"
+    "c757766dfecd06fe",
+    "265264bdcd694a83",
+    "f1cc8d4480b23356"
    ],
    "titles": [
-    "IPL 2027 Auction: MI breaks the bank for Pathirana, lesser-known overseas players overshadow capped stars",
-    "IPL withdrawals a sign of times to come, says Bavuma",
     "IPL withdrawals a sign of times to come, says Bavuma",
     "Full list of updated squads after IPL 2027 auction",
     "Full list of updated squads after IPL 2027 auction",
@@ -7418,35 +7422,11 @@
     "IND vs SA, 2nd women’s T20I: Smriti Mandhana-led India eyes series win against South Africa",
     "Melbourne Renegades likely to be sold to an IPL franchise owner, says Cricket Victoria",
     "‘IPL owners in the mix, definitely’: Cricket Victoria CEO on Melbourne Renegades takeover",
-    "BCCI appoints Ben Langley as Head of Sports Science and Medicine at Centre of Excellence"
+    "BCCI appoints Ben Langley as Head of Sports Science and Medicine at Centre of Excellence",
+    "Ben Langley takes charge as Head of Sports Science and Medicine at BCCI Centre of Excellence",
+    "For Shreyas Iyer and co, 2026 was a search for the right pieces"
    ],
    "stories": [
-    {
-     "t": 1798162847.2953188,
-     "k": [
-      "arshdeep",
-      "hand",
-      "india",
-      "ishan",
-      "kishan",
-      "series",
-      "singh",
-      "win"
-     ]
-    },
-    {
-     "t": 1798162847.2953258,
-     "k": [
-      "arshdeep",
-      "hand",
-      "india",
-      "ishan",
-      "kishan",
-      "series",
-      "singh",
-      "win"
-     ]
-    },
     {
      "t": 1798162903.389429,
      "k": [
@@ -8649,6 +8629,30 @@
       "medicine",
       "science",
       "sports"
+     ]
+    },
+    {
+     "t": 1798473370.045947,
+     "k": [
+      "2026",
+      "iyer",
+      "pieces",
+      "right",
+      "search",
+      "shreyas"
+     ]
+    },
+    {
+     "t": 1798473370.0459564,
+     "k": [
+      "2026",
+      "india",
+      "iyer",
+      "journey",
+      "reflects",
+      "shreyas",
+      "t20i",
+      "transition"
      ]
     }
    ]
