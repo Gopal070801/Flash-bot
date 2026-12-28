@@ -4600,13 +4600,13 @@
     "8f1404a9677b5077",
     "681cc80721be52d8",
     "b7a640fb26e669f1",
-    "24aa254149a06849"
+    "24aa254149a06849",
+    "810d7878dd0f3e20",
+    "d963c07c345a8556",
+    "a4daa6c296366787",
+    "ff38fd35b44d7255"
    ],
    "titles": [
-    "Motorola Signature 27 isn’t available via carriers, GrapheneOS team says it’s for the best",
-    "iPhone 18e dummy units point to a Dynamic Island, larger camera cutout: here's what to expect",
-    "ColorOS 17 December rollout: OnePlus 12R, Nord 5, OnePlus 11 and select OPPO phones get update",
-    "PlayStation’s Christmas Nostalgia Post Backfires as Fans Remind Sony It’s Killing Physical Games",
     "Jio removes Rs 198 prepaid recharge plan, unlimited 5G benefit now starts at Rs 349",
     "Grow Fruit to Fight Codes (December 2026)",
     "iKKO MindOne II is coming: The almost-square phone with flip-up camera returns",
@@ -5002,61 +5002,13 @@
     "Lawnchair’s big new update brings foldable support, Material 3 Expressive, and more",
     "Vivo Y32 5G launched in India with 8,000mAh battery, 120Hz display: Check price and specifications",
     "The Pixel Tag is almost the best Android tracker around",
-    "The AI race to where?"
+    "The AI race to where?",
+    "PlayStation Users May Have a New Privacy Problem as Sony Expands AI Data Collection",
+    "Stranger Than Heaven Becomes RGG Studio’s Most Wishlisted Game Ever",
+    "Google Fi’s new Super Network: What it costs, what you need, and how it compares to US Mobile",
+    "Some Motorola Edge and Moto G phones are suddenly dying, leaving owners facing costly repairs"
    ],
    "stories": [
-    {
-     "t": 1798298725.75746,
-     "k": [
-      "december",
-      "helpful",
-      "patch",
-      "updates",
-      "windows"
-     ]
-    },
-    {
-     "t": 1798298725.7574692,
-     "k": [
-      "brings",
-      "changes",
-      "copilot",
-      "december",
-      "explorer",
-      "faster",
-      "file",
-      "key",
-      "patch",
-      "search",
-      "upgrades",
-      "windows"
-     ]
-    },
-    {
-     "t": 1798302306.8454506,
-     "k": [
-      "but",
-      "carplay",
-      "chatgpt",
-      "great",
-      "limitations",
-      "some",
-      "there",
-      "using"
-     ]
-    },
-    {
-     "t": 1798302306.8454587,
-     "k": [
-      "apple",
-      "carplay",
-      "chatgpt",
-      "explained",
-      "features",
-      "limitations",
-      "using"
-     ]
-    },
     {
      "t": 1798304130.7476645,
      "k": [
@@ -6064,6 +6016,59 @@
       "support",
       "tag",
       "uwb"
+     ]
+    },
+    {
+     "t": 1798461621.4086876,
+     "k": [
+      "collection",
+      "data",
+      "expands",
+      "may",
+      "playstation",
+      "privacy",
+      "problem",
+      "sony",
+      "users"
+     ]
+    },
+    {
+     "t": 1798461621.4086986,
+     "k": [
+      "data",
+      "include",
+      "player",
+      "playstation",
+      "policy",
+      "privacy",
+      "sony",
+      "training",
+      "updates"
+     ]
+    },
+    {
+     "t": 1798461627.6354146,
+     "k": [
+      "becomes",
+      "ever",
+      "game",
+      "heaven",
+      "rgg",
+      "stranger",
+      "studio",
+      "wishlisted"
+     ]
+    },
+    {
+     "t": 1798461627.6354256,
+     "k": [
+      "breaks",
+      "heaven",
+      "record",
+      "rgg",
+      "stranger",
+      "studio",
+      "wishlist"
      ]
     }
    ]
