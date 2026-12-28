@@ -4632,11 +4632,11 @@
     "5d5e7763e37696b3",
     "109a9738268ff3fc",
     "932cdd7857606aba",
-    "df8c5ef23fe4c7e0"
+    "df8c5ef23fe4c7e0",
+    "ffca1c17f5011f42",
+    "f0c39de5fdd3290c"
    ],
    "titles": [
-    "Meta launches Muse Network, letting users' personal AI agents work together",
-    "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]",
     "FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents",
     "Anthropic launches Claude 5.6 models with tighter safeguards",
     "AI poses harder-to-predict risks for insurers in 2027",
@@ -5034,33 +5034,11 @@
     "Factory resetting your old Google Home speaker could leave it unusable",
     "Best Calamity Heavenly Restriction Build",
     "Samsung Galaxy Buds Active may arrive without wireless charging support",
-    "The pros and cons of enabling XMP or EXPO on your RAM"
+    "The pros and cons of enabling XMP or EXPO on your RAM",
+    "The Apple Watch Series 12 is back to its best price ahead of the new year",
+    "CERT-In warns of Apple vulnerability for second time in a week"
    ],
    "stories": [
-    {
-     "t": 1798340670.748383,
-     "k": [
-      "brick",
-      "doomscrolling",
-      "help",
-      "stop",
-      "supposed",
-      "you"
-     ]
-    },
-    {
-     "t": 1798340670.7483933,
-     "k": [
-      "brick",
-      "device",
-      "helps",
-      "phone",
-      "physical",
-      "reduce",
-      "screen",
-      "time"
-     ]
-    },
     {
      "t": 1798373409.0430737,
      "k": [
@@ -6102,6 +6080,32 @@
       "phone",
       "ram"
      ]
+    },
+    {
+     "t": 1798478723.6273289,
+     "k": [
+      "apple",
+      "cert",
+      "second",
+      "time",
+      "vulnerability",
+      "warns",
+      "week"
+     ]
+    },
+    {
+     "t": 1798478723.62734,
+     "k": [
+      "active",
+      "advisory",
+      "apple",
+      "cert",
+      "devices",
+      "exploits",
+      "high",
+      "issues",
+      "severity"
+     ]
     }
    ]
   },
@@ -7031,10 +7035,10 @@
     "f1cc8d4480b23356",
     "0afecf5602090e7e",
     "f18cea89fde7ac5e",
-    "5dd6c8ee349fb262"
+    "5dd6c8ee349fb262",
+    "bfd4edc0e98c2d5a"
    ],
    "titles": [
-    "IPL 2027 Auction: How Naman Dhir’s plea save Sukhdeep Bajwa’s cricket career",
     "IPL 2027 Auction: How Naman Dhir’s plea save Sukhdeep Bajwa’s cricket career",
     "Gujarat Titans squad, IPL auction 2027: Full list of players bought, retained and more",
     "Lucknow Super Giants squad, IPL 2027 Auction: List of players bought, retained, and more",
@@ -7433,7 +7437,8 @@
     "For Shreyas Iyer and co, 2026 was a search for the right pieces",
     "Shafali Verma says T20I Vice-Captaincy has given her ‘a Lot of Motivation’ ahead of second T20I vs South Africa",
     "IND vs SL, T20I Series Review: Abhishek-Sooryavanshi firepower, spinners’ mastery sculpt clean sweep",
-    "BCCI appoints Ben Langley as CoE head of sports science and medicine"
+    "BCCI appoints Ben Langley as CoE head of sports science and medicine",
+    "Raichandani not willing to rest on his laurels"
    ],
    "stories": [
     {
