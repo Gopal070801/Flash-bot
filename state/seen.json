@@ -1819,12 +1819,12 @@
     "371b0570aec02278",
     "c70ceab32ce1dcb5",
     "093bc8fa6d412afe",
-    "35830020ede5479b"
+    "35830020ede5479b",
+    "5cf3de0a715b5225",
+    "6c59136349a8c04d",
+    "5b89dc4378b024d1"
    ],
    "titles": [
-    "Jenna Ortega’s ‘Nasty’ Sets September Release Date After Movie Title Dispute With Jennifer Aniston’s ‘Naughty’ (EXCLUSIVE)",
-    "Chhor Denge 8K Video Song: Parampara Tandon | Sachet-Parampara | Nora Fatehi, Ehan Bhat | Bhushan K",
-    "Actress Sunny Leone receives  ₹10 crore extortion threat; caller claims links to Lawrence Bishnoi gang",
     "Leonardo DiCaprio shares tribute post for Clint Eastwood",
     "Clint Eastwood died without a Hollywood Walk of Fame star despite being selected multiple times",
     "Madhuri Dixit moves Delhi HC over AI-generated, deepfake audio and video clips, seeks protection of personality rights",
@@ -2221,53 +2221,12 @@
     "China Box Office: ‘Avengers: Doomsday’ Nears $150 Million in Second Frame",
     "Anirudh's energetic voice adds power to Ajith's 'Gladiators' single",
     "Imran Khan on fatherhood; daughter calls him uncool",
-    "Sanki makers drop new poster featuring Ahan Shetty in rugged avatar amid smoke and destruction on his birthday"
+    "Sanki makers drop new poster featuring Ahan Shetty in rugged avatar amid smoke and destruction on his birthday",
+    "Korea Box Office: ‘Avengers: Doomsday’ Retains Lead Over Christmas Weekend as ‘Dune: Part Three’ Rises",
+    "Rare video of Michael Jackson’s mother shared online by his brother, Jackie Jackson",
+    "K Jayakumar: The bureaucrat who never gave up his first love -- songwriting"
    ],
    "stories": [
-    {
-     "t": 1798357672.5356798,
-     "k": [
-      "114",
-      "1st",
-      "advance",
-      "away",
-      "booking",
-      "box",
-      "crore",
-      "day",
-      "houseful",
-      "khan",
-      "king",
-      "office",
-      "only",
-      "prediction",
-      "rukh",
-      "shah",
-      "shows",
-      "sunday",
-      "top",
-      "weekends"
-     ]
-    },
-    {
-     "t": 1798357672.53569,
-     "k": [
-      "advance",
-      "booking",
-      "box",
-      "crore",
-      "crosses",
-      "day",
-      "first",
-      "khan",
-      "king",
-      "office",
-      "rukh",
-      "shah",
-      "starrer",
-      "sunday"
-     ]
-    },
     {
      "t": 1798359896.2257998,
      "k": [
@@ -3437,6 +3396,41 @@
       "sanki",
       "shetty"
      ]
+    },
+    {
+     "t": 1798443646.993917,
+     "k": [
+      "avengers",
+      "box",
+      "christmas",
+      "doomsday",
+      "dune",
+      "korea",
+      "lead",
+      "office",
+      "part",
+      "retains",
+      "rises",
+      "three",
+      "weekend"
+     ]
+    },
+    {
+     "t": 1798443646.993926,
+     "k": [
+      "avengers",
+      "box",
+      "christmas",
+      "doomsday",
+      "dune",
+      "korea",
+      "leads",
+      "office",
+      "part",
+      "rises",
+      "three",
+      "weekend"
+     ]
     }
    ]
   },
@@ -4530,11 +4524,11 @@
     "589c92d8e25fcea5",
     "09dcbae43a7599d9",
     "a93c78f5a3739349",
-    "d5a36bd28c284174"
+    "d5a36bd28c284174",
+    "ba386b82c9d6d0fb",
+    "6b8e24901e702070"
    ],
    "titles": [
-    "Acer Swift Air 14: Big on AI, Light on Your Shoulders",
-    "Quantum Leap Day: Andhra Pradesh Chief Minister Chandrababu Naidu to introduce first ‘Made-In-India’ Quantum Chip today",
     "Google Antigravity now lets you create custom UI themes as free tier gets Remote Agents",
     "5 Apple CarPlay workarounds to try when your iPhone loses service",
     "AI safety risks rise as technology outpaces safeguards, warns former DeepMind researcher",
@@ -4932,7 +4926,9 @@
     "Megaspeed charged by Singapore prosecutors in case linked to Nvidia",
     "Motorola Razr 2027 listing gives us first potential look, reveals wireless charging details",
     "Vivo teases a new Pro Max phone with metal frame, five durability technologies; could be Y600 Pro Max",
-    "Nothing Phone 4c launched for under ₹25K buyers in India"
+    "Nothing Phone 4c launched for under ₹25K buyers in India",
+    "South Korea mounts all-out efforts to fix errors in homegrown AI service",
+    "Nothing Phone (4c) launches in India with MediaTek Dimensity 6300, 50MP rear camera, dual stereo speakers"
    ],
    "stories": [
     {
