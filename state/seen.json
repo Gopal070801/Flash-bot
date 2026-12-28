@@ -4615,11 +4615,11 @@
     "220cb51fd7799504",
     "c1153e1d5f2ca364",
     "f209a8fe6d0d6f33",
-    "13fb8c3ce66197d1"
+    "13fb8c3ce66197d1",
+    "aeb43b64952c9513",
+    "99058d673113cf14"
    ],
    "titles": [
-    "Epic Games Embraces AI but Won’t Let You Use Fortnite to Train It",
-    "BioShock Creator Believes GTA 6 Has Exposed One Big Problem with Modern AAA Games",
     "Samsung and Apple reportedly scale back their 2027 foldable phone ambitions",
     "Infinix INBOOK Air i3 launched in India with 13th Gen Intel Core i3 processor and 8GB RAM: check price, specifications",
     "Lava Shark 3 5G launched in India with 6,000mAh battery and 120Hz display: price, specifications",
@@ -5017,38 +5017,11 @@
     "Gang of Dragon Reached Alpha After Four Years of Development Before Studio Closure",
     "Fitbit Air may already be tracking your sleep breathing quality ahead of its official rollout",
     "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-    "You don't need a Kindle to read Amazon ebooks"
+    "You don't need a Kindle to read Amazon ebooks",
+    "Gmail will keep ‘send as’ feature as Gmailify shutdown approaches",
+    "Android’s file picker redesign also adds full-screen previews for PDFs, photos, and videos"
    ],
    "stories": [
-    {
-     "t": 1798305912.6775444,
-     "k": [
-      "259",
-      "768",
-      "banned",
-      "called",
-      "court",
-      "glasses",
-      "meta",
-      "netherlands",
-      "privacy",
-      "risk",
-      "smart",
-      "them"
-     ]
-    },
-    {
-     "t": 1798305912.6775534,
-     "k": [
-      "banned",
-      "concerns",
-      "glasses",
-      "meta",
-      "netherlands",
-      "privacy",
-      "smart"
-     ]
-    },
     {
      "t": 1798339465.939337,
      "k": [
@@ -6087,6 +6060,30 @@
       "tarkov",
       "update"
      ]
+    },
+    {
+     "t": 1798469787.4409652,
+     "k": [
+      "approaches",
+      "feature",
+      "gmail",
+      "gmailify",
+      "keep",
+      "send",
+      "shutdown"
+     ]
+    },
+    {
+     "t": 1798469787.440974,
+     "k": [
+      "despite",
+      "feature",
+      "gmail",
+      "gmailify",
+      "retains",
+      "send",
+      "shutdown"
+     ]
     }
    ]
   },
@@ -7009,10 +7006,10 @@
     "dfa98907b7e99385",
     "df5a03d976262d3c",
     "8fade108d4ae2725",
-    "1d54ab2b943373c2"
+    "1d54ab2b943373c2",
+    "d489ff9838d743b6"
    ],
    "titles": [
-    "Temba Bavuma backs Marco Jansen's decision to quit IPL at 26: 'Selfishly, you want him fresh'",
     "IPL 2027 Auction: MI breaks the bank for Pathirana, lesser-known overseas players overshadow capped stars",
     "IPL 2027 Auction: MI breaks the bank for Pathirana, lesser-known overseas players overshadow capped stars",
     "IPL withdrawals a sign of times to come, says Bavuma",
@@ -7411,7 +7408,8 @@
     "Men's T20I XI of 2026: Abhishek Sharma, Ishan Kishan, Jasprit Bumrah and Arshdeep Singh make the cut",
     "Nehal Wadhera: Looking forward to work with Abhishek Nayar and ‘inspirational’ Ben Stokes at KKR",
     "IND vs SA, 2nd women’s T20I: Smriti Mandhana-led India eyes series win against South Africa",
-    "Melbourne Renegades likely to be sold to an IPL franchise owner, says Cricket Victoria"
+    "Melbourne Renegades likely to be sold to an IPL franchise owner, says Cricket Victoria",
+    "‘IPL owners in the mix, definitely’: Cricket Victoria CEO on Melbourne Renegades takeover"
    ],
    "stories": [
     {
