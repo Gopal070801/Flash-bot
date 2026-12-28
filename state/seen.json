@@ -1789,13 +1789,13 @@
     "dff89a922efc7b9d",
     "7673761a678e24af",
     "bd3875bcd40ce801",
-    "c5c4d38c5fd0b668"
+    "c5c4d38c5fd0b668",
+    "5e9b7d87487cee65",
+    "8e1b819305f5ca5f",
+    "c2bee9b7877c5695",
+    "98a001f633ab72b4"
    ],
    "titles": [
-    "King review and release live updates: Shah Rukh Khan and Suhana Khan arrive in theatres together for first time",
-    "Taylor Sheridan Refunded Jennifer Lawrence for an Acting Class as a Teen Because She Was Already ‘Perfect’ and ‘Going to Have an Academy Award in 5 Years’",
-    "Kartik Aaryan and Sreeleela’s film to get first glimpse with Love & War: Report",
-    "Lisa Mishra on Call Me Bae season 2, women's joy being dismissed as frivolous and the growing threat of AI deepfakes | Interview",
     "Athimanoharam Box Office Day 1 Advance Booking (Final): Mohanlal Beats I’m Game, Registers 3rd Biggest Mollywood Opener Of 2026 Ahead Of FDFS!",
     "Amanda Bynes and boyfriend Zachary Khan spotted emptying their Hollywood home",
     "'Dada' X review: Viewers criticize outdated template",
@@ -2191,111 +2191,13 @@
     "Michael Johnston “Felt Crazy” Working With Brendan Fraser As Fan Of ‘The Mummy’, Forgot His Lines",
     "Exclusive| Director Apoorva Lakhia on the failure of Maatrubhumi: It’s a lesson one learns to live with",
     "Exclusive| Huma Qureshi: Initially being called unconventional was wonderful, labels are restrictive",
-    "Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’"
+    "Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’",
+    "Indian Idol Legends Return winner: Sayli Kamble and Ashish Kulkarni beat Rishi Singh-Anshika Chonkar,  Devender Pal Singh-Mayuri to lift the trophy",
+    "Rajveer Deol, Saiee Manjrekar and Vir Hirani to lead Dhadkan reboot? Here’s what we know",
+    "‘Doomsday’ Rises To $1.5B; ‘Dune 3’ Worms Way To Near $400M; ‘Jumanji: Open World’ $114M Bow – Global Box Office",
+    "A glimpse into all that went into Mahek's action-packed world! ❤️"
    ],
    "stories": [
-    {
-     "t": 1798342899.3088264,
-     "k": [
-      "aaron",
-      "blood",
-      "head",
-      "hours",
-      "johnson",
-      "liters",
-      "makeup",
-      "movie",
-      "prosthetic",
-      "putting",
-      "spent",
-      "taylor",
-      "team",
-      "torso",
-      "used",
-      "werwulf"
-     ]
-    },
-    {
-     "t": 1798342899.3088357,
-     "k": [
-      "behind",
-      "effects",
-      "eggers",
-      "makeup",
-      "robert",
-      "scenes",
-      "transformation",
-      "werwulf"
-     ]
-    },
-    {
-     "t": 1798343788.1658773,
-     "k": [
-      "avengers",
-      "box",
-      "christmas",
-      "collections",
-      "crores",
-      "december",
-      "declines",
-      "despite",
-      "drop",
-      "eetha",
-      "falls",
-      "grows",
-      "india",
-      "king",
-      "office",
-      "saturday",
-      "weekend"
-     ]
-    },
-    {
-     "t": 1798343788.1658864,
-     "k": [
-      "box",
-      "christmas",
-      "collections",
-      "crores",
-      "despite",
-      "drop",
-      "office",
-      "saturday",
-      "update",
-      "weekend"
-     ]
-    },
-    {
-     "t": 1798346455.9599285,
-     "k": [
-      "beat",
-      "because",
-      "carol",
-      "christmas",
-      "dafoe",
-      "depp",
-      "eggers",
-      "johnny",
-      "robert",
-      "shelved",
-      "west",
-      "willem"
-     ]
-    },
-    {
-     "t": 1798346455.9599369,
-     "k": [
-      "carol",
-      "christmas",
-      "dafoe",
-      "eggers",
-      "movie",
-      "reveals",
-      "robert",
-      "shelved",
-      "willem"
-     ]
-    },
     {
      "t": 1798347304.6085668,
      "k": [
@@ -3385,6 +3287,108 @@
       "series",
       "watson"
      ]
+    },
+    {
+     "t": 1798431913.1201093,
+     "k": [
+      "anshika",
+      "ashish",
+      "beat",
+      "chonkar",
+      "devender",
+      "idol",
+      "indian",
+      "kamble",
+      "kulkarni",
+      "legends",
+      "lift",
+      "mayuri",
+      "pal",
+      "return",
+      "rishi",
+      "sayli",
+      "singh",
+      "trophy",
+      "winner"
+     ]
+    },
+    {
+     "t": 1798431913.1201217,
+     "k": [
+      "ashish",
+      "idol",
+      "indian",
+      "kamble",
+      "kulkarni",
+      "legends",
+      "return",
+      "sayli",
+      "win"
+     ]
+    },
+    {
+     "t": 1798431919.7968965,
+     "k": [
+      "deol",
+      "dhadkan",
+      "here",
+      "hirani",
+      "know",
+      "lead",
+      "manjrekar",
+      "rajveer",
+      "reboot",
+      "saiee",
+      "vir"
+     ]
+    },
+    {
+     "t": 1798431919.7969074,
+     "k": [
+      "deol",
+      "dhadkan",
+      "hirani",
+      "manjrekar",
+      "rajveer",
+      "reboot",
+      "saiee",
+      "talks",
+      "vir"
+     ]
+    },
+    {
+     "t": 1798431978.9434872,
+     "k": [
+      "114m",
+      "400m",
+      "bow",
+      "box",
+      "doomsday",
+      "dune",
+      "global",
+      "jumanji",
+      "near",
+      "office",
+      "open",
+      "rises",
+      "way",
+      "world",
+      "worms"
+     ]
+    },
+    {
+     "t": 1798431978.9434974,
+     "k": [
+      "avengers",
+      "debuts",
+      "doomsday",
+      "hits",
+      "jumanji",
+      "milestone",
+      "open",
+      "strong",
+      "world"
+     ]
     }
    ]
   },
@@ -4470,11 +4474,11 @@
     "bcc8e8ccb3a29518",
     "17b414d9d50b8fcd",
     "0b1fb4303b4b0f19",
-    "efdf1d63968e8dfc"
+    "efdf1d63968e8dfc",
+    "de4674fe9ca0aa57",
+    "601178dde9a0be85"
    ],
    "titles": [
-    "This website sells Apple products you can't buy from Apple itself",
-    "How you can give your old Apple Watch a new purpose around your home",
     "8 popular '90s gadgets you can still experience today",
     "Samsung reportedly aims to launch Android XR glasses with a display in October 2027",
     "Which automakers are planning to use CarPlay Ultra?",
@@ -4872,42 +4876,11 @@
     "Samsung’s code just gave us a clearer picture of the Galaxy Z Fold 9’s S Pen plans",
     "How nations were hacked in 2026",
     "Nothing Phone (4c) listed on Flipkart ahead of India launch",
-    "Your Gmail inbox will soon stop pulling in mail from other accounts"
+    "Your Gmail inbox will soon stop pulling in mail from other accounts",
+    "Samsung data breach: How hackers used a vendor to steal 1,600 employee phone numbers and 145 names",
+    "Google rolls out Gemini safeguards to curb cryptography risks"
    ],
    "stories": [
-    {
-     "t": 1798185978.742712,
-     "k": [
-      "000",
-      "860",
-      "affected",
-      "agency",
-      "breach",
-      "customs",
-      "data",
-      "korea",
-      "linked",
-      "potentially",
-      "reports",
-      "south",
-      "travellers"
-     ]
-    },
-    {
-     "t": 1798185978.742721,
-     "k": [
-      "000",
-      "860",
-      "affecting",
-      "agency",
-      "customs",
-      "cyberattack",
-      "korea",
-      "reports",
-      "south",
-      "travellers"
-     ]
-    },
     {
      "t": 1798191597.4366405,
      "k": [
@@ -5943,6 +5916,30 @@
       "nothing",
       "official",
       "phone"
+     ]
+    },
+    {
+     "t": 1798432120.3327367,
+     "k": [
+      "cryptography",
+      "curb",
+      "gemini",
+      "google",
+      "risks",
+      "rolls",
+      "safeguards"
+     ]
+    },
+    {
+     "t": 1798432120.332745,
+     "k": [
+      "adds",
+      "cryptography",
+      "gemini",
+      "google",
+      "prevent",
+      "risks",
+      "safeguards"
      ]
     }
    ]
