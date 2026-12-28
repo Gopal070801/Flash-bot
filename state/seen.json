@@ -6800,10 +6800,10 @@
     "b746ca23b6553aa3",
     "cb938f27f4b513cc",
     "ee16b2961cf1a1e9",
-    "feb11a4e39220f5b"
+    "feb11a4e39220f5b",
+    "37622f5a837dfaf5"
    ],
    "titles": [
-    "Rohit Sharma: Enjoying my game since losing captaincy",
     "IND v SL, 2nd ODI: Rohit’s 179 lights up Chinnaswamy as India draws level",
     "Nahid Rana's INR 15 crore IPL deal: BCCI's Saikia says Bangladesh situation 'pleasant', NOC remains hurdle",
     "IPL auction: Getting Prashant Veer back was about showing faith, says Zaheer Khan",
@@ -7202,31 +7202,10 @@
     "Sooryavanshi pips Shanaka as India survive Sixer Shower and whitewash Sri Lanka",
     "IND vs SL, 3rd T20I: Sooryavanshi, Shreyas, Tilak fifties help India extend winning run with scrappy victory",
     "Vaibhav Sooryavanshi dazzles, Shreyas Iyer finds runs as India seal T20I series 3-0 against Sri Lanka",
-    "IND vs SL, 3rd T20I: Shreyas backs fearless approach of Sooryavanshi after India sweeps series"
+    "IND vs SL, 3rd T20I: Shreyas backs fearless approach of Sooryavanshi after India sweeps series",
+    "Shanaka Hails Jayawardena, Wickramasinghe after Pune thriller, urges better batting tracks in Sri Lanka"
    ],
    "stories": [
-    {
-     "t": 1798118718.4791787,
-     "k": [
-      "2000",
-      "completes",
-      "cricket",
-      "india",
-      "international",
-      "matches"
-     ]
-    },
-    {
-     "t": 1798118718.4791865,
-     "k": [
-      "2000",
-      "india",
-      "international",
-      "matches",
-      "milestone",
-      "reaches"
-     ]
-    },
     {
      "t": 1798119634.7710013,
      "k": [
@@ -8410,6 +8389,37 @@
       "sri",
       "sweep",
       "t20i"
+     ]
+    },
+    {
+     "t": 1798424688.891614,
+     "k": [
+      "batting",
+      "better",
+      "hails",
+      "jayawardena",
+      "lanka",
+      "pune",
+      "shanaka",
+      "sri",
+      "thriller",
+      "tracks",
+      "urges",
+      "wickramasinghe"
+     ]
+    },
+    {
+     "t": 1798424688.8916233,
+     "k": [
+      "against",
+      "dasun",
+      "india",
+      "praises",
+      "pune",
+      "shanaka",
+      "t20i",
+      "thriller",
+      "youngsters"
      ]
     }
    ]
