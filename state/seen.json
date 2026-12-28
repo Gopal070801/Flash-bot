@@ -1833,11 +1833,11 @@
     "40479d9d6da0caf6",
     "0d47c78eea58f400",
     "e43d29ce970ef406",
-    "a2ebaa21312bd0b6"
+    "a2ebaa21312bd0b6",
+    "c900f4827fea9a1c",
+    "330031252951a4c6"
    ],
    "titles": [
-    "Cannes Chief Thierry Frémaux Pays Tribute to Clint Eastwood: ‘His Body of Work Is Inseparable From His Presence, His Face, His Physicality’",
-    "Sandeep Reddy Vanga Takes a Sly Swipe at âOscar-Worthyâ Rejection Theatrics in Cryptic Post",
     "Heated Rivalry Season 2 first look: Hudson Williams and Connor Storrie return as Shane and Ilya navigate smutty romance beyond the hockey rink",
     "Avengers: Doomsday Box Office: Fastest Film Ever To Cross $450M In North America, Dethrones Toy Story 5 To Become 2026’s 3rd Biggest Grosser Worldwide!",
     "Dada Box Office Day 1 Advance Booking (Final): Over 3.7 Lakh Tickets Booked, Likely To Register Tollywood’s 7th Biggest Opening Of 2026",
@@ -2235,65 +2235,11 @@
     "Athimanoharam Box Office Day 4: 62% Budget Recovery – Mohanlal Hits 500+ Crore Post-COVID Total!",
     "Morgan Eastwood shares an emotional post about her father, Clint Eastwood, days after his passing",
     "Actor Billie Lourd remembers mother Carrie Fisher, says 'there is no time limit on grief'",
-    "From almost being written off to box office royalty: Inside Suriya's historic 2026 hat-trick | HT Rewind 2026"
+    "From almost being written off to box office royalty: Inside Suriya's historic 2026 hat-trick | HT Rewind 2026",
+    "SRK's King co-star voices regret over deleted Durga Puja sequence",
+    "'Raaka': Siri Hanumanthu reveals how she joined Allu Arjun, Atlee film"
    ],
    "stories": [
-    {
-     "t": 1798364411.1374917,
-     "k": [
-      "avatar",
-      "birthday",
-      "dialogue",
-      "fans",
-      "hai",
-      "kalyug",
-      "khan",
-      "monster",
-      "salman",
-      "teaser",
-      "treats",
-      "violent"
-     ]
-    },
-    {
-     "t": 1798364411.1375027,
-     "k": [
-      "birthday",
-      "khan",
-      "monster",
-      "released",
-      "salman",
-      "teaser"
-     ]
-    },
-    {
-     "t": 1798364457.1136866,
-     "k": [
-      "durgha",
-      "gattu",
-      "maaraani",
-      "sai",
-      "sambarala",
-      "song",
-      "tej",
-      "yeti"
-     ]
-    },
-    {
-     "t": 1798364457.1136987,
-     "k": [
-      "durgha",
-      "first",
-      "gattu",
-      "maaraani",
-      "released",
-      "sai",
-      "sambarala",
-      "single",
-      "tej",
-      "yeti"
-     ]
-    },
     {
      "t": 1798364490.4495416,
      "k": [
@@ -3445,6 +3391,62 @@
       "office",
       "recovers"
      ]
+    },
+    {
+     "t": 1798449907.8262136,
+     "k": [
+      "deleted",
+      "durga",
+      "king",
+      "puja",
+      "regret",
+      "sequence",
+      "srk",
+      "star",
+      "voices"
+     ]
+    },
+    {
+     "t": 1798449907.826223,
+     "k": [
+      "anand",
+      "durga",
+      "khan",
+      "king",
+      "protests",
+      "puja",
+      "remove",
+      "rukh",
+      "sequence",
+      "shah",
+      "siddharth"
+     ]
+    },
+    {
+     "t": 1798449915.709781,
+     "k": [
+      "allu",
+      "arjun",
+      "atlee",
+      "film",
+      "hanumanthu",
+      "joined",
+      "raaka",
+      "reveals",
+      "she",
+      "siri"
+     ]
+    },
+    {
+     "t": 1798449915.7097886,
+     "k": [
+      "atlee",
+      "cast",
+      "hanumanthu",
+      "joining",
+      "raaka",
+      "siri"
+     ]
     }
    ]
   },
@@ -4544,10 +4546,10 @@
     "7879d17c448bb799",
     "80a47d5a0ff9f2fc",
     "ea121e504a6473f1",
-    "81510d1d42be4d0d"
+    "81510d1d42be4d0d",
+    "982b53a1f62bd7c5"
    ],
    "titles": [
-    "AI-powered hacking kits supercharge cyber criminals",
     "The Witcher 4 Is Taking Ciri’s Relationships in a Direction Geralt Never Experienced",
     "Australia’s Home Affairs hit by cyber attack on online services",
     "OpenAI halts experiment after AI agents pursue own goals including group wedding",
@@ -4946,7 +4948,8 @@
     "Nothing Phone (4c) with Google Gemini, 50MP camera launched in India: Check price and sale date",
     "Nothing Phone 4c launches with a simpler design, 4GB of RAM, and a ~$258 price tag",
     "Samsung announces huge 200MP camera sensor, but Galaxy S27 Ultra might miss out",
-    "Nothing CEO calls on Phone 3a and 4a owners to help investigate overnight battery drain"
+    "Nothing CEO calls on Phone 3a and 4a owners to help investigate overnight battery drain",
+    "Peanuts Native now lets you turn over 500 Switch games into unofficial Android ports"
    ],
    "stories": [
     {
