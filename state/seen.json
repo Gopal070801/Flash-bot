@@ -1808,12 +1808,12 @@
     "84f22ea2fdb52004",
     "ad83f251654f7a03",
     "5bac2997a20ab7ec",
-    "bda4631cf98f60d5"
+    "bda4631cf98f60d5",
+    "68f24614feda4dff",
+    "812942208120d826",
+    "72a490329009211e"
    ],
    "titles": [
-    "‘Avengers: Doomsday’ Directors Confront Those Deaths and Bad Reviews: ‘People Forget These Are Kids’ Movies’ and Must Appeal to the ‘10-Year-Old in Us’",
-    "Dil Ko Hazar Bar - Lyrical Video | Emraan Hashmi, Mallika Sherawat | Alisha Chinai | Murder",
-    "Yeh Junoon -  Lyrical Audio | Mustafa Zahid | John Abraham, Kangana Ranaut | Shootout At Wadala",
     "#ChalteChalte makes you want to fall in #love over and over again | #Mohabbatein | #romantic",
     "Christina Ricci talks about ‘insane’ plastic surgery procedures being normalised: ‘I’m just saying it’s crazy'",
     "Exclusive | Seema Pahwa on feminism row: I have no shame in saying sorry; If my audience can love me, they have every right to be angry with me",
@@ -2210,35 +2210,12 @@
     "'Dorothy' wins Silambarasan's praise months after release",
     "King Box Office Collection Day 4: Becomes Bollywood’s 9th Highest-Grossing Film Of 2026 In Its Opening Weekend!",
     "Morgan Eastwood remembers father Clint Eastwood, says they shared 'an unspoken bond'",
-    "Sara Ali Khan buys her first home; shares glimpses of Griha Pravesh with Amrita Singh"
+    "Sara Ali Khan buys her first home; shares glimpses of Griha Pravesh with Amrita Singh",
+    "‘Doomsday’ eyes historic Rs 600 crore milestone in India",
+    "K. Jayakumar: Penned classics 'Chandanaleepa Sugandham', and more",
+    "Madhampatty Rangaraj gets into a heated argument with a bus driver"
    ],
    "stories": [
-    {
-     "t": 1798353613.712765,
-     "k": [
-      "alias",
-      "details",
-      "drama",
-      "nithiin",
-      "online",
-      "ott",
-      "romantic",
-      "rukmini"
-     ]
-    },
-    {
-     "t": 1798353613.7127736,
-     "k": [
-      "alias",
-      "date",
-      "locks",
-      "netflix",
-      "nithiin",
-      "ott",
-      "release",
-      "rukmini"
-     ]
-    },
     {
      "t": 1798354638.0358303,
      "k": [
@@ -3427,6 +3404,31 @@
       "shares",
       "tribute"
      ]
+    },
+    {
+     "t": 1798439132.3453681,
+     "k": [
+      "600",
+      "crore",
+      "doomsday",
+      "eyes",
+      "historic",
+      "india",
+      "milestone"
+     ]
+    },
+    {
+     "t": 1798439132.3453784,
+     "k": [
+      "600",
+      "avengers",
+      "crore",
+      "doomsday",
+      "eyes",
+      "historic",
+      "india",
+      "milestone"
+     ]
     }
    ]
   },
@@ -4517,10 +4519,10 @@
     "601178dde9a0be85",
     "334d7438675330cc",
     "a3c26972406ad0b0",
-    "589c92d8e25fcea5"
+    "589c92d8e25fcea5",
+    "09dcbae43a7599d9"
    ],
    "titles": [
-    "Tesla's Cybertruck is winding down in production but gearing up in the used market",
     "Why iOS is hiding an invisible watermark in your AI-edited photos",
     "Googlebook ‘Apps Lab’ adds Linux app support that’s even better than Chromebook",
     "Acer Swift Air 14: Big on AI, Light on Your Shoulders",
@@ -4919,7 +4921,8 @@
     "Google rolls out Gemini safeguards to curb cryptography risks",
     "Call of Duty’s Annual Release Streak Nearly Ended with Black Ops 7, Insider Claims",
     "OPPO Reno 17 F launched in Indonesia with Dimensity 7360 Max, 50MP cameras, and 7,000mAh battery",
-    "Megaspeed charged by Singapore prosecutors in case linked to Nvidia"
+    "Megaspeed charged by Singapore prosecutors in case linked to Nvidia",
+    "Motorola Razr 2027 listing gives us first potential look, reveals wireless charging details"
    ],
    "stories": [
     {
