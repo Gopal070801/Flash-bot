@@ -4617,11 +4617,11 @@
     "f209a8fe6d0d6f33",
     "13fb8c3ce66197d1",
     "aeb43b64952c9513",
-    "99058d673113cf14"
+    "99058d673113cf14",
+    "70f77d6685b8cce5",
+    "423bfc485cbed608"
    ],
    "titles": [
-    "Samsung and Apple reportedly scale back their 2027 foldable phone ambitions",
-    "Infinix INBOOK Air i3 launched in India with 13th Gen Intel Core i3 processor and 8GB RAM: check price, specifications",
     "Lava Shark 3 5G launched in India with 6,000mAh battery and 120Hz display: price, specifications",
     "CES 2027: What to expect from the world’s biggest tech expo?",
     "SoundPEATS Air 5 Pro Plus hit a record low at 49% off",
@@ -5019,62 +5019,11 @@
     "With the Echo Show 16, Amazon finally put a computer in my kitchen",
     "You don't need a Kindle to read Amazon ebooks",
     "Gmail will keep ‘send as’ feature as Gmailify shutdown approaches",
-    "Android’s file picker redesign also adds full-screen previews for PDFs, photos, and videos"
+    "Android’s file picker redesign also adds full-screen previews for PDFs, photos, and videos",
+    "PlayStation UK’s Advice to Throw Your PS5 Box Gets Fact-Checked over Refunds",
+    "CM Naidu unveils AI Living Labs to boost tech skills, innovation in Andhra"
    ],
    "stories": [
-    {
-     "t": 1798339465.939337,
-     "k": [
-      "cheap",
-      "could",
-      "plugs",
-      "risk",
-      "security",
-      "smart",
-      "stop",
-      "they",
-      "using",
-      "your"
-     ]
-    },
-    {
-     "t": 1798339465.939347,
-     "k": [
-      "cheap",
-      "home",
-      "major",
-      "network",
-      "plugs",
-      "pose",
-      "privacy",
-      "risks",
-      "security",
-      "smart",
-      "your"
-     ]
-    },
-    {
-     "t": 1798339513.4927223,
-     "k": [
-      "firmware",
-      "many",
-      "playstation",
-      "reason",
-      "updates",
-      "your"
-     ]
-    },
-    {
-     "t": 1798339513.4927309,
-     "k": [
-      "firmware",
-      "frequent",
-      "playstation",
-      "releases",
-      "sony",
-      "updates"
-     ]
-    },
     {
      "t": 1798340655.5057142,
      "k": [
@@ -6083,6 +6032,62 @@
       "retains",
       "send",
       "shutdown"
+     ]
+    },
+    {
+     "t": 1798470617.0293,
+     "k": [
+      "advice",
+      "box",
+      "checked",
+      "fact",
+      "gets",
+      "playstation",
+      "ps5",
+      "refunds",
+      "throw",
+      "your"
+     ]
+    },
+    {
+     "t": 1798470617.0293112,
+     "k": [
+      "advising",
+      "away",
+      "backlash",
+      "boxes",
+      "faces",
+      "playstation",
+      "ps5",
+      "throw",
+      "users"
+     ]
+    },
+    {
+     "t": 1798470631.5867968,
+     "k": [
+      "andhra",
+      "boost",
+      "innovation",
+      "labs",
+      "living",
+      "naidu",
+      "skills",
+      "tech",
+      "unveils"
+     ]
+    },
+    {
+     "t": 1798470631.5868058,
+     "k": [
+      "andhra",
+      "chandrababu",
+      "labs",
+      "living",
+      "naidu",
+      "platform",
+      "pradesh",
+      "unveils"
      ]
     }
    ]
