@@ -4705,12 +4705,12 @@
     "a765db905f4a364b",
     "9b6ce95c127bad81",
     "015e7d1c06d331a1",
-    "cf3f2969c36bb461"
+    "cf3f2969c36bb461",
+    "66fee9ad2c49bcb3",
+    "17fc87917883a15b",
+    "61f619191d1c2ca4"
    ],
    "titles": [
-    "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-    "Exclusive code drops Baseus BC2s clip-on earbuds to $28.99",
-    "How iOS 27's performance compares to iOS 26",
     "Samsung Galaxy S27 could expand underwater shooting from still photos to 4K video",
     "Today’s Android app deals and freebies: Exit Interview, Lumino City, Winter Burrow, more",
     "Retroid shows off the Pocket Flip 3 in real-world photos, revealing 4 colorways",
@@ -5107,31 +5107,12 @@
     "Google Gemini could soon let you send files over Quick Share",
     "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
     "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
-    "The best AirTag alternative that still uses Apple's Find My network"
+    "The best AirTag alternative that still uses Apple's Find My network",
+    "How China’s machinery export curbs threaten India’s smartphone manufacturing ambitions: What it means for Dixon, Lava",
+    "This slim but mighty magnetic Qi2 power bank is over $45 off",
+    "Google says a hacker stole code from two of its Gemini AI models"
    ],
    "stories": [
-    {
-     "t": 1798429549.9904037,
-     "k": [
-      "2026",
-      "hacked",
-      "nations"
-     ]
-    },
-    {
-     "t": 1798429549.990411,
-     "k": [
-      "2026",
-      "advanced",
-      "agents",
-      "attackers",
-      "cyber",
-      "exploit",
-      "models",
-      "used",
-      "vulnerabilities"
-     ]
-    },
     {
      "t": 1798430548.6882467,
      "k": [
@@ -6197,6 +6178,28 @@
       "intrusion",
       "stolen",
       "suffers"
+     ]
+    },
+    {
+     "t": 1798561543.3600519,
+     "k": [
+      "code",
+      "gemini",
+      "google",
+      "hacker",
+      "models",
+      "stole"
+     ]
+    },
+    {
+     "t": 1798561543.3600602,
+     "k": [
+      "breach",
+      "gemini",
+      "google",
+      "hit",
+      "models",
+      "security"
      ]
     }
    ]
