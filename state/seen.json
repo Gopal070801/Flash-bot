@@ -1896,11 +1896,11 @@
     "01336d69515f21d9",
     "5afecf014f76c55a",
     "06ddffa6177da8f0",
-    "e72fe1e9dcb6c7f5"
+    "e72fe1e9dcb6c7f5",
+    "9349193b8e99ca7e",
+    "6a7de82125ae2002"
    ],
    "titles": [
-    "âœHe Doesnât Care About Lifeâ- Joe Russo Breaks Silence On The Shocking Deaths In Avengers Doomsday",
-    "MEGA EXCLUSIVE: Siddharth Anand gears up for a \"New King Experience; decides to edit Shah Rukh Khan starrer by 15 minutes",
     "Clint Eastwood: The Hollywood Gunslinger Who Found A Home In Tamil Cinema",
     "Tahil calls Shah’s reaction a “nostalgia dilemma”",
     "Emma Heming Wimmis shares that Bruce Willis is now unable to recite his ‘Die Hard’ roles",
@@ -2298,46 +2298,11 @@
     "Sone Do - Lyrical | Ohh My Dog | Pankaj Tripathi, Maahi Rai |Aman Pant | Sneha Shankar |Akhil Tiwari",
     "‘Bridgerton’ showrunner shares details about Francesca and Michaela’s romance in Season 5",
     "Vijay Sethupathi says anyone can enter politics as he receives honorary doctorate",
-    "SCOOP: Amitabh Bachchan offers Rs. 200 crores to Ramola Bachchan to settle Jalsa property dispute; sister-in-law reportedly turns down the offer"
+    "SCOOP: Amitabh Bachchan offers Rs. 200 crores to Ramola Bachchan to settle Jalsa property dispute; sister-in-law reportedly turns down the offer",
+    "Avengers: Doomsday North America Box Office: Beats Deadpool & Wolverine, Edges Closer To MCU’s All-Time Top 5 Grossers",
+    "Irandu Vaanam Box Office: Mamitha Baiju Registers Her Biggest 1st Monday, Beats Jana Nayagan, Vishwanath & Sons"
    ],
    "stories": [
-    {
-     "t": 1798444638.0048127,
-     "k": [
-      "baawri",
-      "cop",
-      "deaths",
-      "forces",
-      "joins",
-      "law",
-      "mother",
-      "mysterious",
-      "pannu",
-      "sakshi",
-      "series",
-      "solve",
-      "taapsee",
-      "tanwar",
-      "trailer"
-     ]
-    },
-    {
-     "t": 1798444638.0048225,
-     "k": [
-      "baawri",
-      "crime",
-      "drama",
-      "pannu",
-      "prime",
-      "released",
-      "sakshi",
-      "taapsee",
-      "tanwar",
-      "team",
-      "trailer",
-      "video"
-     ]
-    },
     {
      "t": 1798445397.1780362,
      "k": [
@@ -3477,6 +3442,40 @@
       "property",
       "reportedly",
       "settlement"
+     ]
+    },
+    {
+     "t": 1798523868.246983,
+     "k": [
+      "america",
+      "avengers",
+      "beats",
+      "box",
+      "closer",
+      "deadpool",
+      "doomsday",
+      "edges",
+      "grossers",
+      "mcu",
+      "north",
+      "office",
+      "time",
+      "top",
+      "wolverine"
+     ]
+    },
+    {
+     "t": 1798523868.2469938,
+     "k": [
+      "american",
+      "avengers",
+      "box",
+      "deadpool",
+      "doomsday",
+      "north",
+      "office",
+      "surpasses",
+      "wolverine"
      ]
     }
    ]
@@ -4653,11 +4652,11 @@
     "033a1cf14e17844f",
     "cf3d35a316913a2b",
     "222cd664c85737b7",
-    "7c7b9008f44f38f0"
+    "7c7b9008f44f38f0",
+    "4899fcb44566cdae",
+    "58a916d4cc33f442"
    ],
    "titles": [
-    "AT&T will pay out millions of dollars following two massive data breaches",
-    "Google Home update brings big Automations upgrade, Nest Cam video improvements",
     "Anthropic debuts new models with controversial restrictions on AI research",
     "Why this Nintendo handheld console was rarely seen in the US",
     "Google rolls out Antigravity mobile app for Android and iOS",
@@ -5055,7 +5054,9 @@
     "Vivo Y700 Pro Max with 12,300mAh battery confirmed to launch in China on January 5",
     "Redmi A8 Pro 5G teased to launch in India on January 11th with marathon battery, Snapdragon chipset",
     "HONOR’s answer to the HUAWEI Pura X View could have a screen on both sides",
-    "ARMSX2 brings Nintendo DS-style dual-screen layouts to 87 PS2 games"
+    "ARMSX2 brings Nintendo DS-style dual-screen layouts to 87 PS2 games",
+    "Walmart is now rolling out Google Pay support on Android and the web",
+    "Spotify’s long-awaited 2FA upgrade is reaching some regular accounts"
    ],
    "stories": [
     {
