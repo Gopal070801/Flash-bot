@@ -1892,13 +1892,13 @@
     "a586c1fcc01464c0",
     "0620b2f7d11cd306",
     "eb3098d4ddf032c4",
-    "b38c4491c00d8e3c"
+    "b38c4491c00d8e3c",
+    "01336d69515f21d9",
+    "5afecf014f76c55a",
+    "06ddffa6177da8f0",
+    "e72fe1e9dcb6c7f5"
    ],
    "titles": [
-    "Editors Take | Anil Kapoor at 70 Still Giving The Disco Boys a Run for Their Protein Shakes",
-    "25 Pictures Of Bollywood Celebrities Celebrating Christmas Over The Years",
-    "Fahadh Faasilâs Karate Chandran Wraps First Schedule of Filming",
-    "Gemma Chan On The “Very Relevant” ‘Josephine’, ‘Hello & Paris’ & Thoughts On The ‘Crazy Rich Asians’ Series",
     "âœHe Doesnât Care About Lifeâ- Joe Russo Breaks Silence On The Shocking Deaths In Avengers Doomsday",
     "MEGA EXCLUSIVE: Siddharth Anand gears up for a \"New King Experience; decides to edit Shah Rukh Khan starrer by 15 minutes",
     "Clint Eastwood: The Hollywood Gunslinger Who Found A Home In Tamil Cinema",
@@ -2294,112 +2294,13 @@
     "Ansh Duggal Turns The Tables On Gopal Datt 🔥| Nakhrewaalii | Watch Now | Netflix India",
     "'King': Sujoy Ghosh praises Abhishek Bachchan",
     "Vijay breaks silence on Koffee With Karan 9 backlash",
-    "Prabhas and Sandeep Reddy Vanga to ring in New Year on 'Spirit' sets"
+    "Prabhas and Sandeep Reddy Vanga to ring in New Year on 'Spirit' sets",
+    "Sone Do - Lyrical | Ohh My Dog | Pankaj Tripathi, Maahi Rai |Aman Pant | Sneha Shankar |Akhil Tiwari",
+    "‘Bridgerton’ showrunner shares details about Francesca and Michaela’s romance in Season 5",
+    "Vijay Sethupathi says anyone can enter politics as he receives honorary doctorate",
+    "SCOOP: Amitabh Bachchan offers Rs. 200 crores to Ramola Bachchan to settle Jalsa property dispute; sister-in-law reportedly turns down the offer"
    ],
    "stories": [
-    {
-     "t": 1798443646.993917,
-     "k": [
-      "avengers",
-      "box",
-      "christmas",
-      "doomsday",
-      "dune",
-      "korea",
-      "lead",
-      "office",
-      "part",
-      "retains",
-      "rises",
-      "three",
-      "weekend"
-     ]
-    },
-    {
-     "t": 1798443646.993926,
-     "k": [
-      "avengers",
-      "box",
-      "christmas",
-      "doomsday",
-      "dune",
-      "korea",
-      "leads",
-      "office",
-      "part",
-      "rises",
-      "three",
-      "weekend"
-     ]
-    },
-    {
-     "t": 1798444588.9430757,
-     "k": [
-      "appearance",
-      "bharathi",
-      "clothing",
-      "discrimination",
-      "lenin",
-      "lungi",
-      "questions"
-     ]
-    },
-    {
-     "t": 1798444588.943085,
-     "k": [
-      "arjunan",
-      "bharathi",
-      "director",
-      "event",
-      "lenin",
-      "makes",
-      "paththu",
-      "per",
-      "pre",
-      "release",
-      "statement"
-     ]
-    },
-    {
-     "t": 1798444606.5898871,
-     "k": [
-      "action",
-      "against",
-      "agency",
-      "arirang",
-      "bighit",
-      "bts",
-      "during",
-      "fans",
-      "invading",
-      "legal",
-      "members",
-      "music",
-      "privacy",
-      "stalking",
-      "threatens",
-      "tour",
-      "world"
-     ]
-    },
-    {
-     "t": 1798444606.5898962,
-     "k": [
-      "action",
-      "against",
-      "agency",
-      "arirang",
-      "bighit",
-      "bts",
-      "during",
-      "legal",
-      "music",
-      "stalking",
-      "tour",
-      "warns",
-      "world"
-     ]
-    },
     {
      "t": 1798444638.0048127,
      "k": [
@@ -3493,6 +3394,89 @@
       "spirit",
       "start",
       "vanga"
+     ]
+    },
+    {
+     "t": 1798523170.7655332,
+     "k": [
+      "bridgerton",
+      "details",
+      "francesca",
+      "michaela",
+      "romance",
+      "season",
+      "shares",
+      "showrunner"
+     ]
+    },
+    {
+     "t": 1798523170.7655401,
+     "k": [
+      "bridgerton",
+      "details",
+      "netflix",
+      "reveals",
+      "season",
+      "showrunner"
+     ]
+    },
+    {
+     "t": 1798523183.493523,
+     "k": [
+      "anyone",
+      "can",
+      "doctorate",
+      "enter",
+      "honorary",
+      "politics",
+      "receives",
+      "sethupathi",
+      "vijay"
+     ]
+    },
+    {
+     "t": 1798523183.493529,
+     "k": [
+      "doctorate",
+      "honorary",
+      "receives",
+      "sethupathi",
+      "vijay"
+     ]
+    },
+    {
+     "t": 1798523260.2367222,
+     "k": [
+      "200",
+      "amitabh",
+      "bachchan",
+      "crores",
+      "dispute",
+      "down",
+      "jalsa",
+      "law",
+      "offer",
+      "offers",
+      "property",
+      "ramola",
+      "reportedly",
+      "scoop",
+      "settle",
+      "sister",
+      "turns"
+     ]
+    },
+    {
+     "t": 1798523260.2367284,
+     "k": [
+      "amitabh",
+      "bachchan",
+      "dispute",
+      "jalsa",
+      "offers",
+      "property",
+      "reportedly",
+      "settlement"
      ]
     }
    ]
@@ -7091,10 +7075,10 @@
     "5dd6c8ee349fb262",
     "bfd4edc0e98c2d5a",
     "836ff51441b88cb6",
-    "cfee717d381b2a43"
+    "cfee717d381b2a43",
+    "007bc6c736a7bf15"
    ],
    "titles": [
-    "Lucknow Super Giants squad, IPL 2027 Auction: List of players bought, retained, and more",
     "Uday Saharan focused on improving rather than getting carried away by IPL deal",
     "IPL 2027 auction: Was any Bangladesh player sold today in Goa?",
     "IPL 2027 auction: Was any Bangladesh player sold today in Goa?",
@@ -7493,39 +7477,10 @@
     "BCCI appoints Ben Langley as CoE head of sports science and medicine",
     "Raichandani not willing to rest on his laurels",
     "Team India showcases its firepower in whitewash",
-    "RCB recruit Manvanth Kumar, done asking for throwdowns, is now cranking up the pace"
+    "RCB recruit Manvanth Kumar, done asking for throwdowns, is now cranking up the pace",
+    "BGT 2027: Corey Rocchiccioli likely to miss first two Tests for Australia vs India"
    ],
    "stories": [
-    {
-     "t": 1798186059.8183835,
-     "k": [
-      "3rd",
-      "bowling",
-      "chances",
-      "coach",
-      "ind",
-      "india",
-      "lanka",
-      "losing",
-      "missed",
-      "odi",
-      "rues",
-      "series",
-      "sri"
-     ]
-    },
-    {
-     "t": 1798186059.818392,
-     "k": [
-      "defeats",
-      "india",
-      "lanka",
-      "lead",
-      "series",
-      "sri",
-      "take"
-     ]
-    },
     {
      "t": 1798187281.3352413,
      "k": [
@@ -8712,6 +8667,34 @@
       "manvanth",
       "rcb",
       "signed"
+     ]
+    },
+    {
+     "t": 1798523350.4540389,
+     "k": [
+      "2027",
+      "australia",
+      "bgt",
+      "corey",
+      "first",
+      "india",
+      "likely",
+      "miss",
+      "rocchiccioli",
+      "tests"
+     ]
+    },
+    {
+     "t": 1798523350.454044,
+     "k": [
+      "against",
+      "corey",
+      "first",
+      "india",
+      "likely",
+      "miss",
+      "rocchiccioli",
+      "tests"
      ]
     }
    ]
