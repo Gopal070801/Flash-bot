@@ -4689,11 +4689,11 @@
     "be538502a6f0ba97",
     "ed0a3c9266b432b6",
     "6033c85abd228dc5",
-    "85cebe566a0e401d"
+    "85cebe566a0e401d",
+    "6577ca1e06b83efc",
+    "0c742d8bacd1e99a"
    ],
    "titles": [
-    "Google Home received an update in time for Christmas: Here's what's different",
-    "Why it's important to regularly clean your Fitbit",
     "Galaxy S27 cases provide the latest piece to Samsung’s flagship puzzle",
     "Too many devices on your Wi-Fi? The eero Pro 7 is 25% off",
     "Garmin Instinct 3 Solar plunges to a new low with $200 off",
@@ -5091,35 +5091,11 @@
     "The movies we couldn’t stop talking about in 2026",
     "Google could soon let you chat with Gemini even when your phone is offline",
     "Eat 1 Million Cookies Codes (December 2026)",
-    "Android 18 could tell your car or watch exactly how much battery your phone has left"
+    "Android 18 could tell your car or watch exactly how much battery your phone has left",
+    "Claude’s office suite is a logical step toward workplace slopification",
+    "A guide to Congress’ big plans for Big Tech"
    ],
    "stories": [
-    {
-     "t": 1798425842.0400577,
-     "k": [
-      "features",
-      "galaxy",
-      "missing",
-      "s24",
-      "samsung",
-      "ultra"
-     ]
-    },
-    {
-     "t": 1798425842.0400658,
-     "k": [
-      "despite",
-      "features",
-      "galaxy",
-      "getting",
-      "misses",
-      "s24",
-      "samsung",
-      "several",
-      "ultra",
-      "update"
-     ]
-    },
     {
      "t": 1798425911.0823312,
      "k": [
@@ -6181,6 +6157,31 @@
       "removes",
       "scanning",
       "silent"
+     ]
+    },
+    {
+     "t": 1798549815.5101373,
+     "k": [
+      "claude",
+      "logical",
+      "office",
+      "slopification",
+      "step",
+      "suite",
+      "toward",
+      "workplace"
+     ]
+    },
+    {
+     "t": 1798549815.5101452,
+     "k": [
+      "claude",
+      "debate",
+      "integration",
+      "office",
+      "sparks",
+      "suite",
+      "workplace"
      ]
     }
    ]
