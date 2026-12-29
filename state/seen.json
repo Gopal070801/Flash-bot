@@ -4702,12 +4702,12 @@
     "2e7c7f944af54c68",
     "6a3befc340b1b793",
     "ac2d092bf1a2403f",
-    "a765db905f4a364b"
+    "a765db905f4a364b",
+    "9b6ce95c127bad81",
+    "015e7d1c06d331a1",
+    "cf3f2969c36bb461"
    ],
    "titles": [
-    "Travis Scott’s GTA 6 Music Video with Manni L. Perez Gets First Teaser",
-    "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
-    "AI advances raise hacking, cyberattack risks",
     "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
     "Exclusive code drops Baseus BC2s clip-on earbuds to $28.99",
     "How iOS 27's performance compares to iOS 26",
@@ -5104,40 +5104,12 @@
     "5 smartphone releases you can expect in 2027",
     "Potential Roblox RCE Vulnerability Could Put Windows Players at Risk",
     "India wants WhatsApp users to chat with people on rival apps: How Meta has introduced interoperability in Europe",
-    "Google Gemini could soon let you send files over Quick Share"
+    "Google Gemini could soon let you send files over Quick Share",
+    "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+    "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
+    "The best AirTag alternative that still uses Apple's Find My network"
    ],
    "stories": [
-    {
-     "t": 1798429542.6696093,
-     "k": [
-      "accuses",
-      "cat",
-      "discover",
-      "doja",
-      "enix",
-      "only",
-      "phished",
-      "scamming",
-      "she",
-      "square"
-     ]
-    },
-    {
-     "t": 1798429542.6696165,
-     "k": [
-      "account",
-      "blames",
-      "cat",
-      "doja",
-      "enix",
-      "falls",
-      "initially",
-      "link",
-      "lockout",
-      "phishing",
-      "square"
-     ]
-    },
     {
      "t": 1798429549.9904037,
      "k": [
@@ -6198,6 +6170,34 @@
       "rival",
       "whatsapp"
      ]
+    },
+    {
+     "t": 1798560615.3615842,
+     "k": [
+      "carbon",
+      "christmas",
+      "code",
+      "cyber",
+      "gemini",
+      "google",
+      "hydrogen",
+      "intrusion",
+      "stolen",
+      "suffers"
+     ]
+    },
+    {
+     "t": 1798560615.3615923,
+     "k": [
+      "christmas",
+      "code",
+      "cyber",
+      "gemini",
+      "google",
+      "intrusion",
+      "stolen",
+      "suffers"
+     ]
     }
    ]
   },
@@ -7145,11 +7145,11 @@
     "70d60179d0dd7680",
     "b6c26aad3a4e6f01",
     "d4653da0e8e78118",
-    "6de2eca250fb3130"
+    "6de2eca250fb3130",
+    "af79ce26d2e9f1e0",
+    "a1330372fa4e5552"
    ],
    "titles": [
-    "Yashasvi Jaiswal explored options before committing to Rajasthan Royals, reveals Kumar Sangakkara",
-    "IPL 2027 auction's biggest gainers: How uncapped Indian players eclipsed international stars",
     "CSK Probable Playing XII: How might Chennai Super Kings line up after IPL 2027 auction?",
     "CSK Probable Playing XII: How might Chennai Super Kings line up after IPL 2027 auction?",
     "Rohit Sharma in ‘pretty good space’ after captaincy exit, but ‘last hurdle’ remains",
@@ -7547,7 +7547,9 @@
     "Indian sports wrap, December 29: Bengal reaches Vijay Merchant Trophy final",
     "Hazare Trophy: Maharashtra’s Arshin Kulkarni turns to LSG coach Justin Langer’s words of wisdom whenever he is in a spot of bother",
     "Steve Waugh backs Shubman Gill, Pat Cummins to play influential roles in Border-Gavaskar Trophy",
-    "‘MI Cape Town reached out when I had an identity crisis’: How one phone call changed Corbin Bosch’s SA20 story"
+    "‘MI Cape Town reached out when I had an identity crisis’: How one phone call changed Corbin Bosch’s SA20 story",
+    "Unchanged India bowl with an eye on series win",
+    "IND-W vs SA-W, 3rd T20I LIVE score: Smriti Mandhana led-side aims to clinch series"
    ],
    "stories": [
     {
