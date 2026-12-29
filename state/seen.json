@@ -1861,13 +1861,13 @@
     "84318e00a157e04d",
     "f4a77b7b08eb3086",
     "bdaf797e23429c18",
-    "473bc24c8179130b"
+    "473bc24c8179130b",
+    "c06b9e9e26e92e1d",
+    "898e11fb85d376a1",
+    "fe4c669f16e7592c",
+    "173bc9c85be19a54"
    ],
    "titles": [
-    "‘Athimanoharam’ BO Day 1: Mohanlal starrer mints Rs. 9.25 crore",
-    "‘Dune: Part Three’ box office collection day 7",
-    "Cinema revival: 2026 was box office's best year of the decade",
-    "Eetha crosses Rs 172 cr: Film grosses Rs 172.48 cr worldwide",
     "Ariana Grande's Christmas plans with Ricky Alvarez reflect their rekindled romance and family bond",
     "'Avengers: Doomsday' box office collection day 8",
     "King BO Collection: SRK's film grosses Rs 99.05 cr worldwide",
@@ -2263,127 +2263,13 @@
     "‘The Only Living Pickpocket In New York’: Read The Screenplay For Noah Segan’s Bite Of A Changing Big Apple",
     "Timothee celebrates 31st birthday with Kylie- PICS",
     "Virat-Anushka pose for paparazzi amid privacy row - WATCH",
-    "How ‘The Liberation’ Filmmaker Guy Nattiv Investigated His Grandmother’s Life Inside A Cult"
+    "How ‘The Liberation’ Filmmaker Guy Nattiv Investigated His Grandmother’s Life Inside A Cult",
+    "Naseeruddin Shah offers sympathies to Virat Kohli, Anushka Sharma after Kabini incident, calls cricketer 'inspirational' 8 years after criticising him",
+    "Portuguese Glam-Rock Comedy ‘Hell’s Ravine’ Boarded by Cappu Films for International Sales (EXCLUSIVE)",
+    "Shashwat Sachdev finds Hans Zimmer and AR Rahman's Ramayana collaboration ‘very beautiful’,  says ‘our tradition is so open’ | Interview",
+    "Kamal Haasan recalls telling Rajinikanth they shouldn't work together anymore 45 years ago, credits split for their superstardom"
    ],
    "stories": [
-    {
-     "t": 1798429526.3381462,
-     "k": [
-      "actress",
-      "best",
-      "black",
-      "engine",
-      "inde",
-      "jack",
-      "movie",
-      "navarrette",
-      "obsession",
-      "oscar",
-      "performance",
-      "she",
-      "should",
-      "terrifying",
-      "win"
-     ]
-    },
-    {
-     "t": 1798429526.3381534,
-     "k": [
-      "actress",
-      "backs",
-      "best",
-      "black",
-      "inde",
-      "jack",
-      "navarrette",
-      "oscar"
-     ]
-    },
-    {
-     "t": 1798430355.3558185,
-     "k": [
-      "brendan",
-      "crazy",
-      "fan",
-      "felt",
-      "forgot",
-      "fraser",
-      "johnston",
-      "lines",
-      "michael",
-      "mummy",
-      "working"
-     ]
-    },
-    {
-     "t": 1798430355.3558283,
-     "k": [
-      "book",
-      "brendan",
-      "dead",
-      "experience",
-      "fraser",
-      "johnston",
-      "michael",
-      "mummy",
-      "shares",
-      "working"
-     ]
-    },
-    {
-     "t": 1798430362.6790009,
-     "k": [
-      "apoorva",
-      "director",
-      "exclusive",
-      "failure",
-      "lakhia",
-      "learns",
-      "lesson",
-      "live",
-      "maatrubhumi"
-     ]
-    },
-    {
-     "t": 1798430362.6790087,
-     "k": [
-      "apoorva",
-      "director",
-      "failure",
-      "lakhia",
-      "maatrubhumi",
-      "opens"
-     ]
-    },
-    {
-     "t": 1798430415.2829387,
-     "k": [
-      "being",
-      "called",
-      "exclusive",
-      "huma",
-      "initially",
-      "labels",
-      "qureshi",
-      "restrictive",
-      "unconventional",
-      "wonderful"
-     ]
-    },
-    {
-     "t": 1798430415.2829468,
-     "k": [
-      "banner",
-      "busy",
-      "choices",
-      "film",
-      "huma",
-      "production",
-      "qureshi",
-      "reflects",
-      "year"
-     ]
-    },
     {
      "t": 1798430487.1536438,
      "k": [
@@ -3472,6 +3358,141 @@
       "liberation",
       "life",
       "nattiv"
+     ]
+    },
+    {
+     "t": 1798513814.5221932,
+     "k": [
+      "anushka",
+      "calls",
+      "cricketer",
+      "criticising",
+      "him",
+      "incident",
+      "inspirational",
+      "kabini",
+      "kohli",
+      "naseeruddin",
+      "offers",
+      "shah",
+      "sharma",
+      "sympathies",
+      "virat",
+      "years"
+     ]
+    },
+    {
+     "t": 1798513814.5222042,
+     "k": [
+      "anushka",
+      "incident",
+      "kabini",
+      "kohli",
+      "mobbing",
+      "naseeruddin",
+      "shah",
+      "sharma",
+      "supports",
+      "virat"
+     ]
+    },
+    {
+     "t": 1798513820.5606618,
+     "k": [
+      "boarded",
+      "cappu",
+      "comedy",
+      "exclusive",
+      "films",
+      "glam",
+      "hell",
+      "international",
+      "portuguese",
+      "ravine",
+      "rock",
+      "sales"
+     ]
+    },
+    {
+     "t": 1798513820.5606723,
+     "k": [
+      "cappu",
+      "comedy",
+      "films",
+      "glam",
+      "hell",
+      "international",
+      "picked",
+      "portuguese",
+      "ravine",
+      "rock",
+      "sales"
+     ]
+    },
+    {
+     "t": 1798513877.4413033,
+     "k": [
+      "beautiful",
+      "collaboration",
+      "finds",
+      "hans",
+      "interview",
+      "open",
+      "our",
+      "rahman",
+      "ramayana",
+      "sachdev",
+      "shashwat",
+      "tradition",
+      "very",
+      "zimmer"
+     ]
+    },
+    {
+     "t": 1798513877.4413147,
+     "k": [
+      "collaboration",
+      "hans",
+      "rahman",
+      "ramayana",
+      "sachdev",
+      "shashwat",
+      "talks",
+      "zimmer"
+     ]
+    },
+    {
+     "t": 1798513925.879435,
+     "k": [
+      "ago",
+      "anymore",
+      "credits",
+      "haasan",
+      "kamal",
+      "rajinikanth",
+      "recalls",
+      "shouldn",
+      "split",
+      "superstardom",
+      "telling",
+      "they",
+      "together",
+      "work",
+      "years"
+     ]
+    },
+    {
+     "t": 1798513925.8794458,
+     "k": [
+      "ago",
+      "haasan",
+      "kamal",
+      "rajinikanth",
+      "reveals",
+      "stopped",
+      "together",
+      "working",
+      "years"
      ]
     }
    ]
@@ -4632,17 +4653,17 @@
     "5ded25cbc26e5819",
     "2aab5c6a6722d06b",
     "390080017847910a",
-    "422305e841d1bfda"
+    "422305e841d1bfda",
+    "6d2b28aaaf8e7eb4",
+    "94dfed69dacdf5af",
+    "5901619015c3a9fe",
+    "e2f4b0fcfac9d032",
+    "1fa60fdbc277b347",
+    "0e2456bd7b269222",
+    "257827425078187c",
+    "6bbbf4edf17b6dd0"
    ],
    "titles": [
-    "AT&T, T-Mobile, and Verizon pick their first satellite partner to fight dead zones",
-    "Anthropic updates Claude's rules to better police AI",
-    "Samsung announces Exynos 2700: Here’s what the chip expected in the Galaxy S27 brings",
-    "Google Home now lets you create and refine automations by just describing what you want them to do",
-    "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-    "Epic Games bans the use of its game code and content for AI training",
-    "Ask Home now lets you talk to the Google Home app like it’s one of your smart devices",
-    "How the RAM crisis is destroying budget-friendly tech",
     "Look out Mac mini: A Googlebook mini PC may be in development",
     "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
     "Google fixes Gemini privacy flaw that could have exposed your chat titles to anyone watching",
@@ -5034,84 +5055,17 @@
     "Claude’s desktop app had a hidden tool capable of collecting extensive details about your PC",
     "The simple way to stop videos from automatically playing in any browser",
     "Galaxy Z Fold 9 seems likely to revive S Pen support, Samsung app hints",
-    "GTA 6’s Unreleased Reduce Vignette Setting Revealed, Coming in Future Update"
+    "GTA 6’s Unreleased Reduce Vignette Setting Revealed, Coming in Future Update",
+    "Why are Indian and UK regulators taking on Meta over WhatsApp’s AI restrictions",
+    "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
+    "5 disadvantages of using an OLED monitor (other than burn-in)",
+    "Motorola pokes fun at ‘big’ iPhone Duo while teasing its tiny Razr Flex foldable",
+    "The clever trick Costco and other retailers use to sell TVs",
+    "Samsung takes notes from Google Pixel with AI photo history in One UI 9.5",
+    "Ayaneo is resurrecting the Xperia Play with dual touchpads, triggers, and a sliding mechanism",
+    "Samsung is bringing an OLED display to CES with an astounding 1,100Hz refresh rate"
    ],
    "stories": [
-    {
-     "t": 1798382404.48788,
-     "k": [
-      "android",
-      "effortless",
-      "google",
-      "photos",
-      "stickers",
-      "turn",
-      "way",
-      "your"
-     ]
-    },
-    {
-     "t": 1798382404.4878874,
-     "k": [
-      "adds",
-      "android",
-      "creation",
-      "feature",
-      "google",
-      "ios",
-      "photos",
-      "sticker",
-      "users"
-     ]
-    },
-    {
-     "t": 1798385106.9952607,
-     "k": [
-      "calendar",
-      "iphone",
-      "life",
-      "organize",
-      "pro",
-      "tips",
-      "truly",
-      "your"
-     ]
-    },
-    {
-     "t": 1798385106.9952693,
-     "k": [
-      "calendar",
-      "iphone",
-      "organize",
-      "schedule",
-      "tips",
-      "your"
-     ]
-    },
-    {
-     "t": 1798386920.968364,
-     "k": [
-      "camera",
-      "flicker",
-      "led",
-      "lights",
-      "phone",
-      "picks",
-      "your"
-     ]
-    },
-    {
-     "t": 1798386920.968374,
-     "k": [
-      "camera",
-      "captures",
-      "display",
-      "flicker",
-      "led",
-      "phone",
-      "your"
-     ]
-    },
     {
      "t": 1798388720.9317153,
      "k": [
@@ -6101,6 +6055,81 @@
       "setting",
       "update",
       "vignette"
+     ]
+    },
+    {
+     "t": 1798514017.7155488,
+     "k": [
+      "indian",
+      "meta",
+      "regulators",
+      "restrictions",
+      "taking",
+      "whatsapp"
+     ]
+    },
+    {
+     "t": 1798514017.715558,
+     "k": [
+      "faces",
+      "india",
+      "meta",
+      "rules",
+      "scrutiny",
+      "whatsapp"
+     ]
+    },
+    {
+     "t": 1798514023.8223815,
+     "k": [
+      "blacklist",
+      "chinese",
+      "cxmt",
+      "manufacturer",
+      "pentagon",
+      "ram",
+      "removes"
+     ]
+    },
+    {
+     "t": 1798514023.822391,
+     "k": [
+      "blacklist",
+      "chinese",
+      "cxmt",
+      "maker",
+      "off",
+      "pentagon",
+      "ram",
+      "takes"
+     ]
+    },
+    {
+     "t": 1798514123.6660151,
+     "k": [
+      "100hz",
+      "astounding",
+      "bringing",
+      "ces",
+      "display",
+      "oled",
+      "rate",
+      "refresh",
+      "samsung"
+     ]
+    },
+    {
+     "t": 1798514123.6660254,
+     "k": [
+      "100hz",
+      "ces",
+      "display",
+      "inch",
+      "introduces",
+      "oled",
+      "rate",
+      "refresh",
+      "samsung"
      ]
     }
    ]
