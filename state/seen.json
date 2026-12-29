@@ -4694,13 +4694,13 @@
     "6577ca1e06b83efc",
     "0c742d8bacd1e99a",
     "669e087a9a3e7a02",
-    "b2ff1711a2659aa3"
+    "b2ff1711a2659aa3",
+    "d51189b95f3e00fe",
+    "28ab2c2be65d7322",
+    "91e4d69ff76f2535",
+    "2e7c7f944af54c68"
    ],
    "titles": [
-    "Garmin Instinct 3 Solar plunges to a new low with $200 off",
-    "Google and GM launch a new Gemini-powered in-car assistant with offline support",
-    "Chromecast with Google TV users say their devices keep forgetting volume control preferences",
-    "HSR Ellen Joe Build: Teams, Light Cones, and Relics",
     "Mathematicians challenge OpenAI to show its receipts",
     "X users are reporting issues with media playback (Update: Working again)",
     "Xbox service is ‘back to normal’ after this morning’s outage",
@@ -5096,40 +5096,13 @@
     "Claude’s office suite is a logical step toward workplace slopification",
     "A guide to Congress’ big plans for Big Tech",
     "Pull a Seed Codes (December 2026)",
-    "How you can give your old router new life as a guest network access point"
+    "How you can give your old router new life as a guest network access point",
+    "The Aeon Pro is an elite controller for the gamer who has everything else",
+    "A new app wants to redefine your relationship with phone calls",
+    "PlayStation has been training AI on your personal data for months",
+    "5 smartphone releases you can expect in 2027"
    ],
    "stories": [
-    {
-     "t": 1798425911.0823312,
-     "k": [
-      "become",
-      "bill",
-      "but",
-      "china",
-      "chip",
-      "donald",
-      "law",
-      "let",
-      "sign",
-      "trump",
-      "won"
-     ]
-    },
-    {
-     "t": 1798425911.082339,
-     "k": [
-      "become",
-      "bill",
-      "china",
-      "chip",
-      "donald",
-      "law",
-      "let",
-      "signature",
-      "trump",
-      "without"
-     ]
-    },
     {
      "t": 1798427646.7519283,
      "k": [
@@ -6186,6 +6159,32 @@
       "suite",
       "workplace"
      ]
+    },
+    {
+     "t": 1798553425.3791907,
+     "k": [
+      "app",
+      "calls",
+      "phone",
+      "redefine",
+      "relationship",
+      "wants",
+      "your"
+     ]
+    },
+    {
+     "t": 1798553425.3792007,
+     "k": [
+      "aims",
+      "app",
+      "calls",
+      "catch",
+      "contextual",
+      "dialer",
+      "easier",
+      "make",
+      "phone"
+     ]
     }
    ]
   },
@@ -7128,10 +7127,10 @@
     "274b24cd06479102",
     "6ee02bdac7cab3c1",
     "6d87135f79350c27",
-    "666b8043333c7cca"
+    "666b8043333c7cca",
+    "7942de812af9ede2"
    ],
    "titles": [
-    "IPL 2027 Auction: Missed the madness in Goa? Here’s your complete recap",
     "Big money, bigger questions: Which franchises actually solved their problems at IPL 2027 auction?",
     "Kishan on Siraj: 'We all feel for him and we all want him to get those wickets'",
     "Sangakkara: Jaiswal 'wanted to explore some options' but is 'fully committed' to Rajasthan Royals",
@@ -7530,40 +7529,10 @@
     "India U-19 squad for women’s T20 series against South Africa: Bhavika leads team ahead of World Cup",
     "‘Was a very special day’: When classmates Breetzke and Stubbs paired to win Sunrisers Eastern Cape SA20 title",
     "Vaibhav Sooryavanshi worth far more than INR 1.1 crore, but Rajasthan Royals earned this advantage",
-    "The wildcard who struck gold – Corbin Bosch's MI Cape Town journey"
+    "The wildcard who struck gold – Corbin Bosch's MI Cape Town journey",
+    "The leadership deficit: The IPL is looking elsewhere for its next captains"
    ],
    "stories": [
-    {
-     "t": 1798196130.3888252,
-     "k": [
-      "amid",
-      "batting",
-      "iyer",
-      "like",
-      "predicament",
-      "shreyas",
-      "staring",
-      "struggles",
-      "suryakumar",
-      "yadav"
-     ]
-    },
-    {
-     "t": 1798196130.388835,
-     "k": [
-      "faces",
-      "form",
-      "iyer",
-      "mirrors",
-      "past",
-      "predicament",
-      "pressure",
-      "shreyas",
-      "suryakumar",
-      "t20i",
-      "yadav"
-     ]
-    },
     {
      "t": 1798205163.8330362,
      "k": [
@@ -8744,6 +8713,34 @@
       "south",
       "team",
       "women"
+     ]
+    },
+    {
+     "t": 1798553455.5791128,
+     "k": [
+      "captains",
+      "deficit",
+      "elsewhere",
+      "ipl",
+      "leadership",
+      "looking",
+      "next"
+     ]
+    },
+    {
+     "t": 1798553455.5791206,
+     "k": [
+      "captains",
+      "franchises",
+      "indian",
+      "ipl",
+      "leadership",
+      "lean",
+      "overseas",
+      "pipeline",
+      "shift",
+      "stalls",
+      "towards"
      ]
     }
    ]
