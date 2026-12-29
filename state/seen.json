@@ -4715,12 +4715,12 @@
     "28ac9ecaed9f5e62",
     "c7774005555850c8",
     "27632e2a75872a1e",
-    "a683996e805370ab"
+    "a683996e805370ab",
+    "05cb425272728da7",
+    "cb5d9d4e7577f95d",
+    "13fef6c57bc278a8"
    ],
    "titles": [
-    "Be a Cheater Codes (December 2026)",
-    "Redmi Note 17 Aura Edition to launch in India on January 5, design revealed",
-    "Your digital car key in Samsung Wallet may soon reveal your car’s battery level, range, and more",
     "Android 18 could notify you about daylight saving time changes back home",
     "Roblox Supes Codes (December 2026)",
     "Microsoft confirms Xbox Live outage as players face sign-in problems, games and online features affected",
@@ -5117,33 +5117,12 @@
     "New LG Gram Pro laptops just dropped ahead of CES 2027",
     "What is the difference between a serial port and a parallel port?",
     "Anthropic removes device fingerprinting code from Claude apps following public backlash",
-    "Galaxy S27 Ultra’s replacement for missing 3x telephoto camera sounds bad"
+    "Galaxy S27 Ultra’s replacement for missing 3x telephoto camera sounds bad",
+    "Nothing CEO gives Apple credit for the wide foldable trend, claims rivals rushed their products",
+    "Fitbit Air is already tracking your breathing quality stats ahead of Google Health support",
+    "Here's the real reason why Apple CarPlay cuts out in some areas"
    ],
    "stories": [
-    {
-     "t": 1798432120.3327367,
-     "k": [
-      "cryptography",
-      "curb",
-      "gemini",
-      "google",
-      "risks",
-      "rolls",
-      "safeguards"
-     ]
-    },
-    {
-     "t": 1798432120.332745,
-     "k": [
-      "adds",
-      "cryptography",
-      "gemini",
-      "google",
-      "prevent",
-      "risks",
-      "safeguards"
-     ]
-    },
     {
      "t": 1798438206.002219,
      "k": [
@@ -6210,6 +6189,38 @@
       "controversial",
       "removes",
       "tracking"
+     ]
+    },
+    {
+     "t": 1798564209.61003,
+     "k": [
+      "ahead",
+      "air",
+      "already",
+      "breathing",
+      "fitbit",
+      "google",
+      "health",
+      "quality",
+      "stats",
+      "support",
+      "tracking",
+      "your"
+     ]
+    },
+    {
+     "t": 1798564209.6100388,
+     "k": [
+      "ahead",
+      "air",
+      "breathing",
+      "data",
+      "fitbit",
+      "google",
+      "health",
+      "integration",
+      "quality",
+      "tracks"
      ]
     }
    ]
