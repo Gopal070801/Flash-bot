@@ -4713,11 +4713,11 @@
     "a5c24256491d3445",
     "82d1f36800bd9521",
     "28ac9ecaed9f5e62",
-    "c7774005555850c8"
+    "c7774005555850c8",
+    "27632e2a75872a1e",
+    "a683996e805370ab"
    ],
    "titles": [
-    "Clair Obscur: Expedition 33 Switch 2 Port Still Planned, Insider Claims",
-    "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
     "Be a Cheater Codes (December 2026)",
     "Redmi Note 17 Aura Edition to launch in India on January 5, design revealed",
     "Your digital car key in Samsung Wallet may soon reveal your car’s battery level, range, and more",
@@ -5115,33 +5115,11 @@
     "Samsung wants to make Galaxy phones smarter, but our readers just want them to last longer",
     "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
     "New LG Gram Pro laptops just dropped ahead of CES 2027",
-    "What is the difference between a serial port and a parallel port?"
+    "What is the difference between a serial port and a parallel port?",
+    "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+    "Galaxy S27 Ultra’s replacement for missing 3x telephoto camera sounds bad"
    ],
    "stories": [
-    {
-     "t": 1798430548.6882467,
-     "k": [
-      "ahead",
-      "flipkart",
-      "india",
-      "launch",
-      "listed",
-      "nothing",
-      "phone"
-     ]
-    },
-    {
-     "t": 1798430548.688253,
-     "k": [
-      "ahead",
-      "appears",
-      "debut",
-      "flipkart",
-      "nothing",
-      "official",
-      "phone"
-     ]
-    },
     {
      "t": 1798432120.3327367,
      "k": [
@@ -6205,6 +6183,33 @@
       "hit",
       "models",
       "security"
+     ]
+    },
+    {
+     "t": 1798563324.4036803,
+     "k": [
+      "anthropic",
+      "apps",
+      "backlash",
+      "claude",
+      "code",
+      "device",
+      "fingerprinting",
+      "following",
+      "public",
+      "removes"
+     ]
+    },
+    {
+     "t": 1798563324.40369,
+     "k": [
+      "anthropic",
+      "apps",
+      "claude",
+      "code",
+      "controversial",
+      "removes",
+      "tracking"
      ]
     }
    ]
