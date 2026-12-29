@@ -1910,10 +1910,10 @@
     "5b89304057d43442",
     "dfce977424db3018",
     "30a412989669fce5",
-    "aa260db98bed4520"
+    "aa260db98bed4520",
+    "f53fcd13de5ea9b6"
    ],
    "titles": [
-    "'Itna aap logo se request kar raha hoon': Govinda loses his cool as paparazzi keep filming him",
     "Scott Eastwood Thanks Fans For Outpouring Of Love Following Dad Clint’s Death",
     "'Asareeri' trailer: Fahadh Faasil faces strange orders",
     "Chevy Chase is suffering from minor heart issue, according to his wife, Jayni Chase",
@@ -2312,39 +2312,10 @@
     "King Box Office Collection Day 5: Stays Above 15 crore Net, Becomes Bollywood’s 8th Highest-Grosser Of 2026",
     "Hayden Panettiere’s parents supporting her ex-fiancé motion to appoint administrator for her estate: Report",
     "EXCLUSIVE: The Koffee With Karan 9 episode you'll NEVER get to see: Why Alia Bhatt requested Karan Johar to SHELVE her episode with Mahesh Bhatt and Shaheen Bhatt",
-    "Joe Russo explains 'Avengers: Doomsday' post-credits scene, says 'things are going to get crazy'"
+    "Joe Russo explains 'Avengers: Doomsday' post-credits scene, says 'things are going to get crazy'",
+    "King worldwide box office collection day 5: Shah Rukh Khan film crosses  ₹350 crore, still 30% behind the pace of Jawan, Pathaan"
    ],
    "stories": [
-    {
-     "t": 1798459818.6747272,
-     "k": [
-      "5th",
-      "avengers",
-      "beats",
-      "become",
-      "book",
-      "box",
-      "comic",
-      "doomsday",
-      "grossing",
-      "highest",
-      "movie",
-      "office",
-      "worldwide"
-     ]
-    },
-    {
-     "t": 1798459818.674736,
-     "k": [
-      "avengers",
-      "box",
-      "charts",
-      "climbs",
-      "doomsday",
-      "global",
-      "office"
-     ]
-    },
     {
      "t": 1798460704.1863632,
      "k": [
@@ -3475,6 +3446,46 @@
       "post",
       "russo",
       "scene"
+     ]
+    },
+    {
+     "t": 1798530444.093333,
+     "k": [
+      "350",
+      "behind",
+      "box",
+      "collection",
+      "crore",
+      "crosses",
+      "day",
+      "film",
+      "jawan",
+      "khan",
+      "king",
+      "office",
+      "pace",
+      "pathaan",
+      "rukh",
+      "shah",
+      "still",
+      "worldwide"
+     ]
+    },
+    {
+     "t": 1798530444.0933433,
+     "k": [
+      "350",
+      "box",
+      "crore",
+      "crosses",
+      "day",
+      "khan",
+      "king",
+      "office",
+      "rukh",
+      "shah",
+      "starrer",
+      "worldwide"
      ]
     }
    ]
@@ -4655,10 +4666,10 @@
     "4899fcb44566cdae",
     "58a916d4cc33f442",
     "fcf81a22c121278e",
-    "f74f86c24cfd051c"
+    "f74f86c24cfd051c",
+    "1ae6902bd9b7a2ae"
    ],
    "titles": [
-    "Google rolls out Antigravity mobile app for Android and iOS",
     "Samsung’s new mobile chief wants to focus on existing Galaxy owners first",
     "Sony’s HT-A5000 Dolby Atmos soundbar is half price at Best Buy",
     "5 ways your AirPods changed with iOS 27",
@@ -5057,36 +5068,10 @@
     "Walmart is now rolling out Google Pay support on Android and the web",
     "Spotify’s long-awaited 2FA upgrade is reaching some regular accounts",
     "Samsung’s ‘Origin’ Android laptops could feature a dedicated Bixby button",
-    "Vivo T6 Lite teased to launch in India soon with a 6,500mAh battery"
+    "Vivo T6 Lite teased to launch in India soon with a 6,500mAh battery",
+    "RBI flags accountability risks as autonomous AI agents gain ground in banking"
    ],
    "stories": [
-    {
-     "t": 1798391419.4651935,
-     "k": [
-      "affected",
-      "attack",
-      "before",
-      "christmas",
-      "customer",
-      "cyber",
-      "data",
-      "happened",
-      "suffers",
-      "vodafone"
-     ]
-    },
-    {
-     "t": 1798391419.465201,
-     "k": [
-      "affecting",
-      "attack",
-      "customer",
-      "cyber",
-      "data",
-      "hit",
-      "vodafone"
-     ]
-    },
     {
      "t": 1798392338.337092,
      "k": [
@@ -6144,6 +6129,32 @@
       "redmi",
       "snapdragon",
       "teased"
+     ]
+    },
+    {
+     "t": 1798530455.2120087,
+     "k": [
+      "accountability",
+      "agents",
+      "autonomous",
+      "banking",
+      "flags",
+      "gain",
+      "ground",
+      "rbi",
+      "risks"
+     ]
+    },
+    {
+     "t": 1798530455.2120159,
+     "k": [
+      "accountability",
+      "agents",
+      "autonomous",
+      "banking",
+      "rbi",
+      "risks",
+      "warns"
      ]
     }
    ]
