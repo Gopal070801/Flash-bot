@@ -1855,15 +1855,15 @@
     "91a5d98f6f7bc9a5",
     "c6ce337f04aa3158",
     "6fb29fd9a880a29d",
-    "ef950eb157f2c236"
+    "ef950eb157f2c236",
+    "2396c7373cd6c2fe",
+    "8066c9dab3518dd6",
+    "84318e00a157e04d",
+    "f4a77b7b08eb3086",
+    "bdaf797e23429c18",
+    "473bc24c8179130b"
    ],
    "titles": [
-    "Sreenath Bhasi tests positive for cocaine after Kochi road accident",
-    "King Twitter Review: Fans Hail Shah Rukh Khan Suhana Khan And Aryan Khan In Siddharth Anandâs Film",
-    "Will Ferrell Zac Efron And Priyanka Chopra Jonas Lead Nicholas Stollerâs Wild Comedy Judgment Day",
-    "Vishnu Vishal hopes ‘Irandu Vaanam’earns Rs. 80 crore",
-    "'Love Bite' BO vs 'Train': Santhanam’s film earns Rs. 15.69 crore net",
-    "Vishnu Vishal manifests atleast  ₹80 crore for Irandu Vaanam, so co-star Mamitha Baiju hits  ₹1000 crore in 2026",
     "‘Athimanoharam’ BO Day 1: Mohanlal starrer mints Rs. 9.25 crore",
     "‘Dune: Part Three’ box office collection day 7",
     "Cinema revival: 2026 was box office's best year of the decade",
@@ -2257,124 +2257,15 @@
     "‘Avengers: Doomsday’ crosses Rs 575 crore mark in India",
     "Bridgerton star Simone Ashley sings Bollywood song Jeena Jeena in Jodhpur, explores the city in auto-rickshaw",
     "Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade",
-    "Actor Marlin Southerland passes away at 80"
+    "Actor Marlin Southerland passes away at 80",
+    "'King' box office collection day 5: SRK's film records 61.6% drop on first Monday",
+    "'Harry Potter' TV series brings record audience to HBO",
+    "‘The Only Living Pickpocket In New York’: Read The Screenplay For Noah Segan’s Bite Of A Changing Big Apple",
+    "Timothee celebrates 31st birthday with Kylie- PICS",
+    "Virat-Anushka pose for paparazzi amid privacy row - WATCH",
+    "How ‘The Liberation’ Filmmaker Guy Nattiv Investigated His Grandmother’s Life Inside A Cult"
    ],
    "stories": [
-    {
-     "t": 1798427541.7678921,
-     "k": [
-      "2027",
-      "auteur",
-      "breakouts",
-      "coming",
-      "horror",
-      "indie",
-      "movies",
-      "next",
-      "nightmares",
-      "wave"
-     ]
-    },
-    {
-     "t": 1798427541.7679005,
-     "k": [
-      "2027",
-      "auteur",
-      "awaited",
-      "horror",
-      "lineup",
-      "major",
-      "projects",
-      "releases"
-     ]
-    },
-    {
-     "t": 1798429271.6473885,
-     "k": [
-      "crazy",
-      "credits",
-      "doomsday",
-      "end",
-      "explains",
-      "get",
-      "going",
-      "joe",
-      "russo",
-      "scene",
-      "things"
-     ]
-    },
-    {
-     "t": 1798429271.6473954,
-     "k": [
-      "avengers",
-      "battleworld",
-      "credits",
-      "doomsday",
-      "end",
-      "explains",
-      "joe",
-      "russo",
-      "scene",
-      "tease"
-     ]
-    },
-    {
-     "t": 1798429283.1343427,
-     "k": [
-      "always",
-      "bigg",
-      "boss",
-      "cherish",
-      "finale",
-      "guidance",
-      "khan",
-      "salman",
-      "scoutop",
-      "thanks",
-      "week",
-      "words"
-     ]
-    },
-    {
-     "t": 1798429283.134349,
-     "k": [
-      "bigg",
-      "boss",
-      "finale",
-      "guidance",
-      "khan",
-      "salman",
-      "scoutop",
-      "thanks"
-     ]
-    },
-    {
-     "t": 1798429311.552734,
-     "k": [
-      "anything",
-      "beyond",
-      "can",
-      "film",
-      "imagine",
-      "promises",
-      "team",
-      "varanasi",
-      "you"
-     ]
-    },
-    {
-     "t": 1798429311.5527399,
-     "k": [
-      "babu",
-      "imax",
-      "mahesh",
-      "spectacle",
-      "teased",
-      "theatrical",
-      "varanasi"
-     ]
-    },
     {
      "t": 1798429526.3381462,
      "k": [
@@ -3468,6 +3359,119 @@
       "passes",
       "southerland",
       "veteran"
+     ]
+    },
+    {
+     "t": 1798512917.4777105,
+     "k": [
+      "box",
+      "collection",
+      "day",
+      "drop",
+      "film",
+      "first",
+      "king",
+      "monday",
+      "office",
+      "records",
+      "srk"
+     ]
+    },
+    {
+     "t": 1798512917.4777224,
+     "k": [
+      "352",
+      "box",
+      "collection",
+      "crore",
+      "crosses",
+      "day",
+      "king",
+      "office",
+      "srk",
+      "starrer",
+      "worldwide"
+     ]
+    },
+    {
+     "t": 1798512929.0780106,
+     "k": [
+      "audience",
+      "brings",
+      "harry",
+      "hbo",
+      "potter",
+      "record",
+      "series"
+     ]
+    },
+    {
+     "t": 1798512929.0780203,
+     "k": [
+      "harry",
+      "hbo",
+      "potter",
+      "record",
+      "series",
+      "sets",
+      "viewership"
+     ]
+    },
+    {
+     "t": 1798512956.8361614,
+     "k": [
+      "apple",
+      "big",
+      "bite",
+      "changing",
+      "living",
+      "noah",
+      "only",
+      "pickpocket",
+      "read",
+      "screenplay",
+      "segan",
+      "york"
+     ]
+    },
+    {
+     "t": 1798512956.8361735,
+     "k": [
+      "living",
+      "noah",
+      "only",
+      "pickpocket",
+      "read",
+      "screenplay",
+      "segan",
+      "york"
+     ]
+    },
+    {
+     "t": 1798513018.188943,
+     "k": [
+      "cult",
+      "filmmaker",
+      "grandmother",
+      "guy",
+      "inside",
+      "investigated",
+      "liberation",
+      "life",
+      "nattiv"
+     ]
+    },
+    {
+     "t": 1798513018.1889534,
+     "k": [
+      "cult",
+      "explores",
+      "filmmaker",
+      "grandmother",
+      "guy",
+      "liberation",
+      "life",
+      "nattiv"
      ]
     }
    ]
