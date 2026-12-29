@@ -4680,10 +4680,10 @@
     "636a46460c65c3e5",
     "84b84287527a2264",
     "3e2677a0129258c9",
-    "b04131944f36caa8"
+    "b04131944f36caa8",
+    "deb3a59a46262fb3"
    ],
    "titles": [
-    "JBL Clip 4 returns to its record-low price with 50% off",
     "Apple Watch SE 3 with cellular returns to its record-low $259",
     "Logitech’s G Pro X TKL keyboard hits a record low with $99 off",
     "The Bengaluru app where nothing is for sale",
@@ -5082,35 +5082,10 @@
     "Ultrahuman disables blood oxygen tracking on its Ring Air and Ring Pro over accuracy concerns",
     "I tested a 10MB Chrome alternative that blocks ads and uses less RAM",
     "Google finally pledges to stop Gemini breaking widely used cryptography",
-    "Android’s storage notifications can now double as a checkout for Google One upgrades"
+    "Android’s storage notifications can now double as a checkout for Google One upgrades",
+    "Samsung bets big on AI-powered homes in India: CEO JB Park charts roadmap ahead of CES 2027"
    ],
    "stories": [
-    {
-     "t": 1798392338.337092,
-     "k": [
-      "can",
-      "change",
-      "don",
-      "doxx",
-      "feature",
-      "messaging",
-      "setting",
-      "you",
-      "youtube"
-     ]
-    },
-    {
-     "t": 1798392338.337105,
-     "k": [
-      "can",
-      "expose",
-      "feature",
-      "identity",
-      "messaging",
-      "your",
-      "youtube"
-     ]
-    },
     {
      "t": 1798425836.2496579,
      "k": [
@@ -6168,6 +6143,36 @@
       "rbi",
       "risks",
       "warns"
+     ]
+    },
+    {
+     "t": 1798541823.3379586,
+     "k": [
+      "2027",
+      "ahead",
+      "bets",
+      "big",
+      "ceo",
+      "ces",
+      "charts",
+      "homes",
+      "india",
+      "park",
+      "powered",
+      "roadmap",
+      "samsung"
+     ]
+    },
+    {
+     "t": 1798541823.3379674,
+     "k": [
+      "appliances",
+      "demand",
+      "highlights",
+      "home",
+      "india",
+      "samsung",
+      "strong"
      ]
     }
    ]
