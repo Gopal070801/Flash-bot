@@ -1851,13 +1851,13 @@
     "362a01a07da52852",
     "0e45ff91abd85a5a",
     "d729de905280780c",
-    "85052fbacdf5533b"
+    "85052fbacdf5533b",
+    "91a5d98f6f7bc9a5",
+    "c6ce337f04aa3158",
+    "6fb29fd9a880a29d",
+    "ef950eb157f2c236"
    ],
    "titles": [
-    "Dune 3 North America Box Office: Misses The $100M Mark Despite Scoring 2026’s 6th Biggest Tuesday!",
-    "Athimanoharam Box Office Day 1 Morning Occupancy: Off To A Fantastic Start, Surpassing Drishyam 3 & Thudarum!",
-    "Billu: Khudaya Khair 8K Video Song | Shah Rukh Khan | Irfan Khan, Lara Dutta | Pritam | Gulzaar",
-    "The Hunger Games: Sunrise On The Reaping North America Box Office: Eyes MCU’s First-Ever Film, Iron Man’s $315M+ Domestic Run!",
     "Sreenath Bhasi tests positive for cocaine after Kochi road accident",
     "King Twitter Review: Fans Hail Shah Rukh Khan Suhana Khan And Aryan Khan In Siddharth Anandâs Film",
     "Will Ferrell Zac Efron And Priyanka Chopra Jonas Lead Nicholas Stollerâs Wild Comedy Judgment Day",
@@ -2253,132 +2253,13 @@
     "From Salman Khan's 'it’s done bro' to Sara Ali Khan's ‘teri chachi thodi hai’ to Ravi Kishan's ‘money follows brother’, 2026's viral meme hall of fame",
     "King Box Office Collection Day 4: Shah Rukh Khans Film Crosses Rs 300 Crore Worldwide",
     "New Poster For Sanki Released on Ahan Shettyâs Birthday",
-    "King box office collection day 5: Shah Rukh Khan-Suhana Khan actioner sees 62% Monday dip, collects  ₹14 crore"
+    "King box office collection day 5: Shah Rukh Khan-Suhana Khan actioner sees 62% Monday dip, collects  ₹14 crore",
+    "‘Avengers: Doomsday’ crosses Rs 575 crore mark in India",
+    "Bridgerton star Simone Ashley sings Bollywood song Jeena Jeena in Jodhpur, explores the city in auto-rickshaw",
+    "Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade",
+    "Actor Marlin Southerland passes away at 80"
    ],
    "stories": [
-    {
-     "t": 1798425668.0139954,
-     "k": [
-      "advises",
-      "dhurandhar",
-      "filmmakers",
-      "gopal",
-      "least",
-      "ram",
-      "thrice",
-      "varma",
-      "watch"
-     ]
-    },
-    {
-     "t": 1798425668.0140038,
-     "k": [
-      "dhurandhar",
-      "filmmakers",
-      "gopal",
-      "multiple",
-      "ram",
-      "suggests",
-      "times",
-      "varma",
-      "watch"
-     ]
-    },
-    {
-     "t": 1798425746.7846806,
-     "k": [
-      "around",
-      "daughter",
-      "doesn",
-      "finds",
-      "friends",
-      "him",
-      "imara",
-      "imran",
-      "khan",
-      "lame",
-      "old",
-      "uncool",
-      "very",
-      "want",
-      "year"
-     ]
-    },
-    {
-     "t": 1798425746.7846901,
-     "k": [
-      "daughter",
-      "finds",
-      "him",
-      "imara",
-      "imran",
-      "khan",
-      "old",
-      "talks",
-      "uncool",
-      "year"
-     ]
-    },
-    {
-     "t": 1798427500.8305182,
-     "k": [
-      "acting",
-      "announcing",
-      "away",
-      "career",
-      "david",
-      "didn",
-      "hold",
-      "krumholtz",
-      "life",
-      "plan",
-      "put",
-      "run",
-      "something",
-      "stop",
-      "want"
-     ]
-    },
-    {
-     "t": 1798427500.8305304,
-     "k": [
-      "acting",
-      "biopic",
-      "break",
-      "career",
-      "clarifies",
-      "david",
-      "discusses",
-      "irrelevant",
-      "krumholtz",
-      "paramount",
-      "sports"
-     ]
-    },
-    {
-     "t": 1798427513.299644,
-     "k": [
-      "box",
-      "doomsday",
-      "king",
-      "office",
-      "opens",
-      "tops"
-     ]
-    },
-    {
-     "t": 1798427513.2996516,
-     "k": [
-      "118",
-      "box",
-      "doomsday",
-      "earnings",
-      "marvel",
-      "million",
-      "office",
-      "rules"
-     ]
-    },
     {
      "t": 1798427541.7678921,
      "k": [
@@ -3487,6 +3368,106 @@
       "shah",
       "starrer",
       "worldwide"
+     ]
+    },
+    {
+     "t": 1798512021.5995853,
+     "k": [
+      "575",
+      "avengers",
+      "crore",
+      "crosses",
+      "doomsday",
+      "india",
+      "mark"
+     ]
+    },
+    {
+     "t": 1798512021.5995936,
+     "k": [
+      "575",
+      "avengers",
+      "crore",
+      "crosses",
+      "doomsday",
+      "india",
+      "mark"
+     ]
+    },
+    {
+     "t": 1798512030.3053076,
+     "k": [
+      "ashley",
+      "auto",
+      "bollywood",
+      "bridgerton",
+      "city",
+      "explores",
+      "jeena",
+      "jodhpur",
+      "rickshaw",
+      "simone",
+      "sings",
+      "song",
+      "star"
+     ]
+    },
+    {
+     "t": 1798512030.3053162,
+     "k": [
+      "ashley",
+      "aslam",
+      "atif",
+      "bridgerton",
+      "jeena",
+      "jodhpur",
+      "simone",
+      "sings",
+      "star"
+     ]
+    },
+    {
+     "t": 1798512108.5430193,
+     "k": [
+      "decade",
+      "deutchman",
+      "exit",
+      "jeff",
+      "nearly",
+      "neon",
+      "studio"
+     ]
+    },
+    {
+     "t": 1798512108.5430276,
+     "k": [
+      "depart",
+      "deutchman",
+      "jeff",
+      "neon",
+      "ten",
+      "years"
+     ]
+    },
+    {
+     "t": 1798512176.1478202,
+     "k": [
+      "actor",
+      "away",
+      "marlin",
+      "passes",
+      "southerland"
+     ]
+    },
+    {
+     "t": 1798512176.1478274,
+     "k": [
+      "actor",
+      "away",
+      "marlin",
+      "passes",
+      "southerland",
+      "veteran"
      ]
     }
    ]
@@ -4634,22 +4615,22 @@
     "932cdd7857606aba",
     "df8c5ef23fe4c7e0",
     "ffca1c17f5011f42",
-    "f0c39de5fdd3290c"
+    "f0c39de5fdd3290c",
+    "2b2195e6c42a6e5e",
+    "dc33f40730ab038d",
+    "ea0e86a5c0491647",
+    "a0d6833cfd31cf7b",
+    "0bf3dbcc147f985e",
+    "f6c0f1ee01fc4f5f",
+    "bcdfed64b84750bf",
+    "90992046b94e0b06",
+    "8491150b88461a26",
+    "5ded25cbc26e5819",
+    "2aab5c6a6722d06b",
+    "390080017847910a",
+    "422305e841d1bfda"
    ],
    "titles": [
-    "FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents",
-    "Anthropic launches Claude 5.6 models with tighter safeguards",
-    "AI poses harder-to-predict risks for insurers in 2027",
-    "Why the difference between Ethernet cable types and categories matter",
-    "Apple's latest OS updates fix security flaw that 'may have been exploited'",
-    "What to know about an AI model that veered from directions to create an agent wedding",
-    "Meta's $16.8 billion settlement spurs scramble to ensure money helps teens",
-    "Bungie Wants Destiny Players to Have a ‘Forever Home’ Beyond Destiny 2",
-    "Singapore appoints inspector to probe Megaspeed in Nvidia chip scandal",
-    "Nvidia scandal propels Congress to crack down on chip exports",
-    "Samsung unveils 2027 soundbar lineup ahead of CES",
-    "HP is nerfing battery life on some Chromebooks as it screens hardware for a dangerous flaw",
-    "Back up your Arc browser data now before tomorrow’s shutdown locks you out",
     "AT&T, T-Mobile, and Verizon pick their first satellite partner to fight dead zones",
     "Anthropic updates Claude's rules to better police AI",
     "Samsung announces Exynos 2700: Here’s what the chip expected in the Galaxy S27 brings",
@@ -5036,111 +5017,22 @@
     "Samsung Galaxy Buds Active may arrive without wireless charging support",
     "The pros and cons of enabling XMP or EXPO on your RAM",
     "The Apple Watch Series 12 is back to its best price ahead of the new year",
-    "CERT-In warns of Apple vulnerability for second time in a week"
+    "CERT-In warns of Apple vulnerability for second time in a week",
+    "What’s new in Android’s December 2026 Google System Updates",
+    "What actually happens when an EV runs out of battery power while you're driving?",
+    "UK watchdog tells consumers not to share bank details with AI agents",
+    "Moto Razr Flex 27 teaser takes a jab at the iPhone Duo with a giant apple",
+    "ChatGPT could take its Spotify integration a step further with full music playback",
+    "One UI 9.5 could let you trace your photos’ history from the moment they’re taken",
+    "AYANEO’s spiritual Xperia Play successor opens Kickstarter pledges next month",
+    "Samsung’s latest 200MP camera sensor is 40% larger than the one in the Galaxy S26 Ultra",
+    "There's a good reason why USBs have decimal point formats",
+    "Claude’s desktop app had a hidden tool capable of collecting extensive details about your PC",
+    "The simple way to stop videos from automatically playing in any browser",
+    "Galaxy Z Fold 9 seems likely to revive S Pen support, Samsung app hints",
+    "GTA 6’s Unreleased Reduce Vignette Setting Revealed, Coming in Future Update"
    ],
    "stories": [
-    {
-     "t": 1798373409.0430737,
-     "k": [
-      "became",
-      "china",
-      "evs",
-      "existential",
-      "threat"
-     ]
-    },
-    {
-     "t": 1798373409.0430818,
-     "k": [
-      "became",
-      "china",
-      "electric",
-      "global",
-      "leader",
-      "vehicles"
-     ]
-    },
-    {
-     "t": 1798377919.643205,
-     "k": [
-      "break",
-      "chats",
-      "could",
-      "future",
-      "hackers",
-      "here",
-      "messaging",
-      "meta",
-      "plan",
-      "private",
-      "quantum",
-      "safe",
-      "whatsapp",
-      "your"
-     ]
-    },
-    {
-     "t": 1798377919.6432152,
-     "k": [
-      "chats",
-      "encryption",
-      "future",
-      "post",
-      "private",
-      "protect",
-      "quantum",
-      "rolls",
-      "threats",
-      "whatsapp"
-     ]
-    },
-    {
-     "t": 1798379713.4228554,
-     "k": [
-      "android",
-      "glasses",
-      "headsets"
-     ]
-    },
-    {
-     "t": 1798379713.422864,
-     "k": [
-      "android",
-      "audio",
-      "frames",
-      "glasses",
-      "google",
-      "headsets",
-      "platform",
-      "powers",
-      "wired"
-     ]
-    },
-    {
-     "t": 1798380623.3118036,
-     "k": [
-      "actually",
-      "both",
-      "chatgpt",
-      "claude",
-      "here",
-      "should",
-      "use",
-      "you"
-     ]
-    },
-    {
-     "t": 1798380623.311813,
-     "k": [
-      "better",
-      "both",
-      "chatbots",
-      "chatgpt",
-      "claude",
-      "loyalty",
-      "using"
-     ]
-    },
     {
      "t": 1798382404.48788,
      "k": [
@@ -6105,6 +5997,106 @@
       "high",
       "issues",
       "severity"
+     ]
+    },
+    {
+     "t": 1798512245.037448,
+     "k": [
+      "2026",
+      "android",
+      "december",
+      "google",
+      "system",
+      "updates"
+     ]
+    },
+    {
+     "t": 1798512245.0374563,
+     "k": [
+      "2026",
+      "bring",
+      "december",
+      "features",
+      "google",
+      "play",
+      "services",
+      "store",
+      "system",
+      "updates"
+     ]
+    },
+    {
+     "t": 1798512262.1951141,
+     "k": [
+      "200mp",
+      "camera",
+      "galaxy",
+      "larger",
+      "latest",
+      "s26",
+      "samsung",
+      "sensor",
+      "ultra"
+     ]
+    },
+    {
+     "t": 1798512262.1951225,
+     "k": [
+      "200mp",
+      "camera",
+      "hpu",
+      "isocell",
+      "samsung",
+      "sensor",
+      "unveils"
+     ]
+    },
+    {
+     "t": 1798512331.9923346,
+     "k": [
+      "decimal",
+      "formats",
+      "good",
+      "point",
+      "reason",
+      "there",
+      "usbs"
+     ]
+    },
+    {
+     "t": 1798512331.9923422,
+     "k": [
+      "decimal",
+      "points",
+      "usb",
+      "use",
+      "versions"
+     ]
+    },
+    {
+     "t": 1798512396.1562324,
+     "k": [
+      "coming",
+      "future",
+      "gta",
+      "reduce",
+      "revealed",
+      "setting",
+      "unreleased",
+      "update",
+      "vignette"
+     ]
+    },
+    {
+     "t": 1798512396.1562405,
+     "k": [
+      "future",
+      "get",
+      "gta",
+      "reduce",
+      "setting",
+      "update",
+      "vignette"
      ]
     }
    ]
