@@ -4912,10 +4912,10 @@
     "b1c675b276e61860",
     "4deb147e1b2ae289",
     "80e64ade1d38b5f1",
-    "7a1743ef82589ca5"
+    "7a1743ef82589ca5",
+    "cefe7bf109d6bd4d"
    ],
    "titles": [
-    "Gemini and Claude are chipping away at ChatGPT’s lead",
     "Netflix just dropped an action-packed trailer for season two of 3 Body Problem",
     "Samsung Wallet is working on a glass-like redesign with a new search button",
     "YouTube Music rolling out fullscreen cover art, Library pinning",
@@ -5314,36 +5314,10 @@
     "If Congress wants to take on tech in 2027, it has plenty of homework to copy",
     "Zenless Zone Zero 3.5 Livestream Codes — 300 Free Polychromes",
     "iPhone 18 Pro, foldable iPhone Duo get massive price cuts at Vijay Sales Apple Days sale: Check bank offers and savings",
-    "Will Face ID ever be available on Mac? (And why it isn't already)"
+    "Will Face ID ever be available on Mac? (And why it isn't already)",
+    "SwitchBot’s new AI Art Frame made me rethink color E Ink"
    ],
    "stories": [
-    {
-     "t": 1798470631.5867968,
-     "k": [
-      "andhra",
-      "boost",
-      "innovation",
-      "labs",
-      "living",
-      "naidu",
-      "skills",
-      "tech",
-      "unveils"
-     ]
-    },
-    {
-     "t": 1798470631.5868058,
-     "k": [
-      "andhra",
-      "chandrababu",
-      "labs",
-      "living",
-      "naidu",
-      "platform",
-      "pradesh",
-      "unveils"
-     ]
-    },
     {
      "t": 1798473354.0114546,
      "k": [
@@ -6404,6 +6378,31 @@
       "messaging",
       "rules",
       "sim"
+     ]
+    },
+    {
+     "t": 1798639935.242249,
+     "k": [
+      "art",
+      "color",
+      "frame",
+      "ink",
+      "made",
+      "rethink",
+      "switchbot"
+     ]
+    },
+    {
+     "t": 1798639935.242257,
+     "k": [
+      "169",
+      "art",
+      "color",
+      "frame",
+      "ink",
+      "launches",
+      "priced",
+      "switchbot"
      ]
     }
    ]
