@@ -1982,10 +1982,10 @@
     "36217cd33c394bfa",
     "4695a5c2bb21b528",
     "fa3418132eb87207",
-    "dc47b36ded09fff1"
+    "dc47b36ded09fff1",
+    "c7334f420a92c19b"
    ],
    "titles": [
-    "'Eetha' box office collections day 22 vs 'Gunmaaster G9' day 29",
     "'Mayan' OTT: When and where to watch Jayasurya starrer",
     "'This time, we did it right': JK Rowling shades OG Harry Potter film series as HBO reboot show, fans livid",
     "Ranveer Allahbadia surprises Juhi Bhatt with second proposal",
@@ -2384,36 +2384,10 @@
     "Did You Know? Rishab Shetty’s 'Kirik Party' completed 365-day run",
     "Prepare yourself. #PanicCarefully Panic Carefully - in theaters and IMAX April 9, 2027.",
     "Family Pack Students Meet LIVE | MITS College | Sree Vishnu | Sakkshi Mhadolkar | Ram Abbaraju",
-    "Hero Sree Vishnu Speech at Family Pack Students Meet | Sakkshi Mhadolkar | Ram Abbaraju"
+    "Hero Sree Vishnu Speech at Family Pack Students Meet | Sakkshi Mhadolkar | Ram Abbaraju",
+    "Circle Poster: Kangana Ranaut and R. Madhavan reunite after decade; film to release on Jan 29"
    ],
    "stories": [
-    {
-     "t": 1798524702.6019516,
-     "k": [
-      "accept",
-      "death",
-      "emotional",
-      "final",
-      "moments",
-      "mother",
-      "pritam",
-      "recalls",
-      "struggling",
-      "tribute"
-     ]
-    },
-    {
-     "t": 1798524702.6019614,
-     "k": [
-      "composer",
-      "death",
-      "emotional",
-      "mother",
-      "pritam",
-      "shares",
-      "tribute"
-     ]
-    },
     {
      "t": 1798525588.3247428,
      "k": [
@@ -3609,6 +3583,35 @@
       "run",
       "shetty",
       "theatres"
+     ]
+    },
+    {
+     "t": 1798611929.9518032,
+     "k": [
+      "circle",
+      "decade",
+      "film",
+      "jan",
+      "kangana",
+      "madhavan",
+      "poster",
+      "ranaut",
+      "release",
+      "reunite"
+     ]
+    },
+    {
+     "t": 1798611929.9518142,
+     "k": [
+      "circle",
+      "date",
+      "first",
+      "kangana",
+      "madhavan",
+      "poster",
+      "ranaut",
+      "release",
+      "reunite"
      ]
     }
    ]
@@ -4866,10 +4869,10 @@
     "fe76c4d4afc7ed29",
     "81652a21748bb6cf",
     "a2e290f8ba98746b",
-    "1502a675260e5060"
+    "1502a675260e5060",
+    "055b8ee71a61e2d5"
    ],
    "titles": [
-    "Ronnie Screwvala on AI, Careers &amp; upGrad’s ₹38 Crore Bet on Lymph Labs | Tech Pulse",
     "ColorOS 17 brings AI Link Scam Protection, Color Pallete in Photos, Manus AI Agent Mode and more with December update",
     "YouTube users are pushing back against yet another wave of desktop and mobile UI changes",
     "Destroy Planets for Powers Codes (December 2026)",
@@ -5268,35 +5271,10 @@
     "Deadlock Makes Steam’s Most Played Games of 2026 List Despite Still Being Invite-Only",
     "Pixel 11 users are still struggling with a scrolling bug that Google acknowledged months ago",
     "Not just Android 18: Google brings quantum-resistant encryption to Android 12+ phones as well",
-    "Google says hacker accessed code from two AI models"
+    "Google says hacker accessed code from two AI models",
+    "Xbox Players Are Losing These Iconic Games Before 2026 Ends"
    ],
    "stories": [
-    {
-     "t": 1798458025.302957,
-     "k": [
-      "continued",
-      "down",
-      "gta",
-      "original",
-      "port",
-      "project",
-      "returns",
-      "shut",
-      "unofficial",
-      "vodka"
-     ]
-    },
-    {
-     "t": 1798458025.3029656,
-     "k": [
-      "continued",
-      "gta",
-      "port",
-      "returns",
-      "unofficial",
-      "vodka"
-     ]
-    },
     {
      "t": 1798459031.268236,
      "k": [
@@ -6357,6 +6335,34 @@
       "only",
       "played",
       "steam"
+     ]
+    },
+    {
+     "t": 1798611949.1161063,
+     "k": [
+      "2026",
+      "before",
+      "ends",
+      "games",
+      "iconic",
+      "losing",
+      "players",
+      "these",
+      "xbox"
+     ]
+    },
+    {
+     "t": 1798611949.1161165,
+     "k": [
+      "2026",
+      "december",
+      "digital",
+      "dlc",
+      "games",
+      "packs",
+      "removes",
+      "store",
+      "xbox"
      ]
     }
    ]
