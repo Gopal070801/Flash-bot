@@ -4891,10 +4891,10 @@
     "12b5f777ed8614b6",
     "31dd3f623d50033d",
     "d9f865452ac552c2",
-    "9ec27ef51ac84253"
+    "9ec27ef51ac84253",
+    "4c96807eb547fe9d"
    ],
    "titles": [
-    "Kindle’s Android app gets spoiler-free Recaps and a new reading assistant",
     "Tech's biggest winners of 2026",
     "Roku is pushing Fox streaming apps hard on home screen after $22 billion acquistion",
     "Aether wants to bring Android apps to Macs without relying on emulators",
@@ -5293,35 +5293,10 @@
     "Gemini Live could soon let you control Android apps in real time with your voice",
     "Jio Financial Services reports cyber incident at payments bank unit",
     "T-Mobile opens its Starlink-powered satellite service to all customers in storm-hit areas",
-    "DroidDeck quietly became the easiest way to find and install Android ports of PC games"
+    "DroidDeck quietly became the easiest way to find and install Android ports of PC games",
+    "India clears Starlink, Jio and OneWeb for satellite internet services, but spectrum approval is still pending"
    ],
    "stories": [
-    {
-     "t": 1798459835.5211196,
-     "k": [
-      "almost",
-      "android",
-      "around",
-      "best",
-      "pixel",
-      "tag",
-      "tracker"
-     ]
-    },
-    {
-     "t": 1798459835.5211265,
-     "k": [
-      "bluetooth",
-      "channel",
-      "google",
-      "launched",
-      "pixel",
-      "sounding",
-      "support",
-      "tag",
-      "uwb"
-     ]
-    },
     {
      "t": 1798461621.4086876,
      "k": [
@@ -6379,6 +6354,36 @@
       "jio",
       "payments",
       "reported"
+     ]
+    },
+    {
+     "t": 1798622241.3530583,
+     "k": [
+      "approval",
+      "but",
+      "clears",
+      "india",
+      "internet",
+      "jio",
+      "oneweb",
+      "pending",
+      "satellite",
+      "services",
+      "spectrum",
+      "starlink",
+      "still"
+     ]
+    },
+    {
+     "t": 1798622241.3530667,
+     "k": [
+      "get",
+      "india",
+      "jio",
+      "licences",
+      "oneweb",
+      "satellite",
+      "starlink"
      ]
     }
    ]
