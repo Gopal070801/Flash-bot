@@ -4894,10 +4894,10 @@
     "31dd3f623d50033d",
     "d9f865452ac552c2",
     "9ec27ef51ac84253",
-    "4c96807eb547fe9d"
+    "4c96807eb547fe9d",
+    "f800d7fdf05487f9"
    ],
    "titles": [
-    "Tech's biggest winners of 2026",
     "Roku is pushing Fox streaming apps hard on home screen after $22 billion acquistion",
     "Aether wants to bring Android apps to Macs without relying on emulators",
     "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
@@ -5296,37 +5296,10 @@
     "Jio Financial Services reports cyber incident at payments bank unit",
     "T-Mobile opens its Starlink-powered satellite service to all customers in storm-hit areas",
     "DroidDeck quietly became the easiest way to find and install Android ports of PC games",
-    "India clears Starlink, Jio and OneWeb for satellite internet services, but spectrum approval is still pending"
+    "India clears Starlink, Jio and OneWeb for satellite internet services, but spectrum approval is still pending",
+    "Govt bars sensitive data uploads to unapproved AI platforms, permits indigenous models on secure networks: MeitY"
    ],
    "stories": [
-    {
-     "t": 1798461621.4086876,
-     "k": [
-      "collection",
-      "data",
-      "expands",
-      "may",
-      "playstation",
-      "privacy",
-      "problem",
-      "sony",
-      "users"
-     ]
-    },
-    {
-     "t": 1798461621.4086986,
-     "k": [
-      "data",
-      "include",
-      "player",
-      "playstation",
-      "policy",
-      "privacy",
-      "sony",
-      "training",
-      "updates"
-     ]
-    },
     {
      "t": 1798461627.6354146,
      "k": [
@@ -6387,6 +6360,36 @@
       "satellite",
       "starlink"
      ]
+    },
+    {
+     "t": 1798624514.6966615,
+     "k": [
+      "bars",
+      "data",
+      "govt",
+      "indigenous",
+      "meity",
+      "models",
+      "networks",
+      "permits",
+      "platforms",
+      "secure",
+      "sensitive",
+      "unapproved",
+      "uploads"
+     ]
+    },
+    {
+     "t": 1798624514.6966693,
+     "k": [
+      "data",
+      "external",
+      "government",
+      "platforms",
+      "restricts",
+      "sensitive",
+      "uploads"
+     ]
     }
    ]
   },
@@ -7348,10 +7351,10 @@
     "cadf733472c2b5ff",
     "188c1223cbb372df",
     "89475eaebd1d6756",
-    "eeb6cbbc8417de82"
+    "eeb6cbbc8417de82",
+    "e3d2132efadade38"
    ],
    "titles": [
-    "Siddharth Joon out for golden duck day after Rs. 19.75 crore sale at IPL Auction 2027",
     "Siddharth Joon out for golden duck day after Rs. 19.75 crore sale at IPL Auction 2027",
     "Ireland to host India after 21 years for multi-format women’s series",
     "Indian cricket belongs to its fans. So why are they treated as an afterthought?",
@@ -7750,44 +7753,10 @@
     "IND-W vs SA-W: Marizanne Kapp punishes India’s early mistakes, helps South Africa to 29-run win",
     "Former Indian international umpire Shyam Kumar Bansal, who officiated 2001 Eden Gardens Test, dies at 86",
     "IND-W vs SA-W: Smriti Mandhana flags fielding lapses after India’s T20I loss to South Africa",
-    "IND-W vs SA-W, 2nd T20I Highlights: South Africa beats India by 29 runs to level series 1-1"
+    "IND-W vs SA-W, 2nd T20I Highlights: South Africa beats India by 29 runs to level series 1-1",
+    "WTC final race heats up as Australia falter, India hopes hang by a thread; South Africa, New Zealand in pole position"
    ],
    "stories": [
-    {
-     "t": 1798260129.9742692,
-     "k": [
-      "against",
-      "ahead",
-      "alarm",
-      "australia",
-      "batting",
-      "bell",
-      "citing",
-      "clarke",
-      "india",
-      "michael",
-      "rings",
-      "spin",
-      "tour",
-      "woes"
-     ]
-    },
-    {
-     "t": 1798260129.9742787,
-     "k": [
-      "against",
-      "ahead",
-      "australia",
-      "batting",
-      "clarke",
-      "india",
-      "michael",
-      "spin",
-      "struggles",
-      "tour",
-      "warns"
-     ]
-    },
     {
      "t": 1798269946.9204412,
      "k": [
@@ -8954,6 +8923,42 @@
       "india",
       "run",
       "south"
+     ]
+    },
+    {
+     "t": 1798624526.8454964,
+     "k": [
+      "africa",
+      "australia",
+      "falter",
+      "final",
+      "hang",
+      "heats",
+      "hopes",
+      "india",
+      "pole",
+      "position",
+      "race",
+      "south",
+      "thread",
+      "wtc",
+      "zealand"
+     ]
+    },
+    {
+     "t": 1798624526.8455043,
+     "k": [
+      "africa",
+      "final",
+      "hang",
+      "hopes",
+      "india",
+      "lead",
+      "race",
+      "south",
+      "thread",
+      "wtc",
+      "zealand"
      ]
     }
    ]
