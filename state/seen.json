@@ -4925,11 +4925,11 @@
     "9b3d63b54af32933",
     "f0533d8c688c7f33",
     "06ff0d31a5d4791f",
-    "e933cd599d9e1cde"
+    "e933cd599d9e1cde",
+    "e27785408a093f7d",
+    "2a233abd3ca995c6"
    ],
    "titles": [
-    "Give your new TV better sound with $100 off the TCL Q65H soundbar",
-    "That AI wearable you don't like just got worse (again)",
     "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
     "Garmin’s AMOLED Forerunner 265 running watch is 33% off",
     "This $99 'phone' comes with six apps and lets you vibe code the rest",
@@ -5327,35 +5327,11 @@
     "Three of Garmin’s best budget watches are still $50 off this week",
     "Roblox +1 Heat a Knife Codes (December 2026)",
     "Run a Paris Cafe Codes (December 2026)",
-    "Pixel Quick Settings bug keeps hiding the mobile data tile despite Google marking it as fixed"
+    "Pixel Quick Settings bug keeps hiding the mobile data tile despite Google marking it as fixed",
+    "PlayStation Plus Monthly Games for January 2027 Revealed",
+    "Samsung Galaxy S28 Ultra gets a ‘major’ telephoto camera upgrade, report"
    ],
    "stories": [
-    {
-     "t": 1798512245.037448,
-     "k": [
-      "2026",
-      "android",
-      "december",
-      "google",
-      "system",
-      "updates"
-     ]
-    },
-    {
-     "t": 1798512245.0374563,
-     "k": [
-      "2026",
-      "bring",
-      "december",
-      "features",
-      "google",
-      "play",
-      "services",
-      "store",
-      "system",
-      "updates"
-     ]
-    },
     {
      "t": 1798512262.1951141,
      "k": [
@@ -6416,6 +6392,30 @@
       "quantum",
       "security",
       "updates"
+     ]
+    },
+    {
+     "t": 1798650618.9975595,
+     "k": [
+      "2027",
+      "games",
+      "january",
+      "monthly",
+      "playstation",
+      "plus",
+      "revealed"
+     ]
+    },
+    {
+     "t": 1798650618.9975693,
+     "k": [
+      "2027",
+      "announced",
+      "games",
+      "january",
+      "monthly",
+      "playstation",
+      "plus"
      ]
     }
    ]
