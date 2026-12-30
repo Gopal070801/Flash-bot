@@ -4918,11 +4918,11 @@
     "cefe7bf109d6bd4d",
     "c7e3562cbf67a776",
     "6bd561a57b1e1fc0",
-    "cbb9f8e25f6fdb74"
+    "cbb9f8e25f6fdb74",
+    "41f4a66d4985f9c0",
+    "8a2e0dd98f76b93a"
    ],
    "titles": [
-    "Which Android streaming box is the most similar to the Apple TV 4K?",
-    "Gemini is creeping some users out by responding with gibberish sounds",
     "[Infographic] From Smart TV to AI Screens: Samsung Opens a New Chapter for Television",
     "Pixel 11 Pro extended look: Patience somewhat pays off if you want a samey Pixel [Video]",
     "Samsung’s new stove will watch your pot so it doesn’t boil over",
@@ -5320,64 +5320,11 @@
     "SwitchBot’s new AI Art Frame made me rethink color E Ink",
     "We got six Galaxy S27 AI tools to appear on our Galaxy S26 Ultra, and three already work",
     "Google cyberattack: Gemini 4 Hydrogen, Gemini 4 Carbon AI code stolen in hack; why are experts alarmed?",
-    "Google’s Gemini AI code breach is being investigated by the FBI"
+    "Google’s Gemini AI code breach is being investigated by the FBI",
+    "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+    "Google is updating devices as far back as Android 12 to improve security"
    ],
    "stories": [
-    {
-     "t": 1798473354.0114546,
-     "k": [
-      "250",
-      "4gb",
-      "goes",
-      "headphone",
-      "jack",
-      "nothing",
-      "official",
-      "phone",
-      "ram"
-     ]
-    },
-    {
-     "t": 1798473354.0114665,
-     "k": [
-      "4gb",
-      "999",
-      "headphone",
-      "india",
-      "inr",
-      "jack",
-      "launched",
-      "nothing",
-      "phone",
-      "ram"
-     ]
-    },
-    {
-     "t": 1798478723.6273289,
-     "k": [
-      "apple",
-      "cert",
-      "second",
-      "time",
-      "vulnerability",
-      "warns",
-      "week"
-     ]
-    },
-    {
-     "t": 1798478723.62734,
-     "k": [
-      "active",
-      "advisory",
-      "apple",
-      "cert",
-      "devices",
-      "exploits",
-      "high",
-      "issues",
-      "severity"
-     ]
-    },
     {
      "t": 1798512245.037448,
      "k": [
@@ -6408,6 +6355,62 @@
       "launches",
       "priced",
       "switchbot"
+     ]
+    },
+    {
+     "t": 1798644322.8546586,
+     "k": [
+      "add",
+      "child",
+      "limit",
+      "minute",
+      "part",
+      "safety",
+      "settlement",
+      "snapchat",
+      "teens",
+      "time"
+     ]
+    },
+    {
+     "t": 1798644322.8546693,
+     "k": [
+      "following",
+      "introduce",
+      "limits",
+      "minute",
+      "safety",
+      "settlement",
+      "snapchat",
+      "teen",
+      "time"
+     ]
+    },
+    {
+     "t": 1798644330.7554398,
+     "k": [
+      "android",
+      "back",
+      "devices",
+      "far",
+      "google",
+      "improve",
+      "security",
+      "updating"
+     ]
+    },
+    {
+     "t": 1798644330.7554495,
+     "k": [
+      "android",
+      "brings",
+      "devices",
+      "google",
+      "newer",
+      "post",
+      "quantum",
+      "security",
+      "updates"
      ]
     }
    ]
