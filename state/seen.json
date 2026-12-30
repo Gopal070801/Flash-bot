@@ -4923,11 +4923,11 @@
     "8a2e0dd98f76b93a",
     "e470b70e0826ed44",
     "9b3d63b54af32933",
-    "f0533d8c688c7f33"
+    "f0533d8c688c7f33",
+    "06ff0d31a5d4791f",
+    "e933cd599d9e1cde"
    ],
    "titles": [
-    "Deals: Best Buy Last-Minute flash sale w/ same day pickup, Galaxy Watch 9 up to $132 off, more",
-    "Motorola’s next Moto G could ditch one of the lineup’s most distinctive design elements",
     "Give your new TV better sound with $100 off the TCL Q65H soundbar",
     "That AI wearable you don't like just got worse (again)",
     "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
@@ -5325,7 +5325,9 @@
     "Google is updating devices as far back as Android 12 to improve security",
     "Why some of your sent emails keep going to spam",
     "Three of Garmin’s best budget watches are still $50 off this week",
-    "Roblox +1 Heat a Knife Codes (December 2026)"
+    "Roblox +1 Heat a Knife Codes (December 2026)",
+    "Run a Paris Cafe Codes (December 2026)",
+    "Pixel Quick Settings bug keeps hiding the mobile data tile despite Google marking it as fixed"
    ],
    "stories": [
     {
@@ -7388,10 +7390,10 @@
     "7f1618aac66833ab",
     "37f6c3a0d17b64de",
     "d5b05d7ec7a73d7f",
-    "5f76cb8139ad1e91"
+    "5f76cb8139ad1e91",
+    "df9074015cb391dc"
    ],
    "titles": [
-    "Vikalp Tiwari: At 17, a record-breaking captain takes his next big step with Rajasthan Royals",
     "SRH Probable Playing XII: How might Sunrisers Hyderabad line up after IPL 2027 auction?",
     "Harmanpreet Kaur, the storm that arrives on her own schedule",
     "‘The objective should not simply be to introduce another trophy’: Mithali Raj on women’s WTC possibilities",
@@ -7790,39 +7792,10 @@
     "Ajit Agarkar's big 2027 wish for India: 5-0 Border-Gavaskar Trophy whitewash against Australia",
     "SA bowl first in T20I series decider; India unchanged",
     "IND-W vs SA-W, 3rd T20I Live Score: South Africa wins toss and opts to bowl against India",
-    "Brook, Pant, and their parallel batting universe"
+    "Brook, Pant, and their parallel batting universe",
+    "Steely Naman Dhir holds promise in India’s World Cup search"
    ],
    "stories": [
-    {
-     "t": 1798297826.118149,
-     "k": [
-      "dilemma",
-      "end",
-      "fair",
-      "idea",
-      "india",
-      "injury",
-      "mcg",
-      "mitchell",
-      "opens",
-      "series",
-      "starc",
-      "test"
-     ]
-    },
-    {
-     "t": 1798297826.1181607,
-     "k": [
-      "due",
-      "hamstring",
-      "injury",
-      "mitchell",
-      "starc",
-      "sydney",
-      "test",
-      "uncertain"
-     ]
-    },
     {
      "t": 1798300542.13072,
      "k": [
@@ -8981,6 +8954,35 @@
       "other",
       "reveal",
       "wishes"
+     ]
+    },
+    {
+     "t": 1798649722.7218268,
+     "k": [
+      "cup",
+      "dhir",
+      "holds",
+      "india",
+      "naman",
+      "promise",
+      "search",
+      "steely",
+      "world"
+     ]
+    },
+    {
+     "t": 1798649722.721835,
+     "k": [
+      "aims",
+      "cement",
+      "dhir",
+      "finisher",
+      "naman",
+      "odi",
+      "role",
+      "series",
+      "upcoming",
+      "zimbabwe"
      ]
     }
    ]
