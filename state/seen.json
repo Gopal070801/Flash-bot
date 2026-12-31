@@ -5039,11 +5039,11 @@
     "458eb2c01b5999a1",
     "30bbba0ce35d1fe2",
     "f457474579d2ae3d",
-    "b1bbbc0f859862a0"
+    "b1bbbc0f859862a0",
+    "df54759295f01510",
+    "740b2f0462c8b116"
    ],
    "titles": [
-    "Google Pixel 11 series prices hiked by up to  ₹15,000 in India: Check new rates from January 1",
-    "GIGABYTE launches anime-inspired AORUS ARI motherboards and RTX 5060 graphics card in India",
     "Vivo reportedly developing a smartphone with a 15,000mAh battery for 2027",
     "Meta ordered to stop selling smart glasses in the Netherlands",
     "Meta employees knew AI answers might ‘drive traffic away from publishers’",
@@ -5441,38 +5441,11 @@
     "Vivo T6 Lite to launch in India on January 5 with 120Hz display, 50MP camera",
     "Google, Meta and TikTok fail to block California social media law intended to protect kids",
     "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
-    "Dutch banks face big increase in cyber incidents, central bank says"
+    "Dutch banks face big increase in cyber incidents, central bank says",
+    "2026: a year in art on The Verge",
+    "Google picked the wrong year to try premium laptops again"
    ],
    "stories": [
-    {
-     "t": 1798557036.9775982,
-     "k": [
-      "apps",
-      "chat",
-      "europe",
-      "india",
-      "interoperability",
-      "introduced",
-      "meta",
-      "people",
-      "rival",
-      "users",
-      "wants",
-      "whatsapp"
-     ]
-    },
-    {
-     "t": 1798557036.9776103,
-     "k": [
-      "apps",
-      "india",
-      "interoperability",
-      "mandatory",
-      "pushes",
-      "rival",
-      "whatsapp"
-     ]
-    },
     {
      "t": 1798560615.3615842,
      "k": [
@@ -6542,6 +6515,30 @@
       "launch",
       "lite",
       "vivo"
+     ]
+    },
+    {
+     "t": 1798722617.4559157,
+     "k": [
+      "again",
+      "google",
+      "laptops",
+      "picked",
+      "premium",
+      "try",
+      "wrong",
+      "year"
+     ]
+    },
+    {
+     "t": 1798722617.4559286,
+     "k": [
+      "compete",
+      "google",
+      "googlebook",
+      "platform",
+      "premium",
+      "struggles"
      ]
     }
    ]
