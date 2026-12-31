@@ -2024,14 +2024,14 @@
     "965c38a4d30552d9",
     "182b1c26b19410f3",
     "5b4f38eeaa3737c4",
-    "d5585fffe48f149c"
+    "d5585fffe48f149c",
+    "2ec16cb5c995daf8",
+    "7e7a1855bac76eea",
+    "a9124a619da75a6d",
+    "3b8c36367cd8106f",
+    "99934550257c98e4"
    ],
    "titles": [
-    "Arya unveils Jani Master’s first look from acting debut ‘Birla Bose’",
-    "King Box Office Day 3 Advance Booking & Prediction: 5.01 Lakh Tickets Sold, Set For A 30 Crore+ Saturday!",
-    "Jumanji: Open World North America Box Office: Dwayne Johnson’s Film Beats The Next Level With Record Christmas Eve Preview Total!",
-    "Anubhav Sinha hits out amid Naseeruddin Shah controversy",
-    "After receiving criticism for her performance in The Royals, Bhumi Pednekar says exiting season 2 was the right thing to do",
     "Call Me Bae’s Lisa Mishra says Ananya Panday doesn’t get enough credit for her intelligence",
     "Salman Khan’s Monster to clash with Akshay Kumar’s Samuk at the box office",
     "SCOOP: Aryan Khan conceptualized and co-directed his King cameo with Siddharth Anand and Shah Rukh Khan",
@@ -2426,131 +2426,14 @@
     "Salman Khan has not paid for Dinesh Shailendra’s treatment",
     "John Abraham says many actors do social work and then 'scream about it' to get brownie points: 'Do it quietly, don't tell your publicist'",
     "Lisa Mishra on multiple director changes in The Royals 2, Bhumi Pednekar's absence and how the series is evolving after major changes | Interview",
-    "Shah Rukh Khan in talks with Jailer 2 director Nelson; Farah Khan, Aryan Khan and YRF also in contention: Report"
+    "Shah Rukh Khan in talks with Jailer 2 director Nelson; Farah Khan, Aryan Khan and YRF also in contention: Report",
+    "Jewel Mary confirms ADHD diagnosis - VIDEO",
+    "Conan O’Brien apologises to Willem Dafoe for inventing fake feud between them, actor responds",
+    "Johnny Lever recalls selling pens on roads mimicking Bollywood stars at age 14, never thought this would be his profession",
+    "Deepak Tijori, 65, announces second marriage to yoga instructor Mandeep Kaur Sandhu",
+    "Mahesh Babu calls Vishnu Vishal-Mamitha Baiju's 'Irandu Vaanam' a lovely watch"
    ],
    "stories": [
-    {
-     "t": 1798601999.5416408,
-     "k": [
-      "access",
-      "anything",
-      "can",
-      "canon",
-      "database",
-      "developing",
-      "franchise",
-      "map",
-      "marvel",
-      "mcu",
-      "pull",
-      "reference",
-      "screenwriters",
-      "studios"
-     ]
-    },
-    {
-     "t": 1798601999.5416489,
-     "k": [
-      "building",
-      "canon",
-      "continuity",
-      "database",
-      "map",
-      "marvel",
-      "mcu",
-      "studios",
-      "track"
-     ]
-    },
-    {
-     "t": 1798602132.1296859,
-     "k": [
-      "between",
-      "character",
-      "globe",
-      "golden",
-      "horses",
-      "jack",
-      "lowden",
-      "misses",
-      "nominated",
-      "shoots",
-      "slow"
-     ]
-    },
-    {
-     "t": 1798602132.129693,
-     "k": [
-      "character",
-      "growing",
-      "horses",
-      "jack",
-      "lowden",
-      "missing",
-      "slow"
-     ]
-    },
-    {
-     "t": 1798602158.0600405,
-     "k": [
-      "career",
-      "credits",
-      "dhindora",
-      "director",
-      "key",
-      "khan",
-      "kohli",
-      "push",
-      "rukh",
-      "season",
-      "shah",
-      "shetty",
-      "sneha"
-     ]
-    },
-    {
-     "t": 1798602158.0600479,
-     "k": [
-      "career",
-      "credits",
-      "khan",
-      "kohli",
-      "push",
-      "rukh",
-      "shah",
-      "shetty",
-      "sneha"
-     ]
-    },
-    {
-     "t": 1798602192.4417942,
-     "k": [
-      "admits",
-      "being",
-      "comfortable",
-      "deverakonda",
-      "feels",
-      "much",
-      "objectified",
-      "opening",
-      "too",
-      "very",
-      "vijay",
-      "worried"
-     ]
-    },
-    {
-     "t": 1798602192.4418015,
-     "k": [
-      "being",
-      "deverakonda",
-      "feeling",
-      "objectified",
-      "opens",
-      "vijay",
-      "worried"
-     ]
-    },
     {
      "t": 1798603820.2018228,
      "k": [
@@ -3671,6 +3554,120 @@
       "royals",
       "season",
       "talks"
+     ]
+    },
+    {
+     "t": 1798688712.5613632,
+     "k": [
+      "adhd",
+      "confirms",
+      "diagnosis",
+      "jewel",
+      "mary",
+      "video"
+     ]
+    },
+    {
+     "t": 1798688712.5613708,
+     "k": [
+      "adhd",
+      "diagnosis",
+      "jewel",
+      "mary",
+      "opens"
+     ]
+    },
+    {
+     "t": 1798688724.3144782,
+     "k": [
+      "actor",
+      "apologises",
+      "between",
+      "brien",
+      "conan",
+      "dafoe",
+      "fake",
+      "feud",
+      "inventing",
+      "responds",
+      "them",
+      "willem"
+     ]
+    },
+    {
+     "t": 1798688724.3144858,
+     "k": [
+      "apologises",
+      "brien",
+      "conan",
+      "dafoe",
+      "fake",
+      "feud",
+      "inventing",
+      "willem"
+     ]
+    },
+    {
+     "t": 1798688780.9437108,
+     "k": [
+      "age",
+      "bollywood",
+      "johnny",
+      "lever",
+      "mimicking",
+      "never",
+      "pens",
+      "profession",
+      "recalls",
+      "roads",
+      "selling",
+      "stars",
+      "thought",
+      "would"
+     ]
+    },
+    {
+     "t": 1798688780.943719,
+     "k": [
+      "before",
+      "entering",
+      "films",
+      "johnny",
+      "lever",
+      "mimicking",
+      "movie",
+      "pens",
+      "recalls",
+      "selling",
+      "stars",
+      "streets",
+      "while"
+     ]
+    },
+    {
+     "t": 1798688871.6580458,
+     "k": [
+      "babu",
+      "baiju",
+      "calls",
+      "irandu",
+      "lovely",
+      "mahesh",
+      "mamitha",
+      "vaanam",
+      "vishal",
+      "vishnu",
+      "watch"
+     ]
+    },
+    {
+     "t": 1798688871.6580553,
+     "k": [
+      "babu",
+      "irandu",
+      "mahesh",
+      "praises",
+      "vaanam"
      ]
     }
    ]
@@ -7485,11 +7482,11 @@
     "84c3287fc6273d6c",
     "cf38999e5eab03fd",
     "1045ca0394643c03",
-    "7fe2d985e83049ae"
+    "7fe2d985e83049ae",
+    "ff9259b9c36c0cc8",
+    "3948f866787f1979"
    ],
    "titles": [
-    "BCCI’s response to IPL withdrawals needs some tempering, writes Sharda Ugra",
-    "Teen star Vikalp looks forward to IPL challenge in RR colours",
     "Indian sports wrap, December 17: Davis Cup hero Dhakshineswar Suresh gets wildcard for Bengaluru Open 2027",
     "Livingstone breaks silence on leaving CSK: Hard to commit to full IPL season",
     "Livingstone breaks silence on leaving CSK: Hard to commit to full IPL season",
@@ -7887,43 +7884,11 @@
     "Tumi Sekhukhune's four-wicket haul, Wolvaardt-Luus fifties hand South Africa series win over India",
     "India vs. Zimbabwe ODIs: Final hurrah at home for RoKo?",
     "IND-W vs SA-W, 3rd T20I: Wolvaardt, Luus help South Africa thrash India by seven wickets to seal series",
-    "‘This is a pitch for Steve Smith to go to India from me’: Australia coach Andrew McDonald wants the batter to keep on playing"
+    "‘This is a pitch for Steve Smith to go to India from me’: Australia coach Andrew McDonald wants the batter to keep on playing",
+    "From Vaibhav Sooryavanshi's debut to Suryakumar Yadav's T20I exit: India's 7 biggest selection calls of 2026",
+    "R Ashwin presses medical team to decide Jasprit Bumrah's workload management, not the pacer himself"
    ],
    "stories": [
-    {
-     "t": 1798337396.9655745,
-     "k": [
-      "africa",
-      "against",
-      "first",
-      "five",
-      "guides",
-      "ind",
-      "india",
-      "shafali",
-      "south",
-      "t20i",
-      "wicket",
-      "win"
-     ]
-    },
-    {
-     "t": 1798337396.9655852,
-     "k": [
-      "africa",
-      "against",
-      "first",
-      "five",
-      "india",
-      "leads",
-      "shafali",
-      "south",
-      "t20i",
-      "verma",
-      "wicket",
-      "win"
-     ]
-    },
     {
      "t": 1798341611.4159946,
      "k": [
@@ -9054,6 +9019,35 @@
       "steve",
       "tour",
       "wants"
+     ]
+    },
+    {
+     "t": 1798688914.1561263,
+     "k": [
+      "ashwin",
+      "bumrah",
+      "decide",
+      "himself",
+      "jasprit",
+      "management",
+      "medical",
+      "pacer",
+      "presses",
+      "team",
+      "workload"
+     ]
+    },
+    {
+     "t": 1798688914.1561337,
+     "k": [
+      "ashwin",
+      "bumrah",
+      "jasprit",
+      "manage",
+      "medical",
+      "should",
+      "team",
+      "workload"
      ]
     }
    ]
