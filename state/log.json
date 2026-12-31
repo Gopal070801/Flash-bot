@@ -9,17 +9,17 @@
   },
   "filmyflash": {
    "day": "2026-12-31",
-   "count": 0,
+   "count": 4,
    "urgent": 0,
-   "last": 1798618226.4078736,
+   "last": 1798685026.3504956,
    "kinds": {}
   },
   "techflash": {
    "day": "2026-12-31",
-   "count": 0,
+   "count": 3,
    "urgent": 0,
    "kinds": {},
-   "last": 1798650620.1676185
+   "last": 1798685151.789671
   },
   "iplflash": {
    "day": "2026-12-31",
@@ -31,20 +31,20 @@
  },
  "llm": {
   "day": "2026-12-31",
-  "count": 3,
+  "count": 21,
   "warned": false,
   "by": {
    "filmyflash": {
-    "day": "2026-12-30",
-    "count": 74
+    "day": "2026-12-31",
+    "count": 6
    },
    "iplflash": {
     "day": "2026-12-31",
     "count": 3
    },
    "techflash": {
-    "day": "2026-12-30",
-    "count": 51
+    "day": "2026-12-31",
+    "count": 12
    },
    "sscflash": {
     "day": "2026-12-30",
@@ -53,7 +53,7 @@
   }
  },
  "src_fail": {
-  "https://ssc.gov.in/api/general-website/portal/notice-boards?page=1&limit=30&contentType=notice-boards&key=createdAt&order=DESC&isAttachment=true&language=english&attributes=id%2Cheadline%2CexamId%2CcontentType%2CredirectUrl%2CstartDate%2CendDate%2Clanguage%2CcreatedAt": 723,
+  "https://ssc.gov.in/api/general-website/portal/notice-boards?page=1&limit=30&contentType=notice-boards&key=createdAt&order=DESC&isAttachment=true&language=english&attributes=id%2Cheadline%2CexamId%2CcontentType%2CredirectUrl%2CstartDate%2CendDate%2Clanguage%2CcreatedAt": 724,
   "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3": 0,
   "https://www.thehindu.com/education/feeder/default.rss": 0,
   "https://www.youtube.com/@yrf": 0,
@@ -158,7 +158,7 @@
   "https://www.youtube.com/@MythriMovieMakers": 0,
   "https://www.youtube.com/@primevideo": 0,
   "https://www.filmfare.com/feeds/feeds.xml": 0,
-  "https://www.youtube.com/@SunPictures": 0,
+  "https://www.youtube.com/@SunPictures": 1,
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": 0,
   "https://www.youtube.com/@JioHotstar": 0,
   "https://www.youtube.com/@TipsOfficial": 0,
@@ -166,7 +166,7 @@
   "https://www.youtube.com/@NetflixIndiaOfficial": 0,
   "https://www.youtube.com/@lionsgatemovies": 0,
   "https://www.youtube.com/@DharmaMovies": 0,
-  "https://www.youtube.com/@LycaProductions": 0,
+  "https://www.youtube.com/@LycaProductions": 1,
   "https://www.koimoi.com/feed/": 0,
   "https://www.bollywoodhungama.com/rss/news.xml": 0,
   "https://deadline.com/v/film/feed/": 0,
