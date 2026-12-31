@@ -5035,10 +5035,10 @@
     "452fc3389a3daf0a",
     "96bd5d41bcc37288",
     "0e6fd2612621dab3",
-    "884396acf9dc9ecd"
+    "884396acf9dc9ecd",
+    "458eb2c01b5999a1"
    ],
    "titles": [
-    "The night sky is not your server farm",
     "Meta smart glasses could face Dutch ban over privacy backlash",
     "CERT-In issues high-severity warning for Apple users: iPhones, iPads, Macs and Apple watches at risk",
     "Lenovo is developing a pocket-sized Windows 11 computer with a foldable screen and a weight under 449 grams",
@@ -5437,36 +5437,10 @@
     "\"Rebuilding momentum\": Xiaomi India COO Sudhin Mathur on 2026 and what's next for the company",
     "Every notable Google app and feature that died in 2026",
     "US lists which cybersecurity standards are most at risk from AI cracking",
-    "Lenskart’s Japanese Honeycomb Lens technology explained: How the  ₹5,000 anti-glare lenses work"
+    "Lenskart’s Japanese Honeycomb Lens technology explained: How the  ₹5,000 anti-glare lenses work",
+    "Vivo T6 Lite to launch in India on January 5 with 120Hz display, 50MP camera"
    ],
    "stories": [
-    {
-     "t": 1798554300.1773186,
-     "k": [
-      "could",
-      "players",
-      "potential",
-      "put",
-      "rce",
-      "risk",
-      "roblox",
-      "vulnerability",
-      "windows"
-     ]
-    },
-    {
-     "t": 1798554300.1773267,
-     "k": [
-      "alert",
-      "players",
-      "potential",
-      "puts",
-      "rce",
-      "roblox",
-      "vulnerability",
-      "windows"
-     ]
-    },
     {
      "t": 1798557036.9775982,
      "k": [
@@ -6537,6 +6511,34 @@
       "risk",
       "standards",
       "urge"
+     ]
+    },
+    {
+     "t": 1798716325.6667202,
+     "k": [
+      "120hz",
+      "50mp",
+      "camera",
+      "display",
+      "india",
+      "january",
+      "launch",
+      "lite",
+      "vivo"
+     ]
+    },
+    {
+     "t": 1798716325.6667306,
+     "k": [
+      "120hz",
+      "500mah",
+      "battery",
+      "display",
+      "india",
+      "january",
+      "launch",
+      "lite",
+      "vivo"
      ]
     }
    ]
