@@ -2073,14 +2073,14 @@
     "c70f55a438b919b3",
     "0bab8b05ea9a2196",
     "1dc450fe2b69d879",
-    "1d4d6fd430aaa93b"
+    "1d4d6fd430aaa93b",
+    "bc0de6c852465f52",
+    "905809b7c3493b19",
+    "85b3bb55f2be83e1",
+    "038146b8b9cf2d08",
+    "d982537a20144b7d"
    ],
    "titles": [
-    "Lewis, Jacob and Timothee feature on Kardashian's Gingerbread House",
-    "Spider-Man, Thanos, Wolverine to return in 'Avengers: Secret Wars'?",
-    "Laxman Utekar recalls working with Shah Rukh Khan in 'Dear Zindagi'",
-    "'Athimanoharam' BO day 3: Mohanlal's film trails 'Drishyam 3'",
-    "Police beef up security at Salman's home for birthday- WATCH",
     "'Monster': Salman Khan's first look unveiled - WATCH",
     "'Avengers: Doomsday' crosses Rs 550 crore amid 'King' clash",
     "Jamie Dornan Had Dinner With Robert Pattinson Before ‘Fifty Shades of Grey’ Was Released and Asked Him: ‘Why Didn’t You Just Do It?’",
@@ -2475,95 +2475,14 @@
     "Avengers: Doomsday North America Box Office: MCU Biggie Dethrones Infinity War In 12 Days, Also Ends Titanic’s 29-Year Reign In Domestic Top 10!",
     "Jiiva's 'Thagappan' director Ra Venkat's ex-wife files police complaint",
     "From a  ₹1900-crore blockbuster to a film that streamed for just two days: The 10 best Indian films of 2026",
-    "King Box Office Collection Day 7: Surpasses Bhooth Bangla To Become Bollywood’s 7th Highest-Grossing Film Of 2026"
+    "King Box Office Collection Day 7: Surpasses Bhooth Bangla To Become Bollywood’s 7th Highest-Grossing Film Of 2026",
+    "Actress Shraddha Kapoor celebrates 'Eetha' box office success",
+    "'Udaipur Files' maker Amit Jani alleges death threats",
+    "Is Harris Jayaraj replacing Santhosh Narayanan for Vikram's 'Power House'?",
+    "Seven films offer a cosy New Year’s Eve at home",
+    "Aamir Khan’s Lalkaara delays production from January 2027 to February: Report"
    ],
    "stories": [
-    {
-     "t": 1798610111.1765788,
-     "k": [
-      "asareeri",
-      "censor",
-      "faasil",
-      "faces",
-      "fahadh",
-      "hurdle",
-      "went",
-      "wrong"
-     ]
-    },
-    {
-     "t": 1798610111.176589,
-     "k": [
-      "asareeri",
-      "before",
-      "censor",
-      "faasil",
-      "faces",
-      "fahadh",
-      "hurdle",
-      "january",
-      "release"
-     ]
-    },
-    {
-     "t": 1798611209.873033,
-     "k": [
-      "365",
-      "completed",
-      "day",
-      "did",
-      "kirik",
-      "know",
-      "party",
-      "rishab",
-      "run",
-      "shetty",
-      "you"
-     ]
-    },
-    {
-     "t": 1798611209.8730438,
-     "k": [
-      "365",
-      "completed",
-      "day",
-      "kirik",
-      "party",
-      "rishab",
-      "run",
-      "shetty",
-      "theatres"
-     ]
-    },
-    {
-     "t": 1798611929.9518032,
-     "k": [
-      "circle",
-      "decade",
-      "film",
-      "jan",
-      "kangana",
-      "madhavan",
-      "poster",
-      "ranaut",
-      "release",
-      "reunite"
-     ]
-    },
-    {
-     "t": 1798611929.9518142,
-     "k": [
-      "circle",
-      "date",
-      "first",
-      "kangana",
-      "madhavan",
-      "poster",
-      "ranaut",
-      "release",
-      "reunite"
-     ]
-    },
     {
      "t": 1798612877.4086754,
      "k": [
@@ -3684,6 +3603,87 @@
       "office",
       "rukh",
       "shah"
+     ]
+    },
+    {
+     "t": 1798701007.2425215,
+     "k": [
+      "actress",
+      "box",
+      "celebrates",
+      "eetha",
+      "kapoor",
+      "office",
+      "shraddha",
+      "success"
+     ]
+    },
+    {
+     "t": 1798701007.2425306,
+     "k": [
+      "box",
+      "celebrates",
+      "collections",
+      "cross",
+      "eetha",
+      "kapoor",
+      "major",
+      "milestone",
+      "office",
+      "shraddha",
+      "success"
+     ]
+    },
+    {
+     "t": 1798701020.748002,
+     "k": [
+      "harris",
+      "house",
+      "jayaraj",
+      "narayanan",
+      "power",
+      "replacing",
+      "santhosh",
+      "vikram"
+     ]
+    },
+    {
+     "t": 1798701020.7480094,
+     "k": [
+      "harris",
+      "house",
+      "jayaraj",
+      "joins",
+      "power",
+      "reportedly",
+      "vikram"
+     ]
+    },
+    {
+     "t": 1798701073.2620668,
+     "k": [
+      "2027",
+      "aamir",
+      "delays",
+      "february",
+      "january",
+      "khan",
+      "lalkaara",
+      "production",
+      "report"
+     ]
+    },
+    {
+     "t": 1798701073.2620757,
+     "k": [
+      "aamir",
+      "ashutosh",
+      "delayed",
+      "february",
+      "gowariker",
+      "khan",
+      "lalkaara",
+      "production"
      ]
     }
    ]
@@ -5016,11 +5016,11 @@
     "5389fd02d322c9d5",
     "98103ee44af68c05",
     "b65e801afc882e9b",
-    "8c2b648adb84108b"
+    "8c2b648adb84108b",
+    "29e40d3a8447bfb1",
+    "a6388fa5e9205010"
    ],
    "titles": [
-    "Nothing to launch Phone 4c for under ₹25K buyers in India on Dec 28",
-    "India’s smartphone market forecast to decline 4% in 2027",
     "Redmi Watch 6 Lite to launch in India on January 5",
     "Tesla makes its first Cybercab delivery to an external customer",
     "Nothing Phone (4c) India launch set for December 28, official teaser reveals new design",
@@ -5418,7 +5418,9 @@
     "Another Live-Service Game Bites the Dust as Terminull Brigade Announces March 2027 Shutdown",
     "Zoho reports data breach, says customer passwords not exposed",
     "Xiaomi 18 Pro may be the first non-Pixel phone with Google AI summaries",
-    "Asian financial firms sacrifice speed, efficiency as cyber threats mount"
+    "Asian financial firms sacrifice speed, efficiency as cyber threats mount",
+    "Wuthering Waves Reveals 5-Star Resonator Amethyst Gameplay with a Unique Clone-Based Ultimate",
+    "Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027"
    ],
    "stories": [
     {
