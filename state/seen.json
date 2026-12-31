@@ -2086,10 +2086,10 @@
     "2db93ed628f5fb44",
     "7817bd835cd69372",
     "532a518190fde76f",
-    "5fee3b1efb3ba825"
+    "5fee3b1efb3ba825",
+    "a22d7ef5a5de07b6"
    ],
    "titles": [
-    "‘Werwulf’ Composer on Using Medieval Instruments to Create an ‘Otherworldly’ Sound and Re-Teaming With Robert Eggers on ‘Romeo & Juliet’: ‘It’s Night and Day’",
     "Ramayana locks Japan release date: Ranbir Kapoor, Yash film guns for  ₹2000-crore mark with second phase",
     "10 Of The Biggest Breakout Stars Of 2026",
     "Harry Potter records highest viewership since ‘GOT’ finale",
@@ -2488,7 +2488,8 @@
     "Rahul Dholakia invokes Raees line to back Shah Rukh Khan amid King row: ‘I don’t trade in religion'",
     "Aamir Khan starrer 'Lalkaara' shifts shooting schedule",
     "KK | Aye Bekhabar - Lyrical Video | Emraan Hashmi, Shamita Shetty | Roop Kumar Rathod | Zeher",
-    "This #dance floor has got zero chills #Gunday #TuneMaariEntriyaan"
+    "This #dance floor has got zero chills #Gunday #TuneMaariEntriyaan",
+    "Athimanoharam Worldwide Box Office Day 7: Becomes Mohanlal’s 6th Highest-Grossing Film Of All Time!"
    ],
    "stories": [
     {
@@ -5033,11 +5034,11 @@
     "a6388fa5e9205010",
     "8a77dd8f1fa4ae26",
     "76511e492f1b1f07",
-    "a02a4177d0718cde"
+    "a02a4177d0718cde",
+    "c168b044add60dd0",
+    "3ea90cd0e3a79db8"
    ],
    "titles": [
-    "T-Mobile’s own app is warning some customers against switching to its new T-Mix plans",
-    "T-Mobile confirms its app advises against T-Mix if it thinks you’re already on the best plan",
     "Survey says Google Messages’ potential inbox fix might not go far enough for your needs",
     "OpenAI resumes testing model that wrote poetry and held a wedding",
     "Capcom Draws the Line on AI Use in Video Games, President Confirms",
@@ -5435,36 +5436,11 @@
     "Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027",
     "Guild Wars Codes (December 2026)",
     "Obby Battles Codes (December 2026)",
-    "What to expect from smartphones in 2027: predictions from the 91mobiles team"
+    "What to expect from smartphones in 2027: predictions from the 91mobiles team",
+    "Phonk Chess Codes (December 2026)",
+    "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says"
    ],
    "stories": [
-    {
-     "t": 1798543521.0245605,
-     "k": [
-      "anthropic",
-      "claude",
-      "devices",
-      "feature",
-      "removes",
-      "scanned",
-      "silently",
-      "your"
-     ]
-    },
-    {
-     "t": 1798543521.0245705,
-     "k": [
-      "anthropic",
-      "app",
-      "claude",
-      "desktop",
-      "device",
-      "feature",
-      "removes",
-      "scanning",
-      "silent"
-     ]
-    },
     {
      "t": 1798549815.5101373,
      "k": [
@@ -6525,6 +6501,36 @@
       "services",
       "slow",
       "threats"
+     ]
+    },
+    {
+     "t": 1798705541.3921514,
+     "k": [
+      "anthropic",
+      "around",
+      "attempts",
+      "breach",
+      "google",
+      "hacking",
+      "same",
+      "saw",
+      "source",
+      "time",
+      "unsuccessful"
+     ]
+    },
+    {
+     "t": 1798705541.3921614,
+     "k": [
+      "alongside",
+      "anthropic",
+      "attempts",
+      "breach",
+      "fended",
+      "google",
+      "hack",
+      "off",
+      "recent"
      ]
     }
    ]
