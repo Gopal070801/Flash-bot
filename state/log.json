@@ -16,10 +16,10 @@
   },
   "techflash": {
    "day": "2026-12-31",
-   "count": 9,
+   "count": 10,
    "urgent": 0,
    "kinds": {},
-   "last": 1798694943.5561712
+   "last": 1798696604.2271302
   },
   "iplflash": {
    "day": "2026-12-31",
@@ -31,12 +31,12 @@
  },
  "llm": {
   "day": "2026-12-31",
-  "count": 93,
+  "count": 95,
   "warned": false,
   "by": {
    "filmyflash": {
     "day": "2026-12-31",
-    "count": 57
+    "count": 58
    },
    "iplflash": {
     "day": "2026-12-31",
@@ -44,7 +44,7 @@
    },
    "techflash": {
     "day": "2026-12-31",
-    "count": 26
+    "count": 27
    },
    "sscflash": {
     "day": "2026-12-30",
@@ -53,7 +53,7 @@
   }
  },
  "src_fail": {
-  "https://ssc.gov.in/api/general-website/portal/notice-boards?page=1&limit=30&contentType=notice-boards&key=createdAt&order=DESC&isAttachment=true&language=english&attributes=id%2Cheadline%2CexamId%2CcontentType%2CredirectUrl%2CstartDate%2CendDate%2Clanguage%2CcreatedAt": 736,
+  "https://ssc.gov.in/api/general-website/portal/notice-boards?page=1&limit=30&contentType=notice-boards&key=createdAt&order=DESC&isAttachment=true&language=english&attributes=id%2Cheadline%2CexamId%2CcontentType%2CredirectUrl%2CstartDate%2CendDate%2Clanguage%2CcreatedAt": 737,
   "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3": 0,
   "https://www.thehindu.com/education/feeder/default.rss": 0,
   "https://www.youtube.com/@yrf": 0,
@@ -153,43 +153,43 @@
   "https://www.thehindu.com/education/feeder/default.rss": 0,
   "https://www.business-standard.com/rss/education-179.rss": 0,
   "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3": 0,
-  "https://www.youtube.com/@UniversalPictures": 0,
+  "https://www.youtube.com/@UniversalPictures": 1,
   "https://deadline.com/v/box-office/feed/": 0,
-  "https://www.youtube.com/@MythriMovieMakers": 9,
-  "https://www.youtube.com/@primevideo": 0,
+  "https://www.youtube.com/@MythriMovieMakers": 10,
+  "https://www.youtube.com/@primevideo": 1,
   "https://www.filmfare.com/feeds/feeds.xml": 0,
-  "https://www.youtube.com/@SunPictures": 0,
+  "https://www.youtube.com/@SunPictures": 1,
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": 0,
-  "https://www.youtube.com/@JioHotstar": 9,
+  "https://www.youtube.com/@JioHotstar": 10,
   "https://www.youtube.com/@TipsOfficial": 0,
-  "https://www.youtube.com/@PenMovies": 0,
-  "https://www.youtube.com/@NetflixIndiaOfficial": 0,
-  "https://www.youtube.com/@lionsgatemovies": 0,
+  "https://www.youtube.com/@PenMovies": 1,
+  "https://www.youtube.com/@NetflixIndiaOfficial": 1,
+  "https://www.youtube.com/@lionsgatemovies": 1,
   "https://www.youtube.com/@DharmaMovies": 0,
-  "https://www.youtube.com/@LycaProductions": 0,
+  "https://www.youtube.com/@LycaProductions": 1,
   "https://www.koimoi.com/feed/": 0,
   "https://www.bollywoodhungama.com/rss/news.xml": 0,
   "https://deadline.com/v/film/feed/": 0,
-  "https://www.youtube.com/@MaddockFilms": 0,
+  "https://www.youtube.com/@MaddockFilms": 1,
   "https://www.hindustantimes.com/feeds/rss/entertainment/rssfeed.xml": 0,
-  "https://www.youtube.com/@primevideoin": 8,
-  "https://www.youtube.com/@HombaleFilms": 0,
+  "https://www.youtube.com/@primevideoin": 9,
+  "https://www.youtube.com/@HombaleFilms": 1,
   "https://www.youtube.com/@A24": 0,
-  "https://www.youtube.com/@JioStudios": 0,
-  "https://www.youtube.com/@tseries": 0,
-  "https://www.youtube.com/@SonyLIV": 8,
-  "https://www.youtube.com/@ZeeStudios": 0,
-  "https://www.youtube.com/@zee5": 9,
-  "https://www.youtube.com/@zeemusiccompany": 0,
-  "https://www.youtube.com/@warnerbros": 0,
-  "https://www.youtube.com/@marvel": 0,
+  "https://www.youtube.com/@JioStudios": 1,
+  "https://www.youtube.com/@tseries": 2,
+  "https://www.youtube.com/@SonyLIV": 9,
+  "https://www.youtube.com/@ZeeStudios": 1,
+  "https://www.youtube.com/@zee5": 10,
+  "https://www.youtube.com/@zeemusiccompany": 1,
+  "https://www.youtube.com/@warnerbros": 1,
+  "https://www.youtube.com/@marvel": 1,
   "https://www.youtube.com/@RedChilliesEntertainment": 0,
-  "https://www.youtube.com/@paramountpictures": 0,
-  "https://www.youtube.com/@adityamusic": 0,
-  "https://www.youtube.com/@SonyMusicIndia": 8,
-  "https://www.youtube.com/@netflix": 0,
-  "https://www.youtube.com/@yrf": 8,
-  "https://www.youtube.com/@sonypictures": 0,
+  "https://www.youtube.com/@paramountpictures": 1,
+  "https://www.youtube.com/@adityamusic": 1,
+  "https://www.youtube.com/@SonyMusicIndia": 9,
+  "https://www.youtube.com/@netflix": 1,
+  "https://www.youtube.com/@yrf": 9,
+  "https://www.youtube.com/@sonypictures": 1,
   "https://variety.com/v/film/feed/": 0,
   "https://www.youtube.com/@ExcelEntertainment": 0,
   "https://www.theverge.com/rss/index.xml": 0,
@@ -282,6 +282,7 @@
   "2e9fffd8b7e10f5f": "new",
   "f96a1e9c7aff5fe2": "new",
   "fce8cd97de7df7c9": "old",
-  "c44c6f1fb5ab887f": "new"
+  "c44c6f1fb5ab887f": "new",
+  "7d9207a183f64417": "old"
  }
 }

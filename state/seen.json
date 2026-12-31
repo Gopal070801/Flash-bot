@@ -2068,11 +2068,11 @@
     "93e4b05daa512f2e",
     "86411003f5df6b8e",
     "7a4f70e331ed59ca",
-    "7a4f70e331ed59ca"
+    "7a4f70e331ed59ca",
+    "7d9207a183f64417",
+    "c70f55a438b919b3"
    ],
    "titles": [
-    "Emma Watson reveals she has earned her master’s degree",
-    "'Irandu Vaanam' BO day 2: Film jumps 106.6%",
     "'King' crosses Rs 256 crore worldwide amid controversy",
     "'Dhurandhar' composer praises scale of Mohanlal's 'Operation Ganga'",
     "Janhvi Kapoor's playfully ambitious Christmas wish has the best reaction from Shikhar Pahariya",
@@ -2470,7 +2470,9 @@
     "Yeh Hai Mohabbatein actress Krishna Mukherjee and Chirag Batliwala announce separation in joint statement: “We tried, we learned, we made memories”",
     "Box Office In 2027 Will Ease From This Year’s Post-Covid High, But Don’t Blame It All On The Paramount-WB Merger",
     "Italian Box Office Jumps 32% In 2026 As ‘The Odyssey’ Tops Chart",
-    "Italian Box Office Jumps 32% In 2026 As ‘The Odyssey’ Tops Chart"
+    "Italian Box Office Jumps 32% In 2026 As ‘The Odyssey’ Tops Chart",
+    "Saara Sheher Aaj Jaagega - Lyrical | Ghulam-E-Musthafa | Raveena Tandon | Sunita Rao | Anand Bakshi",
+    "Avengers: Doomsday North America Box Office: MCU Biggie Dethrones Infinity War In 12 Days, Also Ends Titanic’s 29-Year Reign In Domestic Top 10!"
    ],
    "stories": [
     {
@@ -4997,10 +4999,10 @@
     "2ffd81fdb66226d7",
     "626b2786748d2fbe",
     "48f3c7af93f9dbd4",
-    "5389fd02d322c9d5"
+    "5389fd02d322c9d5",
+    "98103ee44af68c05"
    ],
    "titles": [
-    "Samsung HW-Q1000J unveiled: New 13.2.4-channel soundbar adds audio from below",
     "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
     "Goku Arrives in GTA 6 as Take-Two’s DMCA Fails to Stop Unofficial PC Port",
     "Nothing to launch Phone 4c for under ₹25K buyers in India on Dec 28",
@@ -5399,35 +5401,10 @@
     "Elon Musk downplays use of Anthropic's AI to train Grok",
     "Unwanted Affection Codes (December 2026)",
     "Trump signs Death Bets Act banning prediction market wagers on wars and death",
-    "Another Live-Service Game Bites the Dust as Terminull Brigade Announces March 2027 Shutdown"
+    "Another Live-Service Game Bites the Dust as Terminull Brigade Announces March 2027 Shutdown",
+    "Zoho reports data breach, says customer passwords not exposed"
    ],
    "stories": [
-    {
-     "t": 1798530455.2120087,
-     "k": [
-      "accountability",
-      "agents",
-      "autonomous",
-      "banking",
-      "flags",
-      "gain",
-      "ground",
-      "rbi",
-      "risks"
-     ]
-    },
-    {
-     "t": 1798530455.2120159,
-     "k": [
-      "accountability",
-      "agents",
-      "autonomous",
-      "banking",
-      "rbi",
-      "risks",
-      "warns"
-     ]
-    },
     {
      "t": 1798541823.3379586,
      "k": [
@@ -6488,6 +6465,30 @@
       "musk",
       "reports",
       "training"
+     ]
+    },
+    {
+     "t": 1798696603.5935786,
+     "k": [
+      "breach",
+      "customer",
+      "data",
+      "exposed",
+      "passwords",
+      "reports",
+      "zoho"
+     ]
+    },
+    {
+     "t": 1798696603.5935888,
+     "k": [
+      "accounts",
+      "compromised",
+      "employee",
+      "incident",
+      "reports",
+      "security",
+      "zoho"
      ]
     }
    ]
