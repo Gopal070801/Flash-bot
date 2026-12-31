@@ -4988,11 +4988,11 @@
     "d0e8118e42052fc6",
     "e4a2aa03da518eb3",
     "14f4ded11d3c1a6c",
-    "66ad7f759f8dbcd6"
+    "66ad7f759f8dbcd6",
+    "a75876faab861e02",
+    "02a936300b29f2fd"
    ],
    "titles": [
-    "AI agents behind virtual wedding showed independent behaviour beyond user prompts, OpenAI finds",
-    "How major smartphone brands weathered 2026 amid memory chip crunch",
     "Chaos Tanks Codes (December 2026)",
     "Moto G88's specifications and design revealed by leakster, could get Snapdragon 6 Gen 5 SoC, 144Hz AMOLED display",
     "Fish for Secret Animals Codes (December 2026)",
@@ -5390,73 +5390,11 @@
     "Mud Fishing Codes (December 2026)",
     "Grow an Apartment Codes (December 2026)",
     "Snap has agreed to pay $350 million to settle suit involving underage social media addiction",
-    "Like Building Games with AI? Asmongold Is Giving Away $100K in His 28-Day Challenge"
+    "Like Building Games with AI? Asmongold Is Giving Away $100K in His 28-Day Challenge",
+    "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+    "AI in 2026: When agents went off script"
    ],
    "stories": [
-    {
-     "t": 1798514123.6660151,
-     "k": [
-      "100hz",
-      "astounding",
-      "bringing",
-      "ces",
-      "display",
-      "oled",
-      "rate",
-      "refresh",
-      "samsung"
-     ]
-    },
-    {
-     "t": 1798514123.6660254,
-     "k": [
-      "100hz",
-      "ces",
-      "display",
-      "inch",
-      "introduces",
-      "oled",
-      "rate",
-      "refresh",
-      "samsung"
-     ]
-    },
-    {
-     "t": 1798514925.4077828,
-     "k": [
-      "benioff",
-      "ceo",
-      "critical",
-      "cyber",
-      "driven",
-      "encryption",
-      "make",
-      "marc",
-      "salesforce",
-      "threats",
-      "upgrades",
-      "urgent",
-      "warn"
-     ]
-    },
-    {
-     "t": 1798514925.4077911,
-     "k": [
-      "ceo",
-      "chief",
-      "command",
-      "cyber",
-      "driven",
-      "encryption",
-      "pacific",
-      "require",
-      "salesforce",
-      "threats",
-      "upgrades",
-      "urgent",
-      "warn"
-     ]
-    },
     {
      "t": 1798518627.379857,
      "k": [
@@ -6499,6 +6437,58 @@
       "times",
       "update",
       "year"
+     ]
+    },
+    {
+     "t": 1798691112.0081306,
+     "k": [
+      "2027",
+      "breakthroughs",
+      "chief",
+      "incident",
+      "major",
+      "medical",
+      "microsoft",
+      "predicts",
+      "rogue"
+     ]
+    },
+    {
+     "t": 1798691112.0081422,
+     "k": [
+      "2027",
+      "breakthroughs",
+      "chief",
+      "incident",
+      "major",
+      "medical",
+      "microsoft",
+      "predicts",
+      "rogue"
+     ]
+    },
+    {
+     "t": 1798691117.9812768,
+     "k": [
+      "2026",
+      "agents",
+      "off",
+      "script",
+      "went"
+     ]
+    },
+    {
+     "t": 1798691117.981285,
+     "k": [
+      "2026",
+      "agents",
+      "breach",
+      "cybersecurity",
+      "during",
+      "face",
+      "hugging",
+      "openai",
+      "test"
      ]
     }
    ]
