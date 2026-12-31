@@ -7532,10 +7532,10 @@
     "3c454bd60da7ba92",
     "62048dae886e8334",
     "f4ac3fa9013f2a8b",
-    "35d4c12ff1ddc3bb"
+    "35d4c12ff1ddc3bb",
+    "d08aef820cc4626a"
    ],
    "titles": [
-    "IPL 2027: RCB’s ownership change completed after BCCI approval",
     "IPL 2027: RCB’s ownership change completed after BCCI approval",
     "IPL auction: Chennai Super Kings believes it has filled the gaps despite a quiet show",
     "India vs Bangladesh LIVE streaming info: Where to watch Women’s U-19 Asia Cup 2026 semifinal?",
@@ -7934,34 +7934,10 @@
     "Virat Kohli surpasses Sachin Tendulkar to become ODI cricket’s leading run-scorer in chases",
     "Vaibhav Sooryavanshi becomes youngest player to feature in an international match in India",
     "Shami calls out India's farewell culture, says Sachin Tendulkar was the only exception: ‘Virat Kohli, Rohit Sharma deserved it’",
-    "Captain Sikandar Raza eyes better show in India as Zimbabwe begin rebuilding phase"
+    "Captain Sikandar Raza eyes better show in India as Zimbabwe begin rebuilding phase",
+    "Kolkata Knight Riders captain Ben Stokes scores fifty, takes three wickets in Big Bash League"
    ],
    "stories": [
-    {
-     "t": 1798377020.9201727,
-     "k": [
-      "brar",
-      "debut",
-      "gurnoor",
-      "ind",
-      "makes",
-      "t20i"
-     ]
-    },
-    {
-     "t": 1798377020.920183,
-     "k": [
-      "against",
-      "brar",
-      "debut",
-      "gurnoor",
-      "lanka",
-      "makes",
-      "pune",
-      "sri",
-      "t20i"
-     ]
-    },
     {
      "t": 1798380635.8573592,
      "k": [
@@ -9099,6 +9075,38 @@
       "shami",
       "sharma",
       "virat"
+     ]
+    },
+    {
+     "t": 1798717222.969146,
+     "k": [
+      "bash",
+      "ben",
+      "big",
+      "captain",
+      "fifty",
+      "knight",
+      "kolkata",
+      "league",
+      "riders",
+      "scores",
+      "stokes",
+      "takes",
+      "three",
+      "wickets"
+     ]
+    },
+    {
+     "t": 1798717222.9691582,
+     "k": [
+      "bash",
+      "ben",
+      "big",
+      "captain",
+      "kkr",
+      "league",
+      "shines",
+      "stokes"
      ]
     }
    ]
