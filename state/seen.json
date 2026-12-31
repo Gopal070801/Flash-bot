@@ -7485,11 +7485,11 @@
     "9a5731535f9d0f8b",
     "ac347853102de42a",
     "764ecac183932a7a",
-    "03272023e5cd2199"
+    "03272023e5cd2199",
+    "3c454bd60da7ba92",
+    "62048dae886e8334"
    ],
    "titles": [
-    "Punjab Kings to take legal action against Marco Jansen, confirms Ness Wadia",
-    "LSG Probable Playing XII, IPL 2027: Squad composition, full players list; Lucknow Super Giants predicted line-up",
     "LSG Probable Playing XII, IPL 2027: Squad composition, full players list; Lucknow Super Giants predicted line-up",
     "Consortium completes acquisition of RCB",
     "IPL 2027: RCB’s ownership change completed after BCCI approval",
@@ -7887,44 +7887,11 @@
     "IND-W vs SA-W: ‘Will regret not converting the start,’ says Smriti Mandhana after India loses T20 series",
     "IND vs ZIM: Zimbabwe arrives in Kolkata ahead of 1st ODI v India at Eden Gardens",
     "BGT 2027 — Nathan Lyon in Australia’s plans for Test series vs India, says coach McDonald",
-    "BGT 2027 — Will Steve Smith play in Border Gavaskar Trophy for Australia vs India? Coach McDonald reveals"
+    "BGT 2027 — Will Steve Smith play in Border Gavaskar Trophy for Australia vs India? Coach McDonald reveals",
+    "Virat Kohli surpasses Sachin Tendulkar to become ODI cricket’s leading run-scorer in chases",
+    "Vaibhav Sooryavanshi becomes youngest player to feature in an international match in India"
    ],
    "stories": [
-    {
-     "t": 1798350917.8344932,
-     "k": [
-      "000",
-      "africa",
-      "against",
-      "calendar",
-      "first",
-      "match",
-      "runs",
-      "score",
-      "shafali",
-      "south",
-      "t20i",
-      "verma",
-      "winning",
-      "year"
-     ]
-    },
-    {
-     "t": 1798350917.8345027,
-     "k": [
-      "000",
-      "becomes",
-      "calendar",
-      "first",
-      "runs",
-      "score",
-      "shafali",
-      "t20i",
-      "verma",
-      "woman",
-      "year"
-     ]
-    },
     {
      "t": 1798356405.1830466,
      "k": [
@@ -9049,6 +9016,38 @@
       "odi",
       "series",
       "zimbabwe"
+     ]
+    },
+    {
+     "t": 1798699225.2485979,
+     "k": [
+      "become",
+      "chases",
+      "cricket",
+      "kohli",
+      "leading",
+      "odi",
+      "run",
+      "sachin",
+      "scorer",
+      "surpasses",
+      "tendulkar",
+      "virat"
+     ]
+    },
+    {
+     "t": 1798699225.2486095,
+     "k": [
+      "breaks",
+      "chases",
+      "kohli",
+      "odi",
+      "record",
+      "run",
+      "runs",
+      "sachin",
+      "tendulkar",
+      "virat"
      ]
     }
    ]
