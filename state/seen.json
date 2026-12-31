@@ -2071,10 +2071,10 @@
     "7a4f70e331ed59ca",
     "7d9207a183f64417",
     "c70f55a438b919b3",
-    "0bab8b05ea9a2196"
+    "0bab8b05ea9a2196",
+    "1dc450fe2b69d879"
    ],
    "titles": [
-    "'Dhurandhar' composer praises scale of Mohanlal's 'Operation Ganga'",
     "Janhvi Kapoor's playfully ambitious Christmas wish has the best reaction from Shikhar Pahariya",
     "Lewis, Jacob and Timothee feature on Kardashian's Gingerbread House",
     "Spider-Man, Thanos, Wolverine to return in 'Avengers: Secret Wars'?",
@@ -2473,7 +2473,8 @@
     "Italian Box Office Jumps 32% In 2026 As ‘The Odyssey’ Tops Chart",
     "Saara Sheher Aaj Jaagega - Lyrical | Ghulam-E-Musthafa | Raveena Tandon | Sunita Rao | Anand Bakshi",
     "Avengers: Doomsday North America Box Office: MCU Biggie Dethrones Infinity War In 12 Days, Also Ends Titanic’s 29-Year Reign In Domestic Top 10!",
-    "Jiiva's 'Thagappan' director Ra Venkat's ex-wife files police complaint"
+    "Jiiva's 'Thagappan' director Ra Venkat's ex-wife files police complaint",
+    "From a  ₹1900-crore blockbuster to a film that streamed for just two days: The 10 best Indian films of 2026"
    ],
    "stories": [
     {
@@ -5001,11 +5002,11 @@
     "626b2786748d2fbe",
     "48f3c7af93f9dbd4",
     "5389fd02d322c9d5",
-    "98103ee44af68c05"
+    "98103ee44af68c05",
+    "b65e801afc882e9b",
+    "8c2b648adb84108b"
    ],
    "titles": [
-    "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
-    "Goku Arrives in GTA 6 as Take-Two’s DMCA Fails to Stop Unofficial PC Port",
     "Nothing to launch Phone 4c for under ₹25K buyers in India on Dec 28",
     "India’s smartphone market forecast to decline 4% in 2027",
     "Redmi Watch 6 Lite to launch in India on January 5",
@@ -5403,39 +5404,11 @@
     "Unwanted Affection Codes (December 2026)",
     "Trump signs Death Bets Act banning prediction market wagers on wars and death",
     "Another Live-Service Game Bites the Dust as Terminull Brigade Announces March 2027 Shutdown",
-    "Zoho reports data breach, says customer passwords not exposed"
+    "Zoho reports data breach, says customer passwords not exposed",
+    "Xiaomi 18 Pro may be the first non-Pixel phone with Google AI summaries",
+    "Asian financial firms sacrifice speed, efficiency as cyber threats mount"
    ],
    "stories": [
-    {
-     "t": 1798541823.3379586,
-     "k": [
-      "2027",
-      "ahead",
-      "bets",
-      "big",
-      "ceo",
-      "ces",
-      "charts",
-      "homes",
-      "india",
-      "park",
-      "powered",
-      "roadmap",
-      "samsung"
-     ]
-    },
-    {
-     "t": 1798541823.3379674,
-     "k": [
-      "appliances",
-      "demand",
-      "highlights",
-      "home",
-      "india",
-      "samsung",
-      "strong"
-     ]
-    },
     {
      "t": 1798543521.0245605,
      "k": [
@@ -6490,6 +6463,39 @@
       "reports",
       "security",
       "zoho"
+     ]
+    },
+    {
+     "t": 1798698374.8777215,
+     "k": [
+      "asian",
+      "cyber",
+      "efficiency",
+      "financial",
+      "firms",
+      "mount",
+      "sacrifice",
+      "speed",
+      "threats"
+     ]
+    },
+    {
+     "t": 1798698374.877734,
+     "k": [
+      "add",
+      "amid",
+      "asian",
+      "checks",
+      "cyber",
+      "digital",
+      "down",
+      "financial",
+      "firms",
+      "growing",
+      "manual",
+      "services",
+      "slow",
+      "threats"
      ]
     }
    ]
