@@ -5164,11 +5164,11 @@
     "c6ce8e79837813a5",
     "90afc4901b1d4f98",
     "a28f64f2a46b7b27",
-    "259d7e7302987d8e"
+    "259d7e7302987d8e",
+    "d390cb6a257ede47",
+    "c95b831390a71a5d"
    ],
    "titles": [
-    "Pebble smartwatch reboot gets a major update with ‘Find My Phone,’ dark mode, more",
-    "Meta faces €10 million penalty as Dutch court bans smart glasses after women secretly filmed",
     "Drop An Egg To The Core Codes (December 2026)",
     "The Bleak Codes (December 2026)",
     "Govt says AI creating new job opportunities; no data maintained on AI-related job losses",
@@ -5566,43 +5566,11 @@
     "I tried 3 free Phone Link alternatives that don’t need a Microsoft account",
     "Anthropic sued over ‘Umber Finch’ hidden tracking tool in Claude Desktop that could log keypresses and mouse moves",
     "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
-    "CERT-In flags critical Adobe Photoshop flaws and Windows security bug, warns of data theft and hacker attacks"
+    "CERT-In flags critical Adobe Photoshop flaws and Windows security bug, warns of data theft and hacker attacks",
+    "Use MS Office on a Mac? Microsoft sets January 31 deadline to update AutoUpdate: What you need to know",
+    "Upcoming Games 2027: Full Video Game Release Calendar"
    ],
    "stories": [
-    {
-     "t": 1798608547.8489673,
-     "k": [
-      "2026",
-      "being",
-      "deadlock",
-      "despite",
-      "games",
-      "invite",
-      "list",
-      "makes",
-      "only",
-      "played",
-      "steam",
-      "still"
-     ]
-    },
-    {
-     "t": 1798608547.8489797,
-     "k": [
-      "2026",
-      "access",
-      "deadlock",
-      "despite",
-      "enters",
-      "games",
-      "gold",
-      "invite",
-      "list",
-      "only",
-      "played",
-      "steam"
-     ]
-    },
     {
      "t": 1798611949.1161063,
      "k": [
@@ -6684,6 +6652,34 @@
       "smb",
       "windows"
      ]
+    },
+    {
+     "t": 1798807191.8534203,
+     "k": [
+      "autoupdate",
+      "deadline",
+      "january",
+      "know",
+      "mac",
+      "microsoft",
+      "need",
+      "office",
+      "sets",
+      "update",
+      "use",
+      "you"
+     ]
+    },
+    {
+     "t": 1798807191.853429,
+     "k": [
+      "autoupdate",
+      "january",
+      "mac",
+      "microsoft",
+      "office",
+      "update"
+     ]
     }
    ]
   },
@@ -7694,10 +7690,10 @@
     "b37bcfacfe9307ae",
     "d42ed75c5d53061c",
     "bbd66f6b72418e9b",
-    "3233ed52ec583819"
+    "3233ed52ec583819",
+    "10e157c938706c30"
    ],
    "titles": [
-    "‘I won’t go for Ben Stokes’: Ashwin wants Rinku Singh to captain KKR after IPL auction",
     "India vs Bangladesh, Women's U-19 Asia Cup semifinal LIVE score: IND won the toss and chose to bat first",
     "Mukul Choudhary: ‘The hunger to win matches remains unchanged’",
     "Cricket South Africa denies receiving Marco Jansen’s NOC request to play in PSL",
@@ -8096,42 +8092,10 @@
     "Indian men's cricket team full schedule for 2027: Check matches, series, dates, and opposition",
     "Tickets for Border-Gavaskar Trophy Chennai Test to go on sale from January 4",
     "Sharda Ugra: The 2027 dream sports headlines wish list",
-    "Saim Ayub smashes 264, joins Rohit Sharma at joint third on all-time List A list"
+    "Saim Ayub smashes 264, joins Rohit Sharma at joint third on all-time List A list",
+    "Ishan Kishan and Sanju Samson picked by Suryakumar Yadav as Players of the Year 2026"
    ],
    "stories": [
-    {
-     "t": 1798451720.0842183,
-     "k": [
-      "but",
-      "dev",
-      "fans",
-      "government",
-      "incident",
-      "inform",
-      "kapil",
-      "kohli",
-      "players",
-      "privacy",
-      "respect",
-      "responsibility",
-      "should"
-     ]
-    },
-    {
-     "t": 1798451720.0842335,
-     "k": [
-      "dev",
-      "during",
-      "family",
-      "fan",
-      "incident",
-      "kapil",
-      "kohli",
-      "trip",
-      "virat",
-      "weighs"
-     ]
-    },
     {
      "t": 1798460722.1807294,
      "k": [
@@ -9273,6 +9237,36 @@
       "test",
       "ticket",
       "trophy"
+     ]
+    },
+    {
+     "t": 1798807207.1648571,
+     "k": [
+      "2026",
+      "ishan",
+      "kishan",
+      "picked",
+      "players",
+      "samson",
+      "sanju",
+      "suryakumar",
+      "yadav",
+      "year"
+     ]
+    },
+    {
+     "t": 1798807207.1648653,
+     "k": [
+      "2026",
+      "ishan",
+      "kishan",
+      "players",
+      "samson",
+      "sanju",
+      "selects",
+      "suryakumar",
+      "yadav",
+      "year"
      ]
     }
    ]
