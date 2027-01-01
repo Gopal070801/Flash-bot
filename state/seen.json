@@ -5162,11 +5162,11 @@
     "bdcc7a6169f73e89",
     "8ae0750b5fdb10f6",
     "7bacd1fa4acef624",
-    "ebe9a6bad69b730c"
+    "ebe9a6bad69b730c",
+    "bcf10d82564d9d46",
+    "953292800cf8febc"
    ],
    "titles": [
-    "Buying a New Gaming PC This Holiday? Check If It’ll Run GTA 6 First Using This Tool",
-    "Indias digital governance offers lessons for Global South, AI next frontier: Gates Foundation",
     "GTA 6 Christmas House Locations and Collectibles",
     "Just got a Pixel or Galaxy phone for Christmas? Do these 7 things first",
     "X's free users can now post long-form articles",
@@ -5564,39 +5564,11 @@
     "WhatsApp rolls out SIM binding on Android and iPhone: Why is India enforcing it and how does it work?",
     "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
     "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security",
-    "Plaud says data breach compromised user recordings and AI transcripts"
+    "Plaud says data breach compromised user recordings and AI transcripts",
+    "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+    "Anthropic says it ‘unintentionally’ sent chat and location data to a third party"
    ],
    "stories": [
-    {
-     "t": 1798626331.6346984,
-     "k": [
-      "ape",
-      "clip",
-      "debunked",
-      "don",
-      "fall",
-      "gta",
-      "money",
-      "skunk",
-      "statue",
-      "trick"
-     ]
-    },
-    {
-     "t": 1798626331.6347144,
-     "k": [
-      "ape",
-      "clip",
-      "debunked",
-      "gta",
-      "mod",
-      "money",
-      "skunk",
-      "statue",
-      "trick",
-      "viral"
-     ]
-    },
     {
      "t": 1798629918.1224713,
      "k": [
@@ -6663,6 +6635,34 @@
       "summaries",
       "transcripts",
       "user"
+     ]
+    },
+    {
+     "t": 1798823419.4712844,
+     "k": [
+      "anthropic",
+      "chat",
+      "data",
+      "location",
+      "party",
+      "sent",
+      "third",
+      "unintentionally"
+     ]
+    },
+    {
+     "t": 1798823419.4712958,
+     "k": [
+      "admits",
+      "anthropic",
+      "apps",
+      "chat",
+      "claude",
+      "data",
+      "location",
+      "party",
+      "shared",
+      "third"
      ]
     }
    ]
