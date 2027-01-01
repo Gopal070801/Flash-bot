@@ -2102,11 +2102,11 @@
     "95f61baa687ebeb9",
     "5fa9255bd389593c",
     "e3d7a81a8c904c0d",
-    "0530b328c0494a12"
+    "0530b328c0494a12",
+    "7cb68ddd078fc959",
+    "a50f6242b54547e9"
    ],
    "titles": [
-    "Ram Charan may team up with Nag Ashwin after Sukumar’s ‘RC17’",
-    "S. Ve. Shekher's wife Uma Maheswari passes away at 66",
     "Nick Cannon called out for 'Raising the Cannons’ by ‘Supernanny’ star Jo Frost",
     "Athimanoharam Worldwide Box Office: Beats Dulquer Salmaan’s I’m Game To Become 8th Highest Mollywood Grosser Of 2026!",
     "Sunny Deol's 'Suryaa: Ant Se Aarambh Tak' faces certification delay",
@@ -2504,48 +2504,11 @@
     "Bobby Kolli says Daaku Maharaaj helped him meet Hrithik Roshan, Lokesh Kanagaraj, Anurag Kashyap despite low box office numbers",
     "Soulja Boy arrested on two felony drug charges",
     "From SS Rajamouli's epic saga to a carousel of pan-India actioners: The 10 most anticipated Indian films of 2027",
-    "'Dada' BO day 8: Nandamuri Balakrishna's film earns Rs 75 L"
+    "'Dada' BO day 8: Nandamuri Balakrishna's film earns Rs 75 L",
+    "Caroline Thompson, ‘Nightmare Before Christmas’ and ‘Edward Scissorhands’ Screenwriter, Dies at 70",
+    "‘Doomsday’ Ties ‘Brand New Day’s Record To $700M At Domestic Box Office In 13 Days"
    ],
    "stories": [
-    {
-     "t": 1798685896.6053991,
-     "k": [
-      "200",
-      "any",
-      "box",
-      "but",
-      "collection",
-      "crore",
-      "crosses",
-      "day",
-      "fails",
-      "film",
-      "growth",
-      "khan",
-      "king",
-      "midweek",
-      "office",
-      "rukh",
-      "shah",
-      "show"
-     ]
-    },
-    {
-     "t": 1798685896.6054075,
-     "k": [
-      "200",
-      "box",
-      "crore",
-      "crosses",
-      "day",
-      "khan",
-      "king",
-      "office",
-      "rukh",
-      "shah",
-      "starrer"
-     ]
-    },
     {
      "t": 1798686857.0000072,
      "k": [
@@ -3688,6 +3651,35 @@
       "dada",
       "day",
       "nandamuri",
+      "office"
+     ]
+    },
+    {
+     "t": 1798772096.4984074,
+     "k": [
+      "700m",
+      "box",
+      "brand",
+      "day",
+      "days",
+      "domestic",
+      "doomsday",
+      "office",
+      "record",
+      "ties"
+     ]
+    },
+    {
+     "t": 1798772096.4984155,
+     "k": [
+      "700m",
+      "avengers",
+      "box",
+      "days",
+      "domestic",
+      "doomsday",
+      "hits",
+      "milestone",
       "office"
      ]
     }
@@ -7561,10 +7553,10 @@
     "17f23a0ad067bf90",
     "3ba56967643d99f1",
     "fcef8a20b68a6bd5",
-    "94c25d5adb999a19"
+    "94c25d5adb999a19",
+    "b37bcfacfe9307ae"
    ],
    "titles": [
-    "Kieron Pollard announces retirement, ends playing career with MI family across all T20 leagues",
     "Kieron Pollard announces end of playing career with MI-based franchises",
     "Punjab Kings to take legal action against Marco Jansen after IPL retirement: Franchises also need to look at their own interests",
     "Shoaib Akhtar’s ‘request’ to Virat Kohli: India deserves another man with 100 hundreds",
@@ -7963,40 +7955,10 @@
     "Poor fielding, timid batting: Areas India needs to fine tune ahead of Champions Trophy",
     "McDonald urges Smith to delay farewell, wants Lyon on India tour",
     "India, hosts USA among 5 teams to secure direct qualification in men’s cricket event at LA Olympics",
-    "India need to find rhythm of T20 cricket, play aggressively: Mandhana"
+    "India need to find rhythm of T20 cricket, play aggressively: Mandhana",
+    "Indian men's cricket team full schedule for 2027: Check matches, series, dates, and opposition"
    ],
    "stories": [
-    {
-     "t": 1798424688.891614,
-     "k": [
-      "batting",
-      "better",
-      "hails",
-      "jayawardena",
-      "lanka",
-      "pune",
-      "shanaka",
-      "sri",
-      "thriller",
-      "tracks",
-      "urges",
-      "wickramasinghe"
-     ]
-    },
-    {
-     "t": 1798424688.8916233,
-     "k": [
-      "against",
-      "dasun",
-      "india",
-      "praises",
-      "pune",
-      "shanaka",
-      "t20i",
-      "thriller",
-      "youngsters"
-     ]
-    },
     {
      "t": 1798445415.019541,
      "k": [
@@ -9143,6 +9105,35 @@
       "rhythm",
       "smriti",
       "t20"
+     ]
+    },
+    {
+     "t": 1798772112.7778149,
+     "k": [
+      "2027",
+      "check",
+      "cricket",
+      "dates",
+      "full",
+      "indian",
+      "matches",
+      "men",
+      "opposition",
+      "schedule",
+      "series",
+      "team"
+     ]
+    },
+    {
+     "t": 1798772112.7778218,
+     "k": [
+      "2027",
+      "announced",
+      "cricket",
+      "indian",
+      "men",
+      "schedule",
+      "team"
      ]
     }
    ]
