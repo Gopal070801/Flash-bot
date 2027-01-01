@@ -2209,12 +2209,12 @@
     "afa473e4a8dc0cc2",
     "913cb5951abba62f",
     "a7e3fd6d2718904a",
-    "1dddbf764f97526e"
+    "1dddbf764f97526e",
+    "4a5ea803cbdf9ce3",
+    "8b704e365402b6e2",
+    "6c97c4d05dd70814"
    ],
    "titles": [
-    "King Box Office Collection Day 4: Becomes Bollywood’s 9th Highest-Grossing Film Of 2026 In Its Opening Weekend!",
-    "Morgan Eastwood remembers father Clint Eastwood, says they shared 'an unspoken bond'",
-    "Sara Ali Khan buys her first home; shares glimpses of Griha Pravesh with Amrita Singh",
     "‘Doomsday’ eyes historic Rs 600 crore milestone in India",
     "K. Jayakumar: Penned classics 'Chandanaleepa Sugandham', and more",
     "Madhampatty Rangaraj gets into a heated argument with a bus driver",
@@ -2611,32 +2611,12 @@
     "Obsession Box Office: Made For Less Than $1M, It Ends 2026 As The Year’s Highest-Grossing Horror & Original Film Worldwide!",
     "Jumanji: Open World North America Box Office: Set To Surpass The Marvels’ Entire Run In Just 7 Days",
     "Dada India Box Office Day 8: Nandamuri Balakrishna’s Film Earns Only 35% Of Akhanda 2’s Opening Week Collection",
-    "Sunny Deol’s Suryaa gets CBFC clearance after legal disputes over teaser: Report"
+    "Sunny Deol’s Suryaa gets CBFC clearance after legal disputes over teaser: Report",
+    "Jumanji Open World box office collection day 2: Dwayne Johnson and Kevin Hart's adventure film crosses  ₹16 crore in India",
+    "Mysaa box office collection day 1: Rashmika Mandanna’s film gets a decent start with  ₹3.90 crore, surpasses The Girlfriend",
+    "King box office collection day 9: Shah Rukh Khan’s film gets New Year’s Day boost, crosses Dunki’s lifetime haul"
    ],
    "stories": [
-    {
-     "t": 1798771375.1605575,
-     "k": [
-      "balakrishna",
-      "dada",
-      "day",
-      "earns",
-      "film",
-      "nandamuri"
-     ]
-    },
-    {
-     "t": 1798771375.1605663,
-     "k": [
-      "balakrishna",
-      "box",
-      "collection",
-      "dada",
-      "day",
-      "nandamuri",
-      "office"
-     ]
-    },
     {
      "t": 1798772096.4984074,
      "k": [
@@ -3778,6 +3758,44 @@
       "performance",
       "strong",
       "update"
+     ]
+    },
+    {
+     "t": 1798824301.719615,
+     "k": [
+      "adventure",
+      "box",
+      "collection",
+      "crore",
+      "crosses",
+      "day",
+      "dwayne",
+      "film",
+      "hart",
+      "india",
+      "johnson",
+      "jumanji",
+      "kevin",
+      "office",
+      "open",
+      "world"
+     ]
+    },
+    {
+     "t": 1798824301.719625,
+     "k": [
+      "box",
+      "crore",
+      "crosses",
+      "day",
+      "dwayne",
+      "india",
+      "johnson",
+      "jumanji",
+      "office",
+      "open",
+      "starrer",
+      "world"
      ]
     }
    ]
