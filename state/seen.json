@@ -2180,10 +2180,10 @@
     "847796364fcbb7d2",
     "ece9e1bee871f616",
     "b1242898d0642522",
-    "b5a2aa2a82a0ee5f"
+    "b5a2aa2a82a0ee5f",
+    "fd1f619f78001a79"
    ],
    "titles": [
-    "'Doomsday' tops US box office; 'King' opens at No. 9",
     "Horror Movies’ Next Wave: What’s Coming In 2027, From Auteur Nightmares To Indie Breakouts",
     "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”",
     "Sabyasachi Chakraborty’s sons dispel rumours and comments about their father’s health",
@@ -2582,35 +2582,10 @@
     "Happy New Year 2027: Rajinikanth greets fans outside Chennai home, Yash shares family moment; Chiranjeevi, Kamal Haasan share wishes",
     "All about Kanye West’s second concert in Abu Dhabi",
     "Akshay Kumar welcomes 2027 with devotional song ‘Shiv Mera Ghar Hai’",
-    "Emma Heming Willis celebrates 19th anniversary with Bruce Willis"
+    "Emma Heming Willis celebrates 19th anniversary with Bruce Willis",
+    "Mysaa Twitter review: Rashmika Mandanna’s fierce avatar wins praise, but film's incoherent narrative and weak 2nd half disappoint fans"
    ],
    "stories": [
-    {
-     "t": 1798703711.7407868,
-     "k": [
-      "aamir",
-      "khan",
-      "lalkaara",
-      "schedule",
-      "shifts",
-      "shooting",
-      "starrer"
-     ]
-    },
-    {
-     "t": 1798703711.740798,
-     "k": [
-      "1952",
-      "aamir",
-      "cricket",
-      "drama",
-      "khan",
-      "lalkaara",
-      "schedule",
-      "shifts",
-      "shooting"
-     ]
-    },
     {
      "t": 1798707314.4848065,
      "k": [
@@ -3747,6 +3722,41 @@
       "releases",
       "shiv",
       "song"
+     ]
+    },
+    {
+     "t": 1798795505.0550177,
+     "k": [
+      "2nd",
+      "avatar",
+      "but",
+      "disappoint",
+      "fans",
+      "fierce",
+      "film",
+      "half",
+      "incoherent",
+      "mandanna",
+      "mysaa",
+      "narrative",
+      "praise",
+      "rashmika",
+      "review",
+      "twitter",
+      "weak",
+      "wins"
+     ]
+    },
+    {
+     "t": 1798795505.0550282,
+     "k": [
+      "audience",
+      "mandanna",
+      "mixed",
+      "mysaa",
+      "rashmika",
+      "receives",
+      "response"
      ]
     }
    ]
