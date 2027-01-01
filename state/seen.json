@@ -2203,10 +2203,10 @@
     "56545b3a42e49f8e",
     "908ebb2ab78f98cf",
     "80919f6f19406599",
-    "9634bba1e59329e2"
+    "9634bba1e59329e2",
+    "7c6c9a593a8f8167"
    ],
    "titles": [
-    "'Some of you are probably waiting to tear me down': Ramya Nambessan",
     "Maxwell Caulfield opens up about his 18-year age gap with Juliet Mills",
     "Irandu Vaanam Box Office Collection Day 3: Records A Solid 66% Jump, Scores Vishnu Vishal’s Biggest Opening Weekend Post-COVID!",
     "King worldwide box office collection day 4: Shah Rukh Khan's film crosses  ₹300 crore in 4 days, lags behind Animal, Ramayana, Dhurandhar 2",
@@ -2605,7 +2605,8 @@
     "Eetha Box Office Day 28: Shraddha Kapoor Surpasses Entire Lifetime Collection Of Toxic Hindi, Eyes Thugs Of Hindostan Next!",
     "Salman Khan shares cosy photo with rumoured girlfriend Iulia Vantur on New Year’s Day, fans say ‘bhai shocked everyone’",
     "'Ramayana' director Nitesh Tiwari thanks Ranbir, Yash: 'Numbers and milestones come and go'",
-    "King Worldwide Box Office: Surpasses Chennai Express To Become 4th Highest Grosser Of Shah Rukh Khan’s Career!"
+    "King Worldwide Box Office: Surpasses Chennai Express To Become 4th Highest Grosser Of Shah Rukh Khan’s Career!",
+    "‘Have you forgotten Pahalgam so soon?’: Manoj Muntashir calls out Bollywood stars over Dubai bash with Pakistani artistes"
    ],
    "stories": [
     {
@@ -5167,11 +5168,11 @@
     "a28f64f2a46b7b27",
     "259d7e7302987d8e",
     "d390cb6a257ede47",
-    "c95b831390a71a5d"
+    "c95b831390a71a5d",
+    "c6fd94d5401c2a25",
+    "6d2175c5a0f04035"
    ],
    "titles": [
-    "Drop An Egg To The Core Codes (December 2026)",
-    "The Bleak Codes (December 2026)",
     "Govt says AI creating new job opportunities; no data maintained on AI-related job losses",
     "Thrift Off Codes (December 2026)",
     "AI to change IT services business models, create bigger opportunities for India: Anand Mahindra",
@@ -5569,37 +5570,11 @@
     "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
     "CERT-In flags critical Adobe Photoshop flaws and Windows security bug, warns of data theft and hacker attacks",
     "Use MS Office on a Mac? Microsoft sets January 31 deadline to update AutoUpdate: What you need to know",
-    "Upcoming Games 2027: Full Video Game Release Calendar"
+    "Upcoming Games 2027: Full Video Game Release Calendar",
+    "Meet the new tech laws of 2027",
+    "What to expect at CES 2027"
    ],
    "stories": [
-    {
-     "t": 1798611949.1161063,
-     "k": [
-      "2026",
-      "before",
-      "ends",
-      "games",
-      "iconic",
-      "losing",
-      "players",
-      "these",
-      "xbox"
-     ]
-    },
-    {
-     "t": 1798611949.1161165,
-     "k": [
-      "2026",
-      "december",
-      "digital",
-      "dlc",
-      "games",
-      "packs",
-      "removes",
-      "store",
-      "xbox"
-     ]
-    },
     {
      "t": 1798619811.381932,
      "k": [
@@ -6680,6 +6655,27 @@
       "microsoft",
       "office",
       "update"
+     ]
+    },
+    {
+     "t": 1798809018.0652652,
+     "k": [
+      "2027",
+      "laws",
+      "meet",
+      "tech"
+     ]
+    },
+    {
+     "t": 1798809018.0652735,
+     "k": [
+      "2027",
+      "laws",
+      "media",
+      "safety",
+      "social",
+      "tech",
+      "transparency"
      ]
     }
    ]
