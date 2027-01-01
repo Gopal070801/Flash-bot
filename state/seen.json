@@ -5160,10 +5160,10 @@
     "c6fd94d5401c2a25",
     "6d2175c5a0f04035",
     "bdcc7a6169f73e89",
-    "8ae0750b5fdb10f6"
+    "8ae0750b5fdb10f6",
+    "7bacd1fa4acef624"
    ],
    "titles": [
-    "AI to change IT services business models, create bigger opportunities for India: Anand Mahindra",
     "South Korea's customs agency reports AI-linked data breach, 860,000 travellers potentially affected",
     "Buying a New Gaming PC This Holiday? Check If It’ll Run GTA 6 First Using This Tool",
     "Indias digital governance offers lessons for Global South, AI next frontier: Gates Foundation",
@@ -5562,39 +5562,10 @@
     "Meet the new tech laws of 2027",
     "What to expect at CES 2027",
     "WhatsApp rolls out SIM binding on Android and iPhone: Why is India enforcing it and how does it work?",
-    "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain"
+    "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+    "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security"
    ],
    "stories": [
-    {
-     "t": 1798622241.3530583,
-     "k": [
-      "approval",
-      "but",
-      "clears",
-      "india",
-      "internet",
-      "jio",
-      "oneweb",
-      "pending",
-      "satellite",
-      "services",
-      "spectrum",
-      "starlink",
-      "still"
-     ]
-    },
-    {
-     "t": 1798622241.3530667,
-     "k": [
-      "get",
-      "india",
-      "jio",
-      "licences",
-      "oneweb",
-      "satellite",
-      "starlink"
-     ]
-    },
     {
      "t": 1798624514.6966615,
      "k": [
@@ -6669,6 +6640,34 @@
       "sim",
       "whatsapp"
      ]
+    },
+    {
+     "t": 1798815322.6121132,
+     "k": [
+      "amid",
+      "chiefs",
+      "cyber",
+      "hiring",
+      "information",
+      "rbi",
+      "security",
+      "starts",
+      "tech",
+      "threats"
+     ]
+    },
+    {
+     "t": 1798815322.6121218,
+     "k": [
+      "chiefs",
+      "cyber",
+      "rbi",
+      "recruits",
+      "security",
+      "tackle",
+      "tech",
+      "threats"
+     ]
     }
    ]
   },
@@ -7683,11 +7682,11 @@
     "10e157c938706c30",
     "ac9cb11e329d64c0",
     "281da4c6fb21c0f9",
-    "b2db364e5fb98a1f"
+    "b2db364e5fb98a1f",
+    "66786443a8f49f4f",
+    "768a3daf48fa6e8f"
    ],
    "titles": [
-    "Pollard retires from Mumbai Indians franchises as a player",
-    "Indian sports wrap, December 18: Puducherry Thrash Gujarat 10-2 at Senior Women National Hockey Championship",
     "Graeme Smith highlights BCCI support as key to SA20's rise: 'Fortunate we've good relationship with India'",
     "SC extends tenure of BCCI office-bearers whose terms are expiring",
     "New Zealand's Matt Fisher joins Leicestershire for T20 Blast",
@@ -8085,76 +8084,11 @@
     "Ishan Kishan and Sanju Samson picked by Suryakumar Yadav as Players of the Year 2026",
     "Sports Ministry calls meeting with IPL franchises on January 13",
     "Sports Ministry to meet IPL franchises in Delhi",
-    "Why Delhi all-rounder Nidhi Mahto could be India's next big U-19 star"
+    "Why Delhi all-rounder Nidhi Mahto could be India's next big U-19 star",
+    "All of us have faith in Shreyas to score against all lengths, says batting coach Kanitkar",
+    "Ashwin favours Siraj-Bumrah pairing for first Australia Test, suggests rotation plan: 'He deserves to be there'"
    ],
    "stories": [
-    {
-     "t": 1798463416.3277912,
-     "k": [
-      "2nd",
-      "africa",
-      "against",
-      "eyes",
-      "ind",
-      "india",
-      "led",
-      "mandhana",
-      "series",
-      "smriti",
-      "south",
-      "t20i",
-      "win",
-      "women"
-     ]
-    },
-    {
-     "t": 1798463416.3277993,
-     "k": [
-      "2nd",
-      "africa",
-      "against",
-      "aims",
-      "ind",
-      "india",
-      "series",
-      "south",
-      "t20i",
-      "win",
-      "women"
-     ]
-    },
-    {
-     "t": 1798467909.4345782,
-     "k": [
-      "cricket",
-      "franchise",
-      "ipl",
-      "likely",
-      "melbourne",
-      "owner",
-      "renegades",
-      "sold",
-      "victoria"
-     ]
-    },
-    {
-     "t": 1798467909.4345877,
-     "k": [
-      "among",
-      "bash",
-      "big",
-      "buy",
-      "franchise",
-      "interested",
-      "ipl",
-      "league",
-      "melbourne",
-      "owners",
-      "parties",
-      "renegades",
-      "side"
-     ]
-    },
     {
      "t": 1798472426.1489127,
      "k": [
@@ -9253,6 +9187,64 @@
       "meeting",
       "ministry",
       "sports"
+     ]
+    },
+    {
+     "t": 1798815336.4596384,
+     "k": [
+      "against",
+      "batting",
+      "coach",
+      "faith",
+      "kanitkar",
+      "lengths",
+      "score",
+      "shreyas"
+     ]
+    },
+    {
+     "t": 1798815336.459646,
+     "k": [
+      "ahead",
+      "backs",
+      "indian",
+      "iyer",
+      "odi",
+      "series",
+      "shreyas",
+      "team",
+      "zimbabwe"
+     ]
+    },
+    {
+     "t": 1798815342.90494,
+     "k": [
+      "ashwin",
+      "australia",
+      "bumrah",
+      "deserves",
+      "favours",
+      "first",
+      "pairing",
+      "plan",
+      "rotation",
+      "siraj",
+      "suggests",
+      "test",
+      "there"
+     ]
+    },
+    {
+     "t": 1798815342.9049473,
+     "k": [
+      "ashwin",
+      "australia",
+      "backs",
+      "bumrah",
+      "opener",
+      "pairing",
+      "siraj",
+      "test"
      ]
     }
    ]
