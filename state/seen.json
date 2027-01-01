@@ -2129,10 +2129,10 @@
     "4612aa03a5b704a8",
     "12b60a63162368f6",
     "9c4c4ffea532f686",
-    "4ca41639cdd565c1"
+    "4ca41639cdd565c1",
+    "1f1844b4411d2d7e"
    ],
    "titles": [
-    "INDIAN IDOL WINNER REVEALED? | Indian Idol Legends Return | Sat-Sun | 8 PM",
     "Jumanji: Open World Box Office: Dwayne Johnson Starrer Creates History, Beats Sherlock Holmes’ 17-Year-Old Christmas Day Opening Record",
     "Sannu vi kadi jashn manaavan de | #War2 | #AavanJaavan | #HrithikRoshan | #KiaraAdvani",
     "Alias Rukmini | Official Trailer | Nithiin | Aafiya Sayed | Nani | Netflix India",
@@ -2531,32 +2531,10 @@
     "Peter Walker Hollywoods Original Marlboro Man And Veteran Actor Passes Away At 99",
     "Malayalam cinema suffers Rs 620 crore loss in 2026",
     "Does Cliff Booth Survive His ‘Mis-Adventures’? How Quentin Tarantino Definitively Answers That in His Novelization, Plus Other Book/Film Differences",
-    "Caroline Thompson Dies: ‘Edward Scissorhands’ & ‘The Nightmare Before Christmas’ Writer Was 70"
+    "Caroline Thompson Dies: ‘Edward Scissorhands’ & ‘The Nightmare Before Christmas’ Writer Was 70",
+    "Aryan Khan not directing 'TBOB' Season 2?"
    ],
    "stories": [
-    {
-     "t": 1798690350.778996,
-     "k": [
-      "dethrones",
-      "doomsday",
-      "list",
-      "titanic",
-      "top",
-      "years"
-     ]
-    },
-    {
-     "t": 1798690350.7790027,
-     "k": [
-      "american",
-      "beats",
-      "box",
-      "doomsday",
-      "north",
-      "office",
-      "titanic"
-     ]
-    },
     {
      "t": 1798692009.4941342,
      "k": [
@@ -3708,6 +3686,29 @@
       "novelization",
       "quentin",
       "tarantino"
+     ]
+    },
+    {
+     "t": 1798776640.596311,
+     "k": [
+      "aryan",
+      "directing",
+      "khan",
+      "season",
+      "tbob"
+     ]
+    },
+    {
+     "t": 1798776640.5963197,
+     "k": [
+      "aryan",
+      "away",
+      "bollywood",
+      "directing",
+      "khan",
+      "reportedly",
+      "season",
+      "stepping"
      ]
     }
    ]
@@ -5071,10 +5072,10 @@
     "fcfe2b3591ae9a18",
     "829378fce389a0a7",
     "a35dca1e6b72b393",
-    "ffba450cb43d1bae"
+    "ffba450cb43d1bae",
+    "83f1aa205107dbbe"
    ],
    "titles": [
-    "GTA 6’s Unofficial VODKA PC Port Taken Down Following Major Update",
     "13 Days to Escape Codes (December 2026)",
     "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
     "Samsung's new mobile chief says he will put existing Galaxy users first",
@@ -5473,36 +5474,10 @@
     "Delhi HC directs Meta to remove Instagram reel alleging maggots in ketchup",
     "Why Meta AI glasses are banned in the Netherlands | Explained",
     "FCC grants second approval for an orbital AI data center",
-    "Phones launching in India next week (January 4-8): iQOO 16s, OPPO Reno17, Xiaomi 18 Pro, and more"
+    "Phones launching in India next week (January 4-8): iQOO 16s, OPPO Reno17, Xiaomi 18 Pro, and more",
+    "Hackers race to weaponise recently discovered iOS vulnerabilities, researchers say"
    ],
    "stories": [
-    {
-     "t": 1798598681.2957876,
-     "k": [
-      "apple",
-      "checks",
-      "could",
-      "icloud",
-      "link",
-      "mean",
-      "security",
-      "your"
-     ]
-    },
-    {
-     "t": 1798598681.2957976,
-     "k": [
-      "apple",
-      "audit",
-      "content",
-      "harmful",
-      "icloud",
-      "links",
-      "public",
-      "upcoming",
-      "update"
-     ]
-    },
     {
      "t": 1798598687.1226711,
      "k": [
@@ -6565,6 +6540,34 @@
       "meta",
       "netherlands",
       "smart"
+     ]
+    },
+    {
+     "t": 1798776653.424626,
+     "k": [
+      "discovered",
+      "hackers",
+      "ios",
+      "race",
+      "recently",
+      "researchers",
+      "vulnerabilities",
+      "weaponise"
+     ]
+    },
+    {
+     "t": 1798776653.4246337,
+     "k": [
+      "build",
+      "exploits",
+      "flaws",
+      "hackers",
+      "ios",
+      "quickly",
+      "researchers",
+      "security",
+      "using",
+      "warn"
      ]
     }
    ]
