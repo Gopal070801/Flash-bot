@@ -2204,11 +2204,11 @@
     "908ebb2ab78f98cf",
     "80919f6f19406599",
     "9634bba1e59329e2",
-    "7c6c9a593a8f8167"
+    "7c6c9a593a8f8167",
+    "70f98bc5571303ac",
+    "afa473e4a8dc0cc2"
    ],
    "titles": [
-    "Maxwell Caulfield opens up about his 18-year age gap with Juliet Mills",
-    "Irandu Vaanam Box Office Collection Day 3: Records A Solid 66% Jump, Scores Vishnu Vishal’s Biggest Opening Weekend Post-COVID!",
     "King worldwide box office collection day 4: Shah Rukh Khan's film crosses  ₹300 crore in 4 days, lags behind Animal, Ramayana, Dhurandhar 2",
     "AOT: Jo Khwab Hai Tera (Lyrical Video): Dulquer Salmaan | Satvika | GV Prakash | Pavan Sadineni",
     "'Dorothy' wins Silambarasan's praise months after release",
@@ -2606,51 +2606,11 @@
     "Salman Khan shares cosy photo with rumoured girlfriend Iulia Vantur on New Year’s Day, fans say ‘bhai shocked everyone’",
     "'Ramayana' director Nitesh Tiwari thanks Ranbir, Yash: 'Numbers and milestones come and go'",
     "King Worldwide Box Office: Surpasses Chennai Express To Become 4th Highest Grosser Of Shah Rukh Khan’s Career!",
-    "‘Have you forgotten Pahalgam so soon?’: Manoj Muntashir calls out Bollywood stars over Dubai bash with Pakistani artistes"
+    "‘Have you forgotten Pahalgam so soon?’: Manoj Muntashir calls out Bollywood stars over Dubai bash with Pakistani artistes",
+    "Dune 3 Korea Box Office: Surpasses Dune’s Lifetime Gross, Now Closing In On Dune 2",
+    "Obsession Box Office: Made For Less Than $1M, It Ends 2026 As The Year’s Highest-Grossing Horror & Original Film Worldwide!"
    ],
    "stories": [
-    {
-     "t": 1798771308.2005875,
-     "k": [
-      "anurag",
-      "bobby",
-      "box",
-      "daaku",
-      "despite",
-      "helped",
-      "him",
-      "hrithik",
-      "kanagaraj",
-      "kashyap",
-      "kolli",
-      "lokesh",
-      "low",
-      "maharaaj",
-      "meet",
-      "numbers",
-      "office",
-      "roshan"
-     ]
-    },
-    {
-     "t": 1798771308.200599,
-     "k": [
-      "bobby",
-      "box",
-      "connect",
-      "daaku",
-      "despite",
-      "helped",
-      "him",
-      "hrithik",
-      "kolli",
-      "maharaaj",
-      "office",
-      "others",
-      "outcome",
-      "roshan"
-     ]
-    },
     {
      "t": 1798771375.1605575,
      "k": [
@@ -3790,6 +3750,31 @@
       "release",
       "tiwari",
       "window"
+     ]
+    },
+    {
+     "t": 1798809895.6480594,
+     "k": [
+      "box",
+      "closing",
+      "dune",
+      "gross",
+      "korea",
+      "lifetime",
+      "office",
+      "surpasses"
+     ]
+    },
+    {
+     "t": 1798809895.648068,
+     "k": [
+      "box",
+      "dune",
+      "korea",
+      "office",
+      "performance",
+      "strong",
+      "update"
      ]
     }
    ]
@@ -5170,10 +5155,10 @@
     "d390cb6a257ede47",
     "c95b831390a71a5d",
     "c6fd94d5401c2a25",
-    "6d2175c5a0f04035"
+    "6d2175c5a0f04035",
+    "bdcc7a6169f73e89"
    ],
    "titles": [
-    "Govt says AI creating new job opportunities; no data maintained on AI-related job losses",
     "Thrift Off Codes (December 2026)",
     "AI to change IT services business models, create bigger opportunities for India: Anand Mahindra",
     "South Korea's customs agency reports AI-linked data breach, 860,000 travellers potentially affected",
@@ -5572,34 +5557,10 @@
     "Use MS Office on a Mac? Microsoft sets January 31 deadline to update AutoUpdate: What you need to know",
     "Upcoming Games 2027: Full Video Game Release Calendar",
     "Meet the new tech laws of 2027",
-    "What to expect at CES 2027"
+    "What to expect at CES 2027",
+    "WhatsApp rolls out SIM binding on Android and iPhone: Why is India enforcing it and how does it work?"
    ],
    "stories": [
-    {
-     "t": 1798619811.381932,
-     "k": [
-      "bank",
-      "cyber",
-      "financial",
-      "incident",
-      "jio",
-      "payments",
-      "reports",
-      "services",
-      "unit"
-     ]
-    },
-    {
-     "t": 1798619811.3819418,
-     "k": [
-      "bank",
-      "cybersecurity",
-      "incident",
-      "jio",
-      "payments",
-      "reported"
-     ]
-    },
     {
      "t": 1798622241.3530583,
      "k": [
@@ -6676,6 +6637,33 @@
       "social",
       "tech",
       "transparency"
+     ]
+    },
+    {
+     "t": 1798809911.9463148,
+     "k": [
+      "android",
+      "binding",
+      "does",
+      "enforcing",
+      "india",
+      "iphone",
+      "rolls",
+      "sim",
+      "whatsapp",
+      "work"
+     ]
+    },
+    {
+     "t": 1798809911.9463224,
+     "k": [
+      "android",
+      "binding",
+      "india",
+      "iphone",
+      "rolls",
+      "sim",
+      "whatsapp"
      ]
     }
    ]
