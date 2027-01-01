@@ -5148,10 +5148,10 @@
     "6eedede1c89e2083",
     "c6ce8e79837813a5",
     "90afc4901b1d4f98",
-    "a28f64f2a46b7b27"
+    "a28f64f2a46b7b27",
+    "259d7e7302987d8e"
    ],
    "titles": [
-    "4 downsides of using solar thermal energy you should know about",
     "Pebble smartwatch reboot gets a major update with ‘Find My Phone,’ dark mode, more",
     "Meta faces €10 million penalty as Dutch court bans smart glasses after women secretly filmed",
     "Drop An Egg To The Core Codes (December 2026)",
@@ -5550,39 +5550,10 @@
     "Our Team Goes Back to These Comfort Games When Burnout Hits",
     "I tried 3 free Phone Link alternatives that don’t need a Microsoft account",
     "Anthropic sued over ‘Umber Finch’ hidden tracking tool in Claude Desktop that could log keypresses and mouse moves",
-    "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours"
+    "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+    "CERT-In flags critical Adobe Photoshop flaws and Windows security bug, warns of data theft and hacker attacks"
    ],
    "stories": [
-    {
-     "t": 1798608409.2323918,
-     "k": [
-      "clear",
-      "debjani",
-      "frontier",
-      "ghosh",
-      "independent",
-      "labs",
-      "limits",
-      "monitoring",
-      "need",
-      "oversight",
-      "user"
-     ]
-    },
-    {
-     "t": 1798608409.232403,
-     "k": [
-      "aayog",
-      "calls",
-      "debjani",
-      "ghosh",
-      "monitoring",
-      "niti",
-      "oversight",
-      "strict",
-      "user"
-     ]
-    },
     {
      "t": 1798608547.8489673,
      "k": [
@@ -6664,6 +6635,39 @@
       "upend",
       "vaishnaw",
       "warns"
+     ]
+    },
+    {
+     "t": 1798802697.434905,
+     "k": [
+      "adobe",
+      "attacks",
+      "bug",
+      "cert",
+      "critical",
+      "data",
+      "flags",
+      "flaws",
+      "hacker",
+      "photoshop",
+      "security",
+      "theft",
+      "warns",
+      "windows"
+     ]
+    },
+    {
+     "t": 1798802697.434917,
+     "k": [
+      "adobe",
+      "alerts",
+      "cert",
+      "flaws",
+      "issues",
+      "photoshop",
+      "security",
+      "smb",
+      "windows"
      ]
     }
    ]
