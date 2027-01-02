@@ -2252,10 +2252,10 @@
     "9f05a8744a901be9",
     "af5a181bcc5b2eb3",
     "1270466dd750a37b",
-    "49a275c3ed7ea86d"
+    "49a275c3ed7ea86d",
+    "aee8615446a5c672"
    ],
    "titles": [
-    "King box office collection day 5: Shah Rukh Khan-Suhana Khan actioner sees 62% Monday dip, collects  ₹14 crore",
     "‘Avengers: Doomsday’ crosses Rs 575 crore mark in India",
     "Bridgerton star Simone Ashley sings Bollywood song Jeena Jeena in Jodhpur, explores the city in auto-rickshaw",
     "Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade",
@@ -2654,32 +2654,10 @@
     "'Mayan' OTT review: Netizens laud Jayasurya's climax act",
     "Nani's wife Anjana hilariously reveals how a game of Pictionary almost derailed their wedding",
     "Kartik's return delayed as Naagzilla gets postponed",
-    "Farah Khan recalls 13 FIRs on her, reveals her and Bharti Singh's effigies were burnt in Punjab over a YouTube joke"
+    "Farah Khan recalls 13 FIRs on her, reveals her and Bharti Singh's effigies were burnt in Punjab over a YouTube joke",
+    "Khosla Ka Ghosla 2 to arrive sooner in cinemas on February 12, 2027"
    ],
    "stories": [
-    {
-     "t": 1798785607.4918883,
-     "k": [
-      "2027",
-      "chennai",
-      "fans",
-      "greeting",
-      "home",
-      "outside",
-      "rajinikanth",
-      "welcomes"
-     ]
-    },
-    {
-     "t": 1798785607.4919004,
-     "k": [
-      "day",
-      "fans",
-      "greets",
-      "rajinikanth",
-      "year"
-     ]
-    },
     {
      "t": 1798785637.7284846,
      "k": [
@@ -3758,6 +3736,29 @@
       "khan",
       "recalls",
       "youtube"
+     ]
+    },
+    {
+     "t": 1798869329.9163246,
+     "k": [
+      "2027",
+      "arrive",
+      "cinemas",
+      "february",
+      "ghosla",
+      "khosla",
+      "sooner"
+     ]
+    },
+    {
+     "t": 1798869329.9163325,
+     "k": [
+      "date",
+      "gets",
+      "ghosla",
+      "khosla",
+      "release",
+      "theatre"
      ]
     }
    ]
