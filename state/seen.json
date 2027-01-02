@@ -5221,10 +5221,10 @@
     "7587ba7d38dbf328",
     "0f1330f067eb7633",
     "0678e2d8dd85b6d5",
-    "160bb050b907dd1a"
+    "160bb050b907dd1a",
+    "ecee405dae2ecad1"
    ],
    "titles": [
-    "One company says Congress just gave it a green light for deep-sea mining",
     "Vivo V80 FE price, specifications: From 7,000mAh battery to ZEISS cameras, all specs you should know",
     "Which smart glasses have the best battery life?",
     "New laws were supposed to stop spam calls, so why are you getting more of them?",
@@ -5623,35 +5623,10 @@
     "Everything we know so far about Sony's PlayStation 6",
     "Samsung bets Galaxy Z Fold 9 and two other S Pen foldables will boost its 2027 totals",
     "5 cool smart home gadgets worth looking into in 2027",
-    "ChatGPT could negatively affect your brain, groundbreaking MIT study suggests"
+    "ChatGPT could negatively affect your brain, groundbreaking MIT study suggests",
+    "The snowflake icon on your CarPlay screen doesn't mean what you might think"
    ],
    "stories": [
-    {
-     "t": 1798685058.5985098,
-     "k": [
-      "android",
-      "big",
-      "expressive",
-      "gets",
-      "gmail",
-      "redesign",
-      "settings"
-     ]
-    },
-    {
-     "t": 1798685058.5985177,
-     "k": [
-      "android",
-      "expressive",
-      "gets",
-      "gmail",
-      "ios",
-      "major",
-      "material",
-      "redesign",
-      "settings"
-     ]
-    },
     {
      "t": 1798685088.5002165,
      "k": [
@@ -6723,6 +6698,32 @@
       "potential",
       "study"
      ]
+    },
+    {
+     "t": 1798905314.8383408,
+     "k": [
+      "carplay",
+      "doesn",
+      "icon",
+      "mean",
+      "might",
+      "screen",
+      "snowflake",
+      "think",
+      "you",
+      "your"
+     ]
+    },
+    {
+     "t": 1798905314.8383508,
+     "k": [
+      "actually",
+      "apple",
+      "carplay",
+      "icon",
+      "means",
+      "snowflake"
+     ]
     }
    ]
   },
@@ -7764,10 +7765,10 @@
     "7a08b16b92dab4ae",
     "85087b64b2cc854c",
     "308ca9569561cd8d",
-    "8bd66d6fec07e2ed"
+    "8bd66d6fec07e2ed",
+    "26172669d7017057"
    ],
    "titles": [
-    "Sonny Baker says he followed his IPL deal with Delhi Capitals on dodgy YouTube stream",
     "Sonny Baker says he followed his IPL deal with Delhi Capitals on dodgy YouTube stream",
     "Improving Sri Lanka eye big scalp of under-pressure India",
     "‘Looks really down in the dumps’: Kevin Pietersen attributes poor Marco Jansen show to IPL controversy",
@@ -8166,7 +8167,8 @@
     "Sikandar Raza aiming for all-round show for Zimbabwe in landmark India tour",
     "Jasprit Bumrah is special, you have to look after him: Courtney Walsh",
     "Indian sports wrap, January 2: Himachal CM launches new initiative to curb  drug abuse",
-    "From rock bottom to Eden, Zimbabwe's long road back"
+    "From rock bottom to Eden, Zimbabwe's long road back",
+    "India-Zimbabwe first ODI: RoKo fever grips Eden Gardens ahead of series opener"
    ],
    "stories": [
     {
