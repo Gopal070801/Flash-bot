@@ -7741,11 +7741,11 @@
     "703763f2c538acee",
     "59fd36b57b0bdbdc",
     "d4c9584c38b3e7e9",
-    "d11c68ff48b9a84c"
+    "d11c68ff48b9a84c",
+    "1f4e2f383fac43d0",
+    "967a98451f68fd95"
    ],
    "titles": [
-    "Mukul Choudhary eager to build on his IPl breakthrough and bring greater consistency to his performances for Rajasthan",
-    "Financial overhaul long overdue in IPL to keep rival leagues at bay, feel franchise executives",
     "IND vs SL ODIs: Bahutule hints at India trying out different players and combinations",
     "IND vs SL: India faces Sri Lanka in decider amid lingering World Cup concerns",
     "A tantalising decider awaits India and Sri Lanka in the third ODI",
@@ -8143,39 +8143,11 @@
     "Rohit's 300th ODI to kick off Zimbabwe's historic tour of India",
     "Shreyas Iyer: Had to abide by decision to go with Ishan Kishan at No.4",
     "IND vs ZIM, 1st ODI: India experiments with combination as RoKo approaches Eden swangsong",
-    "BGT 2027: A data-centric look at who should feature in India’s Test squad against Australia"
+    "BGT 2027: A data-centric look at who should feature in India’s Test squad against Australia",
+    "Ishan Kishan to open for India vs Zimbabwe: How has the southpaw performed at the top of the order?",
+    "Why IPL, ICC may take a softer blow of media rights decline"
    ],
    "stories": [
-    {
-     "t": 1798536523.2138903,
-     "k": [
-      "2nd",
-      "africa",
-      "india",
-      "info",
-      "live",
-      "south",
-      "streaming",
-      "t20i",
-      "watch",
-      "where",
-      "women"
-     ]
-    },
-    {
-     "t": 1798536523.2139032,
-     "k": [
-      "africa",
-      "against",
-      "aim",
-      "clinch",
-      "india",
-      "series",
-      "south",
-      "t20i",
-      "women"
-     ]
-    },
     {
      "t": 1798538140.0423186,
      "k": [
@@ -9321,6 +9293,35 @@
       "takes",
       "world",
       "zimbabwe"
+     ]
+    },
+    {
+     "t": 1798895429.6739945,
+     "k": [
+      "blow",
+      "decline",
+      "icc",
+      "ipl",
+      "may",
+      "media",
+      "rights",
+      "softer",
+      "take"
+     ]
+    },
+    {
+     "t": 1798895429.6740031,
+     "k": [
+      "decline",
+      "despite",
+      "expected",
+      "icc",
+      "ipl",
+      "market",
+      "media",
+      "remain",
+      "resilient",
+      "rights"
      ]
     }
    ]
