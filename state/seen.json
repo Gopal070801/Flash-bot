@@ -5219,11 +5219,11 @@
     "28f2d3838d44bb9c",
     "b1e2a05e2d547d49",
     "7587ba7d38dbf328",
-    "0f1330f067eb7633"
+    "0f1330f067eb7633",
+    "0678e2d8dd85b6d5",
+    "160bb050b907dd1a"
    ],
    "titles": [
-    "Aadhaar, PAN, UPI leaks: How Nagpur tech firm’s NEXIVAULT works—and can it keep your data safe?",
-    "Europe finally builds world-class EVs — but will Americans pay the price?",
     "One company says Congress just gave it a green light for deep-sea mining",
     "Vivo V80 FE price, specifications: From 7,000mAh battery to ZEISS cameras, all specs you should know",
     "Which smart glasses have the best battery life?",
@@ -5621,33 +5621,11 @@
     "You can watch over 1,000 free live channels on your Roku TV — here's how",
     "You can boost YouTube TV's audio quality with just a few setting changes",
     "Everything we know so far about Sony's PlayStation 6",
-    "Samsung bets Galaxy Z Fold 9 and two other S Pen foldables will boost its 2027 totals"
+    "Samsung bets Galaxy Z Fold 9 and two other S Pen foldables will boost its 2027 totals",
+    "5 cool smart home gadgets worth looking into in 2027",
+    "ChatGPT could negatively affect your brain, groundbreaking MIT study suggests"
    ],
    "stories": [
-    {
-     "t": 1798650618.9975595,
-     "k": [
-      "2027",
-      "games",
-      "january",
-      "monthly",
-      "playstation",
-      "plus",
-      "revealed"
-     ]
-    },
-    {
-     "t": 1798650618.9975693,
-     "k": [
-      "2027",
-      "announced",
-      "games",
-      "january",
-      "monthly",
-      "playstation",
-      "plus"
-     ]
-    },
     {
      "t": 1798685058.5985098,
      "k": [
@@ -6717,6 +6695,33 @@
       "rpm",
       "your",
       "zero"
+     ]
+    },
+    {
+     "t": 1798904409.0796936,
+     "k": [
+      "affect",
+      "brain",
+      "chatgpt",
+      "could",
+      "groundbreaking",
+      "mit",
+      "negatively",
+      "study",
+      "suggests",
+      "your"
+     ]
+    },
+    {
+     "t": 1798904409.0797024,
+     "k": [
+      "chatbots",
+      "cognitive",
+      "explores",
+      "impact",
+      "mit",
+      "potential",
+      "study"
      ]
     }
    ]
