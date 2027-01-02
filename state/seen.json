@@ -5209,10 +5209,10 @@
     "5f59dbdd35105258",
     "f71b9867f0e9f70e",
     "28f2d3838d44bb9c",
-    "b1e2a05e2d547d49"
+    "b1e2a05e2d547d49",
+    "7587ba7d38dbf328"
    ],
    "titles": [
-    "A Hardware Blitz Would Power Apple’s Next Leap",
     "Banks face race to build AI-powered interfaces as 57% of customers open to third-party financial agents: McKinsey",
     "Aadhaar, PAN, UPI leaks: How Nagpur tech firm’s NEXIVAULT works—and can it keep your data safe?",
     "Europe finally builds world-class EVs — but will Americans pay the price?",
@@ -5611,7 +5611,8 @@
     "The meaning of the leaf and lightning bolt symbol on your PlayStation 5",
     "The zero-RPM mode on your graphics card is nothing to worry about",
     "You can watch over 1,000 free live channels on your Roku TV — here's how",
-    "You can boost YouTube TV's audio quality with just a few setting changes"
+    "You can boost YouTube TV's audio quality with just a few setting changes",
+    "Everything we know so far about Sony's PlayStation 6"
    ],
    "stories": [
     {
@@ -7747,10 +7748,10 @@
     "c2e5552f84286a4c",
     "b15ab327e535aa30",
     "7a08b16b92dab4ae",
-    "85087b64b2cc854c"
+    "85087b64b2cc854c",
+    "308ca9569561cd8d"
    ],
    "titles": [
-    "Delhi Capitals'  ₹24-crore buy Sonny Baker stuns South Africa batters with his pace in Johannesburg Test",
     "CA chief offers support to Marsh amid IPL vs PSL power struggle",
     "Sonny Baker says he followed his IPL deal with Delhi Capitals on dodgy YouTube stream",
     "Sonny Baker says he followed his IPL deal with Delhi Capitals on dodgy YouTube stream",
@@ -8149,39 +8150,10 @@
     "Rohit Sharma to be felicitated on 300th ODI with Eden Gardens miniature replica",
     "India vs Zimbabwe ODIs: I had to abide by team decision, says Shreyas on being benched for the Sri Lanka series",
     "Sikandar Raza aiming for all-round show for Zimbabwe in landmark India tour",
-    "Jasprit Bumrah is special, you have to look after him: Courtney Walsh"
+    "Jasprit Bumrah is special, you have to look after him: Courtney Walsh",
+    "Indian sports wrap, January 2: Himachal CM launches new initiative to curb  drug abuse"
    ],
    "stories": [
-    {
-     "t": 1798603984.3491602,
-     "k": [
-      "dislikes",
-      "gambhir",
-      "gautam",
-      "hints",
-      "india",
-      "likes",
-      "mohammed",
-      "role",
-      "shami",
-      "snub"
-     ]
-    },
-    {
-     "t": 1798603984.3491678,
-     "k": [
-      "exclusion",
-      "gambhir",
-      "gautam",
-      "hints",
-      "india",
-      "management",
-      "mohammed",
-      "role",
-      "shami",
-      "team"
-     ]
-    },
     {
      "t": 1798604988.6679728,
      "k": [
@@ -9319,6 +9291,33 @@
       "managing",
       "walsh",
       "workload"
+     ]
+    },
+    {
+     "t": 1798901730.3933282,
+     "k": [
+      "abuse",
+      "curb",
+      "drug",
+      "himachal",
+      "indian",
+      "initiative",
+      "january",
+      "launches",
+      "sports",
+      "wrap"
+     ]
+    },
+    {
+     "t": 1798901730.393338,
+     "k": [
+      "2027",
+      "add",
+      "indians",
+      "mumbai",
+      "staff",
+      "support",
+      "wpl"
      ]
     }
    ]
