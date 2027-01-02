@@ -5206,11 +5206,11 @@
     "9fda96ec3df13d64",
     "203aeeb933acc90e",
     "64fa7f8e7b3d8f47",
-    "5f59dbdd35105258"
+    "5f59dbdd35105258",
+    "f71b9867f0e9f70e",
+    "28f2d3838d44bb9c"
    ],
    "titles": [
-    "Your next set of power tools may include Bluetooth — here's why",
-    "Govt wants users to message across apps like WhatsApp and Zoho's Arattai: What IT Minister Ashwini Vaishnaw has proposed",
     "Rangers Codes (December 2026)",
     "A Hardware Blitz Would Power Apple’s Next Leap",
     "Banks face race to build AI-powered interfaces as 57% of customers open to third-party financial agents: McKinsey",
@@ -5608,36 +5608,11 @@
     "Plaud informs users about hack, confirms some files were affected",
     "5 of the best smartphones we reviewed in 2026",
     "4 unique Claude AI features you should be using",
-    "The meaning of the leaf and lightning bolt symbol on your PlayStation 5"
+    "The meaning of the leaf and lightning bolt symbol on your PlayStation 5",
+    "The zero-RPM mode on your graphics card is nothing to worry about",
+    "You can watch over 1,000 free live channels on your Roku TV — here's how"
    ],
    "stories": [
-    {
-     "t": 1798644330.7554398,
-     "k": [
-      "android",
-      "back",
-      "devices",
-      "far",
-      "google",
-      "improve",
-      "security",
-      "updating"
-     ]
-    },
-    {
-     "t": 1798644330.7554495,
-     "k": [
-      "android",
-      "brings",
-      "devices",
-      "google",
-      "newer",
-      "post",
-      "quantum",
-      "security",
-      "updates"
-     ]
-    },
     {
      "t": 1798650618.9975595,
      "k": [
@@ -6707,6 +6682,31 @@
       "understanding",
       "your"
      ]
+    },
+    {
+     "t": 1798899019.7554028,
+     "k": [
+      "card",
+      "graphics",
+      "mode",
+      "nothing",
+      "rpm",
+      "worry",
+      "your",
+      "zero"
+     ]
+    },
+    {
+     "t": 1798899019.755411,
+     "k": [
+      "card",
+      "graphics",
+      "mode",
+      "normal",
+      "rpm",
+      "your",
+      "zero"
+     ]
     }
    ]
   },
@@ -7743,10 +7743,10 @@
     "967a98451f68fd95",
     "a1ebfad5b1c4efff",
     "be82878c6264accc",
-    "c2e5552f84286a4c"
+    "c2e5552f84286a4c",
+    "b15ab327e535aa30"
    ],
    "titles": [
-    "Pietersen: Jansen IPL speculation has affected his Test performance",
     "A good opportunity to win ODI series in India: Sri Lanka captain Kusal Mendis",
     "I wake up and visualise playing for India again, says CSK’s new recruit Avesh Khan",
     "Delhi Capitals'  ₹24-crore buy Sonny Baker stuns South Africa batters with his pace in Johannesburg Test",
@@ -8145,42 +8145,10 @@
     "Why IPL, ICC may take a softer blow of media rights decline",
     "Focus on Rohit Sharma-Virat Kohli as Zimbabwe set up historic date after 25 years",
     "CAB to fulfil Rohit Sharma's 12-year-old wish with special gift at his 300th ODI",
-    "Rohit Sharma to be felicitated on 300th ODI with Eden Gardens miniature replica"
+    "Rohit Sharma to be felicitated on 300th ODI with Eden Gardens miniature replica",
+    "India vs Zimbabwe ODIs: I had to abide by team decision, says Shreyas on being benched for the Sri Lanka series"
    ],
    "stories": [
-    {
-     "t": 1798543536.4329944,
-     "k": [
-      "africa",
-      "against",
-      "ahead",
-      "bhavika",
-      "cup",
-      "india",
-      "leads",
-      "series",
-      "south",
-      "squad",
-      "t20",
-      "team",
-      "women",
-      "world"
-     ]
-    },
-    {
-     "t": 1798543536.4330046,
-     "k": [
-      "africa",
-      "ahire",
-      "bhavika",
-      "india",
-      "lead",
-      "series",
-      "south",
-      "team",
-      "women"
-     ]
-    },
     {
      "t": 1798553455.5791128,
      "k": [
@@ -9323,6 +9291,37 @@
       "replica",
       "rohit",
       "sharma"
+     ]
+    },
+    {
+     "t": 1798899041.7790332,
+     "k": [
+      "abide",
+      "being",
+      "benched",
+      "decision",
+      "had",
+      "india",
+      "lanka",
+      "odis",
+      "series",
+      "shreyas",
+      "sri",
+      "team",
+      "zimbabwe"
+     ]
+    },
+    {
+     "t": 1798899041.7790408,
+     "k": [
+      "against",
+      "being",
+      "benched",
+      "india",
+      "iyer",
+      "leading",
+      "shreyas",
+      "zimbabwe"
      ]
     }
    ]
