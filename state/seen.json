@@ -2294,10 +2294,10 @@
     "23f841e8a4194d7e",
     "dc4e413444b36af1",
     "096c65f94b363d82",
-    "7d516987578861ad"
+    "7d516987578861ad",
+    "af3fcf48d1eee384"
    ],
    "titles": [
-    "Sone Do - Lyrical | Ohh My Dog | Pankaj Tripathi, Maahi Rai |Aman Pant | Sneha Shankar |Akhil Tiwari",
     "‘Bridgerton’ showrunner shares details about Francesca and Michaela’s romance in Season 5",
     "Vijay Sethupathi says anyone can enter politics as he receives honorary doctorate",
     "SCOOP: Amitabh Bachchan offers Rs. 200 crores to Ramola Bachchan to settle Jalsa property dispute; sister-in-law reportedly turns down the offer",
@@ -2696,7 +2696,8 @@
     "Dabangg 3: Hud Hud 8K Video Song | Salman Khan | Sonakshi Sinha | Divya K,Shabab Sabri | Sajid-Wajid",
     "Salman Khan suffers eye and forehead injuries while rehearsing action scenes for 'Monster'",
     "Irandu Vaanam Box Office Collection Day 8: Emerges As Top Performing Indian Film On New Year’s Day, Becomes Kollywood’s 7th Highest-Grossing Film Of 2026!",
-    "A little #romance and a lot of nostalgia ♥️✨ | #DDLJ | #MehndiLagaKeRakhna | #ShahRukhKhan | #Kajol"
+    "A little #romance and a lot of nostalgia ♥️✨ | #DDLJ | #MehndiLagaKeRakhna | #ShahRukhKhan | #Kajol",
+    "2026 Box Office Report: Disney Beats Universal & Sony To Reclaim North America’s Highest-Grossing Studio Crown"
    ],
    "stories": [
     {
@@ -5202,11 +5203,11 @@
     "78ea135ecbb26a76",
     "80c1496463a31996",
     "3450c97d96664d9f",
-    "9fda96ec3df13d64"
+    "9fda96ec3df13d64",
+    "203aeeb933acc90e",
+    "64fa7f8e7b3d8f47"
    ],
    "titles": [
-    "Common reasons your iPhone battery can drain while charging",
-    "Android Auto workaround brings the YouTube app to more cars [Gallery]",
     "Found GTA 6 Under the Christmas Tree? Don’t Start Playing Before Reading This",
     "Your next set of power tools may include Bluetooth — here's why",
     "Govt wants users to message across apps like WhatsApp and Zoho's Arattai: What IT Minister Ashwini Vaishnaw has proposed",
@@ -5604,34 +5605,11 @@
     "Google quietly hikes Pixel 11 prices by up to $350!",
     "Watch: New SIM-binding rules come into effect: What changes for WhatsApp and Telegram",
     "OPPO Reno 17 and 17c roundup: India launch date, specifications, expected price, and more",
-    "Plaud informs users about hack, confirms some files were affected"
+    "Plaud informs users about hack, confirms some files were affected",
+    "5 of the best smartphones we reviewed in 2026",
+    "4 unique Claude AI features you should be using"
    ],
    "stories": [
-    {
-     "t": 1798639935.242249,
-     "k": [
-      "art",
-      "color",
-      "frame",
-      "ink",
-      "made",
-      "rethink",
-      "switchbot"
-     ]
-    },
-    {
-     "t": 1798639935.242257,
-     "k": [
-      "169",
-      "art",
-      "color",
-      "frame",
-      "ink",
-      "launches",
-      "priced",
-      "switchbot"
-     ]
-    },
     {
      "t": 1798644322.8546586,
      "k": [
@@ -6709,6 +6687,29 @@
       "plaud",
       "recordings",
       "reports"
+     ]
+    },
+    {
+     "t": 1798896327.1381366,
+     "k": [
+      "claude",
+      "features",
+      "should",
+      "unique",
+      "using",
+      "you"
+     ]
+    },
+    {
+     "t": 1798896327.1381485,
+     "k": [
+      "apps",
+      "claude",
+      "custom",
+      "desktop",
+      "dictation",
+      "features",
+      "widgets"
      ]
     }
    ]
